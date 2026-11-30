@@ -21,6 +21,9 @@ Estado de los 31 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] Trastorno narcisista de la personalidad
    - [x] Investigación avanzada hecha el 30 de noviembre
    - [x] Protocolo v1
+- [x] Anorexia nerviosa (añadida a la tanda 1 el 30 de noviembre)
+   - [x] Investigación avanzada hecha el 30 de noviembre
+   - [x] Protocolo v1
 
 ## Tanda 2 · Frecuentes en consulta ambulatoria
 
@@ -75,3 +78,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Formación para el núcleo del TNP: GPM (con el capítulo de narcisismo), MIT y modos de la terapia de esquemas
 - [ ] Buscar supervisión o intervisión periódica para los casos de TNP completo
 - [ ] Comprobar si hay una unidad de trastornos de la personalidad del Servicio Murciano de Salud a la que derivar
+- [ ] Preguntar a CREDO (Oxford) si la EDE-Q y la CIA pueden ir dentro del Kit y de Trazo
+- [ ] Acordar con los médicos de familia, psiquiatría y el dietista-nutricionista cómo se comparte la valoración médica de los pacientes con anorexia
+- [ ] Conseguir la guía de trastornos de la conducta alimentaria del Servicio Murciano de Salud y revisar sus criterios de derivación
+- [ ] Revisar con la asesoría del Colegio el marco legal de capacidad y tratamiento involuntario en anorexia

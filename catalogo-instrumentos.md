@@ -130,6 +130,18 @@ El protocolo de pánico depende de ASI-3 y AAQ-II para activar sus dos módulos 
 | M-REG | Módulo nuevo: ira, impulsividad o consumo, con habilidades DBT en formato individual | — | — |
 | M-TCC | Módulo nuevo: depresión o perfeccionismo que paraliza | — | — |
 
+**Añadidos desde el protocolo de anorexia nerviosa**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Peso e IMC con gráfico | Medida física principal, en cada sesión (pesaje colaborativo) | Propia | Global |
+| Registro alimentario y de conductas | Comidas, restricción, atracones, purgas, ejercicio, chequeo corporal | Propio | Global |
+| EDE-Q 6.0 | Psicopatología alimentaria cada 4 semanas; normas españolas en jóvenes | Libre para uso clínico no comercial (CBTe/CREDO); software, por confirmar | Papel o historia propia; Kit pendiente |
+| CIA 3.0 | Deterioro cada 4 semanas | Igual que la EDE-Q | Papel o historia propia; Kit pendiente |
+| Semáforo médico MEED | Criterios rojos y ámbar que interpreta el médico | Guía pública | Global (como referencia) |
+| M-FLEX | Módulo nuevo: remediación cognitiva o RO-DBT ante rigidez | — | — |
+| M-DBT | Módulo de habilidades DBT ante autolesión o purgas con desregulación | — | — |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.
