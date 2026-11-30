@@ -1,2 +1,38 @@
-# Protocolos-clinicos
-Chequeo agentico del kit de sesion para cada trastorno
+# Protocolos clínicos por trastorno
+> Chequeo agéntico del kit de sesión para cada trastorno.
+
+Protocolos de tratamiento psicológico para adultos en consulta ambulatoria privada, uno por trastorno, de Javier Cano García (Psicólogo General Sanitario, Murcia).
+
+La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio es una copia exportada para que un revisor externo (Manus) pueda auditarlos con issues y pull requests. Los cambios aceptados se trasladan al documento original.
+
+## Estructura
+
+| Ruta | Contenido |
+| --- | --- |
+| `protocolos/` | Un archivo por protocolo, exportado del documento original |
+| `kit/` | Esquema JSON de cada protocolo para el Kit de Trazo (el mismo bloque que aparece al final de cada protocolo) |
+| `hoja-de-ruta.md` | Estado de los 31 protocolos previstos y tareas transversales |
+| `catalogo-instrumentos.md` | Instrumentos de evaluación, licencias y política de distribución en Trazo |
+| `REVISION.md` | Cómo revisar un protocolo |
+
+## Estado
+
+| Protocolo | Versión | Base |
+| --- | --- | --- |
+| Trastorno de pánico | v2 | Revisado tras una crítica externa; sin investigación de fondo |
+| TOC | v4 | Revisado tras auditoría clínica documental |
+| Distimia | v1 | Investigación previa |
+| Trastorno límite de la personalidad | v2 | Rehecho con investigación avanzada |
+
+## Principios comunes
+
+1. El núcleo es el tratamiento de primera línea con mejor evidencia para cada trastorno. Lo demás son módulos con una indicación observable.
+2. La caja de herramientas del clínico (TCC, IFS, EMDR, ACT, TFP, somático/polivagal, autocompasión, habilidades DBT) no entra entera en cada protocolo: la evidencia decide qué entra, en qué orden y con qué intensidad.
+3. IFS es lenguaje de formulación y, si procede, un módulo. Ninguna parte tiene veto sobre el núcleo.
+4. EMDR solo como módulo selectivo, salvo donde sea primera línea (TEPT).
+5. Dosis y progresión por objetivos; las sesiones son estimaciones.
+6. Progreso en cuatro dimensiones: aprendizaje, conducta, síntomas y funcionalidad.
+7. Puerta de seguridad por delante de todo. El Kit propone y el clínico decide.
+8. Cada componente declara su nivel de evidencia; lo no verificado se marca como pendiente.
+
+Estos documentos son diseños operativos, no manuales validados. No sustituyen el juicio clínico ni la supervisión.

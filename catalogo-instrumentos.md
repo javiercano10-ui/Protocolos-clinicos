@@ -1,0 +1,267 @@
+# Catálogo de instrumentos de evaluación por protocolo
+
+2026-11-30 · @Javier
+
+## Veredicto
+
+Para tu consulta sí hay instrumentos suficientes: 16 de los 31 protocolos con ★ tienen un instrumento gratuito con la licencia comprobada, 7 tienen un candidato probable que falta verificar, y quedan 8 sin instrumento libre específico. Para meterlos en Trazo, que es un producto comercial, solo media docena están libres sin restricciones.
+
+Hay tres niveles de «libre», y para los workflows importa la diferencia:
+
+| Nivel | Qué permite | Ejemplos |
+| --- | --- | --- |
+| **Libre total** | Reproducir, traducir y distribuir sin permiso, también dentro de software comercial | PHQ-9, GAD-7, PHQ-15, PCL-5, DES-B (APA), ASRS v1.1 (6 preguntas) |
+| **Libre clínico** | Gratis para usarlo con tus pacientes, también en formato electrónico propio. Para incluirlo en una aplicación o historia clínica comercial hace falta permiso | Medidas de gravedad APA del DSM-5-TR, PDSS, DOCS, EDE-Q, DES-II, PG-13-R, DIVA-5 |
+| **Con licencia** | Requiere licencia o pago para uso digital, aunque a veces el uso clínico individual sea gratis | Y-BOCS, ISI, Nightmare Disorder Index; LSAS (sin licencia clara para uso comercial) |
+
+Qué implica para Trazo:
+
+- **Para tus propios pacientes:** la APA permite expresamente que el clínico suba sus medidas a su propio sistema electrónico si es solo para uso con sus pacientes. Con ese criterio, los instrumentos de libre uso clínico se pueden enviar por workflow en tu consulta.
+- **Para Trazo como producto vendido a centros:** los de libre uso clínico requieren permiso de cada titular. Hay dos vías: pedir licencias (la APA tiene un formulario para EHR y aplicaciones comerciales) o que Trazo incluya solo la estructura y la puntuación, y que cada centro cargue el texto del instrumento que tenga licenciado. Así funciona, por ejemplo, CamCOPS.
+- **Traducciones:** la traducción de las medidas APA también requiere permiso. Hay que comprobar los derechos de cada validación española, que no siempre coinciden con los del original.
+
+No soy abogado: esto resume lo que dice cada titular. Antes de lanzar la función en Trazo conviene revisarlo con asesoría legal.
+
+## Política de distribución en Trazo
+
+Decidido: los instrumentos libres del todo van a la biblioteca común de Trazo; los de libre uso clínico, solo a tu cuenta y a tus pacientes.
+
+| Ámbito | Instrumentos | Condición |
+| --- | --- | --- |
+| Biblioteca común (todos los clínicos) | PHQ-9, GAD-7, PHQ-15, PCL-5, DES-B, ASRS v1.1 (6 preguntas) | Texto sin modificar, con la autoría y el aviso de copyright que pide cada titular |
+| Solo tu cuenta | Medidas APA (nivel 1; gravedad de pánico, agorafobia, ansiedad social, fobia específica y estrés agudo), PDSS, DOCS, DES-II, EDE-Q, PG-13-R (tras solicitarlo) | Invisibles para otros clínicos y centros; sin modificar el texto |
+| Pendientes de confirmar con el autor | ASI-3, AAQ-II, FSCRS, DERS-16, BSL-23, PNI, MGH-HPS, SPS-R, ADNM, Whiteley/SHAI, PGSI, AUDIT | No se cargan hasta tener respuesta; después, al ámbito que corresponda |
+| Fuera de Trazo | Y-BOCS, ISI, Nightmare Disorder Index, LSAS | En papel con licencia, o se sustituyen por la alternativa libre |
+
+Requisito técnico: cada instrumento necesita en Trazo un campo de ámbito (`global` o `privado`), para que los privados nunca aparezcan en la biblioteca de otro clínico ni se copien al duplicar un workflow.
+
+## Instrumentos por protocolo
+
+Cada protocolo tiene un instrumento principal para la línea base y el seguimiento. «Comprobado» indica que la licencia se ha leído en la fuente del titular o de un repositorio que la cita; «verificar», que es lo habitual en la literatura pero falta confirmarlo con el autor.
+
+| Protocolo | Instrumento principal | Nivel | Licencia | Workflow en tu consulta | Workflow en Trazo (producto) |
+| --- | --- | --- | --- | --- | --- |
+| Depresivo mayor | PHQ-9 | Libre total | Comprobado | Sí | Sí |
+| Distimia | PHQ-9 (seguimiento mensual) | Libre total | Comprobado | Sí | Sí |
+| TAG | GAD-7 | Libre total | Comprobado | Sí | Sí |
+| TEPT | PCL-5 | Libre total | Comprobado | Sí | Sí |
+| Síntomas somáticos | PHQ-15 | Libre total | Comprobado | Sí | Sí |
+| TDAH adulto | ASRS v1.1 (cribado de 6 preguntas) + DIVA-5 (entrevista) | Libre total / libre clínico | Comprobado | Sí (ASRS); DIVA-5 en sesión | ASRS sí; DIVA-5 no |
+| Despersonalización / desrealización | DES-B (medida APA de síntomas disociativos) + DES-II | Libre total / libre clínico | Comprobado | Sí | DES-B sí; DES-II con permiso |
+| Amnesia disociativa | DES-II + entrevista | Libre clínico | Comprobado | Sí | Con permiso |
+| Pánico | PDSS o medida APA de gravedad del pánico | Libre clínico | Comprobado | Sí | Con permiso |
+| Agorafobia | Medida APA de gravedad de la agorafobia | Libre clínico | Comprobado | Sí | Con permiso de la APA |
+| Ansiedad social | Medida APA de gravedad de la ansiedad social | Libre clínico | Comprobado | Sí | Con permiso de la APA |
+| Fobia específica | Medida APA de gravedad de la fobia específica | Libre clínico | Comprobado | Sí | Con permiso de la APA |
+| Estrés agudo | Medida APA de gravedad del estrés agudo | Libre clínico | Comprobado | Sí | Con permiso de la APA |
+| TOC | DOCS (Y-BOCS solo con licencia) | Libre clínico | Comprobado | Sí | Licencia de pago (DOCS en producto de pago) |
+| Duelo prolongado | PG-13-R | Libre clínico (gratis, con solicitud a los autores) | Comprobado | Sí, tras solicitarlo | Con permiso |
+| Atracones | EDE-Q | Libre clínico (no comercial) | Comprobado | Sí | Licencia de CREDO (Oxford) |
+| TLP | BSL-23 (seguimiento) + lista propia de criterios (resultado); PID-5 como apoyo | BSL-23: solo uso no comercial; lista propia: libre | BSL-23 comprobado en el ZI de Mannheim: excluye uso comercial | Lista propia sí; BSL-23 tras permiso del ZI | Lista propia sí; BSL-23 no |
+| Narcisista | PNI o PNI-B | Libre para investigación probable | Verificar con Pincus | Verificar | Verificar |
+| Tricotilomanía | MGH-HPS | Libre probable | Verificar | Verificar | Verificar |
+| Excoriación | SPS-R | Libre probable | Verificar | Verificar | Verificar |
+| Adaptativo | ADNM-8 / ADNM-20 | Libre probable | Verificar | Verificar | Verificar |
+| Ansiedad por enfermedad | Índice de Whiteley o SHAI | Libre probable | Verificar | Verificar | Verificar |
+| Juego | PGSI | Libre probable | Verificar | Verificar | Verificar |
+| Insomnio | ISI (o diario de sueño propio) | Con licencia (Mapi; uso clínico individual gratis con permiso) | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
+| Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
+| Conversión | Sin instrumento específico; PHQ-15 como apoyo | Hueco | — | — | — |
+| Pesadillas | Nightmare Disorder Index (con licencia) | Hueco | Comprobado | — | — |
+| Explosivo intermitente | Sin instrumento libre comprobado | Hueco | — | — | — |
+| Evitativo | PID-5 (rasgos) + medida APA de ansiedad social | Hueco específico | Verificar | — | — |
+| Dependiente | PID-5 (rasgos) | Hueco específico | Verificar | — | — |
+| Obsesivo-compulsivo de la personalidad | PID-5 (perfeccionismo rígido) | Hueco específico | Verificar | — | — |
+
+Cribado general previo al diagnóstico: la medida transversal de nivel 1 del DSM-5-TR (APA) es de libre uso clínico y ayuda a decidir qué protocolo abrir.
+
+## Instrumentos de los módulos de capa 2
+
+Los módulos comparten instrumentos entre todos los protocolos, así que estas licencias se resuelven una sola vez.
+
+| Módulo | Instrumento | Nivel | Licencia | Alternativa libre |
+| --- | --- | --- | --- | --- |
+| M-VT Ventana de tolerancia / disociación | DES-II | Libre clínico | Comprobado | DES-B (APA, dominio público) |
+| M-PR Preocupación / rumiación | GAD-7 | Libre total | Comprobado | — |
+| M-SA Sensibilidad a la ansiedad | ASI-3 (validación española en *Psicothema*) | Sin licencia publicada; el repositorio remite al autor | Verificar con Taylor | — |
+| M-EE Evitación experiencial | AAQ-II | Libre de uso habitual | Verificar para uso comercial | — |
+| M-AC Autocrítica / vergüenza | FSCRS | Libre de uso habitual | Verificar | Escala de autocompasión de Neff (verificar) |
+| M-DE Desregulación emocional | DERS-16 | Libre de uso habitual | Verificar | — |
+| Sustancias | AUDIT (OMS) | Libre de uso habitual | Verificar | — |
+| M-RA Rupturas de alianza | Sin cuestionario: registro clínico propio | Propio | — | — |
+
+El protocolo de pánico depende de ASI-3 y AAQ-II para activar sus dos módulos principales. Son las dos licencias que conviene confirmar primero.
+
+**Módulo nuevo desde el protocolo de TOC:** M-IU, intolerancia a la incertidumbre. Instrumento IUS-12, con licencia pendiente de verificar. Mientras tanto se activa por criterio clínico. También sirve para TAG, ansiedad por enfermedad y dismórfico corporal.
+
+**Añadidos desde el protocolo de distimia**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| QIDS-SR16 | Medida principal de depresión | Uso clínico gratuito según su web; condiciones por verificar | Pendiente |
+| BDI-II | Alternativa a la QIDS-SR16 | Con licencia (Pearson) | Fuera de Trazo |
+| WSAS | Funcionalidad | Uso libre extendido; sin verificar formalmente | Pendiente |
+| RRS | Rumiación (activa M-PR) | Por verificar | Pendiente |
+| CTQ | Maltrato infantil, solo en la evaluación | Por verificar | Pendiente |
+| M-SOC | Módulo nuevo de sobrecontrol, inspirado en RO DBT | — | — |
+
+**Añadidos desde el protocolo de TLP**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Lista propia de criterios de TLP | Medida principal de resultado y seguimiento mensual (9 criterios, 0-4, última semana); no validada | Propia, con referencia al DSM-5-TR sin copiar su texto | Global |
+| Tarjeta diaria propia | Registro semanal: autolesiones, ideación, impulsos, consumo, urgencias, habilidades | Propia | Global |
+| BSL-23 | Seguimiento opcional (alfa española 0,936; cambio fiable 0,56) | ZI de Mannheim: gratis solo para uso no comercial; excluye el comercial | Fuera del Kit y de Trazo; en consulta solo con permiso escrito del ZI |
+| CGI-BPD (Pérez et al., 2007) | Alternativa validada en España a la lista propia | Por verificar | Pendiente |
+| MSI-BPD | Cribado, corte 7 en la versión española | Por verificar | Pendiente |
+| C-SSRS | Riesgo suicida en sesión | Gratis en uso clínico; las versiones electrónicas en productos de terceros las licencia Clario en exclusiva (40.000 $ de alta y 4 $ por uso) | En papel o historia propia; fuera del Kit |
+| M-TEPT | Módulo nuevo: TEPT comórbido con criterios de disposición (DBT PE) | — | — |
+| Ruta TFP | Ruta alternativa, no módulo; solo con formación acreditada y supervisión. IFS en TLP queda como lenguaje de formulación, sin módulo | — | — |
+
+## Huecos y cómo cubrirlos
+
+Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.
+
+| Protocolo | Solución propuesta |
+| --- | --- |
+| Dismórfico corporal | Entrevista clínica + registro propio de comprobaciones (espejo, comparación) y tiempo dedicado al día |
+| Conversión | PHQ-15 + diario propio de síntomas funcionales y disparadores |
+| Pesadillas | Diario propio de pesadillas (frecuencia, intensidad 0-10, despertares) |
+| Insomnio | Diario de sueño propio (latencia, despertares, eficiencia). ISI solo si se pide acceso a Mapi |
+| Explosivo intermitente | Registro propio de episodios (disparador, intensidad, conducta, consecuencia) |
+| Evitativo, dependiente y obsesivo-compulsivo de la personalidad | PID-5 para rasgos + entrevista; seguimiento con objetivos individuales medibles |
+
+En personalidad, la falta de autoinformes libres específicos no es grave: la evaluación estructural (TFP, entrevista) es la que manda, y el seguimiento puede hacerse con objetivos individuales.
+
+## Síntomas sin escala: lista de criterios propia
+
+Donde no hay escala se usan los criterios del DSM-5-TR, pero con una lista redactada con tus palabras, no con el texto del manual. La APA exige permiso escrito para cualquier uso de su contenido, comercial o no.
+
+Cómo se construye cada lista:
+
+1. Un ítem por síntoma, redactado con palabras propias y en lenguaje del paciente, con la referencia al criterio (por ejemplo, «criterio A, síntoma 3») sin copiar su texto.
+2. Cada ítem se puntúa como presente o ausente, intensidad de 0 a 10 y frecuencia en la última semana.
+3. La parte de presencia y diagnóstico la rellena el clínico en sesión. La intensidad y la frecuencia pueden ir por workflow.
+4. Medida de cambio: número de criterios cumplidos e intensidad media.
+
+Se aplica a dismórfico corporal, conversión, pesadillas, explosivo intermitente y los tres trastornos de personalidad sin escala libre. En insomnio se combina con el diario de sueño.
+
+La CIE-11 tiene licencia CC BY-ND 3.0 IGO: permite usarla pero no hacer adaptaciones. Aun así, la lista con palabras propias es la opción más limpia para la biblioteca común.
+
+Criterio de mejora para estas listas (convención propia, sin validar): deja de cumplirse el criterio diagnóstico, o la intensidad media baja un 30 % o más respecto a la línea base.
+
+## Workflows al paciente
+
+La regla general: todo lo que el paciente puede rellenar solo sale por workflow antes de la sesión, y la sesión se dedica a revisarlo y a trabajar. Los cuestionarios heteroaplicados (PDSS en su versión de entrevista, DIVA-5, Y-BOCS) se quedan en consulta.
+
+**Plantilla común para cualquier protocolo**
+
+| Momento | Qué se envía | Tipo |
+| --- | --- | --- |
+| Antes de S1 | Consentimiento, historia breve, PHQ-9, GAD-7 y medida transversal de nivel 1 | Cribado general |
+| Tras S1 | Batería de síntomas probables de la ficha del trastorno | Cribado de módulos |
+| Semanal | Registro propio del síntoma (ataques, sueño, episodios, comprobaciones) | Documento de trabajo propio |
+| Cada 4 sesiones | Instrumento principal del protocolo | Seguimiento |
+| Al abrir cada fase | Material de la fase y tarea entre sesiones | Documento de trabajo propio |
+| Al cerrar un módulo | Instrumento del módulo (comprueba el criterio de salida) | Seguimiento |
+| Alta, +1 mes, +3 meses | Instrumento principal + plan de recaídas | Seguimiento |
+
+**Ejemplo: pánico**
+
+| Momento | Qué se envía |
+| --- | --- |
+| Antes de S1 | Cribado general + medida APA de gravedad del pánico (autoaplicada) |
+| Tras S1 | ASI-3, AAQ-II, DES-II, GAD-7, PCL-5 |
+| Desde S1, semanal | Registro de ataques: fecha, disparador, pico 0-10, interpretación, conducta |
+| Antes de S3 | Ficha del círculo del pánico para rellenar con su último ataque |
+| Fase 3, diario | Hoja de exposición: ejercicio, predicción 0-100, resultado, aprendizaje |
+| Fase 4 | Práctica entre sesiones con el vigilante, con trabajo de permiso de la parte |
+| Fase 5 | Registro de cambios entre sesiones de EMDR y recursos de estabilización |
+| Fase 6 | Hoja de valores y acción comprometida; plan de recaídas |
+| Cada 4 sesiones y seguimiento | Medida APA de gravedad del pánico (la PDSS de entrevista se pasa en sesión) |
+
+Todos los documentos de trabajo son tuyos, así que no tienen problema de licencia y pueden ir en Trazo sin restricciones. Son la parte del workflow que más tiempo de consulta ahorra.
+
+## Checkpoints de retest
+
+Cada protocolo mide en puntos fijos y el Kit clasifica el cambio de forma automática. El paciente ve su gráfico después de revisarlo contigo en sesión.
+
+**Calendario**
+
+| Checkpoint | Cuándo | Qué se mide |
+| --- | --- | --- |
+| C0 · Línea base | S1 | Instrumento principal + cribado de módulos |
+| C1, C2… | Cada 4 sesiones y en cada cambio de fase | Instrumento principal |
+| Módulo | Al activarlo y al cerrarlo | Instrumento del módulo |
+| Semanal | Todas las semanas | Registro propio del síntoma (frecuencia e intensidad) |
+| Alta, +1 mes, +3 meses | Cierre y seguimiento | Instrumento principal + objetivos acordados |
+
+**Criterios de cambio**
+
+| Instrumento | Mejora fiable | Remisión o rango normal |
+| --- | --- | --- |
+| PHQ-9 | Baja 5 puntos o más | < 5 remisión; < 10 recuperación |
+| GAD-7 | Baja 4 puntos o más | < 5 remisión; < 10 recuperación |
+| PCL-5 | Baja 10 puntos o más | Por debajo de 31-33 |
+| PDSS | Baja un 40 % o más | 5 o menos |
+| Resto de escalas | Índice de cambio fiable (Jacobson y Truax), con la DE y la fiabilidad de cada instrumento | Punto de corte del instrumento |
+| Listas propias | Deja de cumplir el criterio o la intensidad media baja un 30 % | Sin criterio cumplido |
+
+El Kit calcula el cambio mínimo fiable de cada escala con esta fórmula, donde DE es la desviación típica de la muestra clínica y r la fiabilidad test-retest:
+
+```latex
+\Delta_{\text{fiable}} = 1{,}96 \cdot DE \cdot \sqrt{2(1 - r)}
+```
+
+Cada checkpoint queda clasificado como mejora fiable, sin cambio fiable, empeoramiento fiable o remisión.
+
+**Lo que ve el paciente**
+
+1. Un gráfico de su puntuación en el tiempo, con las bandas de gravedad y las fases marcadas. Solo se compara consigo mismo.
+2. Una frase en lenguaje llano por checkpoint: «Has pasado de 16 a 9. Es más que el margen de error del cuestionario: es una mejora real».
+3. Sus objetivos acordados (por ejemplo, conducir por autovía) como hitos conseguidos, junto a las puntuaciones. Para muchos pacientes esto pesa más que el número.
+4. El resultado llega primero al clínico y se publica al paciente tras revisarlo en sesión, para que un empeoramiento no lo lea solo en casa.
+
+**Revisión en sesión (5 minutos al inicio de cada sesión con checkpoint)**
+
+1. Enseñar el gráfico.
+2. Preguntar: «¿Qué notas tú que ha cambiado?».
+3. Preguntar: «¿Hay alguna parte a la que le cueste creerse esta mejora?». Las partes críticas suelen descontar el progreso, y eso es material de trabajo.
+
+**Reglas automáticas**
+
+- Ítem 9 del PHQ-9 por encima de 0 en cualquier checkpoint: alerta inmediata al clínico, y el paciente ve en ese momento los recursos de crisis (024 y 112).
+- Empeoramiento fiable: alerta al clínico antes de la siguiente sesión.
+- Dos checkpoints seguidos sin mejora fiable: el Kit propone revisar la formulación, los módulos activos o el protocolo.
+- Remisión en dos checkpoints seguidos: el Kit propone pasar a la fase 6 o preparar el alta.
+
+## Fuentes
+
+- [APA — Medida transversal de nivel 1 del DSM-5-TR (condiciones de uso)](https://psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-Level1MeasureAdult.pdf)
+- [APA — Medida de gravedad del pánico (condiciones de uso y permiso para EHR comerciales)](https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityMeasureForPanicDisorderAdult.pdf)
+- [APA — Gravedad de síntomas disociativos, DES-B (dominio público)](https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityOfDissociativeSymptomsAdult.pdf)
+- [PHQ-9 y GAD-7 — sin permiso necesario](https://camcops.readthedocs.io/en/stable/_sources/tasks/phq9.rst.txt)
+- [PCL-5 — National Center for PTSD](https://deploymentpsych.org/sites/default/files/member_resource/COP_Toolkit/Metrics_Series-PTSD_Checklist_PCL.docx)
+- [ASRS v1.1 — Harvard (permisos)](https://www.hcp.med.harvard.edu/ncs/asrs.php)
+- [DIVA 2.0 — acceso libre (Ramos-Quiroga et al.)](https://moodle.studiumdigitale.uni-frankfurt.de/moodle/pluginfile.php/880639/mod_folder/content/0/ramos-quiroga-et-al-2016-criteria-and-concurrent-validity-of-diva-2-0-a-semi-structured-diagnostic-interview-for-adult.pdf)
+- [DOCS — condiciones de uso](https://docs.web.unc.edu/?p=59)
+- [PDSS — permiso de uso clínico de Shear](https://goodmedicine.org.uk/blog/handouts-questionnaires-for-improved-assessment-monitoring-of-panic-disorder)
+- [DES-II — permiso de los autores](https://www.psychdb.com/_media/dissociative-disorders/des-ii.pdf)
+- [PG-13-R — solicitud de uso](https://endoflife.weill.cornell.edu/pg-13)
+- [EDE-Q — condiciones de uso (CORC)](https://www.corc.uk.net/outcome-experience-measures/directory-of-outcome-measures/eating-disorder-examination-questionnaire-ede-q/)
+- [ISI — Mapi Research Trust](https://eprovide.mapi-trust.org/isi-insomnia-severity-index)
+- [Nightmare Disorder Index — licencias en Mapi](https://insomnia.arizona.edu/scisd)
+- [Y-BOCS — licencia para uso digital](https://www.tacklit.com/assessments/yale-brown-obsessive-compulsive-scale-ybocs)
+- [Y-BOCS en CamCOPS (herramienta sin texto de la escala)](https://camcops.readthedocs.io/en/latest/tasks/ybocs.html)
+- [LSAS — licencia comercial no documentada](https://www.tacklit.com/assessments/liebowitz-social-anxiety-scale-lsas)
+- [BSL-23 — validación española (Soler et al., 2013)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3658905/)
+- [ASI-3 — validación española (Psicothema)](https://www.psicothema.com/pdf/4813.pdf)
+- [ASI-3 — el repositorio remite al autor para permisos](https://arc.psych.wisc.edu/self-report/anxiety-sensitivity-index-asi/)
+
+- [APA — permisos y licencias del contenido del DSM-5](https://appi.org/customer-service/permissions)
+- [CIE-11 — licencia CC BY-ND 3.0 IGO](https://icd.who.int/docs/icd-api/license)
+- [Mejora fiable con PHQ-9 (5 puntos) y GAD-7 (4 puntos)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12709161/table/table3)
+- [Cambio mínimo importante según gravedad inicial (Bauer-Staeb et al., 2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8485844)
+- [PCL-5 — 10 puntos como indicador de respuesta](https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp)
+- [Jacobson y Truax (1991) — cambio clínicamente significativo e índice de cambio fiable](https://pubmed.ncbi.nlm.nih.gov/2002127/)
+- [Lambert — seguimiento del progreso y feedback en la práctica habitual](https://sjsu.edu/people/jennifer.gregg/courses/c2/s0/Lambert-presidential.pdf)
