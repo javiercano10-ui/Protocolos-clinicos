@@ -11,7 +11,7 @@ Estado de los 31 protocolos con ★. Cada día: una o dos investigaciones y uno 
    - [x] Protocolo v2, revisado tras la crítica externa
 - [x] TOC
    - [x] Investigación hecha el 30 de noviembre
-   - [x] Protocolo v3, ajustado con la investigación
+   - [x] Protocolo v4, revisado con la auditoría clínica documental
 - [x] Distimia
    - [x] Investigación
    - [x] Protocolo
