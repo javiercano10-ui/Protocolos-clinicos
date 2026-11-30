@@ -17,7 +17,7 @@ Estado de los 31 protocolos con ★. Cada día: una o dos investigaciones y uno 
    - [x] Protocolo
 - [x] Trastorno límite de la personalidad
    - [x] Investigación hecha el 30 de noviembre (búsqueda propia y después investigación avanzada)
-   - [x] Protocolo v2, rehecho con la investigación avanzada
+   - [x] Protocolo v3, revisado con la auditoría de Manus (issue #1)
 - [ ] Trastorno narcisista de la personalidad
    - [ ] Investigación
    - [ ] Protocolo
@@ -66,6 +66,8 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Revisar con asesoría legal la política de instrumentos en Trazo y las listas de síntomas propias
 - [ ] Comprobar en el original la validación española del DOCS (López-Solà et al., 2014)
 - [ ] Pedir al ZI de Mannheim permiso para usar la BSL-23 en consulta privada (solo permite uso no comercial) y confirmar las licencias de MSI-BPD y CGI-BPD
-- [ ] Decidir si la C-SSRS entra en Trazo: la versión electrónica exige sublicencia de Clario (40.000 $ de alta y 4 $ por uso); si no, se queda en papel
+- [ ] Decidir si la C-SSRS entra en Trazo como producto vendido a centros: en tu propia historia clínica es gratuita (Columbia); para Trazo, aclarar con Columbia y Clario
 - [ ] Identificar en la Región de Murcia un programa DBT completo o un grupo de habilidades al que derivar
-- [ ] Designar suplente para el circuito de crisis (pánico, TOC y TLP)
+- [ ] Fijar horario de cobertura y plazos del circuito de alertas, designar suplente y hacer las simulaciones antes de activar alertas reales (pánico, TOC y TLP)
+- [ ] Redactar el formulario final de la lista propia de criterios de TLP con sus anclajes y revisar que el texto sea propio
+- [ ] Leer en la fuente las cifras del TLP que aportó la auditoría: seguimiento de la GPM breve (2026), Family Connections (2024), estado de REVALDI y abandonos y eventos de PROSPER

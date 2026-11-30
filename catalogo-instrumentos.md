@@ -10,7 +10,7 @@ Hay tres niveles de «libre», y para los workflows importa la diferencia:
 
 | Nivel | Qué permite | Ejemplos |
 | --- | --- | --- |
-| **Libre total** | Reproducir, traducir y distribuir sin permiso, también dentro de software comercial | PHQ-9, GAD-7, PHQ-15, PCL-5, DES-B (APA), ASRS v1.1 (6 preguntas) |
+| **Libre total** | Reproducir, traducir y distribuir sin permiso, también dentro de software comercial | PHQ-9, GAD-7, PHQ-15, PCL-5, DES-B (APA), ASRS v1.1 (6 preguntas, con condiciones: cita, copyright y sin cambios en texto ni puntuación) |
 | **Libre clínico** | Gratis para usarlo con tus pacientes, también en formato electrónico propio. Para incluirlo en una aplicación o historia clínica comercial hace falta permiso | Medidas de gravedad APA del DSM-5-TR, PDSS, DOCS, EDE-Q, DES-II, PG-13-R, DIVA-5 |
 | **Con licencia** | Requiere licencia o pago para uso digital, aunque a veces el uso clínico individual sea gratis | Y-BOCS, ISI, Nightmare Disorder Index; LSAS (sin licencia clara para uso comercial) |
 
@@ -111,11 +111,11 @@ El protocolo de pánico depende de ASI-3 y AAQ-II para activar sus dos módulos 
 | --- | --- | --- | --- |
 | Lista propia de criterios de TLP | Medida principal de resultado y seguimiento mensual (9 criterios, 0-4, última semana); no validada | Propia, con referencia al DSM-5-TR sin copiar su texto | Global |
 | Tarjeta diaria propia | Registro semanal: autolesiones, ideación, impulsos, consumo, urgencias, habilidades | Propia | Global |
-| BSL-23 | Seguimiento opcional (alfa española 0,936; cambio fiable 0,56) | ZI de Mannheim: gratis solo para uso no comercial; excluye el comercial | Fuera del Kit y de Trazo; en consulta solo con permiso escrito del ZI |
+| BSL-23 | Seguimiento opcional (alfa española 0,936; el cambio solo como análisis exploratorio) | ZI de Mannheim: gratis solo para uso no comercial; excluye el comercial | Fuera del Kit y de Trazo; en consulta solo con permiso escrito del ZI |
 | CGI-BPD (Pérez et al., 2007) | Alternativa validada en España a la lista propia | Por verificar | Pendiente |
 | MSI-BPD | Cribado, corte 7 en la versión española | Por verificar | Pendiente |
-| C-SSRS | Riesgo suicida en sesión | Gratis en uso clínico; las versiones electrónicas en productos de terceros las licencia Clario en exclusiva (40.000 $ de alta y 4 $ por uso) | En papel o historia propia; fuera del Kit |
-| M-TEPT | Módulo nuevo: TEPT comórbido con criterios de disposición (DBT PE) | — | — |
+| C-SSRS | Riesgo suicida en sesión | Gratis en atención clínica, también en la historia clínica electrónica del proveedor (Columbia); en un producto comercial como Trazo, pendiente de aclarar con Columbia y Clario | En papel o historia propia; fuera del Kit |
+| M-TEPT | Módulo nuevo: TEPT comórbido con la ruta manualizada y la disposición que pida esa ruta | — | — |
 | Ruta TFP | Ruta alternativa, no módulo; solo con formación acreditada y supervisión. IFS en TLP queda como lenguaje de formulación, sin módulo | — | — |
 
 ## Huecos y cómo cubrirlos
@@ -218,7 +218,7 @@ Cada checkpoint queda clasificado como mejora fiable, sin cambio fiable, empeora
 **Lo que ve el paciente**
 
 1. Un gráfico de su puntuación en el tiempo, con las bandas de gravedad y las fases marcadas. Solo se compara consigo mismo.
-2. Una frase en lenguaje llano por checkpoint: «Has pasado de 16 a 9. Es más que el margen de error del cuestionario: es una mejora real».
+2. Una frase en lenguaje llano por checkpoint: «Has pasado de 16 a 9. Es más que el margen de error del cuestionario».
 3. Sus objetivos acordados (por ejemplo, conducir por autovía) como hitos conseguidos, junto a las puntuaciones. Para muchos pacientes esto pesa más que el número.
 4. El resultado llega primero al clínico y se publica al paciente tras revisarlo en sesión, para que un empeoramiento no lo lea solo en casa.
 

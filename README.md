@@ -22,7 +22,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | Trastorno de pánico | v2 | Revisado tras una crítica externa; sin investigación de fondo |
 | TOC | v4 | Revisado tras auditoría clínica documental |
 | Distimia | v1 | Investigación previa |
-| Trastorno límite de la personalidad | v2 | Rehecho con investigación avanzada |
+| Trastorno límite de la personalidad | v3 | Investigación avanzada + auditoría de Manus (issue #1) |
 
 ## Principios comunes
 
