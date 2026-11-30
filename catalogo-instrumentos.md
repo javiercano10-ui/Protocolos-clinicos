@@ -148,7 +148,7 @@ Se aplica a dismórfico corporal, conversión, pesadillas, explosivo intermitent
 
 La CIE-11 tiene licencia CC BY-ND 3.0 IGO: permite usarla pero no hacer adaptaciones. Aun así, la lista con palabras propias es la opción más limpia para la biblioteca común.
 
-Criterio de mejora para estas listas (convención propia, sin validar): deja de cumplirse el criterio diagnóstico, o la intensidad media baja un 30 % o más respecto a la línea base.
+Criterio de mejora para estas listas (convención propia, sin validar): deja de cumplirse el criterio diagnóstico (solo si se cumplía al empezar: un paciente puede seguir un protocolo sin cumplirlo si es donde mejor encaja), o la intensidad media baja un 30 % o más respecto a la línea base.
 
 ## Workflows al paciente
 

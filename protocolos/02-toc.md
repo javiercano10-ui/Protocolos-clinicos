@@ -18,6 +18,8 @@ Versión 4, revisada con la auditoría clínica documental del 30 de noviembre d
 
 Qué se mantiene de la versión 3: preguntar por compulsiones invisibles y por la participación del propio terapeuta en ellas, el consentimiento, la graduación, la medición funcional además de la sintomática, el plan familiar sin retirar el apoyo y el seguimiento a doce meses.
 
+**Asignación al protocolo.** La decide el clínico por encaje clínico, no por número de síntomas. Un paciente puede seguir este protocolo aunque no cumpla todos los criterios del trastorno, si es donde mejor encaja. Se registra el estado diagnóstico (completo o subumbral) y el motivo del encaje. El Kit no propone sacarlo del protocolo por no cumplir criterios. El progreso se mide por el cambio respecto a su propia línea base y por sus objetivos, y los criterios de remisión que dependen del diagnóstico solo se aplican si lo cumplía al empezar. La evidencia de los ensayos viene de pacientes con el diagnóstico completo, así que en cuadros parciales es extrapolación.
+
 ## Puerta transversal de seguridad
 
 Va por delante de la dosis, de la jerarquía de atascos y de cualquier módulo. Se revisa en cada sesión, no solo al inicio. Ante riesgo, deterioro importante, retirada del consentimiento o incapacidad para participar, se actúa de inmediato, sin completar ninguna dosis previa.
@@ -423,6 +425,7 @@ En la versión 4, el Kit no activa, pausa ni cierra nada por sí solo: genera pr
   "version": 4,
   "nombre": "Trastorno obsesivo-compulsivo",
   "codigo": "F42.2",
+  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
   "poblacion": { "edad": "adultos", "ambito": "ambulatorio_privado" },
   "decisiones": { "modo": "propuesta_pendiente_aprobacion_clinica", "registrar": ["motivo", "aprobado_por", "fecha_revision"], "excepcion_seguridad": true },
   "seguridad": {

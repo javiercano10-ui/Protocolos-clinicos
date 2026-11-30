@@ -30,6 +30,8 @@ Reglas de inserción:
 
 6.  La psicoeducación tiene tope de una sesión.
 
+**Asignación al protocolo.** La decide el clínico por encaje clínico, no por número de síntomas. Un paciente puede seguir este protocolo aunque no cumpla todos los criterios del trastorno, si es donde mejor encaja. Se registra el estado diagnóstico (completo o subumbral) y el motivo del encaje. El Kit no propone sacarlo del protocolo por no cumplir criterios. El progreso se mide por el cambio respecto a su propia línea base y por sus objetivos, y los criterios de remisión que dependen del diagnóstico solo se aplican si lo cumplía al empezar. La evidencia de los ensayos viene de pacientes con el diagnóstico completo, así que en cuadros parciales es extrapolación.
+
 ## Ficha del trastorno (lo que el Kit propone al seleccionarlo)
 
 Al seleccionar «Trastorno de pánico» (DSM-5-TR, F41.0) en la sesión de evaluación, el Kit carga el instrumento principal y propone los síntomas de la tabla, ordenados por prioridad.
@@ -392,6 +394,7 @@ Con esta estructura, el Kit puede proponer los cuestionarios al seleccionar el t
   "trastorno": "panico",
   "nombre": "Trastorno de pánico",
   "codigo": "F41.0",
+  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
   "duracion_orientativa": { "sesiones": [8, 14], "nota": "estimación; se avanza por objetivos" },
   "instrumento_principal": {
     "id": "PDSS",

@@ -69,5 +69,5 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Decidir si la C-SSRS entra en Trazo como producto vendido a centros: en tu propia historia clínica es gratuita (Columbia); para Trazo, aclarar con Columbia y Clario
 - [ ] Identificar en la Región de Murcia un programa DBT completo o un grupo de habilidades al que derivar
 - [ ] Fijar horario de cobertura y plazos del circuito de alertas, designar suplente y hacer las simulaciones antes de activar alertas reales (pánico, TOC y TLP)
-- [ ] Redactar el formulario final de la lista propia de criterios de TLP con sus anclajes y revisar que el texto sea propio
+- [x] Redactar el formulario final de la lista propia de criterios de TLP con sus anclajes y revisar que el texto sea propio
 - [ ] Leer en la fuente las cifras del TLP que aportó la auditoría: seguimiento de la GPM breve (2026), Family Connections (2024), estado de REVALDI y abandonos y eventos de PROSPER

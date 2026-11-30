@@ -3,6 +3,7 @@
   "version": 4,
   "nombre": "Trastorno obsesivo-compulsivo",
   "codigo": "F42.2",
+  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
   "poblacion": { "edad": "adultos", "ambito": "ambulatorio_privado" },
   "decisiones": { "modo": "propuesta_pendiente_aprobacion_clinica", "registrar": ["motivo", "aprobado_por", "fecha_revision"], "excepcion_seguridad": true },
   "seguridad": {

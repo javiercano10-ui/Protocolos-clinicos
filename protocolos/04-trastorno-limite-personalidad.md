@@ -4,7 +4,7 @@ Nov 30, 2026 · @Javier
 
 ## Cómo usar este protocolo
 
-Versión 3, revisada con la primera auditoría clínica externa (Manus, 30 de noviembre de 2026, issue #1 del repositorio). La auditoría dio una nota documental de 6,3 sobre 10: favorable con modificaciones importantes como diseño clínico y no favorable al circuito de alertas tal como estaba escrito. Los cambios están al final. Mantiene las reglas de TOC v4: puerta de seguridad delante de todo, el Kit propone y el clínico decide, y cada complemento con su ficha. Es un diseño operativo informado por GPM y DBT, no un manual validado ni una combinación ensayada como conjunto: no se sabe si es eficaz como conjunto, ni si es igual, mejor o peor que GPM manualizado o DBT completa.
+Versión 3.1, revisada con la primera auditoría clínica externa (Manus, 30 de noviembre de 2026, issue #1 del repositorio). La auditoría dio una nota documental de 6,3 sobre 10: favorable con modificaciones importantes como diseño clínico y no favorable al circuito de alertas tal como estaba escrito. Los cambios están al final. Mantiene las reglas de TOC v4: puerta de seguridad delante de todo, el Kit propone y el clínico decide, y cada complemento con su ficha. Es un diseño operativo informado por GPM y DBT, no un manual validado ni una combinación ensayada como conjunto: no se sabe si es eficaz como conjunto, ni si es igual, mejor o peor que GPM manualizado o DBT completa.
 
 Población y contexto: adultos con TLP en consulta ambulatoria privada, con un solo terapeuta. No está pensado para menores, ingreso ni hospital de día.
 
@@ -29,6 +29,8 @@ Reglas de inserción:
 - Cada inserción registra el motivo, la medida, la línea base y la fecha de revisión.
 
 Precedencia: donde este protocolo y el catálogo de instrumentos difieran (fases, calendario de checkpoints, criterios de cambio, diagnóstico o módulos), manda este protocolo. Del catálogo no se importan la fase 6, los checkpoints de +1 y +3 meses, el mensaje de «mejora real», AAQ-II y FSCRS mientras sigan pendientes, ni IFS como módulo.
+
+**Asignación al protocolo.** La decide el clínico por encaje clínico, no por número de criterios. Un paciente puede seguir este protocolo aunque no cumpla el diagnóstico completo (por ejemplo, autolesión e inestabilidad emocional sin el resto), si es donde mejor encaja. Se registra el estado diagnóstico (completo o subumbral) y el motivo del encaje. El Kit no propone sacarlo del protocolo por no cumplir criterios. El progreso se mide por el cambio respecto a su propia línea base y por sus objetivos, y la remisión diagnóstica solo se usa si cumplía el diagnóstico al empezar. La evidencia de los ensayos viene de pacientes con el diagnóstico completo, así que en cuadros parciales es extrapolación, y se dice en el consentimiento.
 
 ## Puerta transversal de seguridad
 
@@ -86,7 +88,7 @@ Tres cosas distintas que no se mezclan:
 - **Gravedad:** lista propia de criterios, mensual.
 - **Conducta y funcionamiento:** tarjeta diaria y objetivos con línea base.
 
-Instrumento de resultado (dentro del Kit): lista propia de los nueve criterios del DSM-5-TR, redactada con palabras propias y referencia al criterio, sin reproducir el texto del manual. El clínico puntúa en entrevista la intensidad de cada criterio en la última semana con estos anclajes, que son convención propia: 0, ausente; 1, leve (presente, poco malestar, sin interferencia); 2, moderado (malestar claro o alguna interferencia); 3, grave (interferencia importante); 4, extremo (domina la semana o pone en riesgo). Total de 0 a 36. Se registran los ítems sin puntuar; si falta más de uno, el total no se calcula. Se acompaña de CGI-S y CGI-I genéricas. **No está validada**, ni hereda la validez de la ZAN-BPD aunque se le parezca: sirve para seguir al paciente consigo mismo, no para compararlo con normas. Falta el formulario final, y antes de usarlo hay que comprobar que su texto es propio. Alternativas validadas, si se consigue permiso: ZAN-BPD (Zanarini) y CGI-BPD española (Pérez et al., 2007).
+Instrumento de resultado (dentro del Kit): lista propia de los nueve criterios del DSM-5-TR, redactada con palabras propias y referencia al criterio, sin reproducir el texto del manual. El clínico puntúa en entrevista la intensidad de cada criterio en la última semana con estos anclajes, que son convención propia: 0, ausente; 1, leve (presente, poco malestar, sin interferencia); 2, moderado (malestar claro o alguna interferencia); 3, grave (interferencia importante); 4, extremo (domina la semana o pone en riesgo). Total de 0 a 36. Se registran los ítems sin puntuar; si falta más de uno, el total no se calcula. Se acompaña de CGI-S y CGI-I genéricas. **No está validada**, ni hereda la validez de la ZAN-BPD aunque se le parezca: sirve para seguir al paciente consigo mismo, no para compararlo con normas. El formulario, con preguntas guía y reglas de puntuación, está al final de esta sección. Alternativas validadas, si se consigue permiso: ZAN-BPD (Zanarini) y CGI-BPD española (Pérez et al., 2007).
 
 Instrumento de seguimiento (fuera del Kit hasta tener permiso escrito): BSL-23, 23 ítems de 0 a 4 sobre la última semana; se usa la media, de 0 a 4. Validación española de Soler et al. (2013) en 240 pacientes: alfa de 0,936 con los 23 ítems (0,949 es sin el ítem 23) y test-retest de 0,734 a una semana en 74 pacientes. Se pasa cada 4 semanas; como pregunta por la última semana, es una foto de esa semana, no del mes.
 
@@ -120,6 +122,42 @@ Síntomas probables a evaluar
 Permisos de los cribados: PHQ-9 y GAD-7 son libres. PCL-5 y DES-B en sus versiones originales son de dominio público; la DES-B se usa con su atribución, y eso no se extiende a la DES-II ni a otras traducciones. La ASRS v1.1 de 6 preguntas es gratuita con condiciones: citar la fuente y el copyright y no cambiar el texto, las opciones ni la puntuación. Cada traducción española tiene sus propios derechos.
 
 Diagnóstico diferencial en la entrevista: trastorno bipolar, TEPT complejo, TDAH, consumo, otros trastornos de la personalidad (narcisista, antisocial, dependiente) y cambios de personalidad por enfermedad médica.
+
+### Formulario de la lista propia de criterios
+
+El clínico la puntúa en entrevista, una vez al mes, sobre la última semana. Mide la gravedad; no sirve para hacer ni para retirar el diagnóstico. Las preguntas y descripciones son de redacción propia; la columna de referencia remite al criterio del DSM-5-TR sin reproducir su texto.
+
+| Nº | Área (referencia DSM-5-TR) | Pregunta guía | Qué se puntúa |
+| --- | --- | --- | --- |
+| 1 | Miedo al abandono (A1) | «Esta semana, ¿has temido que alguien importante se alejara o te dejara? ¿Qué hiciste?» | El miedo a la separación o al rechazo y lo que hace para evitarlo: mensajes o llamadas repetidas, comprobar, suplicar, ceder en todo, adelantarse a romper |
+| 2 | Relaciones inestables (A2) | «¿Cómo han ido tus relaciones cercanas? ¿Ha cambiado mucho lo que sentías por alguien en poco tiempo?» | Cambios bruscos entre poner a alguien por las nubes y despreciarlo, rupturas y reconciliaciones, conflictos intensos con personas cercanas |
+| 3 | Identidad (A3) | «¿Has sentido que no sabes quién eres o qué quieres?» | Cambios marcados en la imagen de sí mismo, metas, valores, gustos o planes; sensación de no tener un yo estable |
+| 4 | Impulsividad que perjudica (A4) | «¿Has hecho algo de forma impulsiva que luego te haya perjudicado o pudiera hacerlo?» | Gastos, consumo, sexo de riesgo, conducción temeraria, atracones u otras conductas impulsivas con daño posible. La autolesión se puntúa en el 5 |
+| 5 | Conducta suicida y autolesión (A5) | «¿Has pensado en hacerte daño o en morir? ¿Has hecho algo, o le has dicho a alguien que lo harías?» | Autolesiones, intentos, gestos y amenazas. Cualquier puntuación por encima de 0 abre la puerta de seguridad |
+| 6 | Cambios bruscos de ánimo (A6) | «¿Ha cambiado mucho tu estado de ánimo de un momento a otro?» | Cambios intensos y breves (horas, rara vez más de unos días) en respuesta a lo que pasa: tristeza, irritabilidad, ansiedad |
+| 7 | Vacío (A7) | «¿Te has sentido vacío o hueco por dentro?» | Sensación de vacío o de que nada llena, más allá del aburrimiento corriente |
+| 8 | Ira (A8) | «¿Te has enfadado de forma muy intensa o te ha costado controlarlo?» | Enfado desproporcionado, estallidos, peleas, rencor que no se calma. Si hay riesgo hacia otros, puerta de seguridad |
+| 9 | Desconfianza o desconexión con estrés (A9) | «En momentos de mucho estrés, ¿has desconfiado de que otros quisieran hacerte daño, o te has sentido irreal, desconectado o fuera de tu cuerpo?» | Ideas de suspicacia o vivencias disociativas breves ligadas al estrés. Si duran o aparecen sin estrés, se valoran psicosis u otro trastorno |
+
+Anclajes (convención propia)
+
+| Puntuación | Nivel | Descripción |
+| --- | --- | --- |
+| 0 | Ausente | No ha aparecido en la semana |
+| 1 | Leve | Aparece de forma aislada o breve, con poco malestar, y no cambia lo que hace |
+| 2 | Moderado | Aparece varias veces o con malestar claro, y altera algo del día (una discusión, una tarea aplazada) |
+| 3 | Grave | Aparece casi a diario o con mucha intensidad, e interfiere de forma importante en el trabajo, las relaciones o el autocuidado |
+| 4 | Extremo | Domina la semana, o pone en riesgo la vida, la integridad, el trabajo o una relación central |
+
+Reglas de puntuación
+
+- Se puntúa la semana anterior a la entrevista. Si no fue representativa (vacaciones, ingreso), se anota.
+- Si dudas entre dos niveles, se pone el inferior y se anota la duda.
+- Ítem 5: solo ideas o amenazas, 1 o 2 según la frecuencia; cualquier autolesión o intento en la semana, al menos 3; autolesión o intento que necesitó atención médica, 4.
+- Ítem 9: vivencias breves que pasan al bajar el estrés, 1 o 2; si interfieren de forma importante o duran, 3 o 4, y se revisa el diagnóstico diferencial.
+- Total de 0 a 36. Con más de un ítem sin puntuar, el total no se calcula.
+- La lista no cuenta criterios para el diagnóstico: un ítem con 1 no equivale a un criterio presente, ni un 0 a uno ausente.
+- En pacientes asignados sin el diagnóstico completo se puntúan igual los nueve ítems, y se comparan con su propia línea base.
 
 ## Línea de sesiones
 
@@ -173,7 +211,7 @@ Cuatro dimensiones de progreso
 Criterios de resultado. Son convenciones propias sin respaldo de ensayos, salvo la remisión mantenida y la recuperación, que siguen las definiciones de investigación del estudio de McLean.
 
 - **Respuesta (convención propia):** el total de la lista de criterios baja un 30 % o más respecto a la línea base y la CGI-I es 1 o 2. Si la línea base es 0 o falta, el porcentaje no se calcula y se describe el cambio absoluto. El 30 % es una regla práctica, no un cambio fiable.
-- **Remisión clínica (convención propia):** deja de cumplir el diagnóstico (4 criterios o menos) en una entrevista sobre los últimos meses, no sobre una semana.
+- **Remisión clínica (convención propia):** deja de cumplir el diagnóstico (4 criterios o menos) en una entrevista sobre los últimos meses, no sobre una semana. Solo se usa si al empezar cumplía el diagnóstico completo.
 - **Remisión mantenida (McLean):** al menos 2 años seguidos sin cumplir el diagnóstico. Hay que fechar el inicio, los intervalos y las recaídas; los checkpoints sueltos no bastan, y los periodos sin datos se marcan como desconocidos.
 - **Recuperación (McLean):** remisión y, a la vez y de forma mantenida, al menos una relación cercana estable y trabajo, estudios o tarea doméstica de forma constante, competente y a tiempo completo. Es una definición de investigación, en una cohorte que empezó ingresada; en consulta el objetivo funcional se personaliza, y no es una norma de alta.
 
@@ -423,10 +461,11 @@ Mismos campos que TOC v4, más los propios del TLP: precedencia sobre el catálo
 ```json
 {
   "trastorno": "tlp",
-  "version": 3,
+  "version": 3.1,
   "nombre": "Trastorno límite de la personalidad",
   "codigo": "F60.3",
   "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
+  "asignacion": {"decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true},
   "precedencia": {
     "sobre": "catalogo_instrumentos",
     "ambitos": ["fases", "checkpoints", "criterios_cambio", "diagnostico", "modulos"],
@@ -462,7 +501,7 @@ Mismos campos que TOC v4, más los propios del TLP: precedencia sobre el catálo
   },
   "registros_dosis": ["sesiones_asistidas", "tarjeta_diaria_completada", "analisis_en_cadena", "habilidades_practicadas", "grupo_habilidades_externo"],
   "instrumentos": {
-    "resultado": {"id": "lista_criterios_propia", "items": 9, "escala": "0_4_ultima_semana", "heteroaplicada": true, "validada": false, "ambito": "global", "frecuencia": "mensual", "con": ["CGI-S", "CGI-I"], "alternativas": ["ZAN-BPD_si_licencia", "CGI-BPD_licencia_por_verificar"], "total": [0, 36], "anclajes": {"0": "ausente", "1": "leve", "2": "moderado", "3": "grave", "4": "extremo"}, "anclajes_convencion_propia": true, "items_ausentes_max": 1, "formulario_final": "pendiente_revisar_texto_propio", "hereda_validez_ZAN": false, "uso": "gravedad_no_diagnostico"},
+    "resultado": {"id": "lista_criterios_propia", "items": 9, "escala": "0_4_ultima_semana", "heteroaplicada": true, "validada": false, "ambito": "global", "frecuencia": "mensual", "con": ["CGI-S", "CGI-I"], "alternativas": ["ZAN-BPD_si_licencia", "CGI-BPD_licencia_por_verificar"], "total": [0, 36], "anclajes": {"0": "ausente", "1": "leve", "2": "moderado", "3": "grave", "4": "extremo"}, "anclajes_convencion_propia": true, "items_ausentes_max": 1, "formulario_final": "en_protocolo_v3.1", "items_ids": ["A1_miedo_abandono", "A2_relaciones_inestables", "A3_identidad", "A4_impulsividad", "A5_conducta_suicida_autolesion", "A6_cambios_animo", "A7_vacio", "A8_ira", "A9_desconfianza_desconexion_estres"], "hereda_validez_ZAN": false, "uso": "gravedad_no_diagnostico"},
     "seguimiento_opcional": {"id": "BSL-23", "puntuacion": "media_0_4", "recuerdo": "ultima_semana", "frecuencia": "mensual", "ambito": "fuera_del_kit_hasta_permiso_escrito_ZI", "alfa_es": 0.936, "retest_es": 0.734, "de_calibracion": 0.8, "grados": {"intervalo": "semiabierto_inferior_incluido", "redondear_media": false, "bajar_grado_es_respuesta": false, "limites": {"nula_baja": [0, 0.28], "leve": [0.28, 1.07], "moderada": [1.07, 1.87], "alta": [1.87, 2.67], "muy_alta": [2.67, 3.47], "extrema": [3.47, 4]}}, "representa": "ultima_semana_no_el_mes", "analisis_cambio": {"tipo": "sensibilidad_exploratoria", "diferencia_alfa": 0.561, "diferencia_retest": 1.144, "operador": ">=", "comparar_si": ["misma_version", "mismo_periodo", "items_completos"], "mensaje_mejora_real": false}},
     "cribado": {"id": "MSI-BPD", "corte": 7, "funcion": "orienta_entrevista_no_diagnostica", "ambito": "licencia_por_verificar"},
     "diagnostico": {"metodo": "entrevista_clinica_longitudinal", "en_crisis": false},
@@ -709,3 +748,5 @@ Medición, Kit y referencias
 - H17: vigencia de la S3, enlace correcto de NICE, referencias no verificadas separadas.
 
 La versión 1 a la 2 (investigación avanzada del 30 de noviembre) corrigió el alfa de la BSL-23, sacó la BSL-23 del Kit, convirtió IFS en lenguaje de formulación, añadió la guía S3 y los refuerzos de seguimiento. Las versiones anteriores se pueden recuperar en el historial del documento.
+
+Versión 3.1 (30 de noviembre): formulario completo de la lista propia de criterios, con preguntas guía, anclajes y reglas de puntuación, y regla de asignación por encaje clínico, común a todos los protocolos: un paciente puede seguir este protocolo sin el diagnóstico completo.

@@ -22,7 +22,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | Trastorno de pánico | v2 | Revisado tras una crítica externa; sin investigación de fondo |
 | TOC | v4 | Revisado tras auditoría clínica documental |
 | Distimia | v1 | Investigación previa |
-| Trastorno límite de la personalidad | v3 | Investigación avanzada + auditoría de Manus (issue #1) |
+| Trastorno límite de la personalidad | v3.1 | Investigación avanzada + auditoría de Manus (issue #1) |
 
 ## Principios comunes
 
@@ -34,5 +34,6 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 6. Progreso en cuatro dimensiones: aprendizaje, conducta, síntomas y funcionalidad.
 7. Puerta de seguridad por delante de todo. El Kit propone y el clínico decide.
 8. Cada componente declara su nivel de evidencia; lo no verificado se marca como pendiente.
+9. La asignación a un protocolo la decide el clínico por encaje, no por número de síntomas: un paciente sigue el protocolo aunque no cumpla todos los criterios. El progreso se mide respecto a su propia línea base.
 
 Estos documentos son diseños operativos, no manuales validados. No sustituyen el juicio clínico ni la supervisión.

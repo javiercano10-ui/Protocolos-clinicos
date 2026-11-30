@@ -1,9 +1,10 @@
 {
   "trastorno": "tlp",
-  "version": 3,
+  "version": 3.1,
   "nombre": "Trastorno límite de la personalidad",
   "codigo": "F60.3",
   "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
+  "asignacion": {"decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true},
   "precedencia": {
     "sobre": "catalogo_instrumentos",
     "ambitos": ["fases", "checkpoints", "criterios_cambio", "diagnostico", "modulos"],
@@ -39,7 +40,7 @@
   },
   "registros_dosis": ["sesiones_asistidas", "tarjeta_diaria_completada", "analisis_en_cadena", "habilidades_practicadas", "grupo_habilidades_externo"],
   "instrumentos": {
-    "resultado": {"id": "lista_criterios_propia", "items": 9, "escala": "0_4_ultima_semana", "heteroaplicada": true, "validada": false, "ambito": "global", "frecuencia": "mensual", "con": ["CGI-S", "CGI-I"], "alternativas": ["ZAN-BPD_si_licencia", "CGI-BPD_licencia_por_verificar"], "total": [0, 36], "anclajes": {"0": "ausente", "1": "leve", "2": "moderado", "3": "grave", "4": "extremo"}, "anclajes_convencion_propia": true, "items_ausentes_max": 1, "formulario_final": "pendiente_revisar_texto_propio", "hereda_validez_ZAN": false, "uso": "gravedad_no_diagnostico"},
+    "resultado": {"id": "lista_criterios_propia", "items": 9, "escala": "0_4_ultima_semana", "heteroaplicada": true, "validada": false, "ambito": "global", "frecuencia": "mensual", "con": ["CGI-S", "CGI-I"], "alternativas": ["ZAN-BPD_si_licencia", "CGI-BPD_licencia_por_verificar"], "total": [0, 36], "anclajes": {"0": "ausente", "1": "leve", "2": "moderado", "3": "grave", "4": "extremo"}, "anclajes_convencion_propia": true, "items_ausentes_max": 1, "formulario_final": "en_protocolo_v3.1", "items_ids": ["A1_miedo_abandono", "A2_relaciones_inestables", "A3_identidad", "A4_impulsividad", "A5_conducta_suicida_autolesion", "A6_cambios_animo", "A7_vacio", "A8_ira", "A9_desconfianza_desconexion_estres"], "hereda_validez_ZAN": false, "uso": "gravedad_no_diagnostico"},
     "seguimiento_opcional": {"id": "BSL-23", "puntuacion": "media_0_4", "recuerdo": "ultima_semana", "frecuencia": "mensual", "ambito": "fuera_del_kit_hasta_permiso_escrito_ZI", "alfa_es": 0.936, "retest_es": 0.734, "de_calibracion": 0.8, "grados": {"intervalo": "semiabierto_inferior_incluido", "redondear_media": false, "bajar_grado_es_respuesta": false, "limites": {"nula_baja": [0, 0.28], "leve": [0.28, 1.07], "moderada": [1.07, 1.87], "alta": [1.87, 2.67], "muy_alta": [2.67, 3.47], "extrema": [3.47, 4]}}, "representa": "ultima_semana_no_el_mes", "analisis_cambio": {"tipo": "sensibilidad_exploratoria", "diferencia_alfa": 0.561, "diferencia_retest": 1.144, "operador": ">=", "comparar_si": ["misma_version", "mismo_periodo", "items_completos"], "mensaje_mejora_real": false}},
     "cribado": {"id": "MSI-BPD", "corte": 7, "funcion": "orienta_entrevista_no_diagnostica", "ambito": "licencia_por_verificar"},
     "diagnostico": {"metodo": "entrevista_clinica_longitudinal", "en_crisis": false},

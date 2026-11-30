@@ -2,6 +2,7 @@
   "trastorno": "panico",
   "nombre": "Trastorno de pánico",
   "codigo": "F41.0",
+  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
   "duracion_orientativa": { "sesiones": [8, 14], "nota": "estimación; se avanza por objetivos" },
   "instrumento_principal": {
     "id": "PDSS",

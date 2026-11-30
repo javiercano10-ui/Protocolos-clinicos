@@ -3,6 +3,7 @@
   "version": 1,
   "nombre": "Trastorno depresivo persistente",
   "codigo": "F34.1",
+  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
   "subtipos": ["distimia_pura", "depresion_doble", "depresion_mayor_cronica"],
   "nucleo": { "modelo": "CBASP", "alternativa_sin_formacion": "TCC_cronicidad_con_SOH_y_AS", "requiere_formacion": ["DPI", "IDE"] },
   "dosis": { "sesiones_minimas_antes_de_juzgar": 18, "fase_aguda": 24, "extension": 8, "semanas_totales": 48, "mantenimiento": { "frecuencia": "mensual", "meses_min": 12 } },

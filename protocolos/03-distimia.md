@@ -28,6 +28,8 @@ Qué cambia respecto a pánico y TOC:
 
 Reglas de inserción: las mismas que en pánico y TOC. Tramos de 15-20 minutos, máximo dos módulos activos, la fase se pausa sin reiniciarse, y ninguna parte tiene veto sobre el núcleo. Los módulos M-AC y M-PR se activan si el problema persiste tras 8-10 sesiones de núcleo, no desde el principio.
 
+**Asignación al protocolo.** La decide el clínico por encaje clínico, no por número de síntomas. Un paciente puede seguir este protocolo aunque no cumpla todos los criterios del trastorno, si es donde mejor encaja. Se registra el estado diagnóstico (completo o subumbral) y el motivo del encaje. El Kit no propone sacarlo del protocolo por no cumplir criterios. El progreso se mide por el cambio respecto a su propia línea base y por sus objetivos, y los criterios de remisión que dependen del diagnóstico solo se aplican si lo cumplía al empezar. La evidencia de los ensayos viene de pacientes con el diagnóstico completo, así que en cuadros parciales es extrapolación.
+
 ## Ficha del trastorno (lo que el Kit propone al seleccionarlo)
 
 Al seleccionar «Trastorno depresivo persistente» (DSM-5-TR, F34.1) en la evaluación, el Kit carga los instrumentos y propone los síntomas de la tabla. En la entrevista se fija el subtipo: distimia pura, depresión doble (episodio mayor sobre distimia) o depresión mayor crónica, y la edad de inicio.
@@ -306,6 +308,7 @@ La combinación con antidepresivo es el estándar en todas las guías revisadas,
   "version": 1,
   "nombre": "Trastorno depresivo persistente",
   "codigo": "F34.1",
+  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
   "subtipos": ["distimia_pura", "depresion_doble", "depresion_mayor_cronica"],
   "nucleo": { "modelo": "CBASP", "alternativa_sin_formacion": "TCC_cronicidad_con_SOH_y_AS", "requiere_formacion": ["DPI", "IDE"] },
   "dosis": { "sesiones_minimas_antes_de_juzgar": 18, "fase_aguda": 24, "extension": 8, "semanas_totales": 48, "mantenimiento": { "frecuencia": "mensual", "meses_min": 12 } },
