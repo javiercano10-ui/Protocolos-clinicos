@@ -18,9 +18,9 @@ Estado de los 31 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] Trastorno límite de la personalidad
    - [x] Investigación hecha el 30 de noviembre (búsqueda propia y después investigación avanzada)
    - [x] Protocolo v3, revisado con la auditoría de Manus (issue #1)
-- [ ] Trastorno narcisista de la personalidad
-   - [ ] Investigación
-   - [ ] Protocolo
+- [x] Trastorno narcisista de la personalidad
+   - [x] Investigación avanzada hecha el 30 de noviembre
+   - [x] Protocolo v1
 
 ## Tanda 2 · Frecuentes en consulta ambulatoria
 
@@ -71,3 +71,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Fijar horario de cobertura y plazos del circuito de alertas, designar suplente y hacer las simulaciones antes de activar alertas reales (pánico, TOC y TLP)
 - [x] Redactar el formulario final de la lista propia de criterios de TLP con sus anclajes y revisar que el texto sea propio
 - [ ] Leer en la fuente las cifras del TLP que aportó la auditoría: seguimiento de la GPM breve (2026), Family Connections (2024), estado de REVALDI y abandonos y eventos de PROSPER
+- [ ] Pedir a De Viersprong (research@deviersprong.nl) permiso para usar la LPFS-BF 2.0 en consulta privada y en el Kit, y a la APA para incluir el PID-5-BF en el Kit
+- [ ] Formación para el núcleo del TNP: GPM (con el capítulo de narcisismo), MIT y modos de la terapia de esquemas
+- [ ] Buscar supervisión o intervisión periódica para los casos de TNP completo
+- [ ] Comprobar si hay una unidad de trastornos de la personalidad del Servicio Murciano de Salud a la que derivar

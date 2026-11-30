@@ -118,6 +118,18 @@ El protocolo de pánico depende de ASI-3 y AAQ-II para activar sus dos módulos 
 | M-TEPT | Módulo nuevo: TEPT comórbido con la ruta manualizada y la disposición que pida esa ruta | — | — |
 | Ruta TFP | Ruta alternativa, no módulo; solo con formación acreditada y supervisión. IFS en TLP queda como lenguaje de formulación, sin módulo | — | — |
 
+**Añadidos desde el protocolo de TNP**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Lista propia de TNP | Medida principal (11 dominios, 0-4, quincenal); no validada | Propia, con referencia al DSM-5-TR sin copiar su texto | Global |
+| Conductas objetivo contadas | Conducta semanal personalizada (ira, conflictos, días perdidos) | Propia | Global |
+| LPFS-BF 2.0 | Gravedad y funcionamiento de la personalidad, cada 12 sesiones | De Viersprong: papel gratis solo si no se cobra al paciente; electrónica con permiso | Fuera del Kit hasta permiso escrito |
+| PID-5-BF | Rasgos, en la línea base y al cerrar fase | APA: libre para uso clínico con tus pacientes; apps con permiso | Papel o historia propia; Kit pendiente |
+| B-PNI, HSNS, NARQ | Secundarios del narcisismo | No verificadas | Pendiente |
+| M-REG | Módulo nuevo: ira, impulsividad o consumo, con habilidades DBT en formato individual | — | — |
+| M-TCC | Módulo nuevo: depresión o perfeccionismo que paraliza | — | — |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.
