@@ -23,7 +23,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | TOC | v4 | Revisado tras auditoría clínica documental |
 | Distimia | v1 | Investigación previa |
 | Trastorno límite de la personalidad | v3.1 | Investigación avanzada + auditoría de Manus (issue #1) |
-| Trastorno narcisista de la personalidad | v1 | Investigación avanzada; evidencia muy escasa |
+| Trastorno narcisista de la personalidad | v1.1 | Investigación avanzada + auditoría de Manus (issue #7) |
 | Anorexia nerviosa | v1 | Investigación avanzada; requiere médico responsable |
 
 ## Principios comunes

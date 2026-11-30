@@ -4,50 +4,56 @@ Nov 30, 2026 · @Javier
 
 ## Cómo usar este protocolo
 
-Versión 1, hecha con la investigación avanzada del 30 de noviembre de 2026 y con las reglas que dejó la auditoría del protocolo de TLP. Mantiene el estándar común: puerta de seguridad delante de todo, el Kit propone y el clínico decide, y cada complemento con su ficha. **No hay ningún tratamiento del TNP respaldado por ensayos fiables.** El único ensayo aleatorizado específico (Mohajerin, Howard y Pincus, 2026) está impugnado públicamente por expertos en trastornos de la personalidad. Este protocolo es un diseño operativo apoyado en manuales clínicos, series de casos y extrapolación de ensayos en muestras mixtas; no se sabe si es eficaz como conjunto.
+Versión 1.1, revisada con la primera auditoría clínica externa (Manus, issue #7: 7,0 sobre 10, favorable con modificaciones importantes, sin problemas críticos). Los cambios están al final. Mantiene el estándar común: puerta de seguridad delante de todo, el Kit propone y el clínico decide, y cada complemento con su ficha.
 
-Población y contexto: adultos con TNP o con rasgos narcisistas que explican su motivo de consulta, en consulta ambulatoria privada con un solo terapeuta.
+**Estado de la evidencia.** La evidencia específica del TNP es limitada. Hay un ensayo aleatorizado de 2026 (114 adultos, terapia de esquemas frente a Protocolo Unificado, sin diferencias significativas en la gravedad total) cuya metodología está en debate público sin resolver; por eso no se usa como fundamento decisivo, sin que eso signifique que sea fraudulento ni que esté retractado. Las revisiones reúnen sobre todo ensayos con trastornos de la personalidad mixtos, y las guías alemana (S3, 2024), holandesas (2022 y 2025) recomiendan tratamiento estructurado para los trastornos de la personalidad en general, sin validar ninguna combinación concreta para el TNP. Este protocolo es un diseño operativo apoyado en manuales clínicos, casos y extrapolación; no se sabe si es eficaz como conjunto, ni si es mejor, igual o peor que un programa completo. La incertidumbre tampoco demuestra que no funcione.
 
-- **Núcleo:** el armazón del manejo psiquiátrico general adaptado al TNP (GPM-NPD de Weinberg: psicoeducación, contrato con objetivos funcionales, modelo de amenaza a la autoestima y manejo pragmático de crisis), con la formulación compartida y la regulación de la alianza de la terapia metacognitiva interpersonal (MIT, Dimaggio) y el trabajo de modos de la terapia de esquemas.
-- **Respaldo del núcleo, por piezas:** GPM-NPD y MIT para el TNP son manuales clínicos con casos y series, sin ensayo. La terapia de esquemas fue mejor que el tratamiento habitual en un ensayo con trastornos de la personalidad mixtos (Bamelis 2014), pero solo 16 de 320 pacientes tenían TNP como diagnóstico principal: que el efecto no variara por diagnóstico no demuestra que funcione igual en el TNP. El paquete combinado no está ensayado y no hereda los resultados de los programas completos.
-- **Formación:** el núcleo usa GPM, MIT y terapia de esquemas, que no están en tu formación acreditada. Se aplica como marco con el manual y la supervisión; la formación en GPM, MIT y modos queda como prioridad.
-- **Dosis:** sesiones semanales de 50 minutos, revisiones cada 12 sesiones y un horizonte de 12 a 24 meses en el TNP completo; 16 a 30 sesiones en presentaciones parciales centradas en el motivo de consulta. Son estimaciones organizativas, no dosis validadas.
-- **Foco:** el paciente casi nunca consulta por narcisismo. El trabajo parte del motivo real (depresión, crisis de pareja o laboral, fracaso) y lo vincula con el patrón: amenaza a la autoestima, estrategia de protección y coste para él y para otros.
-- **Complementos:** activación y perfeccionismo, regulación de la ira y la impulsividad, autocompasión, ACT, EMDR solo con TEPT y rupturas de alianza, con indicación observable y ficha de seis campos.
-- **IFS:** solo como lenguaje de formulación, sin horas propias.
-- **Fuera:** IFS, EMDR o trabajo somático como núcleo; TFP estándar de dos sesiones semanales sin formación; terapia de pareja conjunta con violencia o coerción; fármacos para el TNP en sí.
+Población y contexto: adultos con TNP completo o con rasgos narcisistas pertinentes a su motivo de consulta (no cualquier conflicto o depresión), en consulta ambulatoria privada con un solo terapeuta.
 
-Qué cambia respecto a los demás protocolos: la evidencia es la más débil de todos; el mayor riesgo práctico es el abandono (en torno a dos tercios en las cifras citadas); el riesgo suicida puede aparecer con poca advertencia tras una humillación o una pérdida; y hay que explorar siempre el daño a terceros (control coercitivo, violencia psicológica, hijos).
+- **Núcleo:** el armazón del manejo psiquiátrico general adaptado al TNP (GPM-NPD de Weinberg: psicoeducación, contrato con objetivos funcionales, modelo de amenaza a la autoestima y manejo pragmático de crisis), con la formulación de episodios y la regulación de la alianza de la terapia metacognitiva interpersonal (MIT, Dimaggio) y, de forma selectiva, el trabajo de modos de la terapia de esquemas.
+- **Una sola formulación:** una diana prioritaria y una alternativa comprobable cada vez. GPM estructura, MIT organiza episodios y alianza, y los modos son una herramienta experiencial selectiva, no la terapia de esquemas completa.
+- **Respaldo del núcleo, por piezas:** GPM-NPD es un capítulo clínico con casos; MIT para el TNP, un caso con procedimiento manualizado. La terapia de esquemas completa (40 sesiones más 10 de refuerzo) fue mejor que el tratamiento habitual en un ensayo con trastornos de la personalidad mixtos (Bamelis 2014), pero solo 16 de 320 tenían TNP principal; no valida los modos aislados dentro de este paquete.
+- **Formación y apoyo:** GPM, MIT y modos no están en tu formación acreditada. Antes de usar técnicas experienciales complejas, se documentan la preparación y el apoyo disponible (supervisión o consulta); si no bastan, se adapta o se deriva. No se exige equipo ni triple acreditación para toda atención.
+- **Dosis:** sesiones semanales de 50 minutos con agenda focal (seguridad, seguimiento, episodio y alternativa, tarea elegida). Horizontes orientativos: 12 a 24 meses en el TNP completo y 16 a 30 sesiones en presentaciones parciales. No son dosis óptimas ni mínimos por etiqueta.
+- **Foco:** el paciente casi nunca consulta por narcisismo. Se parte del motivo real y se vincula con un ciclo individual (amenaza a la autoestima, protección, alivio y coste), que es una hipótesis para ese paciente, no una explicación causal universal.
+- **Complementos:** activación conductual, perfeccionismo, regulación de la ira o la impulsividad, autocompasión, ACT, ruta de TEPT y rupturas de alianza, con indicación observable y ficha.
+- **IFS:** solo lenguaje de formulación, sin horas propias.
+- **Fuera:** IFS, EMDR o trabajo somático como núcleo; TFP de alta intensidad sin preparación; terapia de pareja conjunta con violencia o coerción; fármacos para el TNP en sí.
+
+Qué cambia respecto a los demás protocolos: la evidencia específica es la más limitada; el abandono es un riesgo práctico importante; el riesgo suicida pide atención especial ante pérdidas o vergüenza; y se exploran los hechos de daño a terceros sin presumirlo por la etiqueta.
 
 Reglas de inserción:
 
-- Máximo dos complementos activos a la vez. Cuentan los que tienen sesiones o tiempo propio; no cuentan M-RA ni el lenguaje de partes.
+- Máximo dos complementos activos a la vez; no cuentan M-RA ni el lenguaje de partes. Que quepan dos no garantiza que quepan en 50 minutos: si desplazan el núcleo de forma repetida, se revisa la agenda o el formato.
 - Una excepción se registra con la regla que se salta, el motivo, el alcance y la fecha de revisión.
 - Ningún complemento entra con una crisis de seguridad abierta, salvo M-RA y la puerta de seguridad.
-- Cada inserción registra el motivo, la medida, la línea base y la fecha de revisión.
+- Cada inserción registra el motivo, la medida, la línea base, la fecha de primera revisión y la salida.
 
-**Asignación al protocolo.** La decide el clínico por encaje clínico, no por número de síntomas. Aquí es lo habitual: muchos pacientes tienen rasgos narcisistas o un perfil vulnerable que no cumple el diagnóstico. Se registra el estado diagnóstico (completo o subumbral) y el motivo del encaje. El Kit no propone sacarlo por no cumplir criterios. El progreso se mide frente a su propia línea base y sus objetivos, y la remisión diagnóstica solo se usa si cumplía el diagnóstico al empezar.
+**Asignación al protocolo.** La decide el clínico por encaje clínico (formulación, diagnóstico diferencial, deterioro, preferencias, riesgo, participación y recursos), no por número de síntomas. Estado diagnóstico: completo, subumbral o **pendiente de aclarar**, con su fundamento y fecha de revisión; «pendiente» no equivale a subumbral y no retrasa la atención. El Kit no propone sacar al paciente por no cumplir criterios. El progreso se mide frente a su propia línea base y sus objetivos, y la remisión diagnóstica solo se usa si el diagnóstico completo estaba establecido al empezar.
 
 Precedencia: donde este protocolo y el catálogo de instrumentos difieran, manda este protocolo.
 
 ## Puerta transversal de seguridad
 
-Va por delante de la dosis, de las fases y de cualquier módulo, y se revisa en cada sesión. Sigue las reglas del protocolo de TLP v3.1 (plan de seguridad, 112 y 024, primero la atención física, no estratificar el riesgo con escalas, registro de efectos adversos y supervisión). Lo propio del TNP está aquí.
+Va por delante de la dosis, de las fases y de cualquier módulo, y se revisa en cada sesión. Sigue las reglas del protocolo de TLP v3.1 (plan de seguridad accesible, 112 y 024 con funciones distintas, primero la atención física, no estratificar el riesgo con escalas, registro de efectos adversos y supervisión por riesgo). Lo propio del TNP está aquí.
 
-**Suicidio.** En el TNP el riesgo se infraestima: hay descritos suicidios de alta letalidad con poca o ninguna advertencia, tras una humillación, un fracaso o una pérdida (despido, ruptura, exposición pública o un problema legal). La ideación crónica puede cumplir una función de control o de protección. Por eso:
+**Suicidio.** Las revisiones clínicas piden precaución ante pérdidas, fracasos, humillaciones o exposición pública: hay casos descritos de suicidio que el entorno vivió como súbito. Eso no da una prevalencia ni demuestra que el riesgo se infravalore siempre, y que sea súbito para el entorno no significa que no estuviera planificado. Que la ideación crónica le dé al paciente sensación de control no la hace protectora, y que sea crónica no la hace segura. Por eso:
 
-- Cada vez que aparece un desencadenante de ese tipo, se hace una formulación de riesgo en sesión, aunque el paciente diga que está bien y aunque no haya historia de intentos.
-- Se pregunta de forma directa por planes, preparativos y acceso a medios, también a armas y fármacos.
-- La depresión comórbida aumenta el riesgo y se coordina con psiquiatría.
-- La C-SSRS se usa en papel o en tu historia clínica, como en TLP. Ninguna escala da una probabilidad individual.
+- Tras un desencadenante de ese tipo se evalúan intención, planes, preparativos, acceso a medios (también armas y fármacos), comorbilidad, apoyos y disposición a pedir ayuda, tanto el riesgo de base como el agudo, aunque el paciente diga que está bien.
+- La depresión comórbida se coordina con psiquiatría.
+- La C-SSRS se usa en papel o en tu historia clínica. Ninguna escala da una probabilidad individual.
 
-**Daño a terceros.** El TNP se asocia de forma débil con la violencia de pareja (r de 0,15 a 0,16 en dos metaanálisis), sobre todo psicológica y cibernética, y más bajo provocación; la gravedad del funcionamiento de la personalidad se asocia más con el abuso y el control coercitivo que la puntuación de narcisismo. Por eso en la evaluación y ante cada crisis de pareja se pregunta por control coercitivo, violencia psicológica, amenazas, violencia física e impacto en los hijos. Si hay riesgo para terceros o menores, se aplican las obligaciones legales españolas y la coordinación que proceda.
+**Tras una autolesión evaluada.** Primero la atención física y la seguridad inicial, sin esperar. Si tras la evaluación psicosocial persiste la preocupación, se acuerda o se procura atención posterior dentro de las 48 horas siguientes a esa evaluación (antes si hace falta), con responsable, fecha, vía y continuidad (NICE NG225). No es un plazo para todo PHQ-9 positivo ni retrasa la urgencia.
 
-**Límites del formato ambulatorio individual** (consenso clínico, sin datos de resultado): violencia instrumental reciente, coerción activa de la pareja, conducta delictiva en curso, rasgos psicopáticos marcados o tratamiento buscado para obtener ventajas legales. En esos casos se deriva a un programa forense o especializado.
+**Daño a terceros.** Se evalúan hechos (control coercitivo, violencia psicológica, amenazas, violencia física, impacto en los hijos) en la evaluación y ante cada crisis de pareja, sin presumir violencia por la etiqueta. Los metaanálisis encuentran asociaciones débiles entre narcisismo, medido sobre todo como rasgo o con medidas mixtas, y violencia de pareja (r de 0,15 y 0,16); no son estimaciones del TNP diagnosticado, ni porcentajes de personas violentas, ni predicciones individuales. Que baje la puntuación de narcisismo no prueba que haya menos riesgo.
 
-**Alertas del Kit.** Mismo circuito que el protocolo de TLP v3.1: horario de cobertura, reloj desde la recepción, primera valoración telefónica sin clasificar antes la gravedad, contacto fallido y ausencias. Las alertas de riesgo siguen desactivadas hasta fijar lo pendiente y superar las simulaciones; hasta entonces los datos se revisan en sesión.
+**Protección de menores y confidencialidad.** Ante hechos o indicios que afecten a un menor: evaluar, decidir el destinatario y usar la vía territorial que corresponda. La Ley Orgánica 8/2021 (artículos 15 y 16) obliga a comunicarlo a los servicios sociales y, si la salud o la seguridad del menor están amenazadas, a las Fuerzas y Cuerpos de Seguridad o a la Fiscalía. No hace falta prueba de delito ni autorización del posible causante, y un diagnóstico del progenitor no prueba violencia. Se registran la finalidad, la información compartida y el canal. Esto no se extiende de forma automática a los conflictos entre adultos. No es asesoramiento jurídico para un caso concreto.
 
-**Consentimiento informado.** Incluye que no hay un tratamiento probado del TNP, que este protocolo es una adaptación, la duración estimada, la política de contacto, los límites de la confidencialidad ante riesgo para terceros, y que el deseo de dejar la terapia se hablará en sesión antes de actuar.
+**Límites del formato ambulatorio individual.** Se decide por necesidad individual, con hechos, riesgo, capacidad de participar y recursos, no por un rasgo o una petición: violencia instrumental reciente, coerción activa de la pareja o conducta delictiva en curso que el formato no puede contener son motivos para valorar un programa forense o especializado. Pedir un informe factual de asistencia es legítimo; se separan la terapia, el informe factual y el peritaje, y no se hacen peritajes del propio paciente. Si se deriva, se mantiene la atención hasta que el otro servicio asuma el caso, con un plan provisional si no hay destino.
+
+**Alertas del Kit.** Siguen desactivadas. Antes de activarlas se fijan la capacidad y los horarios, qué pasa con lo pendiente al desactivarlas, las ausencias imprevistas, el contacto fallido y la continuidad. Ante una urgencia conocida no se espera ningún plazo; contactar no es evaluar, y la siguiente sesión no basta para cerrar una alerta. Con suplencia acordada o con una modalidad sin vigilancia entre sesiones, informada al paciente y adecuada a sus necesidades. Se simulan casos ficticios antes de activar. El 024 no asume el caso ni sustituye a urgencias.
+
+**Consentimiento informado.** Incluye el estado real de la evidencia (limitada, no inexistente), las alternativas y sus límites, que este protocolo es una adaptación, la duración estimada y sus revisiones, la política de contacto, los límites de la confidencialidad y que **el paciente puede dejar la terapia en cualquier momento**, sin sesión previa obligatoria ni penalización por no avisar. Se le ofrece un cierre y alternativas si lo desea.
 
 ## Ficha del trastorno (lo que el Kit propone al seleccionarlo)
 
@@ -59,19 +65,17 @@ Tres cosas distintas que no se mezclan:
 - **Gravedad y rasgos:** lista propia, CGI y, con permiso, LPFS-BF 2.0 y PID-5-BF.
 - **Conducta y funcionamiento:** conductas objetivo contadas (episodios de ira, conflictos con la pareja, días de trabajo perdidos) y objetivos con línea base.
 
-No hay ninguna medida de cambio del narcisismo que sea a la vez libre, validada en España y con datos para un índice de cambio fiable. Por eso la medida principal es idiográfica: la lista propia frente a la línea base del propio paciente.
+No se ha encontrado una medida de cambio del narcisismo que sea a la vez de uso permitido aquí, con datos españoles suficientes y con un índice de cambio fiable establecido para este Kit. Por eso la medida principal es idiográfica: la lista propia frente a la línea base del propio paciente, junto con las conductas y los objetivos.
 
 | Instrumento | Uso | Datos | Licencia y ámbito |
 | --- | --- | --- | --- |
-| Lista propia (11 dominios, 0-4) | Medida principal dentro del Kit, quincenal | No validada; sirve para seguir al paciente consigo mismo | Propia; global |
-| CGI-S y CGI-I | Gravedad global y cambio | Genérica | Global |
-| Conductas objetivo contadas | Conducta semanal | Personalizadas en la fase 0 | Propia; global |
-| LPFS-BF 2.0 (12 ítems, 12-48) | Gravedad y funcionamiento de la personalidad, en la línea base y cada 12 sesiones | Versión de España; estructura de dos factores en Madrid (Le Corff 2022, 803 participantes). Sin alfa ni test-retest españoles publicados encontrados | De Viersprong: copia en papel gratis solo si no se cobra al paciente; la versión electrónica requiere permiso. **Fuera del Kit hasta permiso escrito**; en consulta, pedirlo a research@deviersprong.nl |
-| PID-5-BF (25 ítems) | Rasgos (antagonismo), en la línea base y al cerrar fase | Sin validación española del formato breve en adultos | APA: libre para uso clínico con tus pacientes; incluirlo en una app requiere permiso. Papel o historia propia; Kit pendiente |
-| B-PNI (28 ítems) | Grandiosidad y vulnerabilidad patológicas | Sin validación española publicada encontrada | Licencia no aclarada; secundario hasta pedir permiso a Penn State |
-| HSNS (10 ítems) | Narcisismo vulnerable | Validación española en una unidad de conductas adictivas (alfa 0,73) | Licencia no verificada |
-| NARQ (18 ítems) | Admiración y rivalidad | Validación española en 310 universitarios | Licencia no verificada |
-| Informante (pareja u otro), opcional | Contraste del autoinforme | Con consentimiento específico | — |
+| Lista propia (11 dominios, 0-4) | Medida principal dentro del Kit, quincenal | No validada; compara al paciente consigo mismo, lo que no elimina el error de medida | Propia; global. Revisar que la redacción sea propia antes de distribuir el formulario |
+| CGI-S y CGI-I | Gravedad global y cambio | La CGI-I se refiere a la línea base de C0; la pone el mismo clínico, así que no es un contraste independiente | Global |
+| Conductas objetivo contadas | Conducta semanal | Para cada una: unidad, periodo, fuente, oportunidades, gravedad y alternativa usada. Menos conflictos por menos contacto no es mejor relación | Propia; global |
+| LPFS-BF 2.0 (12 ítems) | Gravedad y funcionamiento de la personalidad, en la línea base y cada 12 sesiones | Versión de España en 803 adultos de la comunidad de Madrid (Le Corff 2022): estructura de dos factores y omega de 0,83 y 0,79. Sin test-retest español ni índice de cambio fiable clínico | De Viersprong: papel gratis solo si no se cobra al paciente; electrónica con permiso. Fuera del Kit hasta permiso escrito |
+| PID-5-BF (25 ítems) | Rasgos (antagonismo), en la línea base y al cerrar fase | Alfa total en adultos españoles de 0,87 y 0,92 como medida auxiliar de otro estudio (Ruiz-Parra 2023); no es una validación completa ni da test-retest | APA: libre para uso clínico con tus pacientes y en tu historia; app comercial y traducciones con permiso. Kit pendiente |
+| B-PNI, HSNS, NARQ | Secundarios del narcisismo | No son medidas verificadas de respuesta al tratamiento. HSNS española: 79 pacientes de adicciones, 10 con TNP, alfa 0,73. NARQ: 310 universitarios, diseño transversal | Licencias comerciales no verificadas; pendiente |
+| Informante (pareja u otro), opcional | Contraste del autoinforme | Con consentimiento específico y valorando represalias. Se anotan fuente y discrepancias y el juicio clínico; no se promedia ni tiene autoridad automática | — |
 
 No se calcula índice de cambio fiable con ninguna de estas medidas: el Kit marca el cambio como «no calculable» en lugar de inventar umbrales.
 
@@ -82,11 +86,11 @@ Síntomas probables a evaluar
 | 0 | Riesgo suicida | Entrevista + C-SSRS en papel o historia propia | Humillación, fracaso, pérdida o ideación | Puerta de seguridad |
 | 1 | Daño a terceros (control coercitivo, violencia, hijos) | Entrevista; informante opcional | Cualquier indicio | Puerta de seguridad; límites del formato |
 | 2 | Gravedad del patrón narcisista | Lista propia + CGI (LPFS-BF 2.0 si hay permiso) | Siempre | Línea base y seguimiento |
-| 3 | Depresión | PHQ-9 (global) + entrevista | Moderada o grave, o con riesgo | M-TCC (activación) y psiquiatría |
+| 3 | Depresión | PHQ-9 (global) + entrevista | Moderada o grave, o con riesgo | M-ACT-C y psiquiatría |
 | 4 | Consumo | AUDIT (pendiente) + entrevista | Consumo de riesgo; dependencia | M-REG; derivación con contacto mantenido si hay dependencia |
 | 5 | Ira e impulsividad | Conductas objetivo | Episodios que dañan a otros o a sí mismo | M-REG |
 | 6 | Vergüenza o autocrítica dominante | Entrevista; ítem 9 de la lista | Bloquea acciones concretas, con alianza estable | M-AC |
-| 7 | Perfeccionismo y hundimiento tras el fracaso | Ítem 10 de la lista | Interfiere en trabajo o estudios | M-TCC |
+| 7 | Perfeccionismo y hundimiento tras el fracaso | Ítem 10 de la lista | Interfiere en trabajo o estudios | M-PERF |
 | 8 | Evitación con función de escape | Entrevista | Bloquea una acción elegida y viable | M-EE |
 | 9 | Rupturas, devaluación o idealización del terapeuta, deseo de abandonar | Registro propio | Presentes | M-RA, inmediato |
 | 10 | TEPT | Entrevista; PCL-5 orienta | Diagnóstico en entrevista | M-TEPT |
@@ -125,66 +129,69 @@ Anclajes (convención propia; los mismos que en TLP)
 Reglas de puntuación
 
 - Se puntúa por episodios concretos, no por la opinión general del paciente sobre sí mismo. Un episodio observado en sesión también cuenta.
-- Si dudas entre dos niveles, se pone el inferior y se anota la duda.
-- Si el informante opcional describe algo distinto, se anota aparte; no cambia la puntuación sin hablarlo en sesión.
-- Total de 0 a 44. Con más de un ítem sin puntuar, el total no se calcula.
-- La lista no cuenta criterios para el diagnóstico. En pacientes con presentación parcial se puntúan igual los once ítems y se comparan con su propia línea base.
+- Si con información suficiente dudas entre dos niveles, se pone el inferior y se anota la duda. Si falta información, el ítem queda pendiente: lo desconocido no se puntúa como 0 ni como inferior por defecto.
+- El total (0 a 44) y el porcentaje de cambio solo se calculan con los once ítems puntuados. Si falta alguno, se registran el perfil de ítems, la completitud y el motivo, y el total queda como no calculable. No se imputa en silencio.
+- Si el informante opcional describe algo distinto, se anota aparte con su fuente; no cambia la puntuación sin hablarlo en sesión.
+- La lista no cuenta criterios para el diagnóstico. En presentaciones parciales se puntúan igual los once ítems y se comparan con su propia línea base.
 
 ## Línea de sesiones
 
-Dos recorridos según la presentación, decididos en la fase 0 y revisables. Son estimaciones organizativas: se avanza por objetivos.
+Dos recorridos según la presentación, decididos en la fase 0 y revisables. Son horizontes organizativos: se avanza por objetivos y la conducta y las metas se observan desde la primera sesión.
 
-| Fase | Dosis estimada | Objetivo | Complementos posibles | Criterio de progresión |
+| Fase | Horizonte | Objetivo | Complementos posibles | Criterio de progresión |
 | --- | --- | --- | --- | --- |
-| 0. Evaluación y foco | 2-4 sesiones | Diagnóstico, riesgo (suicidio y terceros), comorbilidad, motivo de consulta real, línea base y decisión de recorrido | M-RA si hace falta | Riesgo valorado, línea base en las cuatro dimensiones y 2-3 objetivos funcionales observables |
-| 1. Compromiso | Hasta la sesión 12 | Psicoeducación GPM, contrato, formulación compartida con episodios concretos, alianza | M-RA | En la sesión 12: foco pactado, asistencia regular y alianza suficiente |
-| 2. Cambio | Bloques de 12 sesiones | Diferenciar estados, metacognición, modos, conducta alternativa en la vida real | Según indicación (máximo dos) | Revisión al final de cada bloque: objetivos, lista propia y conductas objetivo |
-| 3. Consolidación y alta | Espaciado progresivo | Generalizar, plan ante desencadenantes previsibles, autonomía | — | Decisión acordada: continuar, cambiar, derivar o cierre |
-| Seguimiento | Mensual 3-6 meses + revisiones a 6 y 12 meses | Mantener funcionamiento y acceso temprano | — | Regla de reentrada |
+| 0. Evaluación y foco | 2-4 sesiones | Riesgo (suicidio y terceros), diagnóstico diferencial, comorbilidad, motivo real, línea base, recorrido y 2-3 metas | M-RA si hace falta; comorbilidad prioritaria sin esperar | Información necesaria completa, aunque sea provisional; la urgencia va primero |
+| 1. Compromiso | Revisión prevista en la sesión 12 | Psicoeducación, contrato, formulación compartida y primeros experimentos | M-RA | En C1, cualquier déficit relevante (foco, asistencia o alianza) pide revisar su causa y el plan, no pausar ni derivar de forma automática. Una acción viable no espera a una alianza perfecta |
+| 2. Cambio | Bloques orientativos de 12 sesiones (abreviados en el recorrido parcial) | Estados, episodios, alternativa y práctica; una tarea revisada en la sesión siguiente | Según indicación (máximo dos) | Revisión al final de cada bloque, o antes si hay deterioro o rechazo |
+| 3. Consolidación y alta | Sin dosis fija | Generalizar, espaciar y plan de apoyos y riesgo | — | Metas logradas o revisadas, alternativa usada fuera de consulta, funcionamiento y plan acordados; se prueba el espaciado y se revisa. No exige remisión ni cero malestar |
+| Seguimiento | Mensual 3-6 meses + revisiones a 6 y 12 meses | Mantener funcionamiento y acceso | — | Reentrada por necesidad, sin esperar a la cita ni a un porcentaje |
 
 Recorridos
 
-- **TNP completo:** 12 a 24 meses en total, semanal.
-- **Presentación parcial o rasgos que explican el motivo de consulta:** 16 a 30 sesiones centradas en ese motivo, con la formulación narcisista como lente. Se pasa al recorrido completo si los patrones interpersonales bloquean el progreso.
+- **TNP completo:** horizonte de 12 a 24 meses, semanal.
+- **Presentación parcial o rasgos pertinentes al motivo:** horizonte de 16 a 30 sesiones centradas en ese motivo, con la formulación narcisista como lente, en bloques abreviados. Puede cerrarse antes si se cumplen sus metas, sin alargarlo para completar una convención.
+- **Escalado:** solo tras revisar la jerarquía de atascos y acordar con el paciente un foco más amplio. También caben reformular el recorrido parcial, cerrar, cambiar de enfoque o derivar.
 
-Frecuencia: no se proponen dos sesiones por semana (como en la TFP estándar) sin formación específica. Se puede flexibilizar la frecuencia para evitar el abandono sin perder la estructura.
+Frecuencia: semanal. La TFP para el narcisismo (TFP-N) es una alternativa manualizada que exige preparación y supervisión; su formato habitual es más intensivo, pero no es una dosis universal ni un requisito para intensificar. Se puede flexibilizar la frecuencia sin perder la estructura.
 
-Meta realista. El cambio es posible pero lento. En una cohorte de 20 pacientes, 12 mejoraron de forma significativa a los 3 años y 8 siguieron igual; los cambios se asociaron a logros, nuevas relaciones duraderas y desilusiones. En otra cohorte, de 40 pacientes seguidos a 2 años, el 53 % ya no cumplía el diagnóstico, pero los rasgos dimensionales se mantuvieron. Dejar de cumplir criterios no equivale a funcionar bien: se miden también funcionamiento y rasgos.
+Meta realista. El cambio es posible pero lento, y los estudios son observacionales con pérdidas. En una cohorte de 20 pacientes, el 60 % mejoró a los 3 años según entrevista. En otra, de 96 pacientes iniciales, se reevaluaron 40 a los 2 años y el 53 % de ellos ya no cumplía el diagnóstico, pero los rasgos dimensionales se mantuvieron. Una serie de 8 casos de 2024 (del mismo proyecto que un artículo de 2023) se eligió porque mejoraron: muestra que el cambio es posible, no una tasa. Dejar de cumplir criterios no equivale a funcionar bien.
 
 ## Checkpoints de medición
 
-Cada medida tiene su función: las conductas objetivo miden conducta, la lista propia con la CGI mide la gravedad del patrón, la entrevista decide el diagnóstico y los objetivos miden el funcionamiento. Ninguna puntuación decide por sí sola el alta, el fracaso o la reentrada.
+Cada medida tiene su función: las conductas objetivo miden conducta, la lista propia con la CGI apoya la valoración de la gravedad del patrón, la entrevista decide el diagnóstico y las metas miden el funcionamiento. Ninguna puntuación decide por sí sola el alta, el fracaso o la reentrada.
 
 | Checkpoint | Cuándo | Qué se mide |
 | --- | --- | --- |
-| C0 · Línea base | Fase 0 | Diagnóstico en entrevista + lista propia + CGI-S + conductas objetivo + PHQ-9 + GAD-7 + C-SSRS (papel o historia propia) + objetivos con línea base; con permiso, LPFS-BF 2.0 y PID-5-BF; informante opcional |
+| C0 · Línea base | Fase 0 | Estado diagnóstico (completo, subumbral o pendiente) + lista propia + CGI-S + conductas objetivo + metas con su línea base + PHQ-9 + GAD-7 + C-SSRS (papel o historia propia); con permiso, LPFS-BF 2.0 y PID-5-BF; informante opcional |
 | Semanal | Desde la fase 0 | Conductas objetivo contadas |
 | Quincenal | Desde la fase 1 | Lista propia |
-| C1 · Compromiso | Sesión 12 | Lista propia + CGI-I + objetivos + asistencia + alianza + deseo de abandonar |
-| C2 · Fin de bloque | Cada 12 sesiones de la fase 2 | Lista propia + CGI-I + objetivos + conductas objetivo; LPFS-BF 2.0 con permiso |
-| C3 · Complemento | Al proponer, revisar o cerrar un complemento | Medida y línea base de la ficha |
-| C4 · Alta | Fin de la fase 3 | Lo mismo que C2 + estado diagnóstico en entrevista + PID-5-BF con permiso |
-| C5 y C6 | +6 y +12 meses | Lista propia + CGI + objetivos + historia del intervalo (crisis, rupturas, trabajo, tratamientos) |
+| C1 · Compromiso | Revisión prevista en la sesión 12 | Lista propia + CGI-I + metas frente a su línea base + asistencia + alianza |
+| C2 · Fin de bloque | Al final de cada bloque de la fase 2 | Lista propia + CGI-I + metas + conductas objetivo; LPFS-BF 2.0 con permiso |
+| C3 · Complemento | Al proponer, en su primera revisión y al cerrar | Medida y línea base de la ficha |
+| C4 · Alta | Fin de la fase 3 | Lo mismo que C2 + metas frente a su línea base + estado diagnóstico + PID-5-BF con permiso |
+| C5 y C6 | +6 y +12 meses tras el alta | Lista propia + CGI + metas frente a su línea base + historia del intervalo (crisis, rupturas, trabajo, tratamientos) |
 
-Reglas de datos (las mismas que en TLP): cada medida guarda instrumento, versión, periodo y completitud; un dato ausente no es un cero; no se empalman instrumentos distintos.
+Reglas de datos: cada toma guarda fecha, instrumento, versión, ventana que cubre, contexto y completitud; un dato ausente no es un cero; no se empalman instrumentos distintos. Tomas separadas no prueban que el intervalo entero fuera estable.
 
 Cuatro dimensiones de progreso
 
 | Dimensión | Pregunta | Cómo se mide |
 | --- | --- | --- |
-| Aprendizaje | ¿Reconoce el ciclo amenaza a la autoestima → protección → coste en episodios reales, y distingue sus estados? | Formulación en sesión y episodios registrados |
-| Conducta | ¿Han bajado los episodios de ira, desprecio, control o retirada, y ha aparecido la conducta alternativa? | Conductas objetivo contadas |
-| Síntomas | ¿Ha bajado la gravedad del patrón y del motivo de consulta (depresión, ansiedad)? | Lista propia, CGI, PHQ-9 o la medida del motivo |
-| Funcionalidad | ¿Mantiene trabajo y relaciones con menos conflicto? | Objetivos con línea base; LPFS-BF 2.0 con permiso |
+| Aprendizaje | ¿Reconoce su ciclo (desencadenante, protección, alivio y coste) en episodios reales, y distingue emoción, deseo e interpretación? | Formulación en sesión y episodios registrados |
+| Conducta | ¿Han bajado los episodios de ira, desprecio, control o retirada, y usa la alternativa cuando hay oportunidad? | Conductas objetivo con oportunidades y alternativa |
+| Síntomas | ¿Ha bajado la gravedad del patrón y del motivo de consulta? | Lista propia, CGI, PHQ-9 o la medida del motivo |
+| Funcionalidad | ¿Mantiene trabajo y relaciones con menos coste? | Metas con línea base; LPFS-BF 2.0 con permiso |
 
-Criterios de resultado (convenciones propias; no hay criterios publicados de respuesta ni de remisión del TNP más allá de la remisión diagnóstica por entrevista)
+Criterios de resultado (convenciones propias, descriptivas; no hay criterios publicados de respuesta ni de remisión del TNP más allá de la remisión diagnóstica por entrevista)
 
-- **Respuesta:** el total de la lista propia baja un 30 % o más respecto a la línea base y la CGI-I es 1 o 2. Si la línea base es 0 o falta, se describe el cambio absoluto. Es una regla práctica, no un cambio fiable.
-- **Conducta:** las conductas objetivo bajan respecto a su línea base en dos fines de bloque seguidos.
-- **Remisión diagnóstica:** deja de cumplir el diagnóstico en entrevista. Solo se usa si al empezar lo cumplía, y no equivale a funcionar bien.
-- **Índice de cambio fiable:** no calculable con los datos publicados disponibles. Si en el futuro se acumulan datos propios suficientes, se revisará.
+- **Respuesta local:** el total de la lista propia (con los once ítems) baja un 30 % o más respecto a la línea base y la CGI-I es 1 o 2, y se revisan a la vez el cambio absoluto, el perfil de ítems, la conducta y el funcionamiento. No significa «30 % menos narcisismo», ni cambio fiable, ni recuperación.
+- **Resultado mixto:** si el total mejora pero hay un empeoramiento relevante en un ítem, en la conducta o en el funcionamiento, se registra como mixto.
+- **Bases especiales:** con línea base 0 se describe la diferencia absoluta, no un porcentaje; sin línea base, solo el estado actual o la comparación con otra toma identificada.
+- **Conducta:** las conductas objetivo bajan respecto a su línea base con oportunidades comparables. Si no hay dos fines de bloque comparables (por ejemplo, en el recorrido parcial), se describe el cambio sin dar la convención por cumplida ni alargar el tratamiento para completarla.
+- **Remisión diagnóstica:** deja de cumplir el diagnóstico en entrevista. Solo si estaba establecido al empezar, y no equivale a funcionar bien.
+- **Índice de cambio fiable:** no establecido para este Kit.
 
-Regla de reentrada: en el seguimiento, el Kit propone revisión si hay un desencadenante de humillación o pérdida, si la lista propia sube un 30 % sobre el último valor comparable, si reaparecen conductas objetivo graves o si se pierde el trabajo o una relación central. Acceso temprano por necesidad; volver no es fracasar.
+Regla de reentrada: en el seguimiento, la reentrada es por necesidad y con acceso temprano. El Kit propone una revisión si hay un desencadenante de pérdida o humillación, si reaparecen conductas objetivo graves, si se pierde el trabajo o una relación central, o si la lista propia empeora claramente frente a la última toma comparable. Volver no es fracasar.
 
 ## Fases del núcleo
 
@@ -219,8 +226,8 @@ Señales de alarma del terapeuta: discutir el diagnóstico en la primera sesión
 El objetivo es una alianza suficiente y un foco que el paciente sienta como suyo.
 
 - **Psicoeducación GPM, dosificada.** El modelo de amenaza a la autoestima: cuando algo amenaza la imagen de uno mismo, aparecen estrategias para recuperarla (sentirse superior, atacar, retirarse, buscar admiración, consumir) que alivian a corto plazo y cuestan a largo. Con TNP completo se comunica el diagnóstico; en presentaciones parciales se habla de «sensibilidad a las amenazas a la autoestima» antes que de etiqueta.
-- **Contrato.** Objetivos funcionales del propio paciente, asistencia, qué hacer si quiere dejar la terapia (decirlo en sesión antes), política de contacto y límites de la confidencialidad.
-- **Formulación compartida (MIT).** A partir de episodios concretos y detallados: qué deseaba, qué esperaba del otro, qué sintió, qué hizo y qué pasó después. Se construye el ciclo interpersonal que se repite.
+- **Contrato.** Objetivos funcionales del propio paciente, asistencia, política de contacto y límites de la confidencialidad. Se le invita a hablar en sesión si piensa dejar la terapia, como oportunidad y no como condición: puede retirarse cuando quiera.
+- **Formulación compartida (MIT).** A partir de episodios concretos y detallados: qué deseaba, qué esperaba del otro, qué sintió, qué hizo y qué pasó después. Se construye el ciclo que se repite como hipótesis para revisar.
 - **Regulación de la alianza.** Se nombran pronto las señales de distancia, aburrimiento o devaluación, y se revisan los resultados con el paciente.
 
 Frases de intervención
@@ -231,13 +238,14 @@ Frases de intervención
 
 Señales de alarma: confrontar antes de que haya alianza; dejar pasar las devaluaciones sin nombrarlas; competir con el paciente.
 
-Revisión en C1 (sesión 12): si no hay foco, asistencia regular ni alianza suficiente, se revisan el contrato, el foco y la frecuencia antes de añadir nada, y se valora la derivación.
+Revisión en C1 (prevista hacia la sesión 12): cualquier déficit relevante de foco, asistencia o alianza pide revisar su causa y el plan, distinguiendo una barrera práctica de una ruptura o de la falta de foco. No implica pausar ni derivar de forma automática.
 
 ### Fase 2 · Cambio (bloques de 12 sesiones)
 
-- **Diferenciar estados y metacognición (MIT).** Que el paciente reconozca sus estados (grandioso, avergonzado, desapegado, irritado), qué los dispara y que no son la verdad sobre sí mismo ni sobre los demás. Se trabaja la comprensión de la mente del otro sin exigirla al principio.
-- **Trabajo de modos (esquemas).** Nombrar el modo autoengrandecedor, el protector desapegado o autoaliviador y el niño vulnerable o avergonzado. Diálogo entre modos y confrontación empática bien dosificada: validar la necesidad, señalar el coste de la estrategia.
+- **Diferenciar estados y metacognición (MIT).** Que el paciente reconozca sus estados (grandioso, avergonzado, desapegado, irritado), qué los dispara y que no son la verdad sobre sí mismo ni sobre los demás. No se exige metacognición perfecta para dar un paso útil.
+- **Modos (esquemas), de forma selectiva.** Nombrar un estado no es lo mismo que un ejercicio experiencial. Para el diálogo entre modos o la confrontación empática hacen falta: indicación concreta, una comprensión compartida mínima del episodio, consentimiento para ese ejercicio, alianza reparada y preparación o supervisión del terapeuta. Si aparece desborde, retirada o ruptura: se detiene el ejercicio, se revisan la seguridad y la alianza y se vuelve al episodio. No se exige acceder a la vulnerabilidad para actuar. Son salvaguardas clínicas, no umbrales validados.
 - **Conducta alternativa en la vida real.** Experimentos concretos: pedir algo sin exigir, aceptar una corrección sin contraatacar, reparar tras un conflicto. Se revisan en la sesión siguiente.
+- **Nota de sesión común:** diana, hipótesis, práctica, uso real, paso funcional, dificultades y decisión.
 - **Revisión del contrato al final de cada bloque.** Los objetivos se reescriben con el paciente.
 
 Frases de intervención
@@ -245,11 +253,12 @@ Frases de intervención
 - «La parte de ti que se pone por encima te ha protegido mucho. Hoy quiero que miremos qué protege y qué te está costando.»
 - «Esta semana, cuando sientas que te están juzgando, prueba a preguntar qué quería decir antes de responder. Luego lo vemos.»
 
-Señales de alarma: confrontación sin validación (provoca rupturas y abandono); reparentalización que alimenta la idealización del terapeuta; sesiones que solo comentan la semana sin trabajar un episodio.
+Señales de alarma: ejercicios experienciales sin preparación ni consentimiento; confrontación sin validación; reparentalización que alimenta la idealización del terapeuta; sesiones que solo comentan la semana sin trabajar un episodio.
 
 ### Fase 3 · Consolidación y alta
 
-- Espaciado progresivo de sesiones.
+- Se entra en la consolidación cuando las metas están suficientemente logradas o revisadas, la alternativa se usa fuera de consulta y hay acuerdo sobre funcionamiento, riesgo y apoyos. No hacen falta remisión ni cero malestar.
+- Espaciado progresivo de sesiones, revisando si se mantiene lo aprendido.
 - Plan escrito ante desencadenantes previsibles (jubilación, pérdidas, fracasos, exposición pública): señales propias, estrategia alternativa, a quién recurrir y cómo volver a consulta.
 - Los acontecimientos vitales correctivos (logros reales, relaciones nuevas, desilusiones bien elaboradas) se aprovechan en la terapia.
 
@@ -261,44 +270,28 @@ La seguridad y la alianza se revisan a la vez y en cualquier momento. Para los a
 2. Alianza y rupturas, incluidas las reacciones del terapeuta (M-RA y supervisión).
 3. Dosis y estructura: asistencia, episodios trabajados, experimentos hechos.
 4. Comorbilidad sin tratar: depresión, consumo, bipolaridad.
-5. Barreras específicas: ira e impulsividad (M-REG), vergüenza (M-AC), perfeccionismo (M-TCC), evitación (M-EE).
+5. Barreras específicas: ira e impulsividad (M-REG), vergüenza (M-AC), perfeccionismo (M-PERF), retirada depresiva (M-ACT-C), evitación (M-EE).
 6. Derivar o cambiar de formato: psiquiatría, unidad de trastornos de la personalidad del Servicio Murciano de Salud si la gravedad supera el formato individual, o programa forense si aparecen los límites del formato.
 
 ## Módulos por indicación
 
-Cada complemento tiene seis campos: indicación observable, evidencia y límites, núcleo protegido, medida con línea base, revisión y salida, y responsable (el clínico; el Kit propone). Ninguna técnica de la caja tiene ensayos en el TNP: todo lo que sigue es extrapolación o manual clínico. Máximo dos complementos activos; M-RA y el lenguaje de partes no cuentan.
+Cada complemento tiene: indicación observable, evidencia y límites, procedimiento concreto (la práctica o el manual elegidos), tiempo protegido, medida con línea base, fecha de primera revisión, salida y responsable (el clínico; el Kit propone). Se revisa antes si hay deterioro o rechazo. La eficacia específica en el TNP de estos módulos no está establecida. Máximo dos activos; M-RA y el lenguaje de partes no cuentan.
 
-| Módulo | Indicación observable | Evidencia y límites | Núcleo protegido | Medida, revisión y salida |
-| --- | --- | --- | --- | --- |
-| M-TCC | Depresión moderada o grave, o perfeccionismo que paraliza o hunde tras el fracaso | Sin ensayos en el TNP; eficaz en la depresión (extrapolación) | Bloques dentro de la sesión; el trabajo de episodios sigue | PHQ-9 o ítem 10 de la lista; sale cuando baja y se mantiene en dos revisiones |
-| M-REG | Episodios de ira, impulsividad o consumo que dañan a otros o a sí mismo | Habilidades DBT sin ensayos en el TNP. El Protocolo Unificado redujo más la vulnerabilidad y la vergüenza en el único ensayo específico, que está impugnado: respaldo bajo | Formato individual; no grupo de entrada | Conductas objetivo contadas; sale cuando bajan en dos fines de bloque |
-| M-AC | Vergüenza o autocrítica dominante que bloquea acciones concretas, con alianza estable | Sin ensayos en el TNP. En un estudio de proceso (17 pacientes) la vergüenza accesible y la autocompasión acompañaron a las fases productivas | Introducción graduada y voluntaria | Ítem 9 de la lista y acción bloqueada; sale cuando la acción se mantiene |
-| M-EE | Evitación con función de escape que bloquea una acción elegida y viable | Sin estudios en el TNP; extrapolación de ACT | Integrado; vigilar que los valores no se pongan al servicio de la imagen | Acción elegida; sale cuando vuelve a actuar ante la barrera |
-| M-TEPT | TEPT diagnosticado en entrevista, con alianza estable y sin crisis suicida | Ningún estudio de EMDR en el TNP; la indicación viene del TEPT | Tiempo propio; no sustituye al trabajo relacional | PCL-5 orienta; cierre por entrevista, funcionamiento y seguridad |
-| M-RA | Ruptura de alianza, devaluación o idealización del terapeuta, deseo de abandonar, o reacciones del terapeuta que interfieren | Modelo de rupturas de Safran y Muran integrado en la MIT; estudios de proceso, no causales | Inmediato y transversal | Reparación comprobada desde la perspectiva del paciente; si se repite, supervisión |
+| Módulo | Indicación observable | Procedimiento y evidencia | Medida, revisión y salida |
+| --- | --- | --- | --- |
+| M-ACT-C (activación conductual) | Depresión con retirada o pérdida de actividades gratificantes | Relación actividad–ánimo y tareas graduadas. La comorbilidad prioritaria no espera a C1. Evidencia en depresión, no en el TNP | PHQ-9 si se usa, actividad y funcionamiento; sale por acción sostenida, preferencia, falta de utilidad o mala tolerancia |
+| M-PERF (perfeccionismo) | Regla rígida, comprobación o evitación que paraliza o hunde tras el fracaso | Identificar el mantenedor y hacer un experimento. Un estudio de 20 pacientes sin TNP no valida una dosis aquí | Tarea, tiempo o evitación frente a la línea base; sale cuando se mantiene en oportunidades reales |
+| M-REG (regulación) | Ira, impulsividad o consumo con función reguladora comprobada | Episodio, habilidad elegida, ensayo en sesión y uso real. La violencia instrumental, la dependencia o la abstinencia no se tratan como un simple déficit de habilidades: se derivan si hace falta | Frecuencia, gravedad, contexto y alternativa; consumo por separado. Revisión temprana ante deterioro |
+| M-AC (autocompasión) | Vergüenza o autocrítica que bloquea una acción concreta | Práctica concreta, gradual y voluntaria, no un ritual previo para poder actuar. Kramer 2018 (17 pacientes) halla asociaciones de proceso; Kobayashi (217 universitarios) es una encuesta, no un experimento | Acción y tolerancia, revisadas en cada práctica. Se adapta o se para ante amenaza, desconexión o rechazo; sale cuando la acción se mantiene, no cuando desaparece la crítica |
+| M-EE (aceptación y valores) | Escape de una acción elegida y viable, tras revisar recursos y alianza | Aceptación o defusión concretas solo si añaden algo; si duplican el experimento del núcleo, no se abre módulo | Intentos, oportunidades y aprendizaje con malestar; sale al recuperar la acción |
+| M-TEPT | TEPT diagnosticado en entrevista, prioritario para el paciente, con riesgo manejable y la disposición que pida la ruta elegida | Ruta manualizada con competencia, supervisión, preparación y tiempo propio (NICE NG116). No exige terminar la fase 1; puede empezar antes de C1 si procede. No hay procesamiento automático ni espera universal. Hay ensayos de EMDR en muestras mixtas, pero su eficacia específica en el TNP no está establecida | Entrevista, funcionamiento, seguridad y síntomas residuales; el PCL-5 orienta. Pausa o adaptación según el manual, sin cerrar el programa |
+| M-RA (rupturas) | Ruptura, idealización o devaluación, o reacciones del terapeuta que interfieren | Nombrar sin humillar, explorar la vivencia del paciente, reconocer la parte propia y acordar un cambio. Inmediato y transversal | Se comprueba desde el paciente y la vuelta al trabajo elegido; el asentimiento o la asistencia no bastan como prueba. Supervisión si persiste |
 
-### Ficha de M-AC (autocompasión)
-
-- **Riesgo propio del TNP: el miedo a la compasión.** En el perfil vulnerable puede vivirse como debilidad o desencadenar vergüenza; en el grandioso, como algo trivial. En un estudio con 217 personas de población general, el miedo a la compasión explicó en parte la relación entre narcisismo y peor regulación emocional.
-- **Cómo.** Después de que la alianza sea estable. Empezar por la comprensión del coste de la autocrítica y por ejercicios breves y concretos, no por meditaciones largas. El paciente puede rechazarlos o pararlos.
-- **Salida.** La acción bloqueada se mantiene; no hace falta que desaparezca la crítica.
-
-### Ficha de M-TEPT
-
-- EMDR u otra ruta manualizada solo con TEPT diagnosticado, alianza estable y sin crisis suicida, tras la fase 1.
-- Vigilar que el procesamiento del trauma no se use para evitar el trabajo relacional, ni la desestabilización tras las sesiones.
-- Pausar el procesamiento no cierra el programa.
-
-### Ficha de M-RA (rupturas y contratransferencia)
-
-- Se nombra la ruptura sin humillar, se pregunta cómo la vivió el paciente, el terapeuta asume su parte si la hubo y se acuerda un cambio. En la sesión siguiente se comprueba si bastó.
-- Postura mentalizadora (MBT): curiosidad y «no saber» ante lo que el paciente siente y cree que el terapeuta piensa.
-- Las reacciones del terapeuta (aburrimiento, irritación, sentirse devaluado o idealizado) son información; se anotan y se llevan a supervisión.
-- Lente TFP para trabajar la devaluación y la idealización en sesión, sin interpretaciones transferenciales precoces, que pueden vivirse como humillación.
+Notas de M-RA: la postura mentalizadora (curiosidad, «no saber») ayuda en las rupturas; las reacciones del terapeuta (aburrimiento, irritación, sentirse devaluado o idealizado) se anotan y se llevan a supervisión; la lente TFP sirve para la devaluación y la idealización en sesión, sin interpretaciones transferenciales precoces.
 
 ### Lenguaje de partes (IFS), sin módulo propio
 
-Solo como metáfora de formulación, análoga a los modos o estados, y si al paciente le sirve. No hay estudios de IFS en el TNP. Riesgo propio: que las «partes» sirvan para externalizar la responsabilidad («fue esa parte, no yo»). Ninguna parte tiene veto sobre el núcleo; se retira si confunde o interfiere.
+Metáfora opcional para un estado o una decisión, si al paciente le sirve. Sin horas propias, sin veto sobre el núcleo, sin búsqueda dirigida de recuerdos ni descarga, y con la responsabilidad de la persona intacta («fue esa parte» no la externaliza). Sin eficacia establecida en el TNP. Se retira si confunde.
 
 ### Pareja y familia
 
@@ -306,24 +299,24 @@ No es un módulo: si el conflicto de pareja es central y no hay violencia ni coe
 
 ## Reglas específicas: abandono y supervisión
 
-**Abandono.** Es el riesgo práctico mayor. Las cifras citadas para el TNP rondan el 63-64 % (dos tercios), de segunda mano y sin verificar en las fuentes originales; en los trastornos de la personalidad en general van del 10 % al 58 %. Predictores descritos en trastornos de la personalidad: menor edad, consumo, desregulación emocional, baja motivación y cambios de terapeuta. Reglas (manual clínico, sin ensayos):
+**Abandono.** Es un riesgo práctico importante en los trastornos de la personalidad, con tasas del 10 % al 58 % según los estudios (De Salve 2025). La cifra de «dos tercios» que circula para el TNP procede de citas de segunda mano no confirmadas en sus fuentes. Predictores descritos en trastornos de la personalidad: menor edad, consumo, desregulación emocional, baja motivación y cambios de terapeuta. Reglas (manual clínico, sin ensayos):
 
 1. Contrato con objetivos funcionales que el paciente considere suyos.
 2. Reescribir el contrato al final de cada bloque.
-3. Anticipar en voz alta, desde la fase 1, que en algún momento querrá dejarlo, y acordar que se hablará en sesión.
+3. Hablar desde la fase 1 de que en algún momento puede querer dejarlo, ofreciendo hablarlo en sesión; es una invitación, no una condición.
 4. Revisar los resultados con el paciente en cada checkpoint.
 5. Flexibilizar la frecuencia antes que perder al paciente, sin perder la estructura.
 6. Ante una ausencia sin aviso, un contacto breve y no recriminatorio.
-7. Si abandona, se registra el motivo y se deja la puerta abierta por escrito.
+7. Si lo deja, se respeta su decisión, se registra el motivo si lo da y se deja la puerta abierta por escrito.
 
-**Supervisión.** En el TNP completo, supervisión o intervisión periódica obligatoria. Las contratransferencias son intensas y previsibles, y sin supervisión aumentan las rupturas mal resueltas.
+**Supervisión.** En el TNP completo, supervisión o consulta periódica, adecuada a la complejidad del caso, para revisar límites y alcance. Las contratransferencias son intensas y previsibles.
 
-**Uso del tratamiento por terceros.** Si la terapia se usa para obtener ventajas en un proceso legal o de pareja (informes, certificados de «estar en tratamiento»), se habla abiertamente y se aplican los límites del formato.
+**Informes.** Pedir un informe factual de asistencia es legítimo. Se separa la terapia del informe y del peritaje, y se habla abiertamente si la terapia se está usando como instrumento en un conflicto legal o de pareja.
 
 ## Fuera del protocolo de TNP
 
 - **IFS, EMDR o trabajo somático como núcleo:** no hay estudios en el TNP. EMDR queda para el TEPT; IFS, como lenguaje; las técnicas de regulación fisiológica, como auxiliares ante la vergüenza.
-- **TFP estándar de dos sesiones semanales:** requiere formación acreditada y supervisión. Sin ellas, queda como lente para las rupturas y como formación futura.
+- **TFP-N sin preparación ni supervisión:** es una alternativa manualizada que exige preparación y supervisión; sin ellas, queda como lente para las rupturas y como formación futura.
 - **Terapia de pareja conjunta con violencia o coerción activas.**
 - **Fármacos para el TNP en sí:** no hay ensayos. La medicación es para la comorbilidad y la decide psiquiatría.
 - **Elegir el núcleo por subtipo (grandioso o vulnerable):** el único ensayo que lo sugiere está impugnado, y los dos perfiles coexisten en la misma persona.
@@ -331,7 +324,7 @@ No es un módulo: si el conflicto de pareja es central y no hay violencia ni coe
 ## Coordinación con psiquiatría y otros profesionales
 
 - **Psiquiatría:** depresión mayor, bipolaridad, consumo activo, crisis vital aguda con humillación pública o ideación con plan. Un solo prescriptor.
-- **Programa forense o especializado:** violencia instrumental, coerción activa, conducta delictiva o rasgos psicopáticos marcados.
+- **Programa forense o especializado:** valorado por necesidad individual (hechos, riesgo, participación y recursos) cuando la violencia instrumental, la coerción activa o la conducta delictiva en curso superan lo que el formato puede contener; no por un rasgo o una etiqueta. Se mantiene la atención hasta que el otro servicio asuma el caso.
 - **Terapeuta de pareja independiente:** conflicto de pareja central sin violencia.
 - **Unidad de trastornos de la personalidad del Servicio Murciano de Salud:** si la gravedad (crisis repetidas, funcionamiento muy afectado) supera el formato individual.
 - **Con TLP completo comórbido:** se valora seguir el protocolo de TLP, que tiene más evidencia y una puerta de seguridad más desarrollada.
@@ -340,125 +333,163 @@ No es un módulo: si el conflicto de pareja es central y no hay violencia ni coe
 
 ## Esquema de datos para el Kit
 
-Mismos campos que TLP v3.1, más los propios del TNP: recorridos completo y parcial, límites del formato, reglas de abandono, lista propia de 11 dominios y conductas objetivo. El índice de cambio fiable queda como «no calculable». El Kit no activa, pausa ni cierra nada por sí solo: propone y el clínico aprueba.
+Mismos campos que TLP v3.1, más los propios del TNP. Versión 1.1 con los cambios de la auditoría: estados diagnósticos, total solo con once ítems, respuesta local con resultado mixto, requisitos de los ejercicios experienciales, módulos con procedimiento y salida, límites del formato por necesidad individual, retirada libre, atención posterior a una autolesión evaluada y protección de menores. Es una especificación de datos, no un contrato ejecutable. El Kit propone y el clínico aprueba.
 
 ```json
 {
   "trastorno": "tnp",
-  "version": 1,
+  "version": 1.1,
   "nombre": "Trastorno narcisista de la personalidad",
   "codigo": "F60.81",
   "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
-  "asignacion": {"decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true},
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "registrar": ["estado_diagnostico", "fundamento", "fecha_revision", "motivo_encaje"],
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+    "remision_diagnostica_solo_si_completo_al_inicio": true,
+    "estados_diagnosticos": ["completo", "subumbral", "pendiente_de_aclarar"],
+    "pendiente_no_retrasa_atencion": true
+  },
   "precedencia": {"sobre": "catalogo_instrumentos"},
   "decisiones": {"modo": "propuesta_pendiente_aprobacion_clinica", "registrar": ["motivo", "aprobado_por", "fecha_revision"], "excepcion_seguridad": true},
-  "evidencia_global": "sin_tratamiento_validado_en_ensayos_fiables",
+  "evidencia_global": "limitada_ensayo_2026_en_debate_paquete_no_ensayado",
   "seguridad": {
     "base": "protocolo_TLP_v3.1",
-    "suicidio": {"formular_tras": ["humillacion", "fracaso", "perdida", "exposicion_publica_o_legal"], "aunque_niegue_y_sin_historia": true, "preguntar": ["planes", "preparativos", "acceso_medios_armas_farmacos"], "estratificacion_por_escalas": false},
-    "terceros": {"explorar": ["control_coercitivo", "violencia_psicologica", "amenazas", "violencia_fisica", "impacto_hijos"], "cuando": ["evaluacion", "cada_crisis_de_pareja"]},
-    "limites_formato": ["violencia_instrumental_reciente", "coercion_activa_pareja", "conducta_delictiva_en_curso", "rasgos_psicopaticos_marcados", "uso_para_ventaja_legal"],
-    "si_limites": "derivar_programa_forense_o_especializado",
-    "circuito_alertas": "comun_TLP_v3.1_desactivado_hasta_simulaciones",
-    "consentimiento": ["sin_tratamiento_probado", "adaptacion", "duracion_estimada", "politica_contacto", "limites_confidencialidad_terceros", "hablar_abandono_en_sesion"]
+    "suicidio": {"evaluar_tras": ["perdida", "fracaso", "humillacion", "exposicion_publica_o_legal"], "evaluar": ["intencion", "planes", "preparativos", "acceso_medios_armas_farmacos", "comorbilidad", "apoyos", "disposicion_pedir_ayuda"], "riesgo": ["base", "agudo"], "ideacion_cronica_es_protectora": false, "estratificacion_por_escalas": false},
+    "terceros": {"evaluar_hechos": ["control_coercitivo", "violencia_psicologica", "amenazas", "violencia_fisica", "impacto_hijos"], "cuando": ["evaluacion", "cada_crisis_de_pareja"], "presumir_por_etiqueta": false, "baja_narcisismo_prueba_seguridad": false},
+    "limites_formato": {"decision": "necesidad_individual", "criterios": ["hechos", "riesgo", "participacion", "recursos"], "motivos_posibles": ["violencia_instrumental_reciente", "coercion_activa_pareja", "conducta_delictiva_en_curso"], "excluir_por_rasgo_o_etiqueta": false, "informe_factual_legitimo": true, "separar": ["terapia", "informe_factual", "peritaje"], "continuidad_hasta_asuncion_real": true},
+    "circuito_alertas": {"estado": "desactivado", "antes_de_activar": ["capacidad_horarios", "pendientes_al_desactivar", "ausencias_imprevistas", "contacto_fallido", "continuidad", "simulaciones"], "urgencia_conocida_espera": false, "contacto_es_evaluacion": false, "modalidades": ["suplencia_acordada", "sin_vigilancia_informada"]},
+    "consentimiento": ["estado_evidencia_limitada", "alternativas", "adaptacion", "duracion_y_revisiones", "politica_contacto", "limites_confidencialidad", "retirada_libre_sin_sesion_obligatoria"],
+    "tras_autolesion_evaluada": {"primero": ["atencion_fisica", "seguridad_inicial"], "si_persiste_preocupacion": "atencion_posterior_max_48h_desde_evaluacion_psicosocial", "registrar": ["responsable", "fecha", "via", "continuidad"], "fuente": "NICE_NG225", "no_aplica_a": "todo_PHQ9_positivo"},
+    "proteccion_menores": {"norma": "LO_8_2021_art_15_16", "destinos": ["servicios_sociales", "FFCCSS_o_Fiscalia_si_salud_o_seguridad_amenazadas"], "requiere_prueba_delito": false, "registrar": ["finalidad", "informacion_compartida", "canal"], "extender_a_conflicto_adulto": false},
+    "retirada_libre": true
   },
-  "nucleo": {"armazon": "GPM-NPD", "formulacion_alianza": "MIT", "tecnica_experiencial": "modos_terapia_esquemas", "respaldo": "manual_clinico_y_extrapolacion_muestras_mixtas", "paquete_ensayado": false, "formacion_pendiente": ["GPM", "MIT", "terapia_esquemas_modos"]},
+  "nucleo": {
+    "armazon": "GPM-NPD",
+    "formulacion_alianza": "MIT",
+    "tecnica_experiencial": "modos_selectivos",
+    "respaldo": "manual_clinico_y_extrapolacion_muestras_mixtas",
+    "paquete_ensayado": false,
+    "formacion_pendiente": ["GPM", "MIT", "modos"],
+    "una_formulacion": true,
+    "requisitos_ejercicio_experiencial": ["indicacion_concreta", "comprension_compartida_minima", "consentimiento_ejercicio", "alianza_reparada", "preparacion_o_supervision"],
+    "si_desborde": "detener_revisar_seguridad_alianza_volver_episodio",
+    "nota_sesion": ["diana", "hipotesis", "practica", "uso_real", "paso_funcional", "dificultades", "decision"],
+    "agenda_50min": ["seguridad", "seguimiento", "episodio_alternativa", "tarea_elegida"],
+    "apoyo": "documentar_preparacion_y_supervision_antes_de_tecnicas_complejas"
+  },
   "instrumentos": {
-    "resultado": {"id": "lista_propia_tnp", "items": 11, "escala": "0_4", "periodo": "ultimas_2_semanas", "frecuencia": "quincenal", "heteroaplicada": true, "validada": false, "total": [0, 44], "items_ausentes_max": 1, "ambito": "global", "con": ["CGI-S", "CGI-I"],
-      "items_ids": ["1_superioridad_A1_A3", "2_necesidad_admiracion_A4", "3_sentimiento_derecho_A5", "4_uso_de_otros_A6", "5_perspectiva_otro_A7", "6_envidia_A8", "7_desprecio_A9", "8_reaccion_critica", "9_verguenza_ocultacion", "10_perfeccionismo_hundimiento", "11_fantasias_exito_A2"]},
-    "conducta": {"id": "conductas_objetivo_contadas", "frecuencia": "semanal", "personalizadas_en": "fase0"},
-    "gravedad_funcionamiento": {"id": "LPFS-BF_2.0", "frecuencia": "C0_y_cada_12_sesiones", "ambito": "fuera_del_kit_hasta_permiso_De_Viersprong", "papel_gratis_solo_sin_cobro": true},
-    "rasgos": {"id": "PID-5-BF", "frecuencia": "C0_y_cierre_fase", "ambito": "papel_o_historia_propia_kit_pendiente_permiso_APA"},
+    "resultado": {"id": "lista_propia_tnp", "items": 11, "escala": "0_4", "periodo": "ultimas_2_semanas", "frecuencia": "quincenal", "heteroaplicada": true, "validada": false, "total": [0, 44], "ambito": "global", "con": ["CGI-S", "CGI-I"], "items_ids": ["1_superioridad_A1_A3", "2_necesidad_admiracion_A4", "3_sentimiento_derecho_A5", "4_uso_de_otros_A6", "5_perspectiva_otro_A7", "6_envidia_A8", "7_desprecio_A9", "8_reaccion_critica", "9_verguenza_ocultacion", "10_perfeccionismo_hundimiento", "11_fantasias_exito_A2"], "total_solo_con_items": 11, "si_falta": "perfil_completitud_motivo_total_no_calculable", "imputacion": false, "desconocido_puntua_cero": false},
+    "conducta": {"id": "conductas_objetivo_contadas", "frecuencia": "semanal", "personalizadas_en": "fase0", "campos": ["unidad", "periodo", "fuente", "oportunidades", "gravedad", "alternativa_usada"]},
+    "gravedad_funcionamiento": {"id": "LPFS-BF_2.0", "frecuencia": "C0_y_cada_12_sesiones", "ambito": "fuera_del_kit_hasta_permiso_De_Viersprong", "papel_gratis_solo_sin_cobro": true, "datos_es": "Le_Corff_2022_n803_omega_0.83_0.79_sin_retest"},
+    "rasgos": {"id": "PID-5-BF", "frecuencia": "C0_y_cierre_fase", "ambito": "papel_o_historia_propia_kit_pendiente_permiso_APA", "datos_es": "Ruiz-Parra_2023_alfa_0.87_0.92_auxiliar"},
     "secundarios": [{"id": "B-PNI", "ambito": "pendiente_licencia_Penn_State"}, {"id": "HSNS", "ambito": "licencia_no_verificada"}, {"id": "NARQ", "ambito": "licencia_no_verificada"}],
-    "informante": {"opcional": true, "consentimiento_especifico": true},
+    "informante": {"opcional": true, "consentimiento_especifico": true, "valorar_represalias": true, "registrar": ["fuente", "discrepancias", "juicio_clinico"], "promediar": false, "autoridad_automatica": false},
     "diagnostico": {"metodo": "entrevista_clinica_longitudinal", "SCID-5-PD": "si_licencia"},
-    "indice_cambio_fiable": "no_calculable"
+    "indice_cambio_fiable": "no_establecido",
+    "CGI": {"S_e_I": true, "I_referencia": "C0", "independiente": false},
+    "registro_tomas": ["fecha", "instrumento", "version", "ventana", "contexto", "completitud"]
   },
   "criterios": {
-    "respuesta": {"lista_propia_reduccion_pct_min": 30, "referencia": "linea_base", "CGI-I": [1, 2], "si_base_cero_o_ausente": "describir_cambio_absoluto", "validado": false},
-    "conducta": {"conductas_objetivo_bajan": "dos_fines_de_bloque_seguidos"},
-    "remision_diagnostica": {"metodo": "entrevista", "solo_si_completo_al_inicio": true, "equivale_a_funcionar_bien": false},
+    "respuesta_local": {"lista_propia_reduccion_pct_min": 30, "requiere_11_items": true, "CGI-I": [1, 2], "revisar_ademas": ["cambio_absoluto", "perfil_items", "conducta", "funcionamiento"], "no_significa": ["30pct_menos_narcisismo", "cambio_fiable", "recuperacion"]},
+    "resultado_mixto": "mejora_total_con_empeoramiento_relevante",
+    "base_cero": "diferencia_absoluta",
+    "base_ausente": "estado_actual_o_toma_identificada",
+    "conducta": {"bajan_vs_base": "oportunidades_comparables", "sin_dos_bloques_comparables": "describir_sin_dar_por_cumplido_ni_alargar"},
+    "remision_diagnostica": {"metodo": "entrevista", "solo_si_diagnostico_completo_establecido_al_inicio": true, "equivale_a_funcionar_bien": false},
     "ninguna_puntuacion_autoriza_alta": true
   },
   "recorridos": {
-    "completo": {"meses": [12, 24], "frecuencia": "semanal"},
-    "parcial": {"sesiones": [16, 30], "foco": "motivo_de_consulta_con_lente_narcisista", "escalar_si": "patrones_interpersonales_bloquean_progreso"},
-    "dos_por_semana": "solo_con_formacion_especifica",
-    "tipo": "estimacion_organizativa_no_validada"
+    "completo": {"horizonte_meses": [12, 24], "frecuencia": "semanal"},
+    "parcial": {"horizonte_sesiones": [16, 30], "bloques": "abreviados", "cierre_anticipado_si_metas": true},
+    "escalado": {"requiere": ["revision_jerarquia", "acuerdo_foco_amplio"], "otras_salidas": ["reformular_parcial", "cierre", "cambio", "derivacion"]},
+    "TFP-N": "alternativa_con_preparacion_y_supervision_sin_dosis_universal",
+    "tipo": "horizonte_organizativo_no_dosis_optima"
   },
   "fases": [
-    {"n": 0, "nombre": "evaluacion_foco", "sesiones_estimadas": [2, 4], "minimos_salida": ["riesgo_valorado_suicidio_y_terceros", "linea_base_4_dimensiones", "recorrido_elegido", "objetivos_funcionales_2_3"]},
-    {"n": 1, "nombre": "compromiso", "hasta_sesion": 12, "contenido": ["psicoeducacion_GPM_dosificada", "contrato", "formulacion_compartida_MIT", "regulacion_alianza"], "revision": "C1"},
-    {"n": 2, "nombre": "cambio", "bloques_sesiones": 12, "contenido": ["estados_y_metacognicion_MIT", "modos_esquemas", "conducta_alternativa_real", "reescritura_contrato"], "revision": "C2_cada_bloque"},
-    {"n": 3, "nombre": "consolidacion_alta", "contenido": ["espaciado", "plan_desencadenantes_previsibles"]},
-    {"n": "seguimiento", "mensual_meses": [3, 6], "revisiones_meses": [6, 12], "reentrada": "por_necesidad_acceso_temprano"}
+    {"n": 0, "nombre": "evaluacion_foco", "sesiones_estimadas": [2, 4], "minimos_salida": ["riesgo_valorado", "diagnostico_diferencial", "linea_base", "recorrido", "metas_2_3"], "informacion_provisional_permitida": true},
+    {"n": 1, "nombre": "compromiso", "revision_prevista_sesion": 12, "contenido": ["psicoeducacion_GPM", "contrato", "formulacion_compartida_MIT", "primeros_experimentos"], "C1_deficit": "revisar_causa_y_plan_no_pausar_ni_derivar_automatico"},
+    {"n": 2, "nombre": "cambio", "bloques_orientativos": 12, "contenido": ["estados_MIT", "modos_selectivos", "alternativa_real", "reescritura_contrato"], "revision": "fin_bloque_o_antes_si_deterioro"},
+    {"n": 3, "nombre": "consolidacion_alta", "entrada": ["metas_logradas_o_revisadas", "alternativa_fuera_consulta", "acuerdo_funcion_riesgo_apoyos"], "exige_remision": false, "contenido": ["espaciado_revisado", "plan_desencadenantes"]},
+    {"n": "seguimiento", "mensual_meses": [3, 6], "revisiones_meses_tras_alta": [6, 12], "reentrada": "por_necesidad"}
   ],
-  "max_complementos_activos": {"n": 2, "no_cuentan": ["M-RA", "lenguaje_partes"]},
+  "max_complementos_activos": {"n": 2, "no_cuentan": ["M-RA", "lenguaje_partes"], "si_desplazan_nucleo": "revisar_agenda_o_formato"},
   "complementos": [
-    {"id": "M-TCC", "indicacion": "depresion_moderada_grave_o_perfeccionismo_que_paraliza", "evidencia": "extrapolacion", "nucleo_protegido": "bloques_en_sesion", "medida": ["PHQ-9", "item_10_lista"], "salida": "baja_y_se_mantiene_dos_revisiones", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-REG", "indicacion": "ira_impulsividad_o_consumo_que_danan", "evidencia": "habilidades_DBT_extrapolacion_UP_respaldo_bajo", "nucleo_protegido": "formato_individual", "medida": "conductas_objetivo_contadas", "salida": "bajan_dos_fines_de_bloque", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-AC", "indicacion": "verguenza_autocritica_bloquea_accion", "requisito": "alianza_estable", "evidencia": "estudio_proceso_17_pacientes", "riesgo": "miedo_a_la_compasion", "nucleo_protegido": "introduccion_graduada_voluntaria", "medida": ["item_9_lista", "accion_bloqueada"], "salida": "accion_mantenida", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-EE", "indicacion": "evitacion_funcion_escape_bloquea_accion_elegida", "evidencia": "extrapolacion_ACT", "nucleo_protegido": "integrado", "medida": "accion_elegida", "salida": "vuelve_a_actuar", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-TEPT", "indicacion": "TEPT_diagnosticado_en_entrevista", "requisito": ["alianza_estable", "sin_crisis_suicida", "tras_fase1"], "evidencia": "sin_estudios_EMDR_en_TNP", "nucleo_protegido": "tiempo_propio", "medida": {"id": "PCL-5", "orienta": true}, "salida": ["entrevista", "funcionamiento", "seguridad"], "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-RA", "indicacion": "ruptura_devaluacion_idealizacion_deseo_abandono_o_reaccion_terapeuta", "evidencia": "modelo_Safran_Muran_estudios_proceso", "nucleo_protegido": "inmediato_transversal", "medida": "reparacion_comprobada_perspectiva_paciente", "salida": "vuelta_al_trabajo", "si_repite": "supervision", "responsable": "clinico", "cuenta_en_max": false}
+    {"id": "M-ACT-C", "indicacion": "depresion_con_retirada", "procedimiento": "actividad_animo_tareas_graduadas", "no_espera_C1": true, "evidencia": "depresion_no_TNP", "medida": ["PHQ-9", "actividad", "funcionamiento"], "salida": ["accion_sostenida", "preferencia", "sin_utilidad", "mala_tolerancia"], "responsable": "clinico", "cuenta_en_max": true},
+    {"id": "M-PERF", "indicacion": "regla_rigida_comprobacion_o_evitacion_que_paraliza", "procedimiento": "mantenedor_y_experimento", "evidencia": "extrapolacion", "medida": ["tarea", "tiempo_o_evitacion"], "salida": "se_mantiene_en_oportunidades_reales", "responsable": "clinico", "cuenta_en_max": true},
+    {"id": "M-REG", "indicacion": "ira_impulsividad_consumo_con_funcion_reguladora", "procedimiento": "episodio_habilidad_ensayo_uso_real", "no_aplica_a": ["violencia_instrumental", "dependencia", "abstinencia"], "evidencia": "extrapolacion", "medida": ["frecuencia", "gravedad", "contexto", "alternativa", "consumo_separado"], "revision": "temprana_si_deterioro", "responsable": "clinico", "cuenta_en_max": true},
+    {"id": "M-AC", "indicacion": "verguenza_o_critica_bloquea_accion", "procedimiento": "practica_concreta_gradual_voluntaria", "evidencia": "asociaciones_proceso_Kramer_17_encuesta_Kobayashi_217", "medida": ["accion", "tolerancia"], "parar_si": ["amenaza", "desconexion", "rechazo"], "salida": "accion_mantenida", "responsable": "clinico", "cuenta_en_max": true},
+    {"id": "M-EE", "indicacion": "escape_de_accion_elegida_viable", "procedimiento": "aceptacion_defusion_solo_si_anade", "si_duplica_experimento": "sin_modulo", "medida": ["intentos", "oportunidades", "aprendizaje"], "salida": "recupera_accion", "responsable": "clinico", "cuenta_en_max": true},
+    {"id": "M-TEPT", "indicacion": "TEPT_entrevista_prioritario_riesgo_manejable", "requisito": "disposicion_de_la_ruta_elegida", "exige_fin_fase1": false, "procedimiento": "ruta_manualizada_competencia_supervision_tiempo_propio", "fuente": "NICE_NG116", "evidencia": "EMDR_muestras_mixtas_eficacia_TNP_no_establecida", "medida": {"id": "PCL-5", "orienta": true}, "salida": ["entrevista", "funcionamiento", "seguridad", "residuales"], "pausa_cierra_programa": false, "responsable": "clinico", "cuenta_en_max": true},
+    {"id": "M-RA", "indicacion": "ruptura_idealizacion_devaluacion_o_reaccion_terapeuta", "procedimiento": "nombrar_explorar_reconocer_acordar", "medida": "reparacion_desde_paciente_y_vuelta_al_trabajo", "asentimiento_basta": false, "si_repite": "supervision", "responsable": "clinico", "cuenta_en_max": false}
   ],
-  "lenguaje_formulacion": {"id": "partes_IFS", "horas_propias": 0, "veto_sobre_nucleo": false, "riesgo": "externalizar_responsabilidad", "retirar_si": "confunde_o_interfiere"},
-  "reglas_abandono": ["contrato_objetivos_propios", "reescribir_contrato_cada_bloque", "anticipar_deseo_de_abandonar", "revisar_resultados_con_paciente", "flexibilizar_frecuencia", "contacto_breve_tras_ausencia", "registrar_motivo_y_puerta_abierta"],
-  "supervision": {"tnp_completo": "obligatoria_periodica"},
+  "lenguaje_formulacion": {
+    "id": "partes_IFS",
+    "horas_propias": 0,
+    "veto_sobre_nucleo": false,
+    "riesgo": "externalizar_responsabilidad",
+    "retirar_si": "confunde_o_interfiere",
+    "busqueda_recuerdos": false,
+    "descarga": false,
+    "responsabilidad_persona_intacta": true
+  },
+  "reglas_abandono": ["contrato_objetivos_propios", "reescribir_contrato_cada_bloque", "invitar_a_hablar_no_condicion", "revisar_resultados_con_paciente", "flexibilizar_frecuencia", "contacto_breve_tras_ausencia", "respetar_decision_y_puerta_abierta"],
+  "supervision": {"tnp_completo": "periodica_segun_complejidad"},
   "derivaciones": [
     {"id": "psiquiatria", "si": ["depresion_mayor", "bipolaridad", "consumo_activo", "crisis_con_humillacion_publica", "ideacion_con_plan"]},
-    {"id": "programa_forense_especializado", "si": "limites_formato"},
+    {"id": "programa_forense_especializado", "si": "limites_formato_por_necesidad_individual", "continuidad_hasta_asuncion": true},
     {"id": "terapeuta_pareja_independiente", "si": "conflicto_pareja_central_sin_violencia"},
     {"id": "unidad_TP_SMS", "si": "gravedad_supera_formato_individual"},
     {"id": "protocolo_TLP", "si": "TLP_completo_comorbido"}
   ],
   "checkpoints": [
-    {"id": "C0", "evento": "fase0", "instrumentos": ["diagnostico_entrevista", "lista_propia", "CGI-S", "conductas_objetivo", "PHQ-9", "GAD-7", "C-SSRS_papel"], "opcional": ["LPFS-BF_2.0", "PID-5-BF", "informante"], "objetivos_linea_base": true},
+    {"id": "C0", "evento": "fase0", "instrumentos": ["estado_diagnostico", "lista_propia", "CGI-S", "conductas_objetivo", "PHQ-9", "GAD-7", "C-SSRS_papel"], "opcional": ["LPFS-BF_2.0", "PID-5-BF", "informante"], "objetivos_linea_base": true},
     {"id": "semanal", "instrumentos": ["conductas_objetivo"]},
     {"id": "quincenal", "evento": "desde_fase1", "instrumentos": ["lista_propia"]},
-    {"id": "C1", "sesion": 12, "instrumentos": ["lista_propia", "CGI-I"], "revisar": ["foco", "asistencia", "alianza", "deseo_abandono"]},
+    {"id": "C1", "instrumentos": ["lista_propia", "CGI-I"], "revisar": ["foco", "asistencia", "alianza"], "metas_vs_base": true, "sesion_prevista": 12},
     {"id": "C2", "evento": "fin_de_bloque_12_sesiones", "instrumentos": ["lista_propia", "CGI-I", "conductas_objetivo"], "opcional": ["LPFS-BF_2.0"], "objetivos": true},
-    {"id": "C3", "evento": "proponer_revisar_cerrar_complemento", "instrumentos": "medida_de_la_ficha"},
-    {"id": "C4", "evento": "alta", "instrumentos": ["lista_propia", "CGI-I", "conductas_objetivo"], "opcional": ["LPFS-BF_2.0", "PID-5-BF"], "estado_diagnostico": true},
-    {"id": "C5", "meses_tras_alta": 6, "instrumentos": ["lista_propia", "CGI"], "historia_intervalo": true},
-    {"id": "C6", "meses_tras_alta": 12, "instrumentos": ["lista_propia", "CGI"], "historia_intervalo": true}
+    {"id": "C3", "evento": "proponer_primera_revision_cerrar_complemento", "instrumentos": "medida_de_la_ficha"},
+    {"id": "C4", "evento": "alta", "instrumentos": ["lista_propia", "CGI-I", "conductas_objetivo"], "opcional": ["LPFS-BF_2.0", "PID-5-BF"], "estado_diagnostico": true, "metas_vs_base": true},
+    {"id": "C5", "meses_tras_alta": 6, "instrumentos": ["lista_propia", "CGI"], "historia_intervalo": true, "metas_vs_base": true},
+    {"id": "C6", "meses_tras_alta": 12, "instrumentos": ["lista_propia", "CGI"], "historia_intervalo": true, "metas_vs_base": true}
   ],
   "alertas": [
-    {"si": "desencadenante_humillacion_fracaso_perdida", "accion": "proponer_formulacion_riesgo_en_sesion"},
-    {"si": "PHQ-9.item9 > 0 o ideacion", "accion": "primera_valoracion_seguridad", "circuito": "comun_TLP_v3.1", "estado": "desactivada_hasta_simulaciones"},
-    {"si": "indicio_coercion_o_violencia", "accion": "proponer_revision_limites_formato"},
-    {"si": "ausencia_sin_aviso_o_deseo_abandono", "accion": "proponer_M-RA_y_contacto_breve"},
-    {"si": "C1_sin_foco_asistencia_o_alianza", "accion": "proponer_revision_contrato_y_frecuencia"},
-    {"si": "lista_propia_sube_30pct_sobre_ultimo_comparable_en_seguimiento", "accion": "proponer_revision"},
-    {"si": "dos_fines_de_bloque_sin_mejora", "accion": "proponer_revision_formulacion"}
+    {"si": "desencadenante_perdida_fracaso_humillacion", "accion": "proponer_evaluacion_riesgo_en_sesion"},
+    {"si": "PHQ-9.item9 > 0 o ideacion", "accion": "primera_valoracion_seguridad", "circuito": "desactivado"},
+    {"si": "autolesion_evaluada_con_preocupacion_persistente", "accion": "proponer_atencion_posterior_48h"},
+    {"si": "hechos_de_coercion_o_violencia", "accion": "proponer_revision_seguridad_y_formato"},
+    {"si": "ausencia_sin_aviso", "accion": "proponer_contacto_breve_no_recriminatorio"},
+    {"si": "C1_deficit_relevante", "accion": "proponer_revision_causa_y_plan"},
+    {"si": "seguimiento_empeora_lista_o_conductas_o_perdida_funcional", "accion": "proponer_revision"},
+    {"si": "dos_fines_de_bloque_comparables_sin_mejora", "accion": "recordar_revision_formulacion"}
   ],
-  "fuera_del_protocolo": ["IFS_EMDR_somatico_como_nucleo", "TFP_estandar_sin_formacion", "pareja_conjunta_con_violencia_o_coercion", "farmacos_para_TNP", "nucleo_por_subtipo"]
+  "fuera_del_protocolo": ["IFS_EMDR_somatico_como_nucleo", "TFP-N_sin_preparacion_ni_supervision", "pareja_conjunta_con_violencia_o_coercion", "farmacos_para_TNP", "nucleo_por_subtipo"],
+  "abandono_dato": {"TP_general": "10_58pct_De_Salve_2025", "tasa_TNP_dos_tercios": "no_confirmada"}
 }
 ```
 
 ## Nivel de evidencia y referencias
 
-No hay ningún tratamiento del TNP probado en ensayos fiables, ni ninguna guía clínica específica localizada. La guía alemana S3 de 2025 sobre afectación grave del funcionamiento de la personalidad es dimensional y transdiagnóstica, y no se ha leído su texto completo. Que falten ensayos no demuestra que los tratamientos no funcionen; significa que no se sabe.
+La evidencia específica del TNP es limitada. La revisión de Szalay y colaboradores (2024) reunió ocho estudios comparativos, seis aleatorizados y todos con muestras mixtas: 152 pacientes con TNP entre 1.057 participantes, sin resultados suficientes por diagnóstico. La guía alemana S3 sobre afectación grave del funcionamiento de la personalidad (versión 1.0 de agosto de 2024, publicada en 2025 y vigente hasta 2029) orienta a psicoterapia ambulatoria para síntomas y funcionamiento en esa población grave; las guías holandesas (NVvP 2022 y GGZ 2025) recomiendan tratamiento estructurado, preparación y decisión compartida. Ninguna valida esta combinación ni una dosis. Que no se haya localizado una guía exclusiva del TNP no demuestra que no exista ninguna recomendación. Que no haya diferencias no demuestra equivalencia, y que falte un ensayo no demuestra inferioridad.
 
 | Componente | Papel | Respaldo |
 | --- | --- | --- |
-| Ensayo específico (Mohajerin 2026; 114 pacientes, terapia de esquemas frente a Protocolo Unificado) | No se usa para elegir núcleo | Impugnado por 13 expertos: 0 abandonos, aleatorización no descrita, registro aparentemente retrospectivo, solo autoinformes. «Sin diferencias» en gravedad global no es equivalencia |
-| GPM-NPD | Armazón del núcleo | Manual clínico y casos; el GPM tiene ensayos en TLP (extrapolación) |
-| MIT | Formulación y alianza | Casos únicos y series en TNP; ensayos de MIT grupal en trastornos de la personalidad mixtos |
-| Terapia de esquemas (modos) | Técnica del núcleo | Ensayo en muestras mixtas (Bamelis 2014: 16 de 320 con TNP principal); manual para narcisismo |
-| Cambio posible | Meta realista | Serie de 8 pacientes elegidos porque mejoraron (no da tasa de respuesta); cohortes de 20 y 40 pacientes |
-| M-TCC, M-REG, M-EE | Complementos | Extrapolación; Protocolo Unificado con respaldo bajo |
-| M-AC | Complemento | Estudio de proceso con 17 pacientes; estudio experimental en población general |
-| M-TEPT | Complemento | Sin estudios en TNP; indicación por TEPT |
-| TFP | Lente y formación futura | Manual adaptado (TFP-N); datos de subgrupo dentro de ensayos de TLP, no verificados |
-| IFS, somático | Lenguaje o auxiliar | Sin estudios en TNP |
+| Ensayo de Mohajerin, Howard y Pincus (2026) | No se usa como fundamento decisivo | 114 adultos con TNP (58 Protocolo Unificado, 56 esquemas), con SCID-5-PD y diagrama CONSORT; predominio de autoinformes. Sin diferencias significativas en gravedad total, sin diseño de equivalencia; dosis desiguales (28-36 frente a 48-53 sesiones) y sin grupo de espera. Comentario crítico de 12 autores y réplica de los autores; quedan sin resolver discrepancias con su registro (48 previstos, otra aleatorización) y los cero abandonos. No está retractado y no se califica de fraudulento |
+| GPM-NPD | Armazón del núcleo | Capítulo clínico (2019) y casos (2023) |
+| MIT | Episodios y alianza | Un caso con procedimiento manualizado (2012) |
+| Modos de esquemas | Técnica selectiva | Programa completo en muestras mixtas (Bamelis 2014: 16 de 320 con TNP principal); no valida modos aislados |
+| Cambio posible | Meta realista | Serie de 8 casos elegidos por mejoría; cohortes de 20 y de 96 (40 seguidos) pacientes, con pérdidas |
+| Módulos | Complementos | Extrapolación; M-AC con asociaciones de proceso y una encuesta; eficacia específica en TNP no establecida |
+| M-TEPT | Complemento | NICE NG116 para el TEPT; ensayos de EMDR en muestras mixtas, eficacia en TNP no establecida |
+| TFP-N | Alternativa manualizada | Manual adaptado; requiere preparación y supervisión |
 | Fármacos para el TNP | Fuera | Sin ensayos |
-| Abandono 63-64 % | Reglas de abandono | Cifra citada por terceros; fuentes originales no verificadas |
-| Violencia de pareja | Puerta de seguridad | Dos metaanálisis: r de 0,15 y 0,16 |
+| Abandono | Reglas de abandono | 10-58 % en trastornos de la personalidad (De Salve 2025); la cifra de dos tercios en TNP no está confirmada |
+| Violencia de pareja | Puerta de seguridad | Dos metaanálisis con medidas de rasgo o mixtas (r de 0,15 y 0,16); no predicen casos individuales |
 
-Lectura: texto completo solo del comentario crítico de Dimaggio y colaboradores (2026) y de la validación española del NARQ. Todo lo demás, de resúmenes o fragmentos.
-
-Pendiente de verificar: las cifras de abandono en sus fuentes originales (Hilsenroth 1998; Gamache 2018); el menor abandono con TFP; el 4,7-23 % de suicidios consumados con rasgos de TNP; las recomendaciones de la S3 alemana de 2025; que no haya guías holandesas, australianas o españolas; la inclusión del TNP en el estudio CLPS; las licencias de PNI, NPI, HSNS, NARQ, SIPP-118 y SCID-5-PD; la validación española del PNI y del PID-5-BF en adultos; el alfa y el test-retest españoles de la LPFS-BF 2.0; y si existe en la Región de Murcia una unidad de trastornos de la personalidad accesible.
+Pendiente de verificar: las cifras de abandono en Hilsenroth (1998) y Gamache (2018); el porcentaje de suicidios consumados con rasgos de TNP; las licencias comerciales de PNI, NPI, HSNS, NARQ, SIPP-118 y SCID-5-PD; el test-retest español de la LPFS-BF 2.0 y la validación española completa del PID-5-BF; y si existe en la Región de Murcia una unidad de trastornos de la personalidad accesible.
 
 ### Referencias
 
@@ -504,3 +535,26 @@ Medición y licencias
 - [Ripoll, M. et al. (2010). Versión española de la HSNS](https://www.researchgate.net/publication/43084077_Validez_de_la_version_espanola_de_la_Hypersensitive_Narcissism_Scale_HSNS_en_una_Unidad_de_Conductas_Adictivas)
 - [Doroszuk, M. et al. (2020). NARQ en países hispanohablantes](https://www.researchgate.net/publication/334068045_Construct_validation_of_the_Narcissistic_Admiration_and_Rivalry_Questionnaire_in_Spanish-speaking_countries_Assessment_of_the_reliability_structural_and_external_validity_and_cross-cultural_equivalenc)
 - [Pincus, A. L. et al. (2009). Construcción del Pathological Narcissism Inventory](https://www.semanticscholar.org/paper/Initial-construction-and-validation-of-the-Pincus-Ansell/32022718c9dbfe4108aa9a6621097799dc30a002)
+
+Añadidas en la versión 1.1
+
+- [Mohajerin, B., Howard, R. y Pincus, A. L. (2026). Artículo original](https://onlinelibrary.wiley.com/doi/10.1002/cpp.70247)
+- [Szalay, Hardaker y Tsakanikos (2024). Revisión de la eficacia de la psicoterapia en el TNP](https://www.academia.edu/2997-9196/1/1/10.20935/MHealthWellB6239)
+- [Weinberg, Finch y Choi-Kain (2019). GPM para el TNP (capítulo)](https://psychiatryonline.org/doi/10.1176/appi.books.9781615379309.lg12)
+- [Bamelis, L. et al. (2014). Texto completo](https://www.psychiatryonline.org/doi/pdf/10.1176/appi.ajp.2013.12040518?download=true)
+- [Hersh, R. G. (2024). TFP en psiquiatría general para trastornos narcisistas](https://guilfordjournals.com/doi/full/10.1521/pdps.2024.52.2.150)
+- [De Salve, F. et al. (2025). Predictores de abandono](https://onlinelibrary.wiley.com/doi/full/10.1002/cpp.70080)
+- [Kramer, U. et al. (2018). Vergüenza y autocompasión en el TNP](https://onlinelibrary.wiley.com/doi/full/10.1002/cpp.2160)
+- [NICE NG225 (2022). Autolesión: recomendaciones](https://www.nice.org.uk/guidance/ng225/chapter/Recommendations)
+- [NICE NG116 (2018). TEPT: recomendaciones](https://www.nice.org.uk/guidance/ng116/chapter/Recommendations)
+- [Ley Orgánica 8/2021 de protección integral a la infancia y la adolescencia frente a la violencia](https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347)
+
+## Cambios de la versión 1 a la 1.1
+
+Aplicada la auditoría de Manus (issue #7, corte 36ac22e; 7,0 sobre 10, sin críticos). Se aceptan los 23 hallazgos.
+
+- **Evidencia (H01-H03, H16, H17):** fuera la afirmación absoluta de que no hay tratamiento; el ensayo de 2026 descrito con sus datos, el comentario de 12 autores y la réplica, sin usarlo como fundamento decisivo; S3 de 2024 y guías holandesas; cohortes con sus pérdidas; tasa de abandono de dos tercios marcada como no confirmada.
+- **Técnicas (H04-H06, H15):** requisitos y parada para los ejercicios experienciales; M-TEPT sin esperar al fin de la fase 1; módulos con procedimiento, tiempo, primera revisión y salida; M-TCC dividido en activación (M-ACT-C) y perfeccionismo (M-PERF); agenda focal de 50 minutos y apoyo documentado.
+- **Medición (H07-H12):** total solo con los once ítems; lo desconocido queda pendiente; respuesta local con resultado mixto; estado diagnóstico «pendiente de aclarar»; CGI y ventanas definidas; informante sin autoridad automática; metas frente a su línea base en C1, C4, C5 y C6.
+- **Recorrido (H13, H14, H23):** bloques abreviados en el recorrido parcial, escalado por acuerdo, entrada en consolidación definida y C1 como revisión de causas, no como pausa automática.
+- **Seguridad (H18-H22):** límites del formato por necesidad individual y no por etiqueta; retirada libre sin sesión obligatoria; violencia evaluada por hechos; protección de menores según la Ley Orgánica 8/2021; atención posterior en 48 horas tras una autolesión evaluada con preocupación persistente; alertas desactivadas con los requisitos para activarlas.

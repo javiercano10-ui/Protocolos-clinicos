@@ -20,7 +20,7 @@ Estado de los 31 protocolos con ★. Cada día: una o dos investigaciones y uno 
    - [x] Protocolo v3, revisado con la auditoría de Manus (issue #1)
 - [x] Trastorno narcisista de la personalidad
    - [x] Investigación avanzada hecha el 30 de noviembre
-   - [x] Protocolo v1
+   - [x] Protocolo v1.1, revisado con la auditoría de Manus (issue #7)
 - [x] Anorexia nerviosa (añadida a la tanda 1 el 30 de noviembre)
    - [x] Investigación avanzada hecha el 30 de noviembre
    - [x] Protocolo v1
