@@ -1,0 +1,905 @@
+{
+  "protocolo": "depresion_mayor",
+  "version": 1,
+  "protocolo_ref": "protocolos/07-depresion-mayor.md",
+  "destino": {
+    "plataforma": "Trazo",
+    "cuenta": "privada_Javier",
+    "publicado": false,
+    "biblioteca_comun": false,
+    "kit": "solo_lee_progreso"
+  },
+  "piezas": [
+    {
+      "id": "D-COM-01",
+      "comun": true,
+      "tipo": "documento",
+      "titulo": "Cómo funcionan las tareas entre sesiones",
+      "estado": "por_redactar",
+      "contenido_minimo": [
+        "que_se_envia_y_para_que",
+        "las_respuestas_se_comentan_en_sesion",
+        "no_es_canal_de_crisis_112_y_024",
+        "nadie_revisa_entre_sesiones_mientras_alertas_desactivadas",
+        "puedes_dejar_tareas_o_terapia_cuando_quieras"
+      ]
+    },
+    {
+      "id": "D-COM-02",
+      "comun": true,
+      "tipo": "documento",
+      "titulo": "Tu plan de seguridad",
+      "estado": "por_redactar",
+      "contenido_minimo": [
+        "plantilla_Stanley_Brown_rellenada_en_sesion",
+        "senales_aviso",
+        "estrategias_propias",
+        "personas_y_lugares",
+        "personas_a_quien_pedir_ayuda",
+        "profesionales_y_112_024",
+        "reducir_acceso_a_medios"
+      ],
+      "nota": "se rellena en sesion y se comparte como documento, no como tarea"
+    },
+    {
+      "id": "A-TDM-02",
+      "tipo": "app",
+      "titulo": "Historia breve",
+      "estado": "por_construir",
+      "campos": [
+        "motivo",
+        "inicio_episodio",
+        "episodios_previos",
+        "tratamientos_previos",
+        "medicacion_actual",
+        "consumo",
+        "apoyos",
+        "objetivos_propios"
+      ]
+    },
+    {
+      "id": "D-TDM-03",
+      "tipo": "documento",
+      "titulo": "El ciclo de la depresión: por qué empezamos por lo que haces",
+      "estado": "por_redactar",
+      "contenido_minimo": [
+        "menos_actividad_menos_refuerzo_peor_animo",
+        "actuar_segun_plan_no_segun_animo",
+        "que_es_la_evitacion"
+      ]
+    },
+    {
+      "id": "A-TDM-04",
+      "tipo": "app",
+      "titulo": "Registro de actividad y ánimo (7 días)",
+      "estado": "por_construir",
+      "campos": [
+        "fecha",
+        "franja",
+        "actividad",
+        "placer_0_10",
+        "dominio_0_10",
+        "evitada_si_no",
+        "animo_0_10",
+        "ejercicio_minutos"
+      ],
+      "kit_lee": [
+        "placer_medio",
+        "dominio_medio",
+        "animo_medio",
+        "dias_registrados",
+        "minutos_ejercicio_semana"
+      ]
+    },
+    {
+      "id": "A-TDM-05",
+      "tipo": "app",
+      "titulo": "Lo que te importa: valores y actividades",
+      "estado": "por_construir",
+      "campos": [
+        "area",
+        "lo_que_valoro",
+        "actividades_concretas",
+        "dificultad_1_5"
+      ]
+    },
+    {
+      "id": "A-TDM-06",
+      "tipo": "app",
+      "titulo": "Plan y registro de la semana",
+      "estado": "por_construir",
+      "campos": [
+        "actividad_planificada",
+        "dia",
+        "hora",
+        "hecha_si_no",
+        "placer_0_10",
+        "dominio_0_10",
+        "que_lo_impidio"
+      ],
+      "kit_lee": [
+        "pct_actividades_hechas",
+        "placer_medio"
+      ]
+    },
+    {
+      "id": "A-TDM-07",
+      "tipo": "app",
+      "titulo": "Análisis de la evitación",
+      "estado": "por_construir",
+      "campos": [
+        "situacion",
+        "que_hice_para_evitar",
+        "alivio_corto_plazo",
+        "coste_largo_plazo",
+        "alternativa_de_afrontamiento"
+      ]
+    },
+    {
+      "id": "D-TDM-08",
+      "tipo": "documento",
+      "titulo": "Pensamientos, ánimo y experimentos",
+      "estado": "por_redactar",
+      "contenido_minimo": [
+        "situacion_emocion_pensamiento_conducta",
+        "no_hace_falta_creerselo_se_prueba"
+      ]
+    },
+    {
+      "id": "A-TDM-09",
+      "tipo": "app",
+      "titulo": "Registro de pensamientos",
+      "estado": "por_construir",
+      "campos": [
+        "situacion",
+        "emocion",
+        "intensidad_0_100",
+        "pensamiento",
+        "credibilidad_0_100",
+        "conducta",
+        "alternativa",
+        "credibilidad_tras_0_100"
+      ]
+    },
+    {
+      "id": "A-TDM-10",
+      "tipo": "app",
+      "titulo": "Experimento conductual",
+      "estado": "por_construir",
+      "campos": [
+        "prediccion",
+        "credibilidad_0_100",
+        "experimento",
+        "que_paso",
+        "que_aprendo",
+        "credibilidad_tras_0_100"
+      ]
+    },
+    {
+      "id": "A-TDM-11",
+      "tipo": "app",
+      "titulo": "Mi plan de prevención de recaídas",
+      "estado": "por_construir",
+      "campos": [
+        "lo_aprendido",
+        "que_voy_a_mantener",
+        "senales_de_aviso",
+        "plan_por_senal",
+        "fechas_dificiles_12_meses",
+        "como_y_cuando_volver"
+      ],
+      "fuente": "NICE_NG222_1.8.7"
+    },
+    {
+      "id": "D-TDM-13",
+      "tipo": "documento",
+      "titulo": "Tu seguimiento: qué recibirás y cuándo",
+      "estado": "por_redactar",
+      "contenido_minimo": [
+        "calendario_1_3_6_12_meses",
+        "que_hacer_si_aparece_una_senal",
+        "como_pedir_cita_antes",
+        "puedes_dejarlo_cuando_quieras"
+      ]
+    },
+    {
+      "id": "A-TDM-12",
+      "tipo": "app",
+      "titulo": "Revisión de mis señales de aviso",
+      "estado": "por_construir",
+      "campos": [
+        "senales_presentes",
+        "plan_usado",
+        "quiero_cita_si_no"
+      ],
+      "kit_lee": [
+        "senal_presente",
+        "quiere_cita"
+      ]
+    },
+    {
+      "id": "A-RUM-01",
+      "modulo": "M-RUM",
+      "tipo": "app",
+      "titulo": "Registro de rumiación",
+      "estado": "por_construir",
+      "campos": [
+        "fecha",
+        "minutos",
+        "disparador",
+        "pregunta_por_que",
+        "paso_concreto_que_hice"
+      ],
+      "kit_lee": [
+        "minutos_dia_medio"
+      ]
+    },
+    {
+      "id": "D-RUM-02",
+      "modulo": "M-RUM",
+      "tipo": "documento",
+      "titulo": "Del «¿por qué?» al «¿qué hago ahora?»",
+      "estado": "por_redactar"
+    },
+    {
+      "id": "A-ANH-01",
+      "modulo": "M-ANH",
+      "tipo": "app",
+      "titulo": "Saborear y notar lo bueno",
+      "estado": "por_construir",
+      "campos": [
+        "fecha",
+        "momento_positivo",
+        "como_lo_saboree",
+        "placer_0_10",
+        "gratitud",
+        "acto_generoso"
+      ],
+      "kit_lee": [
+        "placer_medio"
+      ]
+    },
+    {
+      "id": "A-INS-01",
+      "modulo": "M-INS",
+      "tipo": "app",
+      "titulo": "Diario de sueño",
+      "estado": "por_construir",
+      "campos": [
+        "fecha",
+        "hora_acostarse",
+        "minutos_en_dormirse",
+        "despertares",
+        "minutos_despierto",
+        "hora_levantarse",
+        "calidad_0_10"
+      ],
+      "kit_lee": [
+        "eficiencia_sueno",
+        "latencia_media",
+        "noches_registradas"
+      ],
+      "nota": "la restriccion del tiempo en cama se pauta solo en sesion"
+    },
+    {
+      "id": "D-INS-02",
+      "modulo": "M-INS",
+      "tipo": "documento",
+      "titulo": "Pautas para la cama y el sueño",
+      "estado": "por_redactar",
+      "contenido_minimo": [
+        "control_de_estimulos",
+        "horario_fijo_de_levantarse"
+      ]
+    },
+    {
+      "id": "D-AC-01",
+      "modulo": "M-AC",
+      "tipo": "documento",
+      "titulo": "La voz crítica y la voz que cuida",
+      "estado": "por_redactar"
+    },
+    {
+      "id": "A-AC-02",
+      "modulo": "M-AC",
+      "tipo": "app",
+      "titulo": "Responder como a un amigo",
+      "estado": "por_construir",
+      "campos": [
+        "situacion",
+        "lo_que_me_dije",
+        "lo_que_diria_a_un_amigo",
+        "tarea_bloqueada_hecha_si_no",
+        "interferencia_critica_0_10"
+      ],
+      "kit_lee": [
+        "tarea_hecha",
+        "interferencia_media"
+      ]
+    },
+    {
+      "id": "A-INT-01",
+      "modulo": "M-INT",
+      "tipo": "app",
+      "titulo": "Resolver un problema en 7 pasos",
+      "estado": "por_construir",
+      "campos": [
+        "problema",
+        "objetivo",
+        "opciones",
+        "pros_contras",
+        "elegida",
+        "plan",
+        "resultado"
+      ]
+    },
+    {
+      "id": "A-INT-02",
+      "modulo": "M-INT",
+      "tipo": "app",
+      "titulo": "Mi objetivo con los demás",
+      "estado": "por_construir",
+      "campos": [
+        "objetivo",
+        "paso_semana",
+        "hecho_si_no",
+        "como_fue"
+      ],
+      "kit_lee": [
+        "pasos_hechos"
+      ]
+    },
+    {
+      "id": "A-DBT-01",
+      "modulo": "M-DBT",
+      "tipo": "app",
+      "titulo": "Registro semanal de conductas y habilidades",
+      "estado": "por_construir",
+      "campos": [
+        "fecha",
+        "impulso_0_10",
+        "conducta",
+        "habilidad_usada",
+        "funciono_0_10"
+      ],
+      "kit_lee": [
+        "conductas_semana",
+        "habilidades_semana"
+      ],
+      "nota": "registrar una autolesion muestra 112 y 024 en el acto (requisito R2)"
+    },
+    {
+      "id": "A-EMDR-01",
+      "modulo": "M-EMDR",
+      "tipo": "app",
+      "titulo": "Registro entre sesiones de EMDR",
+      "estado": "por_construir",
+      "campos": [
+        "fecha",
+        "intrusiones_numero",
+        "malestar_0_10",
+        "que_noto_distinto"
+      ],
+      "kit_lee": [
+        "intrusiones_semana"
+      ]
+    }
+  ],
+  "workflows_trazo": [
+    {
+      "nombre": "TDM · 0 · Inicio",
+      "descripcion": "Antes de la primera sesión: consentimiento de tareas, historia breve y línea base de PHQ-9 y GAD-7.",
+      "cuando_asignar": "al_dar_la_primera_cita",
+      "pasos": [
+        {
+          "tipo": "documento",
+          "titulo": "Cómo funcionan las tareas entre sesiones",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "D-COM-01"
+        },
+        {
+          "tipo": "test",
+          "titulo": "PHQ-9 (depresión)",
+          "test_id": "phq-9",
+          "delay_dias": 0
+        },
+        {
+          "tipo": "test",
+          "titulo": "GAD-7 (ansiedad)",
+          "test_id": "gad-7",
+          "delay_dias": 0
+        },
+        {
+          "tipo": "app",
+          "titulo": "Historia breve",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-TDM-02"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · 1 · Activación conductual",
+      "descripcion": "Fase 1: psicoeducación, registro de una semana, valores, plan semanal y análisis de la evitación.",
+      "cuando_asignar": "tras_C0_inicio_fase1",
+      "pasos": [
+        {
+          "tipo": "documento",
+          "titulo": "El ciclo de la depresión",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "D-TDM-03"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro de actividad y ánimo (7 días)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-TDM-04"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Lo que te importa: valores y actividades",
+          "html": null,
+          "delay_dias": 1,
+          "pieza": "A-TDM-05"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Plan y registro de la semana (1)",
+          "html": null,
+          "delay_dias": 1,
+          "pieza": "A-TDM-06"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Análisis de la evitación",
+          "html": null,
+          "delay_dias": 3,
+          "pieza": "A-TDM-07"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Plan y registro de la semana (2)",
+          "html": null,
+          "delay_dias": 3,
+          "pieza": "A-TDM-06"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Plan y registro de la semana (3)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-TDM-06"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · 2 · Trabajo cognitivo",
+      "descripcion": "Fase 2: pensamientos y experimentos conductuales, sin dejar el plan semanal.",
+      "cuando_asignar": "inicio_fase2",
+      "pasos": [
+        {
+          "tipo": "documento",
+          "titulo": "Pensamientos, ánimo y experimentos",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "D-TDM-08"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro de pensamientos (1)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-TDM-09"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Plan y registro de la semana",
+          "html": null,
+          "delay_dias": 1,
+          "pieza": "A-TDM-06"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Experimento conductual (1)",
+          "html": null,
+          "delay_dias": 4,
+          "pieza": "A-TDM-10"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro de pensamientos (2)",
+          "html": null,
+          "delay_dias": 2,
+          "pieza": "A-TDM-09"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Experimento conductual (2)",
+          "html": null,
+          "delay_dias": 5,
+          "pieza": "A-TDM-10"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · 3 · Prevención de recaídas",
+      "descripcion": "Fase 3: plan escrito según NICE 1.8.7, que se termina en sesión.",
+      "cuando_asignar": "inicio_fase3",
+      "pasos": [
+        {
+          "tipo": "app",
+          "titulo": "Mi plan de prevención de recaídas",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-TDM-11"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · Seguimiento 12 meses",
+      "descripcion": "Tras el alta: PHQ-9 y revisión de señales de aviso al mes y a los 3, 6 y 12 meses (demoras aproximadas: cuentan desde que completa el paso anterior).",
+      "cuando_asignar": "al_alta",
+      "pasos": [
+        {
+          "tipo": "documento",
+          "titulo": "Tu seguimiento: qué recibirás y cuándo",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "D-TDM-13"
+        },
+        {
+          "tipo": "test",
+          "titulo": "PHQ-9 · 1 mes",
+          "test_id": "phq-9",
+          "delay_dias": 30
+        },
+        {
+          "tipo": "app",
+          "titulo": "Revisión de mis señales de aviso · 1 mes",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-TDM-12"
+        },
+        {
+          "tipo": "test",
+          "titulo": "PHQ-9 · 3 meses",
+          "test_id": "phq-9",
+          "delay_dias": 60
+        },
+        {
+          "tipo": "app",
+          "titulo": "Revisión de mis señales de aviso · 3 meses",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-TDM-12"
+        },
+        {
+          "tipo": "test",
+          "titulo": "PHQ-9 · 6 meses",
+          "test_id": "phq-9",
+          "delay_dias": 90
+        },
+        {
+          "tipo": "app",
+          "titulo": "Revisión de mis señales de aviso · 6 meses",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-TDM-12"
+        },
+        {
+          "tipo": "test",
+          "titulo": "PHQ-9 · 12 meses",
+          "test_id": "phq-9",
+          "delay_dias": 180
+        },
+        {
+          "tipo": "app",
+          "titulo": "Revisión de mis señales de aviso · 12 meses",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-TDM-12"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · M-RUM · Rumiación",
+      "descripcion": "Módulo de rumiación: hasta 6 sesiones.",
+      "cuando_asignar": "al_activar_M-RUM",
+      "pasos": [
+        {
+          "tipo": "documento",
+          "titulo": "Del «¿por qué?» al «¿qué hago ahora?»",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "D-RUM-02"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro de rumiación (semana 1)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-RUM-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro de rumiación (semana 2)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-RUM-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro de rumiación (semana 3)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-RUM-01"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · M-ANH · Anhedonia",
+      "descripcion": "Módulo de anhedonia: 4-6 sesiones.",
+      "cuando_asignar": "al_activar_M-ANH",
+      "pasos": [
+        {
+          "tipo": "app",
+          "titulo": "Saborear y notar lo bueno (semana 1)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-ANH-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Saborear y notar lo bueno (semana 2)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-ANH-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Saborear y notar lo bueno (semana 3)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-ANH-01"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · M-INS · Insomnio",
+      "descripcion": "Módulo de insomnio: diario de sueño una semana antes y durante 4-6 sesiones.",
+      "cuando_asignar": "al_activar_M-INS",
+      "pasos": [
+        {
+          "tipo": "app",
+          "titulo": "Diario de sueño (línea base)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-INS-01"
+        },
+        {
+          "tipo": "documento",
+          "titulo": "Pautas para la cama y el sueño",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "D-INS-02"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Diario de sueño (semana 2)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-INS-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Diario de sueño (semana 3)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-INS-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Diario de sueño (semana 4)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-INS-01"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · M-AC · Autocrítica",
+      "descripcion": "Módulo de autocrítica y vergüenza: 4 sesiones, prácticas voluntarias.",
+      "cuando_asignar": "al_activar_M-AC",
+      "pasos": [
+        {
+          "tipo": "documento",
+          "titulo": "La voz crítica y la voz que cuida",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "D-AC-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Responder como a un amigo (1)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-AC-02"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Responder como a un amigo (2)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-AC-02"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · M-INT · Interpersonal",
+      "descripcion": "Módulo interpersonal: 4-6 sesiones.",
+      "cuando_asignar": "al_activar_M-INT",
+      "pasos": [
+        {
+          "tipo": "app",
+          "titulo": "Mi objetivo con los demás",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-INT-02"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Resolver un problema en 7 pasos",
+          "html": null,
+          "delay_dias": 3,
+          "pieza": "A-INT-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Mi objetivo con los demás (seguimiento)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-INT-02"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · M-DBT · Regulación",
+      "descripcion": "Módulo de habilidades DBT: registro semanal durante 6-8 sesiones.",
+      "cuando_asignar": "al_activar_M-DBT",
+      "pasos": [
+        {
+          "tipo": "app",
+          "titulo": "Registro semanal de conductas y habilidades (1)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-DBT-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro semanal de conductas y habilidades (2)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-DBT-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro semanal de conductas y habilidades (3)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-DBT-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro semanal de conductas y habilidades (4)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-DBT-01"
+        }
+      ]
+    },
+    {
+      "nombre": "TDM · M-EMDR · Entre sesiones",
+      "descripcion": "Registro entre sesiones de EMDR.",
+      "cuando_asignar": "al_activar_M-EMDR",
+      "pasos": [
+        {
+          "tipo": "app",
+          "titulo": "Registro entre sesiones de EMDR (1)",
+          "html": null,
+          "delay_dias": 0,
+          "pieza": "A-EMDR-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro entre sesiones de EMDR (2)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-EMDR-01"
+        },
+        {
+          "tipo": "app",
+          "titulo": "Registro entre sesiones de EMDR (3)",
+          "html": null,
+          "delay_dias": 7,
+          "pieza": "A-EMDR-01"
+        }
+      ]
+    }
+  ],
+  "asignaciones_sueltas": [
+    {
+      "id": "phq9_sesion",
+      "tipo": "test",
+      "test_id": "phq-9",
+      "cuando": "dia_de_la_sesion_o_vispera",
+      "frecuencia": "cada_sesion",
+      "revisar": "alerta_item9_al_empezar_la_sesion",
+      "hasta": "requisito_R1_test_anclado_a_citas"
+    },
+    {
+      "id": "plan_seguridad",
+      "tipo": "documento",
+      "pieza": "D-COM-02",
+      "cuando": "tras_hacerlo_en_sesion_si_hay_ideacion_o_autolesion"
+    },
+    {
+      "id": "gad7_C4",
+      "tipo": "test",
+      "test_id": "gad-7",
+      "cuando": "C4_si_ansiedad_en_linea_base"
+    }
+  ],
+  "fuera_de_trazo": [
+    {
+      "id": "WSAS",
+      "motivo": "licencia_sin_verificar",
+      "uso": "papel_o_historia_propia_en_C0_C4_y_seguimiento"
+    },
+    {
+      "id": "QIDS-SR16",
+      "motivo": "uso_comercial_con_tasas",
+      "uso": "papel_si_hace_falta"
+    },
+    {
+      "id": "BDI-II",
+      "motivo": "licencia_Pearson"
+    },
+    {
+      "id": "RRS",
+      "motivo": "licencia_sin_verificar"
+    },
+    {
+      "id": "SHAPS",
+      "motivo": "licencia_sin_verificar"
+    },
+    {
+      "id": "BADS-SF",
+      "motivo": "licencia_sin_verificar"
+    },
+    {
+      "id": "MDQ",
+      "motivo": "licencia_Jones_Bartlett"
+    },
+    {
+      "id": "objetivos_funcionales",
+      "motivo": "se_acuerdan_y_puntuan_en_sesion",
+      "uso": "Kit"
+    }
+  ],
+  "seguridad": {
+    "canal_de_crisis": false,
+    "alertas_clinico": "desactivadas_hasta_simulaciones",
+    "alerta_item9": "se_marca_en_respuesta_y_se_revisa_al_empezar_sesion",
+    "pantalla_112_024_al_marcar_riesgo": "requisito_R2",
+    "derecho_a_parar": "requisito_R3"
+  },
+  "requisitos_trazo": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ]
+}

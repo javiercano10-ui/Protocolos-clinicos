@@ -89,3 +89,8 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Alinear distimia v1 con la seguridad actual: quitar la alerta inmediata por el ítem 9 y la estratificación «moderado o alto», como en TLP v3.1 y depresión mayor
 - [ ] Identificar en la Región de Murcia un grupo de MBCT y terapeutas de pareja conductual a los que derivar
 - [ ] Formación para la depresión mayor: manual de activación conductual y, si se quiere el núcleo alternativo, TIP
+- [x] Workflow del paciente de depresión mayor (workflows/07 en el repositorio): 12 workflows de Trazo y 25 piezas por crear
+- [ ] Workflows de los seis protocolos anteriores (pánico, TOC, distimia, TLP, TNP, anorexia), cada uno en su archivo
+- [ ] Crear las piezas propias de depresión mayor, empezando por las comunes D-COM-01 (cómo funcionan las tareas) y D-COM-02 (plan de seguridad)
+- [ ] Trazo, para uso propio: R1 test anclado a las citas, R2 pantalla con 112 y 024 al marcar riesgo, R3 pausar o dejar un workflow desde el portal y R4 campos fijos en las apps para que el Kit lea el progreso
+- [ ] Cargar los workflows en mi cuenta de Trazo con publicado en falso (importar desde JSON)
