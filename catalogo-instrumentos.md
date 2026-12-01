@@ -142,6 +142,28 @@ El protocolo de pánico depende de ASI-3 y AAQ-II para activar sus dos módulos 
 | M-FLEX | Módulo nuevo: remediación cognitiva o RO-DBT ante rigidez | — | — |
 | M-DBT | Módulo de habilidades DBT ante autolesión o purgas con desregulación | — | — |
 
+**Añadidos desde el protocolo de depresión mayor**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| PHQ-9 | Medida principal en cada sesión; gravedad separada del diagnóstico; total solo con los 9 ítems | Libre total | Global |
+| Objetivos funcionales propios | Funcionamiento dentro del Kit (1-3 objetivos con línea base) | Propia | Global |
+| WSAS | Funcionamiento en C0, al final y en el seguimiento | Sin verificar; uso muy extendido en el NHS | Papel o historia propia; Kit pendiente |
+| QIDS-SR16 | Alternativa de gravedad | Protegido; descarga gratuita para uso clínico propio; a usuarios comerciales se les pueden cobrar tasas | Papel o historia propia; fuera del Kit |
+| SHAPS | Anhedonia (activa M-ANH) | Por verificar | Pendiente; mientras, registro propio |
+| BADS-SF | Activación conductual | Por verificar | Pendiente; mientras, registro de actividad |
+| MDQ | Cribado de hipomanía | Permisos y licencias por Jones & Bartlett; la copia académica prohíbe el uso comercial | Fuera del Kit; preguntas propias en entrevista |
+| HCL-32 | Cribado de hipomanía | Por verificar | Pendiente |
+| Registro de actividad y ánimo | Conducta semanal (placer, dominio, evitación) | Propio | Global |
+| Diario de sueño, minutos de rumiación, intrusiones por semana | Medidas de M-INS, M-RUM y M-EMDR | Propios | Global |
+| M-RUM | Módulo nuevo: rumiación con piezas de la RFCBT de Watkins (en distimia, la rumiación sigue en M-PR) | — | — |
+| M-ANH | Módulo nuevo: anhedonia con piezas del tratamiento de afecto positivo de Craske | — | — |
+| M-INS | Módulo nuevo: insomnio con TCC-I y diario de sueño (ISI fuera) | — | — |
+| M-INT | Módulo nuevo: duelo, disputa, transición de rol o pareja, con técnicas de TIP, resolución de problemas o derivación | — | — |
+| M-EJ | Módulo nuevo: ejercicio dentro de la AC; no cuenta en el máximo | — | — |
+
+En este protocolo el ítem 9 del PHQ-9 pide una valoración en la misma sesión y no lanza una alerta inmediata: las alertas siguen desactivadas hasta las simulaciones, como en TLP v3.1. Esa regla prevalece sobre las reglas automáticas de este catálogo.
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.

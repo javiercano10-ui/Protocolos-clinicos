@@ -27,7 +27,9 @@ Estado de los 31 protocolos con ★. Cada día: una o dos investigaciones y uno 
 
 ## Tanda 2 · Frecuentes en consulta ambulatoria
 
-- [ ] Depresivo mayor (comparte base con distimia)
+- [x] Depresivo mayor (comparte base con distimia)
+   - [x] Investigación avanzada hecha el 1 de diciembre
+   - [x] Protocolo v1
 - [ ] TAG
 - [ ] Ansiedad social
 - [ ] TEPT
@@ -82,3 +84,8 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Acordar con los médicos de familia, psiquiatría y el dietista-nutricionista cómo se comparte la valoración médica de los pacientes con anorexia
 - [ ] Conseguir la guía de trastornos de la conducta alimentaria del Servicio Murciano de Salud y revisar sus criterios de derivación
 - [ ] Revisar con la asesoría del Colegio el marco legal de capacidad y tratamiento involuntario en anorexia
+- [ ] Confirmar licencias para la depresión mayor: WSAS, RRS, SHAPS, BADS-SF y HCL-32 (y el estado actual del QIDS-SR16 para uso comercial)
+- [ ] Comprobar en el manual del PHQ la regla de ítems perdidos y el punto de remisión (PHQ-9 < 5)
+- [ ] Alinear distimia v1 con la seguridad actual: quitar la alerta inmediata por el ítem 9 y la estratificación «moderado o alto», como en TLP v3.1 y depresión mayor
+- [ ] Identificar en la Región de Murcia un grupo de MBCT y terapeutas de pareja conductual a los que derivar
+- [ ] Formación para la depresión mayor: manual de activación conductual y, si se quiere el núcleo alternativo, TIP

@@ -25,6 +25,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | Trastorno límite de la personalidad | v3.1 | Investigación avanzada + auditoría de Manus (issue #1) |
 | Trastorno narcisista de la personalidad | v1.1 | Investigación avanzada + auditoría de Manus (issue #7) |
 | Anorexia nerviosa | v1 | Investigación avanzada; requiere médico responsable |
+| Trastorno depresivo mayor | v1 | Investigación avanzada; pendiente de auditoría |
 
 ## Principios comunes
 
