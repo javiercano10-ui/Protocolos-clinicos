@@ -1,0 +1,106 @@
+{
+  "A-AN-REG": {
+    "titulo": "Registro de comidas en el momento",
+    "subtitulo": "Lo que comes, cuándo y lo que piensas y sientes.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Apunta cada comida y tentempié justo después de hacerlo, no al final del día. No hace falta pesar ni contar calorías: describe lo que comiste con palabras normales.\n- Apunta también los pensamientos y emociones de ese momento.\n- Marca si hubo restricción, atracón, vómito, laxantes o ejercicio para compensar. Registrarlo no es un fracaso: es lo que necesitamos para ayudarte.\n- No te peses en casa: el peso lo miramos juntos en sesión.",
+    "aviso_riesgo_titulo": "Esto necesita atención hoy",
+    "aviso_riesgo": "- Si te has desmayado, tienes dolor en el pecho, palpitaciones, confusión o vómitos que no paran: **112** o urgencias ahora.\n- Si te has mareado o has vomitado: **avisa hoy a tu médico**.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "hora", "etiqueta": "Hora", "tipo": "hora"},
+      {"id": "toma", "etiqueta": "Comida", "tipo": "opcion", "opciones": ["Desayuno", "Media mañana", "Comida", "Merienda", "Cena", "Recena", "Otra"]},
+      {"id": "que_comi", "etiqueta": "¿Qué comiste y bebiste?", "tipo": "texto_largo", "requerido": true},
+      {"id": "donde", "etiqueta": "¿Dónde y con quién?", "tipo": "texto"},
+      {"id": "segun_plan", "etiqueta": "¿Fue según lo planificado?", "tipo": "si_no"},
+      {"id": "pensamientos", "etiqueta": "Pensamientos y emociones", "tipo": "texto_largo"},
+      {"id": "conductas", "etiqueta": "¿Hubo alguna de estas?", "tipo": "multiple", "opciones": ["Comí menos de lo previsto o me salté algo", "Atracón", "Vómito", "Laxantes o diuréticos", "Ejercicio para compensar"], "riesgo": {"opciones": ["Vómito"]}},
+      {"id": "ejercicio_min", "etiqueta": "Minutos de ejercicio para compensar", "tipo": "numero", "min": 0},
+      {"id": "mareo_desmayo", "etiqueta": "¿Te has mareado o desmayado hoy?", "tipo": "si_no", "riesgo": {}}
+    ],
+    "metricas_extra": [{"id": "pct_segun_plan", "tipo": "proporcion_si", "campo": "segun_plan"}],
+    "mostrar": [{"metrica": "dias_registrados", "etiqueta": "Días registrados"}, {"metrica": "pct_segun_plan", "etiqueta": "Según lo planificado", "sufijo": " %"}]
+  },
+  "A-AN-PROS": {
+    "titulo": "Seguir igual o cambiar",
+    "subtitulo": "Pros y contras, en tus palabras.",
+    "modo": "ficha",
+    "intro": "No hay respuestas correctas. Escribe con sinceridad lo que te aporta y lo que te quita seguir como ahora, y lo mismo de cambiar. Es normal sentir las dos cosas a la vez.",
+    "campos": [
+      {"id": "pros_seguir", "etiqueta": "Lo que me aporta seguir igual", "tipo": "texto_largo"},
+      {"id": "contras_seguir", "etiqueta": "Lo que me cuesta seguir igual", "tipo": "texto_largo"},
+      {"id": "pros_cambiar", "etiqueta": "Lo que ganaría si cambio", "tipo": "texto_largo"},
+      {"id": "contras_cambiar", "etiqueta": "Lo que me asusta de cambiar", "tipo": "texto_largo"},
+      {"id": "dentro_de_un_ano", "etiqueta": "¿Cómo me gustaría estar dentro de un año?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-AN-AREAS": {
+    "titulo": "Lo que me importa más allá de la figura y el peso",
+    "subtitulo": "Cómo te valoras a ti misma o a ti mismo.",
+    "modo": "ficha",
+    "intro": "Piensa en cuánto depende ahora tu valoración de ti de cada área. Pon un porcentaje aproximado a cada una (que sumen más o menos 100). Después, escribe un área que te gustaría que pesara más y una forma de darle espacio esta semana.",
+    "campos": [
+      {"id": "figura_peso_comida", "etiqueta": "Figura, peso y control de la comida (%)", "tipo": "numero", "min": 0, "max": 100},
+      {"id": "relaciones", "etiqueta": "Relaciones (%)", "tipo": "numero", "min": 0, "max": 100},
+      {"id": "trabajo_estudios", "etiqueta": "Trabajo o estudios (%)", "tipo": "numero", "min": 0, "max": 100},
+      {"id": "aficiones", "etiqueta": "Aficiones y ocio (%)", "tipo": "numero", "min": 0, "max": 100},
+      {"id": "otras", "etiqueta": "Otras áreas (%) y cuáles", "tipo": "texto"},
+      {"id": "area_a_crecer", "etiqueta": "Un área que quiero que pese más y cómo le doy espacio esta semana", "tipo": "texto_largo"}
+    ]
+  },
+  "A-AN-CHEQ": {
+    "titulo": "Chequeo y evitación del cuerpo",
+    "subtitulo": "Darse cuenta antes de cambiar.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Durante un día o dos, apunta cada vez que compruebes tu cuerpo (mirarte, pellizcarte, medirte, comparar) o lo evites (no mirarte, ropa ancha). No tienes que cambiar nada todavía: solo observar.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "tipo", "etiqueta": "¿Qué hiciste?", "tipo": "opcion", "opciones": ["Mirarme en el espejo", "Pellizcarme o tocarme", "Medirme o probarme ropa para comprobar", "Compararme con otras personas", "Evitar mirarme", "Taparme o ropa ancha", "Otro"]},
+      {"id": "situacion", "etiqueta": "Situación", "tipo": "texto"},
+      {"id": "antes_despues", "etiqueta": "¿Cómo te sentiste después?", "tipo": "texto_largo"}
+    ],
+    "mostrar": [{"metrica": "entradas", "etiqueta": "Veces registradas"}]
+  },
+  "A-AN-ALIM": {
+    "titulo": "Alimentos que evito",
+    "subtitulo": "Reintroducirlos poco a poco, con el plan.",
+    "modo": "entradas",
+    "intro": "Apunta cada alimento evitado que reintroduces en una comida normal, según lo acordado con tu dietista y conmigo, sin compensar después. Antes, escribe qué temes; después, qué pasó.",
+    "campos": [
+      {"id": "alimento", "etiqueta": "Alimento", "tipo": "texto", "requerido": true},
+      {"id": "temo", "etiqueta": "¿Qué temo que pase?", "tipo": "texto_largo"},
+      {"id": "ansiedad_prevista", "etiqueta": "Ansiedad prevista", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "lo_comi", "etiqueta": "¿Lo comí?", "tipo": "si_no"},
+      {"id": "compense", "etiqueta": "¿Compensé después?", "tipo": "si_no"},
+      {"id": "que_paso", "etiqueta": "¿Qué pasó de verdad?", "tipo": "texto_largo"},
+      {"id": "ansiedad_real", "etiqueta": "Ansiedad que sentí", "tipo": "escala", "min": 0, "max": 10}
+    ],
+    "metricas_extra": [{"id": "pct_comidos", "tipo": "proporcion_si", "campo": "lo_comi"}]
+  },
+  "A-AN-FLEX": {
+    "titulo": "Pequeños cambios de rutina",
+    "subtitulo": "Entrenar la flexibilidad fuera de la comida.",
+    "modo": "entradas",
+    "intro": "Cada día, cambia algo pequeño de tu rutina que no tenga que ver con la comida: otro camino, otro orden, dejar algo sin terminar perfecto. Apunta cómo fue.",
+    "campos": [
+      {"id": "cambio", "etiqueta": "Cambio que probé", "tipo": "texto_largo", "requerido": true},
+      {"id": "incomodidad", "etiqueta": "Incomodidad", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "que_note", "etiqueta": "¿Qué noté?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-AN-PREV": {
+    "titulo": "Mi plan de prevención de recaídas",
+    "subtitulo": "Para el final del tratamiento.",
+    "modo": "ficha",
+    "intro": "Este plan recoge tus señales tempranas y qué hacer. Pedir ayuda pronto no es un fracaso: es lo que mejor protege lo conseguido.",
+    "campos": [
+      {"id": "lo_aprendido", "etiqueta": "Lo que he aprendido", "tipo": "texto_largo"},
+      {"id": "senales", "etiqueta": "Mis señales tempranas (saltarme comidas, volver a pesarme a menudo, ropa ancha, aislarme…)", "tipo": "texto_largo"},
+      {"id": "que_hago", "etiqueta": "Qué haré y a quién avisaré", "tipo": "texto_largo"},
+      {"id": "peso", "etiqueta": "Cómo y cada cuánto me pesaré (lo acordado)", "tipo": "texto_largo"},
+      {"id": "como_volver", "etiqueta": "Cómo vuelvo a consulta", "tipo": "texto_largo"}
+    ]
+  }
+}

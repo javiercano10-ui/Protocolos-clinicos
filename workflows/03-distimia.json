@@ -1,0 +1,581 @@
+{
+ "protocolo": "distimia",
+ "version": 1,
+ "destino": {
+  "plataforma": "Trazo",
+  "cuenta": "privada_Javier",
+  "publicado": false,
+  "biblioteca_comun": false,
+  "kit": "solo_lee_progreso"
+ },
+ "nombre": "Distimia (trastorno depresivo persistente)",
+ "protocolo_ref": "protocolos/03-distimia.md",
+ "notas": "Este workflow sigue las reglas de seguridad actuales (sin alerta inmediata por el ítem 9), aunque el protocolo de distimia v1 está pendiente de alinearse con ellas. La QIDS-SR16 es un test privado que hay que cargar antes.",
+ "workflows_trazo": [
+  {
+   "nombre": "Distimia · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, QIDS-SR16 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión)",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "QIDS-SR16 (depresión)",
+     "test_id": "qids-sr16",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · 1 · Formulación",
+   "descripcion": "Fase 2: cómo vamos a trabajar, personas importantes y primer análisis de situación.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar: tu historia y las situaciones de cada semana",
+     "pieza": "D-DIS-TRAB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Personas importantes en mi vida",
+     "pieza": "A-DIS-SOH",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · 2 · Fase aguda (12 semanas)",
+   "descripcion": "Fase 3: un análisis de situación por semana, con la QIDS-SR16 cada 4 semanas. Se vuelve a asignar para completar la fase.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 1",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 2",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 3",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 4",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "QIDS-SR16 · semana 4",
+     "test_id": "qids-sr16",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 5",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 6",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 7",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 8",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "QIDS-SR16 · semana 8",
+     "test_id": "qids-sr16",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 9",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 10",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 11",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · semana 12",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "QIDS-SR16 · semana 12",
+     "test_id": "qids-sr16",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · Activación conductual",
+   "descripcion": "Dentro del núcleo, si predominan la anhedonia o la inactividad.",
+   "cuando_asignar": "si_anhedonia_o_inactividad",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de actividad y ánimo",
+     "pieza": "A-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana · semana 1",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana · semana 2",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana · semana 3",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · 3 · Extensión",
+   "descripcion": "Fase 4: análisis de situación cada 3 semanas, hecho por el paciente, y plan para mantener lo logrado.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · extensión 1",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · extensión 2",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 21
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis de una situación · extensión 3",
+     "pieza": "A-DIS-AS",
+     "delay_dias": 21
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para mantener lo logrado",
+     "pieza": "A-DIS-PREV",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · Mantenimiento 12 meses",
+   "descripcion": "Fase 5: PHQ-9 mensual y, cada 3 meses, QIDS-SR16 y revisión de señales.",
+   "cuando_asignar": "inicio_mantenimiento",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 1",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 2",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 3",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "QIDS-SR16 · mes 3",
+     "test_id": "qids-sr16",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · mes 3",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 4",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 5",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 6",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "QIDS-SR16 · mes 6",
+     "test_id": "qids-sr16",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · mes 6",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 7",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 8",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 9",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "QIDS-SR16 · mes 9",
+     "test_id": "qids-sr16",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · mes 9",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 10",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 11",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · mes 12",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "QIDS-SR16 · mes 12",
+     "test_id": "qids-sr16",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · mes 12",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · M-AC · Autocrítica",
+   "descripcion": "Módulo M-AC: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo · semana 2",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · M-PR · Rumiación o preocupación",
+   "descripcion": "Módulo M-PR: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-PR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Del «¿por qué?» al «¿qué hago ahora?»",
+     "pieza": "D-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación · semana 2",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación · semana 3",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · M-EE · Aceptación y valores",
+   "descripcion": "Módulo M-EE: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-EE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar · semana 2",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · M-SOC · Sobrecontrol",
+   "descripcion": "Módulo M-SOC: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-SOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mostrar lo que sientes",
+     "pieza": "D-DIS-SOC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mostrar lo que siento · semana 1",
+     "pieza": "A-DIS-SOC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mostrar lo que siento · semana 2",
+     "pieza": "A-DIS-SOC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mostrar lo que siento · semana 3",
+     "pieza": "A-DIS-SOC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · M-DE · Regulación emocional",
+   "descripcion": "Módulo M-DE: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-DE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 1",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 2",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 3",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 4",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Distimia · M-EMDR · Entre sesiones",
+   "descripcion": "Módulo M-EMDR: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 1",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 2",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 3",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9_sesion",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 el día de cada sesión o la víspera, revisado al empezar (hasta R1)."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Mi plan de seguridad (A-COM-02): se rellena en sesión si hay ideación o autolesión y se deja asignado para que el paciente lo tenga a mano."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "BDI-II",
+   "motivo": "Licencia de Pearson",
+   "uso": "Alternativa en sesión con licencia"
+  },
+  {
+   "id": "WSAS",
+   "motivo": "Licencia sin verificar",
+   "uso": "Papel cada 4 sesiones"
+  },
+  {
+   "id": "RRS, FSCRS, AAQ-II, CTQ",
+   "motivo": "Licencia sin verificar",
+   "uso": "Criterio clínico"
+  }
+ ]
+}

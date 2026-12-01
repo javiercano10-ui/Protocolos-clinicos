@@ -90,7 +90,9 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Identificar en la Región de Murcia un grupo de MBCT y terapeutas de pareja conductual a los que derivar
 - [ ] Formación para la depresión mayor: manual de activación conductual y, si se quiere el núcleo alternativo, TIP
 - [x] Workflow del paciente de depresión mayor (workflows/07 en el repositorio): 12 workflows de Trazo y 25 piezas por crear
-- [ ] Workflows de los seis protocolos anteriores (pánico, TOC, distimia, TLP, TNP, anorexia), cada uno en su archivo
-- [ ] Crear las piezas propias de depresión mayor, empezando por las comunes D-COM-01 (cómo funcionan las tareas) y D-COM-02 (plan de seguridad)
+- [x] Workflows de los siete protocolos y sus piezas (50 apps y 30 documentos), en workflows/, probados en navegador y con la carga SQL probada en una base local
+- [ ] Revisar el texto clínico de las 80 piezas (workflows/dist) antes de usarlas con pacientes
 - [ ] Trazo, para uso propio: R1 test anclado a las citas, R2 pantalla con 112 y 024 al marcar riesgo, R3 pausar o dejar un workflow desde el portal y R4 campos fijos en las apps para que el Kit lea el progreso
-- [ ] Cargar los workflows en mi cuenta de Trazo con publicado en falso (importar desde JSON)
+- [ ] Cargar en Trazo con Claude Code siguiendo workflows/CARGA-CLAUDE-CODE.md: tests globales (PCL-5, DES-B, ASRS-6), tests privados (requisito R5) y después los workflows
+- [ ] Conseguir el texto oficial en español de los tests privados (medidas APA, PDSS-SR, DOCS, DES-II, QIDS-SR16, EDE-Q, CIA, PID-5-BF) y de PCL-5, DES-B y ASRS-6
+- [ ] Decidir qué hacer con el WHO-5 en la biblioteca común (permiso de la OMS o ámbito privado)

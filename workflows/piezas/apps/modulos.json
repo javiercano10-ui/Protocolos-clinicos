@@ -1,0 +1,835 @@
+{
+  "A-MOD-ACT": {
+    "titulo": "Registro de actividad y ánimo",
+    "subtitulo": "Una semana mirando qué haces y cómo te sienta.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Durante esta semana, apunta lo que haces en cada parte del día, aunque te parezca poco («estuve en el sofá» también vale).\n- **Placer:** cuánto lo disfrutaste, de 0 a 10.\n- **Dominio:** cuánto logro o esfuerzo supuso, de 0 a 10. Ducharse un día malo puede ser un 7.\n- Mejor apuntarlo cerca del momento que al final del día.",
+    "campos": [
+      {
+        "id": "fecha",
+        "etiqueta": "Día",
+        "tipo": "fecha"
+      },
+      {
+        "id": "franja",
+        "etiqueta": "Parte del día",
+        "tipo": "opcion",
+        "opciones": [
+          "Mañana",
+          "Mediodía",
+          "Tarde",
+          "Noche"
+        ]
+      },
+      {
+        "id": "actividad",
+        "etiqueta": "¿Qué hiciste?",
+        "corta": "Actividad",
+        "tipo": "texto",
+        "requerido": true
+      },
+      {
+        "id": "placer",
+        "etiqueta": "Placer",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "dominio",
+        "etiqueta": "Dominio",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "animo",
+        "etiqueta": "Ánimo en ese momento",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10,
+        "extremos": [
+          "Muy bajo",
+          "Muy bueno"
+        ]
+      },
+      {
+        "id": "evitada",
+        "etiqueta": "¿Dejaste de hacer algo que tenías pensado?",
+        "tipo": "si_no"
+      },
+      {
+        "id": "ejercicio_minutos",
+        "etiqueta": "Minutos de ejercicio (si hiciste)",
+        "tipo": "numero",
+        "min": 0
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "dias_registrados",
+        "etiqueta": "Días registrados"
+      },
+      {
+        "metrica": "placer_media",
+        "etiqueta": "Placer medio"
+      },
+      {
+        "metrica": "animo_media",
+        "etiqueta": "Ánimo medio"
+      }
+    ]
+  },
+  "A-MOD-PLAN": {
+    "titulo": "Plan y registro de la semana",
+    "subtitulo": "Actuar según el plan, no según las ganas.",
+    "modo": "entradas",
+    "intro": "Apunta las actividades que hemos planificado, con día y hora. Cuando las hagas (o no), completa cómo fue.\n- Empieza por lo pequeño: es mejor algo fácil que se hace que algo grande que no.\n- Mezcla actividades de placer y de logro.\n- Si no pudiste, apunta qué lo impidió: lo usaremos para ajustar el plan.",
+    "campos": [
+      {
+        "id": "actividad",
+        "etiqueta": "Actividad planificada",
+        "corta": "Actividad",
+        "tipo": "texto",
+        "requerido": true
+      },
+      {
+        "id": "area",
+        "etiqueta": "Área",
+        "tipo": "opcion",
+        "opciones": [
+          "Relaciones",
+          "Trabajo o estudios",
+          "Ocio",
+          "Cuerpo y salud",
+          "Casa y tareas",
+          "Ejercicio"
+        ]
+      },
+      {
+        "id": "dia",
+        "etiqueta": "Día previsto",
+        "tipo": "fecha"
+      },
+      {
+        "id": "hora",
+        "etiqueta": "Hora",
+        "tipo": "hora"
+      },
+      {
+        "id": "hecha",
+        "etiqueta": "¿La hiciste?",
+        "tipo": "si_no"
+      },
+      {
+        "id": "placer",
+        "etiqueta": "Placer",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "dominio",
+        "etiqueta": "Dominio",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "que_lo_impidio",
+        "etiqueta": "Si no la hiciste, ¿qué lo impidió?",
+        "tipo": "texto_largo"
+      }
+    ],
+    "metricas_extra": [
+      {
+        "id": "pct_hechas",
+        "tipo": "proporcion_si",
+        "campo": "hecha"
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "pct_hechas",
+        "etiqueta": "Actividades hechas",
+        "sufijo": " %"
+      },
+      {
+        "metrica": "placer_media",
+        "etiqueta": "Placer medio"
+      }
+    ]
+  },
+  "A-MOD-EVIT": {
+    "titulo": "Análisis de la evitación",
+    "subtitulo": "Lo que alivia hoy y lo que cuesta mañana.",
+    "modo": "entradas",
+    "intro": "Elige una situación de esta semana en la que evitaste algo, te quedaste en la cama o lo dejaste para otro día. Mira qué te ahorró en el momento y qué te costó después. Luego piensa en una alternativa pequeña y, si puedes, pruébala.",
+    "campos": [
+      {
+        "id": "situacion",
+        "etiqueta": "Situación",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "que_hice",
+        "etiqueta": "¿Qué hice para evitar?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "alivio",
+        "etiqueta": "¿Qué me ahorró en el momento?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "coste",
+        "etiqueta": "¿Qué me costó después?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "alternativa",
+        "etiqueta": "Alternativa de afrontamiento",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "la_probe",
+        "etiqueta": "¿La probaste?",
+        "tipo": "si_no"
+      }
+    ]
+  },
+  "A-MOD-PENS": {
+    "titulo": "Registro de pensamientos",
+    "subtitulo": "Lo que pasa, lo que piensas y lo que sientes.",
+    "modo": "entradas",
+    "intro": "Cuando notes una bajada de ánimo, apunta la situación, la emoción y el pensamiento que pasó por tu cabeza. Después busca una forma alternativa de verlo. No se trata de pensar en positivo, sino de mirar todos los datos.",
+    "campos": [
+      {
+        "id": "situacion",
+        "etiqueta": "Situación",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "emocion",
+        "etiqueta": "Emoción",
+        "tipo": "texto"
+      },
+      {
+        "id": "intensidad",
+        "etiqueta": "Intensidad de la emoción",
+        "tipo": "escala",
+        "min": 0,
+        "max": 100,
+        "paso": 10
+      },
+      {
+        "id": "pensamiento",
+        "etiqueta": "¿Qué pasó por tu cabeza?",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "credibilidad",
+        "etiqueta": "¿Cuánto te lo creías?",
+        "tipo": "escala",
+        "min": 0,
+        "max": 100,
+        "paso": 10
+      },
+      {
+        "id": "conducta",
+        "etiqueta": "¿Qué hiciste?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "alternativa",
+        "etiqueta": "Otra forma de verlo, con los datos que tienes",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "credibilidad_tras",
+        "etiqueta": "¿Cuánto te crees ahora el primer pensamiento?",
+        "tipo": "escala",
+        "min": 0,
+        "max": 100,
+        "paso": 10
+      },
+      {
+        "id": "intensidad_tras",
+        "etiqueta": "Intensidad de la emoción ahora",
+        "tipo": "escala",
+        "min": 0,
+        "max": 100,
+        "paso": 10
+      }
+    ]
+  },
+  "A-MOD-EXP": {
+    "titulo": "Experimento conductual",
+    "subtitulo": "Poner a prueba una predicción.",
+    "modo": "entradas",
+    "intro": "Escribe lo que crees que va a pasar y cuánto te lo crees. Haz el experimento que acordamos y después apunta lo que pasó de verdad. No hace falta creerse el experimento: basta con hacerlo y mirar el resultado.",
+    "campos": [
+      {
+        "id": "prediccion",
+        "etiqueta": "¿Qué creo que va a pasar?",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "credibilidad",
+        "etiqueta": "¿Cuánto me lo creo?",
+        "tipo": "escala",
+        "min": 0,
+        "max": 100,
+        "paso": 10
+      },
+      {
+        "id": "experimento",
+        "etiqueta": "¿Qué voy a hacer, cuándo y dónde?",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "lo_hice",
+        "etiqueta": "¿Lo hice?",
+        "tipo": "si_no"
+      },
+      {
+        "id": "que_paso",
+        "etiqueta": "¿Qué pasó de verdad?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "que_aprendo",
+        "etiqueta": "¿Qué aprendo?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "credibilidad_tras",
+        "etiqueta": "¿Cuánto me creo ahora la predicción?",
+        "tipo": "escala",
+        "min": 0,
+        "max": 100,
+        "paso": 10
+      }
+    ]
+  },
+  "A-MOD-RUM": {
+    "titulo": "Registro de rumiación o preocupación",
+    "subtitulo": "Darle vueltas: cuándo, cuánto y qué haces después.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Cuando te des cuenta de que llevas un rato dándole vueltas a algo, apúntalo. Fíjate en si la pregunta es abstracta («¿por qué me pasa esto?», «¿y si…?») y busca un paso concreto: qué pasó exactamente y qué puedes hacer ahora.",
+    "campos": [
+      {
+        "id": "fecha",
+        "etiqueta": "Día",
+        "tipo": "fecha"
+      },
+      {
+        "id": "minutos",
+        "etiqueta": "Minutos aproximados",
+        "tipo": "numero",
+        "min": 0,
+        "requerido": true
+      },
+      {
+        "id": "disparador",
+        "etiqueta": "¿Qué lo disparó?",
+        "tipo": "texto"
+      },
+      {
+        "id": "tema",
+        "etiqueta": "¿A qué le dabas vueltas?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "tipo_pregunta",
+        "etiqueta": "Tipo de pregunta",
+        "tipo": "opcion",
+        "opciones": [
+          "¿Por qué…?",
+          "¿Y si…?",
+          "Repasar lo que pasó",
+          "Otra"
+        ]
+      },
+      {
+        "id": "paso_concreto",
+        "etiqueta": "Un paso concreto que hice o puedo hacer",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "lo_corte",
+        "etiqueta": "¿Conseguiste pasar a otra cosa?",
+        "tipo": "si_no"
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "minutos_media",
+        "etiqueta": "Minutos por episodio"
+      },
+      {
+        "metrica": "minutos_suma",
+        "etiqueta": "Minutos en total"
+      },
+      {
+        "metrica": "dias_registrados",
+        "etiqueta": "Días registrados"
+      }
+    ]
+  },
+  "A-MOD-ANH": {
+    "titulo": "Saborear y notar lo bueno",
+    "subtitulo": "Entrenar la atención a lo que sí funciona.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Cada día, apunta un momento positivo aunque sea pequeño y cómo lo saboreaste (detenerte, fijarte en los detalles, contárselo a alguien, recordarlo luego). Puedes añadir algo que agradeces y un pequeño gesto amable que hayas tenido con alguien.",
+    "campos": [
+      {
+        "id": "fecha",
+        "etiqueta": "Día",
+        "tipo": "fecha"
+      },
+      {
+        "id": "momento",
+        "etiqueta": "Momento positivo",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "como_lo_saboree",
+        "etiqueta": "¿Cómo lo saboreaste?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "placer",
+        "etiqueta": "¿Cuánto lo disfrutaste?",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "gratitud",
+        "etiqueta": "Algo que agradezco hoy",
+        "tipo": "texto"
+      },
+      {
+        "id": "gesto",
+        "etiqueta": "Un gesto amable que tuve",
+        "tipo": "texto"
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "placer_media",
+        "etiqueta": "Placer medio"
+      },
+      {
+        "metrica": "dias_registrados",
+        "etiqueta": "Días registrados"
+      }
+    ]
+  },
+  "A-MOD-INS": {
+    "titulo": "Diario de sueño",
+    "subtitulo": "Rellénalo por la mañana, en dos minutos.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Cada mañana, apunta cómo fue la noche. Las cifras son aproximadas: no mires el reloj por la noche para rellenarlo.\n- **Minutos en la cama:** desde que te acostaste hasta que te levantaste.\n- **Minutos dormido:** tu estimación del sueño real.",
+    "campos": [
+      {
+        "id": "fecha",
+        "etiqueta": "Noche del día",
+        "tipo": "fecha"
+      },
+      {
+        "id": "hora_acostarse",
+        "etiqueta": "Hora en que me acosté",
+        "tipo": "hora"
+      },
+      {
+        "id": "minutos_dormirse",
+        "etiqueta": "Minutos que tardé en dormirme",
+        "tipo": "numero",
+        "min": 0
+      },
+      {
+        "id": "despertares",
+        "etiqueta": "Veces que me desperté",
+        "tipo": "numero",
+        "min": 0
+      },
+      {
+        "id": "minutos_despierto",
+        "etiqueta": "Minutos despierto durante la noche",
+        "tipo": "numero",
+        "min": 0
+      },
+      {
+        "id": "hora_levantarse",
+        "etiqueta": "Hora en que me levanté",
+        "tipo": "hora"
+      },
+      {
+        "id": "minutos_en_cama",
+        "etiqueta": "Minutos en la cama",
+        "tipo": "numero",
+        "min": 0
+      },
+      {
+        "id": "minutos_dormido",
+        "etiqueta": "Minutos dormido (estimación)",
+        "tipo": "numero",
+        "min": 0
+      },
+      {
+        "id": "calidad",
+        "etiqueta": "Calidad del sueño",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10,
+        "extremos": [
+          "Muy mala",
+          "Muy buena"
+        ]
+      },
+      {
+        "id": "siesta_minutos",
+        "etiqueta": "Minutos de siesta ayer",
+        "tipo": "numero",
+        "min": 0
+      }
+    ],
+    "metricas_extra": [
+      {
+        "id": "eficiencia_sueno",
+        "tipo": "eficiencia_sueno"
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "eficiencia_sueno",
+        "etiqueta": "Eficiencia del sueño",
+        "sufijo": " %"
+      },
+      {
+        "metrica": "minutos_dormirse_media",
+        "etiqueta": "Minutos para dormirte"
+      },
+      {
+        "metrica": "dias_registrados",
+        "etiqueta": "Noches registradas"
+      }
+    ]
+  },
+  "A-MOD-AC": {
+    "titulo": "Responder como a un amigo",
+    "subtitulo": "Cambiar el tono con el que te hablas.",
+    "modo": "entradas",
+    "intro": "Cuando notes que te estás hablando con dureza, apunta qué te dijiste y cómo te sentiste. Después escribe lo que le dirías a un buen amigo en tu lugar, con el mismo tono cálido y honesto. No hace falta creértelo del todo; es práctica. Si en algún momento te resulta demasiado, para y lo vemos en sesión.",
+    "campos": [
+      {
+        "id": "situacion",
+        "etiqueta": "Situación",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "lo_que_me_dije",
+        "etiqueta": "Lo que me dije",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "como_me_senti",
+        "etiqueta": "Cómo me sentí",
+        "tipo": "texto"
+      },
+      {
+        "id": "lo_que_diria_a_un_amigo",
+        "etiqueta": "Lo que le diría a un amigo",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "tarea_bloqueada",
+        "etiqueta": "Tarea que la crítica me estaba bloqueando",
+        "tipo": "texto"
+      },
+      {
+        "id": "tarea_hecha",
+        "etiqueta": "¿Pude hacerla?",
+        "tipo": "si_no"
+      },
+      {
+        "id": "interferencia",
+        "etiqueta": "¿Cuánto me frenó la crítica?",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10,
+        "extremos": [
+          "Nada",
+          "Del todo"
+        ]
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "interferencia_media",
+        "etiqueta": "Interferencia media"
+      }
+    ]
+  },
+  "A-MOD-EE": {
+    "titulo": "Hacer lo que importa, con el malestar",
+    "subtitulo": "La acción primero; las ganas, después.",
+    "modo": "entradas",
+    "intro": "Elige una acción que te importa y que estás evitando. Antes de hacerla, apunta cuánto estás dispuesto a sentir malestar para hacerla (0 a 10). Después, anota si la hiciste y qué aprendiste. El objetivo es actuar, no sentirse bien antes de actuar.",
+    "campos": [
+      {
+        "id": "valor",
+        "etiqueta": "¿Qué te importa en esta situación?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "accion",
+        "etiqueta": "Acción elegida",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "disposicion",
+        "etiqueta": "Disposición a sentir malestar",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "malestar",
+        "etiqueta": "Malestar mientras la hacías",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "la_hice",
+        "etiqueta": "¿La hiciste?",
+        "tipo": "si_no"
+      },
+      {
+        "id": "que_aprendi",
+        "etiqueta": "¿Qué aprendiste?",
+        "tipo": "texto_largo"
+      }
+    ],
+    "metricas_extra": [
+      {
+        "id": "pct_hechas",
+        "tipo": "proporcion_si",
+        "campo": "la_hice"
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "pct_hechas",
+        "etiqueta": "Acciones hechas",
+        "sufijo": " %"
+      }
+    ]
+  },
+  "A-MOD-DBT": {
+    "titulo": "Registro de conductas y habilidades",
+    "subtitulo": "Qué impulso apareció y qué hiciste con él.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Apunta cada día los impulsos fuertes, lo que hiciste y la habilidad que probaste. Registrar una conducta no es confesar nada: es información para buscar juntos dónde cortar la cadena.",
+    "campos": [
+      {
+        "id": "fecha",
+        "etiqueta": "Día",
+        "tipo": "fecha"
+      },
+      {
+        "id": "emocion",
+        "etiqueta": "Emoción principal",
+        "tipo": "texto"
+      },
+      {
+        "id": "intensidad",
+        "etiqueta": "Intensidad de la emoción",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "impulso",
+        "etiqueta": "Impulso más fuerte del día",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "conductas",
+        "etiqueta": "¿Qué hiciste?",
+        "tipo": "multiple",
+        "opciones": [
+          "Nada de esto",
+          "Me hice daño",
+          "Atracón o purga",
+          "Consumo",
+          "Ira o pelea",
+          "Conducción temeraria",
+          "Otra conducta impulsiva"
+        ],
+        "riesgo": {
+          "opciones": [
+            "Me hice daño"
+          ]
+        }
+      },
+      {
+        "id": "ideacion",
+        "etiqueta": "Pensamientos de morir o de hacerte daño",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10,
+        "riesgo": {
+          "desde": 1
+        }
+      },
+      {
+        "id": "habilidad",
+        "etiqueta": "Habilidad que usé",
+        "tipo": "texto"
+      },
+      {
+        "id": "me_ayudo",
+        "etiqueta": "¿Cuánto me ayudó?",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "dias_registrados",
+        "etiqueta": "Días registrados"
+      },
+      {
+        "metrica": "impulso_media",
+        "etiqueta": "Impulso medio"
+      }
+    ]
+  },
+  "A-MOD-EMDR": {
+    "titulo": "Entre sesiones de EMDR",
+    "subtitulo": "Lo que notas después del trabajo con recuerdos.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Después de una sesión de EMDR es normal que el procesamiento siga unos días: recuerdos, sueños o emociones. Apunta lo que notes, sin analizarlo. Si te desbordas, usa los recursos que practicamos y avísame como acordamos.",
+    "campos": [
+      {
+        "id": "fecha",
+        "etiqueta": "Día",
+        "tipo": "fecha"
+      },
+      {
+        "id": "intrusiones",
+        "etiqueta": "Veces que vino el recuerdo sin buscarlo",
+        "tipo": "numero",
+        "min": 0
+      },
+      {
+        "id": "malestar",
+        "etiqueta": "Malestar medio",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "suenos",
+        "etiqueta": "¿Sueños relacionados?",
+        "tipo": "si_no"
+      },
+      {
+        "id": "que_noto",
+        "etiqueta": "¿Qué notas distinto?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "desbordado",
+        "etiqueta": "¿Te has sentido desbordado?",
+        "tipo": "si_no"
+      },
+      {
+        "id": "pensar_hacerme_dano",
+        "etiqueta": "¿Has pensado en hacerte daño?",
+        "tipo": "si_no",
+        "riesgo": {}
+      }
+    ],
+    "mostrar": [
+      {
+        "metrica": "intrusiones_suma",
+        "etiqueta": "Intrusiones en total"
+      },
+      {
+        "metrica": "malestar_media",
+        "etiqueta": "Malestar medio"
+      }
+    ]
+  },
+  "A-MOD-PROB": {
+    "titulo": "Resolver un problema paso a paso",
+    "subtitulo": "Para problemas prácticos que te bloquean.",
+    "modo": "entradas",
+    "intro": "Elige un problema concreto que dependa al menos en parte de ti. Sigue los pasos con calma; no hace falta encontrar la solución perfecta, sino una que se pueda probar.",
+    "campos": [
+      {
+        "id": "problema",
+        "etiqueta": "1. ¿Cuál es el problema, en concreto?",
+        "tipo": "texto_largo",
+        "requerido": true
+      },
+      {
+        "id": "objetivo",
+        "etiqueta": "2. ¿Qué quiero conseguir?",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "opciones",
+        "etiqueta": "3. Todas las opciones que se me ocurran, sin juzgarlas",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "pros_contras",
+        "etiqueta": "4. Pros y contras de las más prometedoras",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "elegida",
+        "etiqueta": "5. La opción que elijo",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "plan",
+        "etiqueta": "6. Plan: pasos, cuándo y con quién",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "lo_hice",
+        "etiqueta": "¿Lo puse en marcha?",
+        "tipo": "si_no"
+      },
+      {
+        "id": "resultado",
+        "etiqueta": "7. ¿Cómo fue? ¿Qué ajusto?",
+        "tipo": "texto_largo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,447 @@
+{
+ "protocolo": "trastorno-limite-personalidad",
+ "version": 1,
+ "destino": {
+  "plataforma": "Trazo",
+  "cuenta": "privada_Javier",
+  "publicado": false,
+  "biblioteca_comun": false,
+  "kit": "solo_lee_progreso"
+ },
+ "nombre": "Trastorno límite de la personalidad",
+ "protocolo_ref": "protocolos/04-trastorno-limite-personalidad.md",
+ "notas": "La tarjeta diaria va en un workflow paralelo de 12 semanas que se vuelve a asignar mientras dure el tratamiento. La medida principal (lista propia de criterios y CGI) la puntúa el clínico en el Kit, no va por workflow. Al marcar un dato de riesgo, la tarjeta muestra al paciente el 112 y el 024; las alertas al clínico siguen desactivadas.",
+ "workflows_trazo": [
+  {
+   "nombre": "TLP · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, GAD-7, PCL-5, DES-B e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión)",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad)",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 (estrés postraumático)",
+     "test_id": "pcl-5",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "DES-B (experiencias disociativas)",
+     "test_id": "des-b",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · Tarjeta diaria (12 semanas)",
+   "descripcion": "Tarjeta diaria, una entrada por día, en paralelo al resto. Se vuelve a asignar.",
+   "cuando_asignar": "tras_S1",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 1",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 2",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 3",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 4",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 5",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 6",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 7",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 8",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 9",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 10",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 11",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tarjeta diaria · semana 12",
+     "pieza": "A-TLP-TARJ",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · 1 · Psicoeducación y contrato",
+   "descripcion": "Fase 2: qué es el TLP, cómo usar la tarjeta y el análisis en cadena.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El trastorno límite: qué es y qué sabemos de su tratamiento",
+     "pieza": "D-TLP-PSI",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo usar la tarjeta diaria",
+     "pieza": "D-TLP-TARJ",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "documento",
+     "titulo": "El análisis en cadena",
+     "pieza": "D-TLP-CAD",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis en cadena",
+     "pieza": "A-TLP-CAD",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · 2 · Habilidades",
+   "descripcion": "Fase 3: un material por bloque de habilidades, al ritmo orientativo del protocolo.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Atención plena: observar sin juzgar",
+     "pieza": "D-TLP-MP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Tolerancia al malestar: habilidades para las crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Análisis en cadena · práctica",
+     "pieza": "A-TLP-CAD",
+     "delay_dias": 14
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Regulación emocional",
+     "pieza": "D-TLP-REG",
+     "delay_dias": 21
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Efectividad interpersonal",
+     "pieza": "D-TLP-INT",
+     "delay_dias": 42
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · 3 · Vida y relaciones",
+   "descripcion": "Fase 4: un paso semanal hacia los objetivos de trabajo, estudios o relaciones.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana · 1",
+     "pieza": "A-COM-08",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana · 2",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana · 3",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana · 4",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana · 5",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana · 6",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · 4 · Cierre",
+   "descripcion": "Fase 5: plan de recaídas.",
+   "cuando_asignar": "inicio_fase5",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de recaídas",
+     "pieza": "A-TLP-PREV",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · Seguimiento 12 meses",
+   "descripcion": "PHQ-9 y revisión de señales a los 3, 6 y 12 meses.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión) · 3 meses",
+     "test_id": "phq-9",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 3 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión) · 6 meses",
+     "test_id": "phq-9",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 6 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión) · 12 meses",
+     "test_id": "phq-9",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 12 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · M-AC · Autocrítica",
+   "descripcion": "Módulo M-AC: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo · semana 2",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · M-EE · Aceptación y valores",
+   "descripcion": "Módulo M-EE: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-EE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar · semana 2",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · M-EMDR · Entre sesiones",
+   "descripcion": "Módulo M-EMDR: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 1",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 2",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 3",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · M-TEPT · PCL-5",
+   "descripcion": "Módulo M-TEPT: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-TEPT",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 · inicio del módulo",
+     "test_id": "pcl-5",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 · 1 mes",
+     "test_id": "pcl-5",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 · 2 meses",
+     "test_id": "pcl-5",
+     "delay_dias": 30
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Mi plan de seguridad (A-COM-02): se rellena en sesión si hay ideación o autolesión y se deja asignado para que el paciente lo tenga a mano."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "BSL-23",
+   "motivo": "Solo uso no comercial (ZI de Mannheim)",
+   "uso": "Pendiente de permiso"
+  },
+  {
+   "id": "C-SSRS",
+   "motivo": "Pendiente de aclarar con Columbia y Clario",
+   "uso": "Papel o historia propia"
+  },
+  {
+   "id": "Lista propia de criterios, CGI",
+   "motivo": "Las puntúa el clínico",
+   "uso": "Kit"
+  },
+  {
+   "id": "AUDIT, MSI-BPD",
+   "motivo": "Licencia sin verificar",
+   "uso": "Entrevista"
+  }
+ ]
+}

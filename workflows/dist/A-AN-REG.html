@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<!--
+  MOTOR DE REGISTRO · piezas de los protocolos clínicos (Trazo, portal del paciente)
+  El script construir.py sustituye __SPEC__ por la especificación de la pieza.
+  Corre en el marco aislado del portal (sandbox allow-scripts, sin same-origin):
+  guarda en el localStorage que simula el portal y responde a {type:"trazo_request"}
+  con {type:"trazo_progress", state, summary}. El estado lleva campos fijos y
+  métricas para que el Kit de sesión pueda leer el progreso.
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro</title>
+<style>
+:root{--cream:#fdf8f2;--cream-dark:#f5ede0;--border:#e8d8c4;--ink:#2c2416;--ink-light:#6b5744;--muted:#a08c7a;--gold:#b8860b;--gold-pale:#f9f0d8;--green:#4a7c59;--green-pale:#f2faf5;--red:#8b3a3a;--red-light:#fdf0f0;--blue-light:#e8eef7;--radius:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:'Source Sans 3','Segoe UI',system-ui,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 40px}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:22px;margin-bottom:4px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:14px}
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin-bottom:14px;box-shadow:0 2px 16px rgba(44,36,22,.06)}
+.intro p{font-size:15px;color:var(--ink-light);margin-bottom:8px}
+.intro ul{margin:4px 0 8px 20px;color:var(--ink-light);font-size:15px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+.help{font-size:13px;color:var(--muted);margin-bottom:6px}
+input[type=text],input[type=number],input[type=date],input[type=time],textarea,select{width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:8px;font:inherit;background:var(--cream);color:var(--ink)}
+textarea{min-height:70px;resize:vertical}
+.scale{display:flex;flex-wrap:wrap;gap:4px}
+.scale button{flex:1 1 34px;min-width:34px;padding:9px 0;border-radius:8px;border:1px solid var(--border);background:#fff;font-weight:600;cursor:pointer;color:var(--ink)}
+.scale button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:3px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts button{padding:8px 12px;border-radius:20px;border:1px solid var(--border);background:#fff;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.opts button.on{background:var(--green);color:#fff;border-color:var(--green)}
+.btn{display:inline-block;padding:11px 18px;border-radius:8px;border:none;background:var(--ink);color:var(--cream);font:inherit;font-weight:600;cursor:pointer}
+.btn.sec{background:transparent;border:1.5px solid var(--border);color:var(--ink-light)}
+.btn.full{width:100%}
+.entry{border-top:1px solid var(--border);padding:10px 0;font-size:14px}
+.entry:first-child{border-top:none}
+.entry .when{font-size:12px;color:var(--muted)}
+.entry .kv{color:var(--ink-light)}
+.entry button{float:right;background:none;border:none;color:var(--muted);cursor:pointer;font-size:13px}
+.alert{display:none;background:var(--red-light);border:1px solid #e5c2c2;border-radius:10px;padding:14px;margin-bottom:14px;color:var(--red);font-size:14px}
+.alert.show{display:block}
+.alert .tit{display:block;font-weight:700;margin-bottom:4px}
+.alert ul{margin:4px 0 6px 18px}
+.ok{display:none;background:var(--green-pale);border:1px solid #c0dfc8;border-radius:10px;padding:10px 12px;margin-bottom:12px;color:#2f6040;font-size:14px}
+.ok.show{display:block}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.stat{flex:1 1 120px;background:var(--cream-dark);border-radius:10px;padding:10px;text-align:center}
+.stat b{display:block;font-size:20px;font-family:Georgia,serif}
+.stat span{font-size:12px;color:var(--muted)}
+.foot{font-size:12px;color:var(--muted);margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 id="t"></h1>
+  <div class="sub" id="s"></div>
+  <div class="card intro" id="intro"></div>
+  <div class="alert" id="alerta"></div>
+  <div class="card"><div id="form"></div><div class="ok" id="ok"></div><button class="btn full" id="guardar"></button></div>
+  <div class="card" id="statsCard" style="display:none"><div style="font-weight:600;margin-bottom:8px">Resumen</div><div class="stats" id="stats"></div></div>
+  <div class="card" id="listCard" style="display:none"><div style="font-weight:600;margin-bottom:6px" id="listTitle">Lo que llevas registrado</div><div id="list"></div></div>
+  <div class="foot">Lo que escribes se guarda en este dispositivo y se envía a tu psicólogo cuando pulses «Enviar a mi psicólogo», debajo. Este espacio no es un canal de crisis: si estás en peligro ahora, llama al 112; si necesitas hablar con alguien, al 024.</div>
+</div>
+<script>
+const SPEC = {"titulo": "Registro de comidas en el momento", "subtitulo": "Lo que comes, cuándo y lo que piensas y sientes.", "modo": "entradas", "campo_fecha": "fecha", "intro": "Apunta cada comida y tentempié justo después de hacerlo, no al final del día. No hace falta pesar ni contar calorías: describe lo que comiste con palabras normales.\n- Apunta también los pensamientos y emociones de ese momento.\n- Marca si hubo restricción, atracón, vómito, laxantes o ejercicio para compensar. Registrarlo no es un fracaso: es lo que necesitamos para ayudarte.\n- No te peses en casa: el peso lo miramos juntos en sesión.", "aviso_riesgo_titulo": "Esto necesita atención hoy", "aviso_riesgo": "- Si te has desmayado, tienes dolor en el pecho, palpitaciones, confusión o vómitos que no paran: **112** o urgencias ahora.\n- Si te has mareado o has vomitado: **avisa hoy a tu médico**.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.", "campos": [{"id": "fecha", "etiqueta": "Día", "tipo": "fecha"}, {"id": "hora", "etiqueta": "Hora", "tipo": "hora"}, {"id": "toma", "etiqueta": "Comida", "tipo": "opcion", "opciones": ["Desayuno", "Media mañana", "Comida", "Merienda", "Cena", "Recena", "Otra"]}, {"id": "que_comi", "etiqueta": "¿Qué comiste y bebiste?", "tipo": "texto_largo", "requerido": true}, {"id": "donde", "etiqueta": "¿Dónde y con quién?", "tipo": "texto"}, {"id": "segun_plan", "etiqueta": "¿Fue según lo planificado?", "tipo": "si_no"}, {"id": "pensamientos", "etiqueta": "Pensamientos y emociones", "tipo": "texto_largo"}, {"id": "conductas", "etiqueta": "¿Hubo alguna de estas?", "tipo": "multiple", "opciones": ["Comí menos de lo previsto o me salté algo", "Atracón", "Vómito", "Laxantes o diuréticos", "Ejercicio para compensar"], "riesgo": {"opciones": ["Vómito"]}}, {"id": "ejercicio_min", "etiqueta": "Minutos de ejercicio para compensar", "tipo": "numero", "min": 0}, {"id": "mareo_desmayo", "etiqueta": "¿Te has mareado o desmayado hoy?", "tipo": "si_no", "riesgo": {}}], "metricas_extra": [{"id": "pct_segun_plan", "tipo": "proporcion_si", "campo": "segun_plan"}], "mostrar": [{"metrica": "dias_registrados", "etiqueta": "Días registrados"}, {"metrica": "pct_segun_plan", "etiqueta": "Según lo planificado", "sufijo": " %"}], "id": "A-AN-REG"};
+const KEY = "pieza_" + SPEC.id;
+const ENTRADAS = SPEC.modo === "entradas";
+let st = { entradas: [], ficha: {} };
+let borrador = {};
+let riesgoFijo = false; // tras guardar una entrada con riesgo, el aviso se queda visible
+try { const g = localStorage.getItem(KEY); if (g) st = Object.assign(st, JSON.parse(g)); } catch (e) {}
+
+function esc(x){return String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function md(t){ // texto con **negrita** y párrafos / viñetas «- »
+  const lines=String(t||"").split("\n"); let h="", inList=false;
+  for(const l of lines){
+    const s=esc(l).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
+    if(/^- /.test(l)){ if(!inList){h+="<ul>";inList=true;} h+="<li>"+s.slice(2)+"</li>"; }
+    else { if(inList){h+="</ul>";inList=false;} if(l.trim()) h+="<p>"+s+"</p>"; }
+  }
+  if(inList) h+="</ul>"; return h;
+}
+function hoy(){const d=new Date();return d.toISOString().slice(0,10);}
+
+document.getElementById("t").textContent = SPEC.titulo;
+document.getElementById("s").textContent = SPEC.subtitulo || "";
+document.getElementById("intro").innerHTML = md(SPEC.intro);
+document.getElementById("guardar").textContent = ENTRADAS ? "Guardar entrada" : "Guardar";
+document.title = SPEC.titulo;
+
+function valorInicial(c){ if(c.tipo==="fecha") return hoy(); if(c.tipo==="multiple") return []; return ""; }
+function fuente(){ return ENTRADAS ? borrador : st.ficha; }
+
+function pintarForm(){
+  const f=document.getElementById("form"); const src=fuente(); f.innerHTML="";
+  SPEC.campos.forEach(c=>{
+    if(src[c.id]===undefined) src[c.id]=valorInicial(c);
+    const d=document.createElement("div"); d.className="field";
+    d.innerHTML=`<label>${esc(c.etiqueta)}${c.requerido?" *":""}</label>${c.ayuda?`<div class="help">${esc(c.ayuda)}</div>`:""}`;
+    let el;
+    if(c.tipo==="texto"||c.tipo==="numero"||c.tipo==="fecha"||c.tipo==="hora"){
+      el=document.createElement("input"); el.type={texto:"text",numero:"number",fecha:"date",hora:"time"}[c.tipo];
+      if(c.min!=null) el.min=c.min; if(c.max!=null) el.max=c.max; if(c.placeholder) el.placeholder=c.placeholder;
+      el.value=src[c.id]; el.oninput=()=>{src[c.id]=c.tipo==="numero"?(el.value===""?"":Number(el.value)):el.value; cambio(c);};
+    } else if(c.tipo==="texto_largo"){
+      el=document.createElement("textarea"); if(c.placeholder) el.placeholder=c.placeholder; el.value=src[c.id];
+      el.oninput=()=>{src[c.id]=el.value; cambio(c);};
+    } else if(c.tipo==="escala"){
+      el=document.createElement("div"); const box=document.createElement("div"); box.className="scale";
+      for(let v=c.min;v<=c.max;v+=(c.paso||1)){ const b=document.createElement("button"); b.type="button"; b.textContent=v; if(src[c.id]===v) b.className="on";
+        b.onclick=()=>{src[c.id]=v; [...box.children].forEach(x=>x.className=""); b.className="on"; cambio(c);}; box.appendChild(b); }
+      el.appendChild(box);
+      if(c.extremos){const e=document.createElement("div"); e.className="ends"; e.innerHTML=`<span>${esc(c.extremos[0])}</span><span>${esc(c.extremos[1])}</span>`; el.appendChild(e);}
+    } else if(c.tipo==="si_no"||c.tipo==="opcion"||c.tipo==="multiple"){
+      const opciones=c.tipo==="si_no"?["Sí","No"]:c.opciones; el=document.createElement("div"); el.className="opts";
+      opciones.forEach(o=>{ const b=document.createElement("button"); b.type="button"; b.textContent=o;
+        const val=c.tipo==="si_no"?(o==="Sí"):o;
+        const on=()=>c.tipo==="multiple"?(src[c.id]||[]).includes(o):src[c.id]===val;
+        if(on()) b.className="on";
+        b.onclick=()=>{ if(c.tipo==="multiple"){ const a=src[c.id]||[]; src[c.id]=a.includes(o)?a.filter(x=>x!==o):a.concat([o]); }
+          else src[c.id]=val; [...el.children].forEach((x,i)=>{const oo=opciones[i]; const vv=c.tipo==="si_no"?(oo==="Sí"):oo;
+            x.className=(c.tipo==="multiple"?(src[c.id]||[]).includes(oo):src[c.id]===vv)?"on":"";}); cambio(c); };
+        el.appendChild(b); });
+    }
+    d.appendChild(el); f.appendChild(d);
+  });
+  comprobarRiesgo();
+}
+
+function enRiesgo(c,v){
+  if(!c.riesgo) return false;
+  if(c.tipo==="si_no") return v===true;
+  if(c.tipo==="escala"||c.tipo==="numero") return v!==""&&v!=null&&Number(v)>=(c.riesgo.desde!=null?c.riesgo.desde:1);
+  if(c.tipo==="multiple") return (v||[]).some(x=>(c.riesgo.opciones||[]).includes(x));
+  if(c.tipo==="opcion") return (c.riesgo.opciones||[]).includes(v);
+  return false;
+}
+function comprobarRiesgo(){
+  const src=fuente(); const a=document.getElementById("alerta");
+  const hit=SPEC.campos.find(c=>enRiesgo(c,src[c.id]));
+  if(hit||riesgoFijo){ a.innerHTML="<span class=\"tit\">"+esc(SPEC.aviso_riesgo_titulo||"Si estás en peligro ahora, no esperes a la sesión")+"</span>"+md(SPEC.aviso_riesgo||"- Si tu vida corre peligro o temes hacerte daño ahora: **112**.\n- Si necesitas hablar con alguien: **024** (línea de atención a la conducta suicida, gratuita y disponible siempre).\n- Usa tu plan de seguridad.\nTu psicólogo verá este registro en la próxima sesión; este espacio no lo vigila nadie entre sesiones."); a.className="alert show"; }
+  else a.className="alert";
+}
+function cambio(c){ if(!ENTRADAS) guardar(false); comprobarRiesgo(); }
+
+function guardar(manual){
+  if(ENTRADAS && manual){
+    const falta=SPEC.campos.find(c=>c.requerido && (borrador[c.id]===""||borrador[c.id]==null||(Array.isArray(borrador[c.id])&&!borrador[c.id].length)));
+    if(falta){ alert("Falta: "+falta.etiqueta); return; }
+    if(SPEC.campos.some(c=>enRiesgo(c,borrador[c.id]))) riesgoFijo=true;
+    st.entradas.unshift(Object.assign({_creada:new Date().toISOString()}, borrador));
+    borrador={}; pintarForm(); avisar("Entrada guardada.");
+  } else if(manual) avisar("Guardado.");
+  try{ localStorage.setItem(KEY, JSON.stringify(st)); }catch(e){}
+  pintarLista(); enviarProgreso();
+}
+function avisar(t){const o=document.getElementById("ok"); o.textContent=t; o.className="ok show"; setTimeout(()=>o.className="ok",2500);}
+document.getElementById("guardar").onclick=()=>guardar(true);
+
+function metricas(){
+  const m={entradas: ENTRADAS?st.entradas.length:undefined};
+  const filas=ENTRADAS?st.entradas:[st.ficha];
+  if(ENTRADAS){ const dias=new Set(st.entradas.map(e=>(SPEC.campo_fecha&&e[SPEC.campo_fecha])||String(e._creada).slice(0,10))); m.dias_registrados=dias.size; }
+  SPEC.campos.forEach(c=>{
+    const vals=filas.map(r=>r[c.id]).filter(v=>v!==""&&v!=null);
+    if((c.tipo==="escala"||c.tipo==="numero")&&vals.length){ const n=vals.map(Number); m[c.id+"_media"]=Math.round(n.reduce((a,b)=>a+b,0)/n.length*10)/10; m[c.id+"_suma"]=n.reduce((a,b)=>a+b,0); m[c.id+"_ultimo"]=n[0]; }
+    if(c.tipo==="si_no"&&ENTRADAS){ m[c.id+"_si"]=vals.filter(v=>v===true).length; }
+    if(c.riesgo){ m.riesgo_marcado=(m.riesgo_marcado||false)||filas.some(r=>enRiesgo(c,r[c.id])); }
+  });
+  (SPEC.metricas_extra||[]).forEach(x=>{ try{ m[x.id]=calc(x,filas); }catch(e){} });
+  return m;
+}
+function calc(x,filas){ // tipos: proporcion_si, eficiencia_sueno
+  if(x.tipo==="proporcion_si"){ const v=filas.map(r=>r[x.campo]).filter(v=>v===true||v===false); return v.length?Math.round(v.filter(Boolean).length/v.length*100):null; }
+  if(x.tipo==="eficiencia_sueno"){ const v=filas.filter(r=>r.minutos_en_cama>0&&r.minutos_dormido>=0).map(r=>r.minutos_dormido/r.minutos_en_cama); return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length*100):null; }
+  return null;
+}
+function etiquetaValor(c,v){ if(v===true) return "sí"; if(v===false) return "no"; if(Array.isArray(v)) return v.join(", "); return v; }
+function resumen(){
+  const m=metricas(); const out=[SPEC.titulo+"."];
+  if(ENTRADAS) out.push(st.entradas.length+" entradas"+(m.dias_registrados!=null?" en "+m.dias_registrados+" días":"")+".");
+  Object.keys(m).filter(k=>/_media$|^pct_|^eficiencia/.test(k)&&m[k]!=null).forEach(k=>out.push(k.replace(/_/g," ")+": "+m[k]+"."));
+  if(m.riesgo_marcado) out.push("ATENCIÓN: hay al menos un registro con dato de riesgo; revisar al empezar la sesión.");
+  const filas=ENTRADAS?st.entradas.slice(0,3):[st.ficha];
+  filas.forEach(r=>{ const t=SPEC.campos.filter(c=>r[c.id]!==""&&r[c.id]!=null&&!(Array.isArray(r[c.id])&&!r[c.id].length)).map(c=>c.etiqueta+": "+etiquetaValor(c,r[c.id])).join(" · "); if(t) out.push("— "+t); });
+  return out.join("\n");
+}
+function enviarProgreso(){
+  try{ if(window.parent&&window.parent!==window) window.parent.postMessage({type:"trazo_progress",app:KEY,state:{pieza:SPEC.id,version:SPEC.version||1,modo:SPEC.modo,entradas:ENTRADAS?st.entradas:undefined,ficha:ENTRADAS?undefined:st.ficha,metricas:metricas()},summary:resumen()},"*"); }catch(e){}
+}
+window.addEventListener("message",e=>{ if(e&&e.data&&e.data.type==="trazo_request"&&e.source===window.parent) enviarProgreso(); });
+
+function pintarLista(){
+  if(!ENTRADAS) { pintarStats(); return; }
+  const lc=document.getElementById("listCard"), l=document.getElementById("list");
+  lc.style.display=st.entradas.length?"block":"none";
+  l.innerHTML=st.entradas.map((e,i)=>{
+    const when=new Date(e._creada).toLocaleString("es-ES",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+    const kv=SPEC.campos.filter(c=>e[c.id]!==""&&e[c.id]!=null&&!(Array.isArray(e[c.id])&&!e[c.id].length)).slice(0,6).map(c=>`<b>${esc(c.corta||c.etiqueta)}:</b> ${esc(etiquetaValor(c,e[c.id]))}`).join(" · ");
+    return `<div class="entry"><button data-i="${i}">borrar</button><div class="when">${esc(when)}</div><div class="kv">${kv}</div></div>`;
+  }).join("");
+  l.querySelectorAll("button").forEach(b=>b.onclick=()=>{ if(confirm("¿Borrar esta entrada?")){ st.entradas.splice(+b.dataset.i,1); guardar(false);} });
+  pintarStats();
+}
+function pintarStats(){
+  const m=metricas(); const show=(SPEC.mostrar||[]).filter(s=>m[s.metrica]!=null);
+  const c=document.getElementById("statsCard"); c.style.display=show.length?"block":"none";
+  document.getElementById("stats").innerHTML=show.map(s=>`<div class="stat"><b>${esc(m[s.metrica])}${s.sufijo||""}</b><span>${esc(s.etiqueta)}</span></div>`).join("");
+}
+pintarForm(); pintarLista(); enviarProgreso();
+</script>
+</body>
+</html>

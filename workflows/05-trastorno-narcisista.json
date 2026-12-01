@@ -1,0 +1,485 @@
+{
+ "protocolo": "trastorno-narcisista",
+ "version": 1,
+ "destino": {
+  "plataforma": "Trazo",
+  "cuenta": "privada_Javier",
+  "publicado": false,
+  "biblioteca_comun": false,
+  "kit": "solo_lee_progreso"
+ },
+ "nombre": "Trastorno narcisista de la personalidad",
+ "protocolo_ref": "protocolos/05-trastorno-narcisista.md",
+ "notas": "La lista propia de TNP la puntúa el clínico en el Kit. Las conductas objetivo van en un workflow paralelo de 12 semanas. El bloque de cambio se vuelve a asignar en cada bloque de 12 sesiones.",
+ "workflows_trazo": [
+  {
+   "nombre": "TNP · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, PID-5-BF, historia breve y dos situaciones de la semana.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión)",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PID-5-BF (rasgos)",
+     "test_id": "pid-5-bf",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Dos situaciones de la semana",
+     "pieza": "A-TNP-SIT",
+     "delay_dias": 2
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · Conductas objetivo (12 semanas)",
+   "descripcion": "Recuento semanal de las conductas acordadas, en paralelo al resto.",
+   "cuando_asignar": "tras_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 1",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 2",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 3",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 4",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 5",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 6",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 7",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 8",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 9",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 10",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 11",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis conductas objetivo · semana 12",
+     "pieza": "A-TNP-COND",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · 1 · Compromiso",
+   "descripcion": "Fase 1: el modelo de amenaza a la imagen de uno mismo y registro de episodios.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cuando algo toca la imagen que tienes de ti",
+     "pieza": "D-TNP-MOD",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TNP-EPI",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios · 2",
+     "pieza": "A-TNP-EPI",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios · 3",
+     "pieza": "A-TNP-EPI",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · 2 · Cambio (bloque de 12 sesiones)",
+   "descripcion": "Fase 2: estados y experimentos de conducta alternativa. Se vuelve a asignar en cada bloque.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Estados que se repiten",
+     "pieza": "D-TNP-EST",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis estados",
+     "pieza": "A-TNP-EST",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento de conducta alternativa · 1",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TNP-EPI",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento de conducta alternativa · 2",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis estados · 2",
+     "pieza": "A-TNP-EST",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento de conducta alternativa · 3",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · 3 · Consolidación",
+   "descripcion": "Fase 3: plan ante situaciones difíciles.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan ante situaciones difíciles",
+     "pieza": "A-TNP-PREV",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · Seguimiento",
+   "descripcion": "Mensual de 3 a 6 meses y revisiones a los 6 y 12 meses.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión) · 1 mes",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 1 mes",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión) · 2 meses",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 2 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión) · 3 meses",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 3 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión) · 6 meses",
+     "test_id": "phq-9",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 6 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión) · 12 meses",
+     "test_id": "phq-9",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 12 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · M-ACT-C · Activación conductual",
+   "descripcion": "Módulo M-ACT-C: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-ACT-C",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de actividad y ánimo",
+     "pieza": "A-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana · semana 1",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana · semana 2",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · M-PERF · Perfeccionismo",
+   "descripcion": "Módulo M-PERF: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-PERF",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Experimento con mi regla · 1",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento con mi regla · 2",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento con mi regla · 3",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · M-REG · Regulación emocional",
+   "descripcion": "Módulo M-REG: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 1",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 2",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 3",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 4",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · M-AC · Autocrítica",
+   "descripcion": "Módulo M-AC: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo · semana 2",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · M-EE · Aceptación y valores",
+   "descripcion": "Módulo M-EE: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-EE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar · semana 2",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNP · M-TEPT · PCL-5",
+   "descripcion": "Módulo M-TEPT: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-TEPT",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 · inicio del módulo",
+     "test_id": "pcl-5",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 · 1 mes",
+     "test_id": "pcl-5",
+     "delay_dias": 30
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Mi plan de seguridad (A-COM-02): se rellena en sesión si hay ideación o autolesión y se deja asignado para que el paciente lo tenga a mano."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "LPFS-BF 2.0",
+   "motivo": "Papel gratis solo si no se cobra; electrónica con permiso",
+   "uso": "Pendiente"
+  },
+  {
+   "id": "B-PNI, HSNS, NARQ",
+   "motivo": "Licencia sin verificar",
+   "uso": "—"
+  },
+  {
+   "id": "Lista propia de TNP, CGI",
+   "motivo": "Las puntúa el clínico",
+   "uso": "Kit"
+  }
+ ]
+}

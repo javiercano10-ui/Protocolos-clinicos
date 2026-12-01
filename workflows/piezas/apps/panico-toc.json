@@ -1,0 +1,168 @@
+{
+  "A-PAN-ATQ": {
+    "titulo": "Registro de ataques de pánico",
+    "subtitulo": "Cada ataque, con su círculo.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Apunta cada ataque o subidón fuerte de ansiedad lo antes posible. Fíjate en la secuencia: qué notaste en el cuerpo, qué pensaste que iba a pasar y qué hiciste para protegerte.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "situacion", "etiqueta": "¿Dónde estabas y qué hacías?", "tipo": "texto_largo", "requerido": true},
+      {"id": "sensaciones", "etiqueta": "Sensaciones", "tipo": "multiple", "opciones": ["Palpitaciones", "Falta de aire", "Mareo", "Opresión en el pecho", "Temblor", "Sudor", "Hormigueo", "Calor o frío", "Náuseas", "Irrealidad"]},
+      {"id": "temor", "etiqueta": "¿Qué temías que pasara?", "tipo": "opcion", "opciones": ["Morir o un infarto", "Desmayarme", "Perder el control", "Volverme loco", "Ahogarme", "Hacer el ridículo", "Otro"]},
+      {"id": "pico", "etiqueta": "Intensidad máxima", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "conducta_seguridad", "etiqueta": "¿Qué hiciste para protegerte? (salir, sentarte, llamar a alguien, tomar algo…)", "tipo": "texto_largo"},
+      {"id": "evite", "etiqueta": "¿Evitaste o dejaste a medias algo por el miedo?", "tipo": "si_no"},
+      {"id": "que_paso", "etiqueta": "¿Qué pasó al final?", "tipo": "texto_largo"}
+    ],
+    "mostrar": [{"metrica": "entradas", "etiqueta": "Ataques registrados"}, {"metrica": "pico_media", "etiqueta": "Intensidad media"}]
+  },
+  "A-PAN-CIRC": {
+    "titulo": "Mi círculo del pánico",
+    "subtitulo": "Con tu ataque más reciente.",
+    "modo": "ficha",
+    "intro": "Rellena cada paso del círculo con tu último ataque. Lo revisamos juntos en sesión.",
+    "campos": [
+      {"id": "disparador", "etiqueta": "1. ¿Qué lo disparó? (una sensación, un lugar, un pensamiento)", "tipo": "texto_largo"},
+      {"id": "sensacion", "etiqueta": "2. Sensación que notaste", "tipo": "texto_largo"},
+      {"id": "interpretacion", "etiqueta": "3. Lo que pensaste que significaba", "tipo": "texto_largo"},
+      {"id": "miedo", "etiqueta": "4. Miedo y cómo subió la sensación", "tipo": "texto_largo"},
+      {"id": "conducta", "etiqueta": "5. Lo que hiciste para protegerte", "tipo": "texto_largo"},
+      {"id": "que_impidio_comprobar", "etiqueta": "6. ¿Qué te impidió comprobar esa conducta?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-PAN-EXP": {
+    "titulo": "Registro de exposición",
+    "subtitulo": "Predicción, práctica y lo que aprendes.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Antes de cada práctica, escribe qué temes que pase y cuánto te lo crees. Haz el ejercicio el tiempo acordado, sin conductas de seguridad. Después apunta qué pasó de verdad. Lo que cuenta es lo que aprendes, no que la ansiedad baje.\n- Ejercicios del cuerpo: solo los que acordamos en sesión.\n- Tres repeticiones al día, salvo que hayamos acordado otra cosa.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "ejercicio", "etiqueta": "Ejercicio o situación", "tipo": "texto", "requerido": true},
+      {"id": "tipo", "etiqueta": "Tipo", "tipo": "opcion", "opciones": ["Sensaciones del cuerpo", "Situación", "Las dos a la vez"]},
+      {"id": "disposicion", "etiqueta": "Disposición antes de empezar", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "prediccion", "etiqueta": "¿Qué temo que pase?", "tipo": "texto_largo"},
+      {"id": "probabilidad", "etiqueta": "Probabilidad que le doy", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
+      {"id": "duracion_min", "etiqueta": "Minutos de práctica", "tipo": "numero", "min": 0},
+      {"id": "seguridad_usada", "etiqueta": "¿Usé alguna conducta de seguridad?", "tipo": "si_no"},
+      {"id": "cual", "etiqueta": "¿Cuál?", "tipo": "texto"},
+      {"id": "que_paso", "etiqueta": "¿Qué pasó de verdad?", "tipo": "texto_largo"},
+      {"id": "probabilidad_despues", "etiqueta": "Probabilidad que le doy ahora", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
+      {"id": "aprendizaje", "etiqueta": "¿Qué aprendo? ¿A qué atribuyo que no pasara?", "tipo": "texto_largo"}
+    ],
+    "mostrar": [{"metrica": "entradas", "etiqueta": "Prácticas"}, {"metrica": "probabilidad_media", "etiqueta": "Probabilidad antes"}, {"metrica": "probabilidad_despues_media", "etiqueta": "Probabilidad después"}]
+  },
+  "A-PAN-JER": {
+    "titulo": "Mi lista de situaciones",
+    "subtitulo": "De la más fácil a la más difícil.",
+    "modo": "ficha",
+    "intro": "Escribe las situaciones que evitas o pasas con mucho miedo, cada una en una línea, con un número de 0 a 100 según la ansiedad que te darían. La ordenamos juntos en sesión.",
+    "campos": [
+      {"id": "situaciones", "etiqueta": "Situaciones (una por línea, con su número)", "tipo": "texto_largo", "placeholder": "Ir solo al supermercado un sábado · 60"},
+      {"id": "conductas_seguridad", "etiqueta": "Lo que suelo hacer o llevar para sentirme seguro", "tipo": "texto_largo"}
+    ]
+  },
+  "A-PAN-PREV": {
+    "titulo": "Mi plan ante el pánico",
+    "subtitulo": "Para después del alta.",
+    "modo": "ficha",
+    "intro": "Un ataque aislado no es una recaída: es una ocasión de practicar lo aprendido. Este plan te ayuda a reconocer las señales y a saber qué hacer.",
+    "campos": [
+      {"id": "lo_aprendido", "etiqueta": "Lo más importante que he aprendido", "tipo": "texto_largo"},
+      {"id": "senales", "etiqueta": "Mis señales de alarma (volver a evitar, volver a una conducta de seguridad, comprobar el cuerpo…)", "tipo": "texto_largo"},
+      {"id": "que_hago", "etiqueta": "Qué haré si aparecen", "tipo": "texto_largo", "placeholder": "Repetir mis dos ejercicios más difíciles una vez por semana durante un mes…"},
+      {"id": "mantenimiento", "etiqueta": "Práctica de mantenimiento", "tipo": "texto_largo"},
+      {"id": "cuando_pedir_cita", "etiqueta": "Cuándo pediré cita", "tipo": "texto_largo", "placeholder": "Si llevo dos semanas seguidas evitando…"}
+    ]
+  },
+  "A-TOC-RIT": {
+    "titulo": "Registro de rituales",
+    "subtitulo": "Una entrada al día, en dos minutos.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Cada noche, apunta cuánto tiempo te llevaron los rituales (visibles y mentales), cuántos conseguiste no hacer o acortar, y cuántas veces pediste a alguien que te tranquilizara. No hace falta precisión: una estimación vale.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "minutos_rituales", "etiqueta": "Minutos de rituales", "tipo": "numero", "min": 0, "requerido": true},
+      {"id": "rituales_resistidos", "etiqueta": "Rituales que no hice o acorté", "tipo": "numero", "min": 0},
+      {"id": "reaseguro", "etiqueta": "Veces que pedí que me tranquilizaran", "tipo": "numero", "min": 0},
+      {"id": "evitacion", "etiqueta": "Cuánto evité situaciones", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "obsesion", "etiqueta": "Duda o pensamiento principal del día", "tipo": "texto"}
+    ],
+    "mostrar": [{"metrica": "minutos_rituales_media", "etiqueta": "Minutos al día"}, {"metrica": "reaseguro_media", "etiqueta": "Reaseguro al día"}, {"metrica": "dias_registrados", "etiqueta": "Días registrados"}]
+  },
+  "A-TOC-CIRC": {
+    "titulo": "Mi círculo del TOC",
+    "subtitulo": "Del pensamiento intrusivo al ritual.",
+    "modo": "ficha",
+    "intro": "Con una situación reciente, rellena cada paso del círculo. Lo revisamos juntos en sesión.",
+    "campos": [
+      {"id": "intrusion", "etiqueta": "1. Pensamiento, imagen o sensación de «no está bien»", "tipo": "texto_largo"},
+      {"id": "significado", "etiqueta": "2. Lo que pensaste que significaba", "tipo": "texto_largo"},
+      {"id": "malestar", "etiqueta": "3. Malestar (ansiedad, culpa, asco o necesidad de que esté bien)", "tipo": "texto_largo"},
+      {"id": "ritual", "etiqueta": "4. Lo que hiciste por fuera o por dentro para quedarte tranquilo", "tipo": "texto_largo"},
+      {"id": "alivio", "etiqueta": "5. Alivio, ¿cuánto duró?", "tipo": "texto_largo"},
+      {"id": "despues", "etiqueta": "6. ¿Qué pasó luego con la duda?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-TOC-REGLAS": {
+    "titulo": "Mis reglas de prevención de respuesta",
+    "subtitulo": "Lo que acordamos en sesión.",
+    "modo": "ficha",
+    "intro": "Estas son las reglas que acordamos para esta etapa. Puedes revisarlas cuando quieras; si alguna no se puede cumplir, lo hablamos y la ajustamos. La higiene normal se mantiene: lo que trabajamos es el exceso.",
+    "campos": [
+      {"id": "rituales_visibles", "etiqueta": "Rituales visibles: qué retraso, acorto o dejo", "tipo": "texto_largo"},
+      {"id": "rituales_mentales", "etiqueta": "Rituales mentales: cuáles nombro y dejo sin terminar", "tipo": "texto_largo"},
+      {"id": "reaseguro", "etiqueta": "Reaseguro: cómo me responderán si pregunto", "tipo": "texto_largo"},
+      {"id": "evitacion", "etiqueta": "Situaciones que dejo de evitar", "tipo": "texto_largo"},
+      {"id": "higiene_indicada", "etiqueta": "Higiene o cuidado que se mantiene igual", "tipo": "texto_largo"},
+      {"id": "acuerdo", "etiqueta": "Fecha del acuerdo y próxima revisión", "tipo": "texto"}
+    ]
+  },
+  "A-TOC-EPR": {
+    "titulo": "Registro de exposición",
+    "subtitulo": "Exponerse sin ritual y aprender de lo que pasa.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Antes de cada tarea, escribe qué temes que pase si no haces el ritual. Haz la tarea el tiempo acordado y después apunta lo que pasó. El objetivo es practicar y aprender, no que el malestar baje. Puedes parar una tarea si lo necesitas; apúntalo y lo vemos.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "tarea", "etiqueta": "Tarea", "tipo": "texto", "requerido": true},
+      {"id": "expectativa", "etiqueta": "¿Qué temo que pase si no hago el ritual?", "tipo": "texto_largo"},
+      {"id": "malestar_inicio", "etiqueta": "Malestar al empezar", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
+      {"id": "duracion_min", "etiqueta": "Minutos", "tipo": "numero", "min": 0},
+      {"id": "neutralice", "etiqueta": "¿Hice algo para quedarme tranquilo?", "tipo": "multiple", "opciones": ["Nada", "Ritual visible", "Ritual mental", "Pedí que me tranquilizaran", "Evité parte de la tarea"]},
+      {"id": "que_paso", "etiqueta": "¿Qué pasó?", "tipo": "texto_largo"},
+      {"id": "que_aprendi", "etiqueta": "¿Qué aprendí?", "tipo": "texto_largo"},
+      {"id": "malestar_final", "etiqueta": "Malestar al terminar", "tipo": "escala", "min": 0, "max": 100, "paso": 10}
+    ],
+    "mostrar": [{"metrica": "entradas", "etiqueta": "Exposiciones"}, {"metrica": "duracion_min_suma", "etiqueta": "Minutos en total"}]
+  },
+  "A-TOC-AUTO": {
+    "titulo": "Mi autoexposición semanal",
+    "subtitulo": "Ahora eliges tú las exposiciones.",
+    "modo": "entradas",
+    "intro": "Elige cada semana una o dos exposiciones propias, varía los contextos y apunta cómo fueron. Mantener la práctica es la mejor protección.",
+    "campos": [
+      {"id": "exposicion", "etiqueta": "Exposición elegida", "tipo": "texto_largo", "requerido": true},
+      {"id": "hecha", "etiqueta": "¿La hice?", "tipo": "si_no"},
+      {"id": "sin_ritual", "etiqueta": "¿Sin ritual ni reaseguro?", "tipo": "si_no"},
+      {"id": "que_aprendi", "etiqueta": "¿Qué aprendí?", "tipo": "texto_largo"}
+    ],
+    "metricas_extra": [{"id": "pct_hechas", "tipo": "proporcion_si", "campo": "hecha"}]
+  },
+  "A-TOC-PREV": {
+    "titulo": "Mi plan ante el TOC",
+    "subtitulo": "Para después del alta.",
+    "modo": "ficha",
+    "intro": "Las intrusiones volverán de vez en cuando: eso no es una recaída. Lo que importa es lo que hagas con ellas.",
+    "campos": [
+      {"id": "lo_aprendido", "etiqueta": "Lo más importante que he aprendido", "tipo": "texto_largo"},
+      {"id": "senales", "etiqueta": "Mis señales de alarma (volver a ritualizar, a pedir reaseguro, a evitar)", "tipo": "texto_largo"},
+      {"id": "que_hago", "etiqueta": "Qué haré si aparecen", "tipo": "texto_largo"},
+      {"id": "familia", "etiqueta": "Lo que acordamos con mi familia, si participó", "tipo": "texto_largo"},
+      {"id": "cuando_pedir_cita", "etiqueta": "Cuándo pediré cita", "tipo": "texto_largo"}
+    ]
+  }
+}

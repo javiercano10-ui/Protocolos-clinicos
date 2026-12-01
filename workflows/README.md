@@ -1,53 +1,55 @@
 # Workflows del paciente
 
-Cada protocolo tiene aquí, en archivo aparte, su workflow: los tests, tareas y materiales que recibe el paciente entre sesiones.
+Cada protocolo tiene aquí, en archivo aparte, su workflow: los tests, tareas y materiales que recibe el paciente entre sesiones. Para cargarlos en Trazo, ver `CARGA-CLAUDE-CODE.md`.
 
 ## Dónde viven
 
 | Pieza | Dónde | Quién la ve |
 | --- | --- | --- |
-| Workflow (tests, tareas, materiales) | Trazo, en la cuenta de Javier (`workflows`, `publicado: false`) | Javier y cada paciente asignado, en su portal |
-| Progreso (puntuaciones y registros) | Se guarda en Trazo (`respuestas`) | El Kit de sesión lo lee para mostrar el progreso; no envía nada |
+| Workflows, documentos y apps | Trazo, cuenta de Javier (`workflows`, `publicado: false`) | Javier y cada paciente asignado, en su portal |
+| Progreso (tests y registros) | Trazo (`respuestas`) | El Kit de sesión lo lee para mostrar el progreso; no envía nada |
+| Tests libres del todo | Biblioteca común de Trazo | Todos los usuarios |
+| Tests de uso clínico propio | Solo la cuenta de Javier | Javier y sus pacientes |
 | Protocolo y JSON del Kit | `protocolos/` y `kit/` | Uso clínico |
 
-- Son para uso clínico propio. No van a la biblioteca común de Trazo ni al marketplace, y no se venden como parte de Trazo.
-- El Kit de sesión no asigna ni envía tareas. Solo lee lo que el paciente registra en Trazo.
+Los workflows son para uso clínico propio. No van a la biblioteca común de Trazo ni al marketplace, y no se venden como parte de Trazo.
 
-## Formato de cada archivo
+## Estado
 
-`NN-trastorno.md` (lectura) y `NN-trastorno.json` (carga en Trazo). El JSON tiene cuatro bloques:
+| Archivo | Protocolo | Workflows | Pasos |
+| --- | --- | --- | --- |
+| `00-comunes` | Plan de seguridad, PHQ-9 de la sesión, paso de la semana | 3 | 3 |
+| `01-trastorno-de-panico` | Pánico | 12 | 51 |
+| `02-toc` | TOC | 12 | 63 |
+| `03-distimia` | Distimia | 12 | 75 |
+| `04-trastorno-limite-personalidad` | TLP | 11 | 54 |
+| `05-trastorno-narcisista` | TNP | 12 | 60 |
+| `06-anorexia-nerviosa` | Anorexia | 11 | 65 |
+| `07-depresion-mayor` | Depresión mayor | 12 | 55 |
 
-1. **`destino`:** plataforma, cuenta, `publicado: false`.
-2. **`piezas`:** documentos y apps propios que hay que redactar o construir, con su id, tipo, contenido mínimo y los `campos` fijos que guarda cada app. Esos campos son los que lee el Kit para mostrar el progreso.
-3. **`workflows_trazo`:** una entrada por cada workflow de Trazo, con el mismo formato que la tabla `workflows` (`nombre`, `descripcion`, `pasos`). Cada paso lleva `tipo` (`documento`, `app` o `test`), `titulo`, `test_id` (solo en tests de la biblioteca de Trazo), `html` (vacío hasta que la pieza exista), `delay_dias` y `pieza` (referencia a la pieza; Trazo ignora este campo). Además, `cuando_asignar` dice en qué punto del protocolo se asigna.
-4. **`asignaciones_sueltas`:** lo que no encaja en una secuencia (por ejemplo, el PHQ-9 de cada sesión).
+Piezas: 50 apps y 30 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
+
+## Cómo está organizado cada protocolo
+
+- **Inicio:** se asigna al dar la primera cita (consentimiento de tareas, tests de línea base, historia breve).
+- **Un workflow por fase del núcleo**, que se asigna al empezar cada fase.
+- **Registros semanales en paralelo** (ataques, rituales, tarjeta diaria, comidas, conductas objetivo), porque en Trazo los pasos de un workflow van uno detrás de otro y estos registros conviven con las tareas de la fase.
+- **Seguimiento** tras el alta.
+- **Un workflow por módulo**, que se asigna al activarlo y se retira al cerrarlo.
 
 ## Cómo funciona un workflow en Trazo hoy
 
-- Al asignarlo se crea una actividad por paso. El primer paso queda disponible en el acto, aunque tenga demora. Cada paso siguiente se abre `delay_dias` días después de completar el anterior.
-- Por eso las demoras se cuentan desde que el paciente completa el paso, no desde la cita, y un paso sin hacer bloquea los siguientes.
-- Los tests disponibles son `phq-9`, `gad-7`, `phq-15`, `who-5`, `dass-21` y `alianza-breve`. El portal obliga a responder todos los ítems, así que nunca hay totales con ítems en blanco, y marca `alerta` si el ítem 9 del PHQ-9 es mayor que 0.
-- Un paso `documento` sin `html` se muestra como vacío para sustituirlo, así que el workflow se puede cargar antes de redactar las piezas.
+- Al asignarlo se crea una actividad por paso. El primero se abre en el acto; cada uno de los siguientes se abre `delay_dias` días después de completar el anterior. Las fechas cuentan desde que el paciente completa, no desde la cita, y un paso sin hacer bloquea los siguientes.
+- Las apps corren en un marco aislado. Guardan lo escrito en el dispositivo y, al pulsar «Enviar a mi psicólogo», mandan su estado (`pieza`, `entradas` o `ficha`, `metricas`) y un resumen de texto.
+- Los documentos son HTML estático: se leen y se marcan como leídos.
 
 ## Reglas comunes
 
-- **Licencias:** solo tests con licencia libre total o de uso clínico propio comprobada. Lo pendiente de licencia no se carga; va en papel. Lo que tiene licencia comercial nunca.
-- **Seguridad:** el portal no es un canal de crisis, y el paciente lo sabe desde el consentimiento. Las alertas al clínico siguen desactivadas hasta tener el circuito y las simulaciones (TLP v3.1). La marca `alerta` se revisa al empezar la sesión.
-- **Derecho a parar:** el paciente puede dejar las tareas o la terapia cuando quiera, sin dar explicaciones.
-- **Revisión:** las puntuaciones se comentan en sesión antes de enseñarle al paciente gráficos o interpretaciones.
-- **Piezas comunes:** el consentimiento de tareas y la copia del plan de seguridad sirven para todos los protocolos.
+- **Licencias:** solo tests con licencia comprobada para el ámbito donde se cargan; el texto de los ítems se copia de la fuente oficial. Lo pendiente o con licencia comercial, en papel o fuera.
+- **Seguridad:** el portal no es un canal de crisis, y el paciente lo sabe desde el primer documento. Las apps con datos de riesgo muestran el 112 y el 024 en el momento. Las alertas al clínico siguen desactivadas hasta tener el circuito y las simulaciones (TLP v3.1); la marca de riesgo se revisa al empezar la sesión.
+- **Sin pautas de riesgo por workflow:** la restricción del tiempo en cama, la exposición con el cuerpo o el peso se pautan en sesión.
+- **Derecho a parar:** el paciente puede dejar las tareas o la terapia cuando quiera.
 
-## Requisitos de Trazo detectados (para uso propio)
+## Para cambiar algo
 
-| Id | Qué falta | Por qué |
-| --- | --- | --- |
-| R1 | Test que se repite anclado a las citas (por ejemplo, la víspera de cada sesión) | El PHQ-9 de cada sesión no cabe en una secuencia lineal; hoy hay que asignarlo suelto cada vez |
-| R2 | Al enviar un test con `alerta`, mostrar al paciente en ese momento qué hacer: 112 si está en peligro ahora y 024 si necesita apoyo, y recordarle que el portal no es un canal de crisis | Regla de seguridad de los protocolos; hoy solo hay un aviso genérico al 112 en el pie del portal |
-| R3 | Que el paciente pueda pausar o dejar un workflow desde el portal | Derecho a parar (por comprobar si ya existe) |
-| R4 | Que las apps guarden sus respuestas con los `campos` fijos de cada pieza | Para que el Kit lea el progreso (minutos de rumiación, placer medio, sueño…) |
-| R5 | Campo de ámbito por instrumento (`global` o `privado`) si se añaden tests de uso clínico propio | Política de instrumentos del catálogo |
-| R6 | Revisar la licencia del WHO-5 que ya está en la biblioteca común (CC BY-NC-SA; el uso comercial requiere permiso de la OMS) | Trazo es un producto comercial |
-
-## Carga en Trazo
-
-Pendiente. Desde este entorno no hay acceso a la cuenta de Javier. Hay dos opciones: una función «Importar workflow desde JSON» en el panel de Workflows, o una inserción directa en la tabla `workflows` con el id de su cuenta. En los dos casos, `publicado: false`.
+Se edita la fuente (`NN-*.json`, `piezas/apps/*.json` o `piezas/docs/*.md`) y se ejecuta `python3 workflows/_motor/construir.py`. El script comprueba que cada paso apunta a una pieza o a un test existente y vuelve a generar `dist/`, `carga/` y las fichas `.md`.

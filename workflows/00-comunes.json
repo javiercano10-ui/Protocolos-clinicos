@@ -1,0 +1,55 @@
+{
+ "protocolo": "comunes",
+ "version": 1,
+ "nombre": "Comunes a todos los protocolos",
+ "protocolo_ref": "workflows/README.md",
+ "destino": {
+  "plataforma": "Trazo",
+  "cuenta": "privada_Javier",
+  "publicado": false,
+  "biblioteca_comun": false,
+  "kit": "solo_lee_progreso"
+ },
+ "notas": "Workflows de un paso para asignar sueltos desde cualquier protocolo.",
+ "workflows_trazo": [
+  {
+   "nombre": "Común · Mi plan de seguridad",
+   "descripcion": "Se rellena en sesión si hay ideación o autolesión y queda asignado para que el paciente lo tenga a mano.",
+   "cuando_asignar": "en_sesion_si_hay_riesgo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de seguridad",
+     "pieza": "A-COM-02",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Común · PHQ-9 de la sesión",
+   "descripcion": "PHQ-9 para el día de la sesión o la víspera, mientras Trazo no tenga tests anclados a las citas (R1).",
+   "cuando_asignar": "dia_de_sesion_o_vispera",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión)",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Común · Mi paso de la semana",
+   "descripcion": "Un paso semanal hacia un objetivo funcional, para cualquier protocolo.",
+   "cuando_asignar": "cuando_proceda",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 0
+    }
+   ]
+  }
+ ]
+}

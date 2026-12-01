@@ -1,0 +1,431 @@
+{
+ "protocolo": "trastorno-de-panico",
+ "version": 1,
+ "destino": {
+  "plataforma": "Trazo",
+  "cuenta": "privada_Javier",
+  "publicado": false,
+  "biblioteca_comun": false,
+  "kit": "solo_lee_progreso"
+ },
+ "nombre": "Trastorno de pánico",
+ "protocolo_ref": "protocolos/01-trastorno-de-panico.md",
+ "notas": "El registro de ataques va en un workflow paralelo al de exposición. La PDSS de entrevista se pasa en sesión; la medida de gravedad del pánico de la APA es un test privado que hay que cargar antes que estos workflows.",
+ "workflows_trazo": [
+  {
+   "nombre": "Pánico · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, gravedad del pánico, GAD-7, PHQ-9 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "Gravedad del pánico (APA)",
+     "test_id": "apa-panico",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad)",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (depresión)",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · Registro de ataques (8 semanas)",
+   "descripcion": "Registro semanal de ataques en paralelo al resto, con la gravedad del pánico cada 4 semanas.",
+   "cuando_asignar": "tras_S1",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de ataques de pánico · semana 1",
+     "pieza": "A-PAN-ATQ",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de ataques de pánico · semana 2",
+     "pieza": "A-PAN-ATQ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de ataques de pánico · semana 3",
+     "pieza": "A-PAN-ATQ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de ataques de pánico · semana 4",
+     "pieza": "A-PAN-ATQ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "Gravedad del pánico (APA) · semana 4",
+     "test_id": "apa-panico",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de ataques de pánico · semana 5",
+     "pieza": "A-PAN-ATQ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de ataques de pánico · semana 6",
+     "pieza": "A-PAN-ATQ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de ataques de pánico · semana 7",
+     "pieza": "A-PAN-ATQ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de ataques de pánico · semana 8",
+     "pieza": "A-PAN-ATQ",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "Gravedad del pánico (APA) · semana 8",
+     "test_id": "apa-panico",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · 1 · Mi círculo del pánico",
+   "descripcion": "Fase 2: el círculo del pánico con el ataque más reciente.",
+   "cuando_asignar": "tras_S2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El círculo del pánico",
+     "pieza": "D-PAN-CIRC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi círculo del pánico",
+     "pieza": "A-PAN-CIRC",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · 2 · Exposición",
+   "descripcion": "Fase 3: exposición a sensaciones y situaciones, con registro de predicción y aprendizaje.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Exposición: aprender que lo temido no pasa",
+     "pieza": "D-PAN-EXP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi lista de situaciones",
+     "pieza": "A-PAN-JER",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de exposición · semana 1",
+     "pieza": "A-PAN-EXP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de exposición · semana 2",
+     "pieza": "A-PAN-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de exposición · semana 3",
+     "pieza": "A-PAN-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de exposición · semana 4",
+     "pieza": "A-PAN-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de exposición · semana 5",
+     "pieza": "A-PAN-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · 3 · Consolidación",
+   "descripcion": "Fase 4: recuperar lo que el pánico quitó y plan ante el pánico.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Lo que el pánico me quitó",
+     "pieza": "A-COM-VAL",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan ante el pánico",
+     "pieza": "A-PAN-PREV",
+     "delay_dias": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · Seguimiento",
+   "descripcion": "Refuerzos al mes y a los 3 meses del alta.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "Gravedad del pánico (APA) · 1 mes",
+     "test_id": "apa-panico",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 1 mes",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "Gravedad del pánico (APA) · 3 meses",
+     "test_id": "apa-panico",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 3 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · M-SA · Sensibilidad a la ansiedad",
+   "descripcion": "Módulo M-SA: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-SA",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Las sensaciones del cuerpo no son peligrosas",
+     "pieza": "D-PAN-SA",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · M-EE · Aceptación y valores",
+   "descripcion": "Módulo M-EE: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-EE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar · semana 2",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · M-PR · Rumiación o preocupación",
+   "descripcion": "Módulo M-PR: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-PR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Del «¿por qué?» al «¿qué hago ahora?»",
+     "pieza": "D-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación · semana 2",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación · semana 3",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · M-AC · Autocrítica",
+   "descripcion": "Módulo M-AC: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo · semana 2",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · M-DE · Regulación emocional",
+   "descripcion": "Módulo M-DE: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-DE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 1",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 2",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 3",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 4",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Pánico · M-EMDR · Entre sesiones",
+   "descripcion": "Módulo M-EMDR: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 1",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 2",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 3",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Mi plan de seguridad (A-COM-02): se rellena en sesión si hay ideación o autolesión y se deja asignado para que el paciente lo tenga a mano."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "PDSS (entrevista)",
+   "motivo": "Heteroaplicada",
+   "uso": "En sesión; la versión autoaplicada (pdss-sr) puede cargarse como test privado"
+  },
+  {
+   "id": "ASI-3, AAQ-II",
+   "motivo": "Licencia sin verificar",
+   "uso": "Mientras, criterio clínico"
+  },
+  {
+   "id": "DES-II",
+   "motivo": "Pendiente de cargar como test privado",
+   "uso": "Orienta M-VT"
+  }
+ ]
+}

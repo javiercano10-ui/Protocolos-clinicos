@@ -1,0 +1,202 @@
+{
+  "A-DEP-VAL": {
+    "titulo": "Lo que te importa: valores y actividades",
+    "subtitulo": "Para elegir qué actividades poner en el plan.",
+    "modo": "ficha",
+    "intro": "Para cada área, escribe qué te importa de ella (cómo te gustaría ser o vivir) y dos o tres actividades concretas que irían en esa dirección, de más fácil a más difícil. No hace falta rellenarlas todas.",
+    "campos": [
+      {"id": "relaciones", "etiqueta": "Relaciones (pareja, familia, amistades)", "tipo": "texto_largo"},
+      {"id": "trabajo_estudios", "etiqueta": "Trabajo o estudios", "tipo": "texto_largo"},
+      {"id": "ocio", "etiqueta": "Ocio y aficiones", "tipo": "texto_largo"},
+      {"id": "cuerpo_salud", "etiqueta": "Cuerpo y salud", "tipo": "texto_largo"},
+      {"id": "casa", "etiqueta": "Casa y responsabilidades", "tipo": "texto_largo"},
+      {"id": "comunidad", "etiqueta": "Comunidad, creencias o causas", "tipo": "texto_largo"}
+    ]
+  },
+  "A-DEP-PREV": {
+    "titulo": "Mi plan de prevención de recaídas",
+    "subtitulo": "Lo terminamos juntos en sesión.",
+    "modo": "ficha",
+    "intro": "Este plan recoge lo que has aprendido y cómo actuar si la depresión empieza a volver. Notar las señales pronto es lo que más ayuda.",
+    "campos": [
+      {"id": "lo_aprendido", "etiqueta": "Lo que he aprendido en la terapia", "tipo": "texto_largo"},
+      {"id": "que_mantengo", "etiqueta": "Lo que voy a seguir haciendo (actividades, rutinas, habilidades)", "tipo": "texto_largo"},
+      {"id": "senales", "etiqueta": "Mis señales de aviso (dormir mal, aislarme, dejar cosas, darle vueltas…)", "tipo": "texto_largo"},
+      {"id": "plan_por_senal", "etiqueta": "Qué haré ante cada señal", "tipo": "texto_largo"},
+      {"id": "fechas_dificiles", "etiqueta": "Fechas o situaciones previsibles en los próximos 12 meses (aniversarios, cambios)", "tipo": "texto_largo"},
+      {"id": "como_volver", "etiqueta": "Cómo y cuándo pediré ayuda", "tipo": "texto_largo"}
+    ]
+  },
+  "A-DIS-SOH": {
+    "titulo": "Personas importantes en mi vida",
+    "subtitulo": "Lo que aprendí de cada una.",
+    "modo": "ficha",
+    "intro": "Piensa en 4 a 6 personas que hayan influido en quién eres (padres, hermanos, parejas, profesores, amigos). Para cada una, contesta: **¿cómo influyó esta persona en quién soy y en hacia dónde va mi vida?** Termina con una frase: «Con ella aprendí que…». Lo revisamos juntos en sesión.",
+    "campos": [
+      {"id": "persona_1", "etiqueta": "Persona 1", "tipo": "texto_largo"},
+      {"id": "persona_2", "etiqueta": "Persona 2", "tipo": "texto_largo"},
+      {"id": "persona_3", "etiqueta": "Persona 3", "tipo": "texto_largo"},
+      {"id": "persona_4", "etiqueta": "Persona 4", "tipo": "texto_largo"},
+      {"id": "persona_5", "etiqueta": "Persona 5 (opcional)", "tipo": "texto_largo"},
+      {"id": "persona_6", "etiqueta": "Persona 6 (opcional)", "tipo": "texto_largo"}
+    ]
+  },
+  "A-DIS-AS": {
+    "titulo": "Análisis de una situación",
+    "subtitulo": "Una situación concreta de la semana, con principio y final.",
+    "modo": "entradas",
+    "intro": "Elige una situación con otra persona que te haya importado. Descríbela como la grabaría una cámara, con un principio y un final. Después contesta las preguntas con frases cortas.",
+    "campos": [
+      {"id": "descripcion", "etiqueta": "1. ¿Qué pasó? (principio y final)", "tipo": "texto_largo", "requerido": true},
+      {"id": "interpretaciones", "etiqueta": "2. ¿Qué pensaste que estaba pasando? (3 o 4 frases)", "tipo": "texto_largo"},
+      {"id": "conducta", "etiqueta": "3. ¿Qué hiciste y cómo lo dijiste?", "tipo": "texto_largo"},
+      {"id": "resultado_real", "etiqueta": "4. ¿Cómo terminó?", "tipo": "texto_largo"},
+      {"id": "resultado_deseado", "etiqueta": "5. ¿Qué querías conseguir? (algo que dependa de ti)", "tipo": "texto_largo"},
+      {"id": "lo_consegui", "etiqueta": "¿Conseguiste lo que querías?", "tipo": "opcion", "opciones": ["Sí", "En parte", "No"]},
+      {"id": "que_cambiaria", "etiqueta": "¿Qué idea o qué conducta te ayudó o te estorbó?", "tipo": "texto_largo"},
+      {"id": "me_llevo", "etiqueta": "¿Qué te llevas de esta situación?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-DIS-SOC": {
+    "titulo": "Mostrar lo que siento",
+    "subtitulo": "Pequeñas prácticas de expresión.",
+    "modo": "entradas",
+    "intro": "Elige situaciones seguras para mostrar un poco más de lo que sientes o pedir opinión. Apunta qué sentiste, qué mostraste y cómo respondieron.",
+    "campos": [
+      {"id": "situacion", "etiqueta": "Situación y persona", "tipo": "texto_largo", "requerido": true},
+      {"id": "lo_que_senti", "etiqueta": "Lo que sentí", "tipo": "texto"},
+      {"id": "lo_que_mostre", "etiqueta": "Lo que mostré o dije", "tipo": "texto_largo"},
+      {"id": "como_respondieron", "etiqueta": "Cómo respondieron", "tipo": "texto_largo"},
+      {"id": "apertura", "etiqueta": "¿Cuánto me abrí respecto a lo habitual?", "tipo": "escala", "min": 0, "max": 10}
+    ]
+  },
+  "A-DIS-PREV": {
+    "titulo": "Mi plan para mantener lo logrado",
+    "subtitulo": "Para la extensión y el mantenimiento.",
+    "modo": "ficha",
+    "intro": "En la depresión persistente, mantener lo logrado forma parte del tratamiento. Este plan recoge tus señales y qué hacer.",
+    "campos": [
+      {"id": "lo_aprendido", "etiqueta": "Lo que he aprendido de mis situaciones con los demás", "tipo": "texto_largo"},
+      {"id": "senales", "etiqueta": "Mis señales tempranas (aislarme, dejar actividades, PHQ-9 de 10 o más…)", "tipo": "texto_largo"},
+      {"id": "que_hago", "etiqueta": "Qué haré (por ejemplo, un análisis de situación al día durante una semana, retomar actividades)", "tipo": "texto_largo"},
+      {"id": "cuando_pedir_cita", "etiqueta": "Cuándo pediré cita", "tipo": "texto_largo"}
+    ]
+  },
+  "A-TLP-TARJ": {
+    "titulo": "Tarjeta diaria",
+    "subtitulo": "Un minuto al día. Una entrada por día.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Rellénala cada noche, también los días buenos. Es la herramienta con la que decidimos de qué hablamos en sesión. Registrar algo difícil no es un fracaso: es información para cortar la cadena.\n- Si marcas algún dato de riesgo, verás qué hacer en ese momento.\n- Nadie revisa la tarjeta entre sesiones: no es un canal de crisis.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "ideacion", "etiqueta": "Pensamientos de morir", "tipo": "escala", "min": 0, "max": 10, "riesgo": {"desde": 1}},
+      {"id": "impulso_autolesion", "etiqueta": "Impulso de hacerme daño", "tipo": "escala", "min": 0, "max": 10, "riesgo": {"desde": 1}},
+      {"id": "autolesion", "etiqueta": "¿Me hice daño?", "tipo": "si_no", "riesgo": {}},
+      {"id": "intento", "etiqueta": "¿Intenté quitarme la vida?", "tipo": "si_no", "riesgo": {}},
+      {"id": "urgencias", "etiqueta": "¿Fui a urgencias?", "tipo": "si_no"},
+      {"id": "otras_conductas", "etiqueta": "Otras conductas", "tipo": "multiple", "opciones": ["Consumo de alcohol o drogas", "Atracón o purga", "Gastos impulsivos", "Conducción temeraria", "Ataque de ira", "Sexo de riesgo"]},
+      {"id": "emocion", "etiqueta": "Emoción principal del día", "tipo": "texto"},
+      {"id": "intensidad", "etiqueta": "Intensidad de esa emoción", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "habilidades", "etiqueta": "Habilidades que usé", "tipo": "multiple", "opciones": ["Atención plena", "Distraerme", "Calmarme con los sentidos", "Pros y contras", "Aceptación", "Acción opuesta", "Nombrar la emoción", "Cuidar sueño y comida", "Pedir o decir que no", "Plan de seguridad"]},
+      {"id": "ayudaron", "etiqueta": "¿Cuánto me ayudaron?", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "paso_objetivo", "etiqueta": "Paso de hoy hacia mi objetivo (trabajo, estudios, relaciones)", "tipo": "texto"}
+    ],
+    "mostrar": [{"metrica": "dias_registrados", "etiqueta": "Días registrados"}, {"metrica": "autolesion_si", "etiqueta": "Días con autolesión"}, {"metrica": "impulso_autolesion_media", "etiqueta": "Impulso medio"}]
+  },
+  "A-TLP-CAD": {
+    "titulo": "Análisis en cadena",
+    "subtitulo": "Eslabón a eslabón, para encontrar dónde cortar.",
+    "modo": "entradas",
+    "intro": "Elige una conducta que quieras cambiar (por ejemplo, la de la tarjeta). Ve hacia atrás: qué te hacía más vulnerable ese día, qué la disparó y qué eslabones vinieron después. Termina buscando en qué punto otra respuesta habría ayudado. Lo completamos juntos en sesión.",
+    "campos": [
+      {"id": "conducta", "etiqueta": "Conducta problema (qué, cuándo, cuánto)", "tipo": "texto_largo", "requerido": true},
+      {"id": "vulnerabilidad", "etiqueta": "Lo que me hacía más vulnerable (sueño, comida, consumo, estrés)", "tipo": "texto_largo"},
+      {"id": "desencadenante", "etiqueta": "Lo que la disparó", "tipo": "texto_largo"},
+      {"id": "eslabones", "etiqueta": "Eslabones: pensamientos, emociones, sensaciones y acciones, en orden", "tipo": "texto_largo"},
+      {"id": "consecuencias", "etiqueta": "Consecuencias a corto y a largo plazo", "tipo": "texto_largo"},
+      {"id": "donde_cortar", "etiqueta": "Dónde podría haber cortado la cadena y con qué habilidad", "tipo": "texto_largo"},
+      {"id": "reparar", "etiqueta": "Si hizo daño a alguien o a mí, cómo reparar", "tipo": "texto_largo"}
+    ]
+  },
+  "A-TLP-PREV": {
+    "titulo": "Mi plan de recaídas",
+    "subtitulo": "Para el cierre y el seguimiento.",
+    "modo": "ficha",
+    "intro": "Este plan recoge lo que más te ha servido. Revísalo cuando notes tus señales, y recuerda que puedes volver a consulta por necesidad, sin esperar a la revisión.",
+    "campos": [
+      {"id": "senales", "etiqueta": "Mis señales de aviso (sacadas de mis cadenas)", "tipo": "texto_largo"},
+      {"id": "habilidades", "etiqueta": "Las habilidades que más me sirvieron", "tipo": "texto_largo"},
+      {"id": "relaciones_trabajo", "etiqueta": "Cómo cuido el trabajo, los estudios y mis relaciones", "tipo": "texto_largo"},
+      {"id": "plan_seguridad", "etiqueta": "Mi plan de seguridad está actualizado", "tipo": "si_no"},
+      {"id": "como_volver", "etiqueta": "Cómo vuelvo a consulta si lo necesito", "tipo": "texto_largo"}
+    ]
+  },
+  "A-TNP-SIT": {
+    "titulo": "Dos situaciones de la semana",
+    "subtitulo": "Cuando te sentiste criticado, ignorado o por debajo.",
+    "modo": "entradas",
+    "intro": "Apunta dos situaciones de esta semana en las que te sentiste criticado, ignorado o por debajo de otros, y qué hiciste. No hace falta analizarlas: las miramos juntos.",
+    "campos": [
+      {"id": "situacion", "etiqueta": "¿Qué pasó?", "tipo": "texto_largo", "requerido": true},
+      {"id": "como_me_senti", "etiqueta": "Me sentí…", "tipo": "multiple", "opciones": ["Criticado", "Ignorado", "Por debajo", "Humillado", "Poco reconocido", "Otro"]},
+      {"id": "por_dentro", "etiqueta": "¿Qué sentiste por dentro?", "tipo": "texto_largo"},
+      {"id": "que_hice", "etiqueta": "¿Qué hiciste?", "tipo": "texto_largo"},
+      {"id": "despues", "etiqueta": "¿Qué pasó después?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-TNP-EPI": {
+    "titulo": "Registro de episodios",
+    "subtitulo": "Qué querías, qué esperabas y qué pasó.",
+    "modo": "entradas",
+    "intro": "Elige un episodio concreto con otra persona que te haya afectado. Contesta con detalle; es la materia prima para entender el ciclo que se repite.",
+    "campos": [
+      {"id": "situacion", "etiqueta": "Situación (con quién, cuándo, dónde)", "tipo": "texto_largo", "requerido": true},
+      {"id": "deseaba", "etiqueta": "¿Qué deseabas o necesitabas?", "tipo": "texto_largo"},
+      {"id": "esperaba", "etiqueta": "¿Qué esperabas que hiciera el otro?", "tipo": "texto_largo"},
+      {"id": "senti", "etiqueta": "¿Qué sentiste?", "tipo": "texto_largo"},
+      {"id": "intensidad", "etiqueta": "Intensidad", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "hice", "etiqueta": "¿Qué hiciste?", "tipo": "texto_largo"},
+      {"id": "despues", "etiqueta": "¿Qué pasó después, contigo y con el otro?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-TNP-COND": {
+    "titulo": "Mis conductas objetivo",
+    "subtitulo": "Contar para ver el cambio.",
+    "modo": "entradas",
+    "intro": "Al final de cada semana, apunta cuántas veces apareció cada conducta que acordamos (por ejemplo, discusiones fuertes, días perdidos de trabajo, mensajes de los que me arrepiento) y en qué contexto.",
+    "campos": [
+      {"id": "semana", "etiqueta": "Semana del", "tipo": "fecha"},
+      {"id": "conducta", "etiqueta": "Conducta", "tipo": "texto", "requerido": true},
+      {"id": "veces", "etiqueta": "Veces esta semana", "tipo": "numero", "min": 0, "requerido": true},
+      {"id": "contexto", "etiqueta": "Contexto o detonante más frecuente", "tipo": "texto_largo"}
+    ],
+    "mostrar": [{"metrica": "veces_media", "etiqueta": "Veces por registro"}]
+  },
+  "A-TNP-EST": {
+    "titulo": "Mis estados",
+    "subtitulo": "Reconocer el estado, no obedecerlo.",
+    "modo": "entradas",
+    "intro": "Cuando notes uno de los estados que hemos identificado, apúntalo: qué lo disparó, qué te decía y qué hiciste. Reconocer un estado no significa que lo que dice sea verdad sobre ti o sobre los demás.",
+    "campos": [
+      {"id": "estado", "etiqueta": "Estado", "tipo": "opcion", "opciones": ["Por encima de los demás", "Avergonzado o pequeño", "Desconectado o aburrido", "Irritado o enfadado", "Otro"]},
+      {"id": "disparador", "etiqueta": "¿Qué lo disparó?", "tipo": "texto_largo", "requerido": true},
+      {"id": "me_decia", "etiqueta": "¿Qué te decía ese estado?", "tipo": "texto_largo"},
+      {"id": "hice", "etiqueta": "¿Qué hiciste?", "tipo": "texto_largo"},
+      {"id": "alternativa", "etiqueta": "¿Qué otra cosa podrías haber hecho?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-TNP-PREV": {
+    "titulo": "Mi plan ante situaciones difíciles",
+    "subtitulo": "Para la consolidación y el alta.",
+    "modo": "ficha",
+    "intro": "Hay situaciones previsibles que pueden reactivar viejos patrones (una pérdida, un fracaso, un cambio de etapa, una exposición pública). Este plan recoge cómo reconocerlas y qué hacer.",
+    "campos": [
+      {"id": "situaciones", "etiqueta": "Situaciones previsibles que me pueden afectar", "tipo": "texto_largo"},
+      {"id": "senales", "etiqueta": "Mis señales propias", "tipo": "texto_largo"},
+      {"id": "alternativa", "etiqueta": "Lo que haré en lugar de lo de siempre", "tipo": "texto_largo"},
+      {"id": "apoyos", "etiqueta": "A quién puedo recurrir", "tipo": "texto_largo"},
+      {"id": "como_volver", "etiqueta": "Cómo vuelvo a consulta si lo necesito", "tipo": "texto_largo"}
+    ]
+  }
+}

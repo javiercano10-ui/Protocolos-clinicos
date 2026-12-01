@@ -1,72 +1,73 @@
 # Workflow del paciente · Trastorno depresivo mayor
 
-Versión 1 · 2026-12-01 · Protocolo: `protocolos/07-depresion-mayor.md` · Carga en Trazo: `07-depresion-mayor.json`
+Versión 1 · Protocolo: `protocolos/07-depresion-mayor.md` · Archivo generado desde `07-depresion-mayor.json` por `_motor/construir.py`. No editar a mano.
 
-Para uso clínico propio en la cuenta de Javier en Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
+Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
+
+El PHQ-9 de cada sesión va como asignación suelta hasta que Trazo permita tests anclados a las citas (requisito R1). M-EJ no tiene workflow propio: el ejercicio se apunta en el plan semanal y en el registro de actividad.
 
 ## Qué se asigna y cuándo
 
-| Workflow de Trazo | Cuándo se asigna | Pasos |
+| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |
 | --- | --- | --- |
-| TDM · 0 · Inicio | Al dar la primera cita | Cómo funcionan las tareas, PHQ-9, GAD-7, historia breve |
-| TDM · 1 · Activación conductual | Tras C0, al empezar la fase 1 | El ciclo de la depresión, registro de 7 días, valores, plan semanal (×3), análisis de la evitación |
-| TDM · 2 · Trabajo cognitivo | Al empezar la fase 2 | Pensamientos y experimentos, registro de pensamientos (×2), plan semanal, experimento conductual (×2) |
-| TDM · 3 · Prevención de recaídas | Al empezar la fase 3 | Mi plan de prevención de recaídas (se termina en sesión) |
-| TDM · Seguimiento 12 meses | Al alta | PHQ-9 y revisión de señales de aviso al mes y a los 3, 6 y 12 meses |
-| TDM · M-RUM, M-ANH, M-INS, M-AC, M-INT, M-DBT, M-EMDR | Al activar cada módulo | Material del módulo y su registro semanal |
+| TDM · 0 · Inicio | al_dar_la_primera_cita | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9 (depresión); GAD-7 (ansiedad); Antes de empezar: tu historia en breve (A-COM-07) |
+| TDM · 1 · Activación conductual | tras_C0_inicio_fase1 | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Lo que te importa: valores y actividades (A-DEP-VAL) +1; Plan y registro de la semana · semana 1 (A-MOD-PLAN) +1; Análisis de la evitación (A-MOD-EVIT) +3; Plan y registro de la semana · semana 2 (A-MOD-PLAN) +3; Plan y registro de la semana · semana 3 (A-MOD-PLAN) +7 |
+| TDM · 2 · Trabajo cognitivo | inicio_fase2 | Pensamientos, ánimo y experimentos (D-MOD-PENS); Registro de pensamientos (A-MOD-PENS); Plan y registro de la semana (A-MOD-PLAN) +1; Experimento conductual (A-MOD-EXP) +4; Registro de pensamientos · semana 2 (A-MOD-PENS) +2; Experimento conductual · semana 2 (A-MOD-EXP) +5 |
+| TDM · 3 · Prevención de recaídas | inicio_fase3 | Mi plan de prevención de recaídas (A-DEP-PREV) |
+| TDM · Seguimiento 12 meses | al_alta | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PHQ-9 (depresión) · 1 mes +30; Revisión de mis señales de aviso · 1 mes (A-COM-05); PHQ-9 (depresión) · 3 meses +60; Revisión de mis señales de aviso · 3 meses (A-COM-05); PHQ-9 (depresión) · 6 meses +90; Revisión de mis señales de aviso · 6 meses (A-COM-05); PHQ-9 (depresión) · 12 meses +180; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
+| TDM · M-RUM · Rumiación | al_activar_M-RUM | Del «¿por qué?» al «¿qué hago ahora?» (D-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM); Registro de rumiación o preocupación · semana 2 (A-MOD-RUM) +7; Registro de rumiación o preocupación · semana 3 (A-MOD-RUM) +7 |
+| TDM · M-ANH · Anhedonia | al_activar_M-ANH | Saborear: entrenar la atención a lo bueno (D-MOD-ANH); Saborear y notar lo bueno (A-MOD-ANH); Saborear y notar lo bueno · semana 2 (A-MOD-ANH) +7; Saborear y notar lo bueno · semana 3 (A-MOD-ANH) +7 |
+| TDM · M-INS · Insomnio | al_activar_M-INS | Diario de sueño · línea base (A-MOD-INS); Pautas para la cama y el sueño (D-MOD-INS) +7; Diario de sueño · semana 2 (A-MOD-INS); Diario de sueño · semana 3 (A-MOD-INS) +7; Diario de sueño · semana 4 (A-MOD-INS) +7 |
+| TDM · M-AC · Autocrítica | al_activar_M-AC | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
+| TDM · M-INT · Interpersonal | al_activar_M-INT | Mi objetivo con los demás (A-COM-08); Resolver un problema paso a paso (A-MOD-PROB) +3; Mi objetivo con los demás · seguimiento (A-COM-08) +7 |
+| TDM · M-DBT · Regulación emocional | al_activar_M-DBT | Habilidades para los momentos de crisis (D-MOD-DBT); Registro de conductas y habilidades · semana 1 (A-MOD-DBT); Registro de conductas y habilidades · semana 2 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 3 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 4 (A-MOD-DBT) +7 |
+| TDM · M-EMDR · Entre sesiones | al_activar_M-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 3 (A-MOD-EMDR) +7 |
 
-Asignaciones sueltas:
+## Asignaciones sueltas
 
-- **PHQ-9 de cada sesión:** el día de la sesión o la víspera. Se revisa al empezar, incluida la marca de alerta del ítem 9. Hasta que Trazo permita tests anclados a las citas (requisito R1), se asigna a mano.
-- **Plan de seguridad:** se hace en sesión y se comparte como documento si hay ideación o autolesión.
-- **GAD-7 al final**, si había ansiedad en la línea base.
+- **phq9_sesion:** PHQ-9 el día de cada sesión o la víspera; la marca de alerta del ítem 9 se revisa al empezar (hasta R1).
+- **plan_seguridad:** Mi plan de seguridad (A-COM-02): se rellena en sesión si hay ideación o autolesión y se deja asignado para que el paciente lo tenga a mano.
+- **gad7_C4:** GAD-7 al final de la fase aguda si había ansiedad en la línea base.
 
-M-EJ no tiene workflow propio: el ejercicio se registra en el plan semanal y en el registro de actividad.
-
-## Qué queda fuera de Trazo
+## Fuera de Trazo
 
 | Medida | Motivo | Uso |
 | --- | --- | --- |
 | WSAS | Licencia sin verificar | Papel o historia propia en C0, C4 y seguimiento |
-| QIDS-SR16 | Uso comercial con tasas | Papel, si hace falta |
-| BDI-II | Licencia de Pearson | Fuera |
+| QIDS-SR16 | Pendiente de cargar como test privado | Alternativa de gravedad |
+| BDI-II | Licencia de Pearson | — |
 | RRS, SHAPS, BADS-SF | Licencia sin verificar | Mientras, los registros propios de cada módulo |
 | MDQ | Licencia de Jones & Bartlett | Preguntas propias en entrevista |
 | Objetivos funcionales | Se acuerdan y puntúan en sesión | Kit |
 
-## Piezas por crear
+## Piezas que usa
 
-Todas son propias y no tienen problema de licencia. Las «D» son documentos de lectura y las «A» son apps con campos fijos, que son los que lee el Kit.
-
-| Id | Pieza | Tipo | Dónde se usa | Lo que lee el Kit |
-| --- | --- | --- | --- | --- |
-| D-COM-01 | Cómo funcionan las tareas entre sesiones (común a todos los protocolos) | Documento | Inicio | — |
-| D-COM-02 | Tu plan de seguridad (común) | Documento | Suelta | — |
-| A-TDM-02 | Historia breve | App | Inicio | — |
-| D-TDM-03 | El ciclo de la depresión | Documento | Fase 1 | — |
-| A-TDM-04 | Registro de actividad y ánimo (7 días) | App | Fase 1 | Placer, dominio y ánimo medios; días registrados; minutos de ejercicio |
-| A-TDM-05 | Valores y actividades | App | Fase 1 | — |
-| A-TDM-06 | Plan y registro de la semana | App | Fases 1 y 2 | % de actividades hechas, placer medio |
-| A-TDM-07 | Análisis de la evitación | App | Fase 1 | — |
-| D-TDM-08 | Pensamientos, ánimo y experimentos | Documento | Fase 2 | — |
-| A-TDM-09 | Registro de pensamientos | App | Fase 2 | — |
-| A-TDM-10 | Experimento conductual | App | Fase 2 | — |
-| A-TDM-11 | Mi plan de prevención de recaídas (NICE 1.8.7) | App | Fase 3 | — |
-| A-TDM-12 | Revisión de mis señales de aviso | App | Seguimiento | Señal presente, quiere cita |
-| D-TDM-13 | Tu seguimiento: qué recibirás y cuándo | Documento | Seguimiento | — |
-| A-RUM-01, D-RUM-02 | Registro de rumiación; del «¿por qué?» al «¿qué hago?» | App, documento | M-RUM | Minutos al día |
-| A-ANH-01 | Saborear y notar lo bueno | App | M-ANH | Placer medio |
-| A-INS-01, D-INS-02 | Diario de sueño; pautas para la cama | App, documento | M-INS | Eficiencia, latencia, noches registradas |
-| D-AC-01, A-AC-02 | La voz crítica y la que cuida; responder como a un amigo | Documento, app | M-AC | Tarea hecha, interferencia |
-| A-INT-01, A-INT-02 | Resolver un problema en 7 pasos; mi objetivo con los demás | Apps | M-INT | Pasos hechos |
-| A-DBT-01 | Registro semanal de conductas y habilidades | App | M-DBT | Conductas y habilidades por semana |
-| A-EMDR-01 | Registro entre sesiones de EMDR | App | M-EMDR | Intrusiones por semana |
-
-Los campos de cada app están en el JSON. La restricción del tiempo en cama del módulo de insomnio se pauta solo en sesión, nunca por workflow.
-
-## Cosas a tener en cuenta con Trazo hoy
-
-- Las demoras cuentan desde que el paciente completa el paso anterior, y un paso sin hacer bloquea los siguientes. En el seguimiento, las fechas serán aproximadas.
-- El portal obliga a responder todos los ítems y marca `alerta` con el ítem 9 del PHQ-9 por encima de 0. Pero no le muestra al paciente el 112 y el 024 en ese momento (requisito R2), y las alertas al clínico siguen desactivadas: la marca se revisa al empezar la sesión.
-- Falta comprobar si el paciente puede pausar o dejar un workflow desde el portal (requisito R3).
-- Para que el Kit muestre el progreso, las apps deben guardar los campos fijos de cada pieza (requisito R4).
+| Id | Pieza | Tipo | Lo que guarda para el Kit |
+| --- | --- | --- | --- |
+| D-COM-01 | Cómo funcionan las tareas entre sesiones | Documento | — |
+| A-COM-07 | Antes de empezar: tu historia en breve | App (ficha) | motivo, desde_cuando, que_cambio, como_afecta, tratamientos_previos, medicacion, salud_fisica, consumo, convivencia, apoyos, que_espero |
+| D-MOD-ACT | El ciclo del ánimo bajo: por qué empezamos por lo que haces | Documento | — |
+| A-MOD-ACT | Registro de actividad y ánimo | App (entradas) | fecha, franja, actividad, placer, dominio, animo, evitada, ejercicio_minutos |
+| A-DEP-VAL | Lo que te importa: valores y actividades | App (ficha) | relaciones, trabajo_estudios, ocio, cuerpo_salud, casa, comunidad |
+| A-MOD-PLAN | Plan y registro de la semana | App (entradas) | actividad, area, dia, hora, hecha, placer, dominio, que_lo_impidio |
+| A-MOD-EVIT | Análisis de la evitación | App (entradas) | situacion, que_hice, alivio, coste, alternativa, la_probe |
+| D-MOD-PENS | Pensamientos, ánimo y experimentos | Documento | — |
+| A-MOD-PENS | Registro de pensamientos | App (entradas) | situacion, emocion, intensidad, pensamiento, credibilidad, conducta, alternativa, credibilidad_tras, intensidad_tras |
+| A-MOD-EXP | Experimento conductual | App (entradas) | prediccion, credibilidad, experimento, lo_hice, que_paso, que_aprendo, credibilidad_tras |
+| A-DEP-PREV | Mi plan de prevención de recaídas | App (ficha) | lo_aprendido, que_mantengo, senales, plan_por_senal, fechas_dificiles, como_volver |
+| D-COM-04 | Tu seguimiento: qué recibirás y cuándo | Documento | — |
+| A-COM-05 | Revisión de mis señales de aviso | App (ficha) | como_estoy, senales_presentes, cuales, plan_usado, pensar_hacerme_dano, quiero_cita |
+| D-MOD-RUM | Del «¿por qué?» al «¿qué hago ahora?» | Documento | — |
+| A-MOD-RUM | Registro de rumiación o preocupación | App (entradas) | fecha, minutos, disparador, tema, tipo_pregunta, paso_concreto, lo_corte |
+| D-MOD-ANH | Saborear: entrenar la atención a lo bueno | Documento | — |
+| A-MOD-ANH | Saborear y notar lo bueno | App (entradas) | fecha, momento, como_lo_saboree, placer, gratitud, gesto |
+| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos |
+| D-MOD-INS | Pautas para la cama y el sueño | Documento | — |
+| D-MOD-AC | La voz crítica y la voz que cuida | Documento | — |
+| A-MOD-AC | Responder como a un amigo | App (entradas) | situacion, lo_que_me_dije, como_me_senti, lo_que_diria_a_un_amigo, tarea_bloqueada, tarea_hecha, interferencia |
+| A-COM-08 | Mi paso de la semana | App (entradas) | objetivo, paso, hecho, que_paso, dificultad |
+| A-MOD-PROB | Resolver un problema paso a paso | App (entradas) | problema, objetivo, opciones, pros_contras, elegida, plan, lo_hice, resultado |
+| D-MOD-DBT | Habilidades para los momentos de crisis | Documento | — |
+| A-MOD-DBT | Registro de conductas y habilidades | App (entradas) | fecha, emocion, intensidad, impulso, conductas, ideacion, habilidad, me_ayudo |
+| D-MOD-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer | Documento | — |
+| A-MOD-EMDR | Entre sesiones de EMDR | App (entradas) | fecha, intrusiones, malestar, suenos, que_noto, desbordado, pensar_hacerme_dano |

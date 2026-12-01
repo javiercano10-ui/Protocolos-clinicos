@@ -1,0 +1,79 @@
+{
+  "A-COM-02": {
+    "titulo": "Mi plan de seguridad",
+    "subtitulo": "Lo rellenamos juntos en sesión. Tenlo a mano.",
+    "modo": "ficha",
+    "intro": "Este plan sirve para los momentos en que todo se pone muy difícil. Lo hemos preparado juntos y puedes cambiarlo cuando quieras.\n- Úsalo por orden: empieza por el paso 1 y sigue si no basta.\n- Si estás en peligro ahora, no esperes: **112**.\n- Si necesitas hablar con alguien: **024** (gratuito, siempre disponible).",
+    "campos": [
+      {"id": "senales_aviso", "etiqueta": "1. Mis señales de aviso", "tipo": "texto_largo", "ayuda": "Pensamientos, emociones, situaciones o conductas que me avisan de que empiezo a estar mal."},
+      {"id": "estrategias_propias", "etiqueta": "2. Lo que puedo hacer yo solo para calmarme o distraerme", "tipo": "texto_largo"},
+      {"id": "personas_lugares", "etiqueta": "3. Personas y lugares que me ayudan a distraerme", "tipo": "texto_largo"},
+      {"id": "personas_ayuda", "etiqueta": "4. Personas a las que puedo pedir ayuda (con su teléfono)", "tipo": "texto_largo", "ayuda": "Que sepan que están en tu plan y hayan aceptado."},
+      {"id": "profesionales", "etiqueta": "5. Profesionales y servicios", "tipo": "texto_largo", "placeholder": "Mi psicólogo (horario y forma de contacto acordados) · Mi médico · 024 · 112 · Urgencias más cercanas: …"},
+      {"id": "entorno_seguro", "etiqueta": "6. Cómo hago mi entorno más seguro", "tipo": "texto_largo", "ayuda": "Por ejemplo, dejar la medicación en manos de otra persona o reducir lo que guardo en casa."},
+      {"id": "lo_que_me_importa", "etiqueta": "Lo que me importa y me ayuda a seguir", "tipo": "texto_largo"}
+    ]
+  },
+  "A-COM-05": {
+    "titulo": "Revisión de mis señales de aviso",
+    "subtitulo": "Unos minutos para mirar cómo estás.",
+    "modo": "ficha",
+    "intro": "Repasa tu plan de prevención de recaídas y contesta con sinceridad. Notar pronto una señal es lo que permite actuar a tiempo; no significa que hayas recaído.",
+    "campos": [
+      {"id": "como_estoy", "etiqueta": "En general, ¿cómo estás estas semanas?", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Muy mal", "Muy bien"]},
+      {"id": "senales_presentes", "etiqueta": "¿Ha aparecido alguna de tus señales de aviso?", "tipo": "si_no"},
+      {"id": "cuales", "etiqueta": "¿Cuáles?", "tipo": "texto_largo"},
+      {"id": "plan_usado", "etiqueta": "¿Qué has hecho de tu plan y qué tal fue?", "tipo": "texto_largo"},
+      {"id": "pensar_hacerme_dano", "etiqueta": "¿Has pensado en hacerte daño o en que estarías mejor muerto?", "tipo": "si_no", "riesgo": {}},
+      {"id": "quiero_cita", "etiqueta": "¿Quieres pedir una cita antes de la siguiente revisión?", "tipo": "si_no"}
+    ],
+    "mostrar": [{"metrica": "como_estoy_ultimo", "etiqueta": "Cómo estás (0-10)"}]
+  },
+  "A-COM-07": {
+    "titulo": "Antes de empezar: tu historia en breve",
+    "subtitulo": "Para aprovechar mejor la primera sesión.",
+    "modo": "ficha",
+    "intro": "Contesta lo que quieras y como quieras. Lo que prefieras hablar en persona, déjalo en blanco: lo veremos en sesión.",
+    "campos": [
+      {"id": "motivo", "etiqueta": "¿Qué te trae a consulta, en tus palabras?", "tipo": "texto_largo", "requerido": true},
+      {"id": "desde_cuando", "etiqueta": "¿Desde cuándo te pasa?", "tipo": "texto"},
+      {"id": "que_cambio", "etiqueta": "¿Pasó algo en tu vida por esas fechas?", "tipo": "texto_largo"},
+      {"id": "como_afecta", "etiqueta": "¿En qué te está afectando: trabajo o estudios, relaciones, ocio, cuidado de ti?", "tipo": "texto_largo"},
+      {"id": "tratamientos_previos", "etiqueta": "Tratamientos psicológicos o psiquiátricos anteriores y cómo terminaron", "tipo": "texto_largo"},
+      {"id": "medicacion", "etiqueta": "Medicación que tomas ahora (y quién te la pauta)", "tipo": "texto_largo"},
+      {"id": "salud_fisica", "etiqueta": "Problemas de salud física importantes", "tipo": "texto_largo"},
+      {"id": "consumo", "etiqueta": "Alcohol u otras sustancias", "tipo": "opcion", "opciones": ["No consumo", "De forma ocasional", "Con frecuencia", "Prefiero hablarlo en sesión"]},
+      {"id": "convivencia", "etiqueta": "¿Con quién vives?", "tipo": "texto"},
+      {"id": "apoyos", "etiqueta": "Personas en las que puedes apoyarte", "tipo": "texto_largo"},
+      {"id": "que_espero", "etiqueta": "¿Qué te gustaría que fuera distinto al terminar la terapia?", "tipo": "texto_largo"}
+    ]
+  },
+  "A-COM-08": {
+    "titulo": "Mi paso de la semana",
+    "subtitulo": "Un paso concreto hacia el objetivo que acordamos.",
+    "modo": "entradas",
+    "intro": "Elige un paso pequeño y concreto (qué, cuándo, dónde). Al final de la semana, apunta si lo hiciste y qué pasó. Un paso no hecho también da información: apunta qué lo impidió.",
+    "campos": [
+      {"id": "objetivo", "etiqueta": "Objetivo", "tipo": "texto", "requerido": true},
+      {"id": "paso", "etiqueta": "Paso de esta semana", "tipo": "texto_largo", "requerido": true},
+      {"id": "hecho", "etiqueta": "¿Lo hiciste?", "tipo": "si_no"},
+      {"id": "que_paso", "etiqueta": "¿Qué pasó? ¿Qué lo hizo más fácil o más difícil?", "tipo": "texto_largo"},
+      {"id": "dificultad", "etiqueta": "¿Cuánto te costó?", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Nada", "Muchísimo"]}
+    ],
+    "metricas_extra": [{"id": "pct_pasos_hechos", "tipo": "proporcion_si", "campo": "hecho"}],
+    "mostrar": [{"metrica": "pct_pasos_hechos", "etiqueta": "Pasos hechos", "sufijo": " %"}]
+  },
+  "A-COM-VAL": {
+    "titulo": "Lo que el problema me quitó",
+    "subtitulo": "Para recuperar tu vida, no solo quitar síntomas.",
+    "modo": "ficha",
+    "intro": "Piensa en lo que dejaste de hacer o de disfrutar desde que empezó el problema. Para cada área, escribe qué te importa de ella y un primer paso concreto, con fecha.",
+    "campos": [
+      {"id": "relaciones", "etiqueta": "Relaciones (pareja, familia, amistades)", "tipo": "texto_largo"},
+      {"id": "trabajo_estudios", "etiqueta": "Trabajo o estudios", "tipo": "texto_largo"},
+      {"id": "ocio", "etiqueta": "Ocio, viajes, deporte", "tipo": "texto_largo"},
+      {"id": "autonomia", "etiqueta": "Autonomía y día a día", "tipo": "texto_largo"},
+      {"id": "primer_paso", "etiqueta": "El primer paso que voy a dar y cuándo", "tipo": "texto_largo", "requerido": true}
+    ]
+  }
+}
