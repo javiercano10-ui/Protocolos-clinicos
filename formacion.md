@@ -1,0 +1,125 @@
+# Hoja de ruta de formación para los protocolos
+
+2026-12-01 · @Javier
+
+Copia del documento original: https://claude.ai/artifact/9mksTfBfSQfEfDoogF82X5
+
+## Cómo usar esta hoja
+
+Para cada protocolo hay tres tipos de formación. Se marcan aquí como en la hoja de ruta de trastornos.
+
+| Tipo | Qué es | Cuándo hace falta |
+| --- | --- | --- |
+| Manual propio del protocolo | Un texto escrito para ti, en prosa, que explica cada técnica del protocolo: de dónde viene, por qué funciona, cómo se hace en sesión y qué errores evitar | Siempre. Se redacta en una conversación por protocolo |
+| Lecturas de referencia | El manual clínico del tratamiento núcleo y una o dos lecturas que explican su modelo | Siempre, antes de usar el protocolo con pacientes |
+| Formación acreditada | Cursos o certificaciones que el propio protocolo exige para una parte (por ejemplo, TFP, CBASP completo o EMDR) | Solo donde el protocolo lo marca como requisito |
+
+Orden recomendado: primero el manual propio, que da el mapa; después el manual clínico del núcleo, y la formación acreditada solo para lo que la exige. Empezar por los protocolos de los trastornos más frecuentes en tu consulta.
+
+Los manuales propios no sustituyen a la formación acreditada ni a la supervisión: son una guía de estudio y de consulta rápida.
+
+## Manual propio de cada protocolo
+
+Cada manual sigue la misma estructura, para que se puedan consultar igual:
+
+1. **Para qué sirve y cómo leerlo.** Relación con el protocolo y con el workflow del paciente.
+2. **El trastorno en dos páginas.** Qué lo mantiene, según el modelo que usa el núcleo.
+3. **Mapa del tratamiento.** Fases, objetivos y dónde entra cada técnica.
+4. **Una ficha por técnica** (núcleo y módulos):
+   - de dónde viene (autores, modelo, año);
+   - por qué funciona (mecanismo propuesto y nivel de evidencia, sin exagerarla);
+   - cómo se hace en sesión, paso a paso, con frases de ejemplo;
+   - qué tarea sale de ella (la pieza del workflow);
+   - errores frecuentes, señales de alarma y adaptaciones.
+5. **Casos ilustrativos ficticios** de inicio, atasco y cierre.
+6. **Seguridad y coordinación,** explicadas con ejemplos.
+7. **Glosario y lecturas,** con lo que conviene leer en el original.
+
+Checklist de manuales:
+
+- [ ] Manual del protocolo de trastorno depresivo mayor
+- [ ] Manual del protocolo de distimia
+- [ ] Manual del protocolo de trastorno de pánico
+- [ ] Manual del protocolo de TOC
+- [ ] Manual del protocolo de TLP
+- [ ] Manual del protocolo de TNP
+- [ ] Manual del protocolo de anorexia nerviosa
+
+Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
+
+## Checklist por protocolo
+
+Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que comprobar título, edición y si existe traducción antes de comprarlas.
+
+### Trastorno depresivo mayor
+
+- [ ] Martell, Dimidjian y Herman-Dunn. *Behavioral Activation for Depression: A Clinician’s Guide*. Guilford.
+- [ ] Beck, J. S. *Cognitive Behavior Therapy: Basics and Beyond* (3.ª ed.). Guilford.
+- [ ] Lejuez et al. (2011). Manual revisado de la BATD (BATD-R), *Behavior Modification*.
+- [ ] Si se quiere el núcleo alternativo: Weissman, Markowitz y Klerman. *The Guide to Interpersonal Psychotherapy*. Oxford. Y formación en TIP.
+- [ ] Módulos: Watkins. *Rumination-Focused Cognitive-Behavioral Therapy for Depression* (Guilford). Craske et al. *Positive Affect Treatment for Depression and Anxiety: Therapist Guide* (Oxford) (verificar).
+
+### Distimia
+
+- [ ] McCullough. *Treatment for Chronic Depression: Cognitive Behavioral Analysis System of Psychotherapy (CBASP)*. Guilford.
+- [ ] McCullough. *Skills Training Manual for Diagnosing and Treating Chronic Depression*. Guilford.
+- [ ] Formación acreditada en CBASP: necesaria para la implicación personal disciplinada y el ejercicio de discriminación interpersonal.
+
+### Trastorno de pánico
+
+- [ ] Craske y Barlow. *Mastery of Your Anxiety and Panic: Therapist Guide* (4.ª ed.). Oxford.
+- [ ] Craske et al. (2014). *Maximizing exposure therapy: an inhibitory learning approach*. Behaviour Research and Therapy.
+- [ ] Clark (1986). *A cognitive approach to panic*. Behaviour Research and Therapy.
+
+### TOC
+
+- [ ] Foa, Yadin y Lichner. *Exposure and Response (Ritual) Prevention for Obsessive-Compulsive Disorder: Therapist Guide* (2.ª ed.). Oxford.
+- [ ] Abramowitz y Jacoby. *Obsessive-Compulsive Disorder in Adults* (serie Advances in Psychotherapy). Hogrefe.
+- [ ] Para la ruta alternativa: O’Connor y Aardema. Manual clínico de la terapia basada en la inferencia (I-CBT) (verificar).
+
+### Trastorno límite de la personalidad
+
+- [ ] Gunderson y Links. *Handbook of Good Psychiatric Management for Borderline Personality Disorder*. American Psychiatric Publishing.
+- [ ] Linehan. *DBT Skills Training Manual* (2.ª ed.) y fichas de habilidades. Guilford.
+- [ ] Linehan. *Cognitive-Behavioral Treatment of Borderline Personality Disorder*. Guilford.
+- [ ] Stanley y Brown (2012). *Safety Planning Intervention*. Cognitive and Behavioral Practice.
+- [ ] Solo para la ruta TFP: Yeomans, Clarkin y Kernberg. *Transference-Focused Psychotherapy for Borderline Personality Disorder: A Clinical Guide*. Y formación acreditada con supervisión.
+
+### Trastorno narcisista de la personalidad
+
+- [ ] Ronningstam. *Identifying and Understanding the Narcissistic Personality*. Oxford.
+- [ ] Dimaggio, Montano, Popolo y Salvatore. *Metacognitive Interpersonal Therapy for Personality Disorders*. Routledge.
+- [ ] Choi-Kain y Gunderson (eds.). *Applications of Good Psychiatric Management for Borderline Personality Disorder*, capítulo de narcisismo (verificar).
+- [ ] Young, Klosko y Weishaar. *Schema Therapy: A Practitioner’s Guide*. Guilford.
+- [ ] Formación en GPM, MIT y modos de esquemas (ya en la hoja de ruta de trastornos). Para TFP-N: Diamond, Yeomans, Stern y Kernberg, manual de TFP para el narcisismo patológico (verificar).
+
+### Anorexia nerviosa
+
+- [ ] Fairburn. *Cognitive Behavior Therapy and Eating Disorders*. Guilford.
+- [ ] Schmidt, Startup y Treasure. Manual del modelo Maudsley (MANTRA) (verificar).
+- [ ] Manual o capítulo de referencia del SSCM (McIntosh y colaboradores) (verificar).
+- [ ] Royal College of Psychiatrists (2022). Guía MEED de urgencias médicas en trastornos de la conducta alimentaria.
+
+## Formación transversal de los módulos compartidos
+
+Los módulos se repiten entre protocolos, así que esta formación sirve para varios a la vez. Conviene un manual propio por módulo con la misma estructura de fichas, que los manuales de cada protocolo citan en lugar de repetir.
+
+| Módulo | Lectura de referencia | Formación acreditada | Manual propio |
+| --- | --- | --- | --- |
+| Autocompasión (M-AC) | Gilbert, *Compassion Focused Therapy: Distinctive Features* (Routledge); Neff y Germer, *The Mindful Self-Compassion Workbook* (Guilford) | No obligatoria | [ ] |
+| Aceptación y valores (M-EE) | Hayes, Strosahl y Wilson, *Acceptance and Commitment Therapy* (2.ª ed., Guilford) | No obligatoria | [ ] |
+| Habilidades DBT (M-DBT, M-DE, M-REG) | Linehan, *DBT Skills Training Manual* (2.ª ed.) | No para habilidades sueltas; sí para DBT completa | [ ] |
+| EMDR (M-EMDR) | Shapiro, *Eye Movement Desensitization and Reprocessing (EMDR) Therapy* (3.ª ed., Guilford); protocolo DeprEND para depresión (verificar dónde está publicado) | Sí: formación acreditada en EMDR | [ ] |
+| Lenguaje de partes (IFS) | Schwartz y Sweezy, *Internal Family Systems Therapy* (2.ª ed., Guilford) | No, mientras se use solo como lenguaje | [ ] |
+| Rumiación (M-RUM, M-PR) | Watkins, *Rumination-Focused CBT for Depression* (Guilford) | No | [ ] |
+| Insomnio (M-INS) | Perlis et al., *Cognitive Behavioral Treatment of Insomnia: A Session-by-Session Guide* (Springer) | No | [ ] |
+| Resolución de problemas | Nezu, Nezu y D’Zurilla, *Problem-Solving Therapy: A Treatment Manual* (Springer) | No | [ ] |
+| Prevención de recaídas con MBCT | Segal, Williams y Teasdale, *Mindfulness-Based Cognitive Therapy for Depression* (2.ª ed., Guilford) | Para impartirla en grupo, sí | [ ] |
+| Rupturas de alianza (M-RA) | Safran y Muran, *Negotiating the Therapeutic Alliance* (Guilford) | No | [ ] |
+| Plan de seguridad | Stanley y Brown (2012), *Safety Planning Intervention* | No | [ ] |
+
+## Notas sobre ediciones y verificación
+
+- Las obras están citadas sin búsqueda bibliográfica. Antes de comprarlas, comprueba la edición más reciente y si hay traducción al español. Las marcadas con (verificar) son las más inseguras.
+- Los manuales propios se basan en el protocolo y en su informe de investigación. Lo que el protocolo marca como pendiente de verificar sigue pendiente en el manual.
+- Esta hoja tiene copia en el repositorio (`formacion.md`), como la hoja de ruta de trastornos.
