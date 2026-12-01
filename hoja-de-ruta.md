@@ -2,7 +2,7 @@
 
 2026-11-30 · @Javier
 
-Estado de los 31 protocolos con ★. Cada día: una o dos investigaciones y uno o dos protocolos, en el orden de esta lista. La investigación de cada trastorno decide qué técnicas de tu caja de herramientas entran, en qué orden y con qué intensidad. No todas tienen que estar en todos los protocolos.
+Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno o dos protocolos, en el orden de esta lista. La investigación de cada trastorno decide qué técnicas de tu caja de herramientas entran, en qué orden y con qué intensidad. No todas tienen que estar en todos los protocolos.
 
 ## Tanda 1 · Tu caseload
 
@@ -39,6 +39,7 @@ Estado de los 31 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [ ] Insomnio
 - [ ] Duelo prolongado
 - [ ] Adaptativo
+- [ ] Síndrome de burnout (CIE-11 QD85: fenómeno ocupacional, no trastorno mental; diferenciar de depresión y adaptativo)
 - [ ] Estrés agudo
 
 ## Tanda 3 · Menos frecuentes

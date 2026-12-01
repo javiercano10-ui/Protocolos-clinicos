@@ -12,7 +12,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | `protocolos/` | Un archivo por protocolo, exportado del documento original |
 | `kit/` | Esquema JSON de cada protocolo para el Kit de Trazo (el mismo bloque que aparece al final de cada protocolo) |
 | `workflows/` | Workflow del paciente de cada protocolo (tests, tareas y materiales), para cargar en la cuenta privada de Trazo; el Kit solo lee el progreso |
-| `hoja-de-ruta.md` | Estado de los 31 protocolos previstos y tareas transversales |
+| `hoja-de-ruta.md` | Estado de los 32 protocolos previstos y tareas transversales |
 | `catalogo-instrumentos.md` | Instrumentos de evaluación, licencias y política de distribución en Trazo |
 | `REVISION.md` | Cómo revisar un protocolo |
 
