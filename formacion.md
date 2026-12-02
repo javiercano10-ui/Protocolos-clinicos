@@ -46,6 +46,7 @@ Checklist de manuales:
 - [ ] Manual del protocolo de anorexia nerviosa
 - [x] Manual del protocolo de síndrome de burnout ([enlace](https://claude.ai/artifact/9vyXdPwr8mtvpymWsu4wE4); en el repositorio, `manuales/08-burnout.md`)
 - [x] Manual del protocolo de trastorno de estrés postraumático ([enlace](https://claude.ai/artifact/5urMtCUrU521kQNzZMX8Hd); en el repositorio, `manuales/09-tept.md`)
+- [x] Manual del protocolo de trastorno de ansiedad generalizada ([enlace](https://claude.ai/artifact/2gF4cNKKuwCFvVLTDRcdUn); en el repositorio, `manuales/10-tag.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -123,6 +124,15 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Cloitre, Cohen y Koenen, *Treating Survivors of Childhood Abuse* (verificar edición) (STAIR; M-REG)
 - [ ] Sloan y Marx, *Written Exposure Therapy for PTSD* (formato breve)
 - [ ] Lecturas: guía APA 2025 del TEPT; De Jongh y colaboradores (2016) sobre TEPT complejo; Bohus y colaboradores (2020) sobre DBT-PTSD
+
+### Trastorno de ansiedad generalizada
+
+- [x] Manual del protocolo de TAG (formación propia)
+- [ ] Manual de TCC-IU de Dugas y Robichaud (verificar título) (núcleo)
+- [ ] Guía de Práctica Clínica del TAG en Atención Primaria (Ministerio de Sanidad/SESCS, 2024) y NICE CG113
+- [ ] Manual de ABBT de Roemer y Orsillo (verificar título) (núcleo alternativo ACT)
+- [ ] Wells, *Metacognitive Therapy for Anxiety and Depression* (Guilford, 2009), y formación específica en MCT si se quiere ofrecer como núcleo alternativo
+- [ ] Relajación aplicada (Öst; Borkovec): procedimiento para M-RELAX (fuente por verificar)
 
 ## Formación transversal de los módulos compartidos
 

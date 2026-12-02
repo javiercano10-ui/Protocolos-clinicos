@@ -197,6 +197,19 @@ El burnout (QD85) no es un trastorno mental: ninguna escala de burnout hace el d
 
 En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
+**Añadidos desde el protocolo de TAG**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| GAD-7 | Medida principal cada sesión; criterios de NHS Talking Therapies (mejoría fiable −4, recuperación < 8, empeoramiento +4) | Libre total | Global |
+| PSWQ / PSWQ-11 español | Preocupación, C0 y mensual | Original de dominio público según su autor; traducción española sin verificar | Privado hasta confirmar |
+| PSWQ-A | Preocupación en mayores | Sin verificar | Pendiente |
+| IUS-12 | Proceso de intolerancia a la incertidumbre | Sin verificar; sin validación española revisada por pares localizada | Pendiente; papel |
+| MCQ-30 | Proceso metacognitivo (solo si MCT) | Solo investigación y educación | Fuera |
+| Registro de preocupaciones; exposición en imaginación; relajación; preocupación aplazada | Medidas propias | Propias | Global |
+| M-RELAX · Relajación aplicada | Tensión muscular que impide el trabajo | — | Módulo |
+| M-POS · Preocupación pospuesta | Incontrolabilidad | — | Módulo |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.

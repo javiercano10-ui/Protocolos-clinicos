@@ -1,0 +1,572 @@
+{
+ "protocolo": "tag",
+ "version": 1,
+ "destino": {
+  "plataforma": "Trazo",
+  "cuenta": "privada_Javier",
+  "publicado": false,
+  "biblioteca_comun": false,
+  "kit": "solo_lee_progreso"
+ },
+ "nombre": "Trastorno de ansiedad generalizada",
+ "protocolo_ref": "protocolos/10-tag.md",
+ "notas": "Registro de preocupaciones en paralelo. GAD-7 de cada sesión como workflow de un paso hasta R1. Mientras el PSWQ no esté cargado, se pasa en papel. Experimentos y exposición se repiten (dosis).",
+ "workflows_trazo": [
+  {
+   "nombre": "TAG · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad)",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo)",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PSWQ (preocupación)",
+     "test_id": "pswq",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · GAD-7 de la sesión",
+   "descripcion": "Un paso: GAD-7 el día de la sesión o la víspera, hasta R1.",
+   "cuando_asignar": "cada_sesion",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad)",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · Registro de preocupaciones (8 semanas)",
+   "descripcion": "En paralelo a las fases 2-5.",
+   "cuando_asignar": "inicio_fase2",
+   "paralelo": true,
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupaciones · semana 1",
+     "pieza": "A-TAG-PREOC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupaciones · semana 2",
+     "pieza": "A-TAG-PREOC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupaciones · semana 3",
+     "pieza": "A-TAG-PREOC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupaciones · semana 4",
+     "pieza": "A-TAG-PREOC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupaciones · semana 5",
+     "pieza": "A-TAG-PREOC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupaciones · semana 6",
+     "pieza": "A-TAG-PREOC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupaciones · semana 7",
+     "pieza": "A-TAG-PREOC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupaciones · semana 8",
+     "pieza": "A-TAG-PREOC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · 1-2 · Entender la preocupación",
+   "descripcion": "Fases 1-2: psicoeducación.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La ansiedad generalizada: por qué te preocupas tanto",
+     "pieza": "D-TAG-01",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · 3 · Incertidumbre y conductas de seguridad",
+   "descripcion": "Fase 3: experimentos repetidos (la repetición es la dosis).",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Convivir con la incertidumbre",
+     "pieza": "D-TAG-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento con la incertidumbre · semana 1",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento con la incertidumbre · semana 2",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento con la incertidumbre · semana 3",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · 5 · Problemas reales y «¿y si…?»",
+   "descripcion": "Fase 5: resolución de problemas (tipo 1) y exposición en imaginación (tipo 2) diaria.",
+   "cuando_asignar": "inicio_fase5",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Problemas reales y «¿y si…?»: qué hacer con cada uno",
+     "pieza": "D-TAG-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "pieza": "A-MOD-PROB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Exposición al «¿y si…?» · semana 1",
+     "pieza": "A-TAG-EXPI",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Exposición al «¿y si…?» · semana 2",
+     "pieza": "A-TAG-EXPI",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Exposición al «¿y si…?» · semana 3",
+     "pieza": "A-TAG-EXPI",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · 6 · Prevención",
+   "descripcion": "Fase 6: plan escrito que se termina en sesión.",
+   "cuando_asignar": "inicio_fase6",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para mantener lo logrado",
+     "pieza": "A-TAG-PREV",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · Seguimiento 12 meses",
+   "descripcion": "GAD-7, PHQ-9, PSWQ y señales al mes y a los 3, 6 y 12 meses.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad) · 1 mes",
+     "test_id": "gad-7",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 1 mes",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PSWQ (preocupación) · 1 mes",
+     "test_id": "pswq",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 1 mes",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad) · 3 meses",
+     "test_id": "gad-7",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 3 meses",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PSWQ (preocupación) · 3 meses",
+     "test_id": "pswq",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 3 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad) · 6 meses",
+     "test_id": "gad-7",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 6 meses",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PSWQ (preocupación) · 6 meses",
+     "test_id": "pswq",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 6 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad) · 12 meses",
+     "test_id": "gad-7",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 12 meses",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PSWQ (preocupación) · 12 meses",
+     "test_id": "pswq",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 12 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · M-RELAX · Relajación aplicada",
+   "descripcion": "Módulo M-RELAX: práctica diaria por pasos.",
+   "cuando_asignar": "al_activar_M-RELAX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Relajación aplicada",
+     "pieza": "D-TAG-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica de relajación · semana 1",
+     "pieza": "A-TAG-RELAX",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica de relajación · semana 2",
+     "pieza": "A-TAG-RELAX",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica de relajación · semana 3",
+     "pieza": "A-TAG-RELAX",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica de relajación · semana 4",
+     "pieza": "A-TAG-RELAX",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · M-POS · Preocupación pospuesta",
+   "descripcion": "Módulo M-POS.",
+   "cuando_asignar": "al_activar_M-POS",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Aplazar la preocupación",
+     "pieza": "D-TAG-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupación aplazada · semana 1",
+     "pieza": "A-TAG-POS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupación aplazada · semana 2",
+     "pieza": "A-TAG-POS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de preocupación aplazada · semana 3",
+     "pieza": "A-TAG-POS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · M-INS · Insomnio",
+   "descripcion": "Módulo M-INS.",
+   "cuando_asignar": "al_activar_M-INS",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · línea base",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · semana 2",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · semana 3",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · M-EE · Aceptación y valores",
+   "descripcion": "Módulo M-EE, o núcleo alternativo ACT.",
+   "cuando_asignar": "al_activar_M-EE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar · semana 2",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar · semana 3",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · M-AC · Autocrítica",
+   "descripcion": "Módulo M-AC.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo · semana 2",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · M-EMDR · Entre sesiones",
+   "descripcion": "Módulo M-EMDR selectivo.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 1",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 2",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TAG · M-LAB · Trabajo",
+   "descripcion": "Módulo M-LAB.",
+   "cuando_asignar": "al_activar_M-LAB",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver al trabajo (o cambiarlo) paso a paso",
+     "pieza": "D-BRN-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de vuelta al trabajo",
+     "pieza": "A-BRN-RTW",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "pieza": "A-MOD-PROB",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 cada sesión o cada 2."
+  },
+  {
+   "id": "pswq_mensual",
+   "tipo": "test",
+   "test_id": "pswq",
+   "descripcion": "PSWQ mensual (cuando esté cargado)."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "IUS-12",
+   "motivo": "Licencia sin verificar",
+   "uso": "Papel"
+  },
+  {
+   "id": "MCQ-30",
+   "motivo": "Solo investigación y educación",
+   "uso": "Papel con permiso, si se usa MCT"
+  },
+  {
+   "id": "PSWQ-A",
+   "motivo": "Licencia sin verificar",
+   "uso": "Papel en mayores"
+  },
+  {
+   "id": "Sheehan",
+   "motivo": "Licencia sin verificar",
+   "uso": "Papel"
+  }
+ ]
+}

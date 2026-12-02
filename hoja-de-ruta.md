@@ -30,7 +30,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] Depresivo mayor (comparte base con distimia)
    - [x] Investigación avanzada hecha el 1 de diciembre
    - [x] Protocolo v1
-- [ ] TAG
+- [x] TAG
+  - [x] Investigación avanzada hecha el 2 de diciembre
+  - [x] Protocolo v1 (TCC como núcleo, ACT alternativa), workflow y manual del protocolo
 - [ ] Ansiedad social
 - [x] TEPT
   - [x] Investigación avanzada hecha el 2 de diciembre
@@ -107,3 +109,5 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] TEPT: conseguir el texto oficial español del PCL-5 y del ITQ para cargarlos; confirmar el uso del ITQ en software; pedir la CAPS-5 al National Center for PTSD si se quiere para informes
 - [ ] TEPT: verificar teléfonos y nombres de los recursos de Murcia (red CAVI, centro de crisis de violencia sexual, oficinas de víctimas) antes de ponerlos en materiales para pacientes
 - [ ] Workflow de TEPT (workflows/09): 14 workflows, 4 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
+- [ ] TAG: conseguir el texto oficial del PSWQ-11 español y confirmar los derechos de la traducción; verificar licencias de IUS-12 y PSWQ-A
+- [ ] Workflow de TAG (workflows/10): 15 workflows, 5 documentos y 5 apps nuevas; revisar su texto clínico antes de usarlo con pacientes

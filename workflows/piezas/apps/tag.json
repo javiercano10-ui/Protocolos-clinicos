@@ -1,0 +1,97 @@
+{
+  "A-TAG-PREOC": {
+    "titulo": "Registro de preocupaciones",
+    "subtitulo": "Dos minutos al día para conocer tus preocupaciones.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Apunta las preocupaciones principales de cada día.\n- **Tipo 1:** problema real de hoy en el que puedes hacer algo.\n- **Tipo 2:** «¿y si…?» sobre algo que podría pasar o que no depende de ti.\n- Apunta también si buscaste que te tranquilizaran o comprobaste algo.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "tema", "etiqueta": "Sobre qué me preocupé", "corta": "Tema", "tipo": "texto", "requerido": true},
+      {"id": "tipo", "etiqueta": "Tipo de preocupación", "corta": "Tipo", "tipo": "opcion", "opciones": ["Problema real de hoy", "¿Y si…? (hipotético)", "No lo sé"]},
+      {"id": "ansiedad", "etiqueta": "Ansiedad máxima", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "tiempo", "etiqueta": "Tiempo aproximado preocupándome (minutos)", "tipo": "numero", "min": 0},
+      {"id": "busque_seguridad", "etiqueta": "¿Busqué que me tranquilizaran, comprobé o busqué en internet?", "corta": "Busqué seguridad", "tipo": "si_no"},
+      {"id": "que_hice", "etiqueta": "Qué hice", "tipo": "texto"}
+    ],
+    "metricas_extra": [{"id": "pct_busque_seguridad", "tipo": "proporcion_si", "campo": "busque_seguridad"}],
+    "mostrar": [
+      {"metrica": "dias_registrados", "etiqueta": "Días registrados"},
+      {"metrica": "ansiedad_media", "etiqueta": "Ansiedad media"},
+      {"metrica": "pct_busque_seguridad", "etiqueta": "Veces que busqué seguridad", "sufijo": " %"}
+    ]
+  },
+  "A-TAG-EXPI": {
+    "titulo": "Exposición al «¿y si…?»",
+    "subtitulo": "Práctica diaria con tu guion.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Lee o escucha tu guion cada día unos 20-30 minutos, sin intentar tranquilizarte ni convencerte de que no pasará.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "minutos", "etiqueta": "Minutos de práctica", "tipo": "numero", "min": 0},
+      {"id": "ansiedad_inicio", "etiqueta": "Ansiedad al empezar", "corta": "Inicio", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "ansiedad_pico", "etiqueta": "Ansiedad en el peor momento", "corta": "Pico", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "ansiedad_final", "etiqueta": "Ansiedad al terminar", "corta": "Final", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "me_tranquilice", "etiqueta": "¿Intenté tranquilizarme o distraerme durante la práctica?", "corta": "Me tranquilicé", "tipo": "si_no"},
+      {"id": "nota", "etiqueta": "Qué noté o aprendí", "tipo": "texto"}
+    ],
+    "mostrar": [
+      {"metrica": "dias_registrados", "etiqueta": "Días de práctica"},
+      {"metrica": "ansiedad_pico_media", "etiqueta": "Ansiedad media en el pico"},
+      {"metrica": "ansiedad_final_media", "etiqueta": "Ansiedad media al terminar"}
+    ]
+  },
+  "A-TAG-RELAX": {
+    "titulo": "Práctica de relajación",
+    "subtitulo": "Un registro por práctica.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Apunta cada práctica: qué paso hiciste y tu tensión antes y después (0 = nada, 10 = máxima).",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "paso", "etiqueta": "Paso que practiqué", "corta": "Paso", "tipo": "opcion", "opciones": ["Tensar y soltar", "Solo soltar", "Con una palabra", "Relajación rápida", "Aplicada en una situación real"]},
+      {"id": "minutos", "etiqueta": "Minutos", "tipo": "numero", "min": 0},
+      {"id": "tension_antes", "etiqueta": "Tensión antes", "corta": "Antes", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "tension_despues", "etiqueta": "Tensión después", "corta": "Después", "tipo": "escala", "min": 0, "max": 10}
+    ],
+    "mostrar": [
+      {"metrica": "dias_registrados", "etiqueta": "Días con práctica"},
+      {"metrica": "tension_antes_media", "etiqueta": "Tensión media antes"},
+      {"metrica": "tension_despues_media", "etiqueta": "Tensión media después"}
+    ]
+  },
+  "A-TAG-POS": {
+    "titulo": "Registro de preocupación aplazada",
+    "subtitulo": "Una entrada al final del día.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Al final de tu momento de preocupación, apunta cómo fue el día.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "aplazadas", "etiqueta": "Preocupaciones que conseguí aplazar", "corta": "Aplazadas", "tipo": "numero", "min": 0},
+      {"id": "no_aplazadas", "etiqueta": "Preocupaciones que no pude aplazar", "corta": "No aplazadas", "tipo": "numero", "min": 0},
+      {"id": "hice_momento", "etiqueta": "¿Hice mi momento de preocupación?", "corta": "Momento hecho", "tipo": "si_no"},
+      {"id": "control", "etiqueta": "Cuánto control sentí sobre la preocupación hoy", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Ninguno", "Total"]}
+    ],
+    "mostrar": [
+      {"metrica": "dias_registrados", "etiqueta": "Días registrados"},
+      {"metrica": "aplazadas_media", "etiqueta": "Aplazadas por día"},
+      {"metrica": "control_media", "etiqueta": "Control medio"}
+    ]
+  },
+  "A-TAG-PREV": {
+    "titulo": "Mi plan para mantener lo logrado",
+    "subtitulo": "Lo terminamos juntos en sesión.",
+    "modo": "ficha",
+    "intro": "Volver a preocuparte en épocas difíciles no es una recaída: es esperable. Este plan te ayuda a notar a tiempo si la ansiedad vuelve a tomar el control.",
+    "campos": [
+      {"id": "lo_logrado", "etiqueta": "Lo que he conseguido", "tipo": "texto_largo"},
+      {"id": "habilidades", "etiqueta": "Lo que me funciona (experimentos con la incertidumbre, resolver problemas, aplazar, relajación)", "tipo": "texto_largo"},
+      {"id": "senales", "etiqueta": "Mis señales de aviso (vuelvo a preguntar o comprobar, me sobrepreparo, duermo mal)", "tipo": "texto_largo"},
+      {"id": "situaciones", "etiqueta": "Situaciones previsibles de más preocupación", "tipo": "texto_largo"},
+      {"id": "plan", "etiqueta": "Qué haré si aparecen las señales", "tipo": "texto_largo"},
+      {"id": "como_volver", "etiqueta": "Cuándo pediré ayuda", "tipo": "texto_largo"}
+    ]
+  }
+}
