@@ -626,6 +626,27 @@
    "protocolos": [
     "12-agorafobia"
    ]
+  },
+  {
+   "id": "apa-fobia-especifica",
+   "nombre": "Gravedad de la fobia específica (APA)",
+   "ambito": "fuera",
+   "estado": "papel_hasta_permiso_APA",
+   "licencia": "La APA permite uso clínico en papel o sistema propio; pide permiso para app comercial, traducción o modificación",
+   "uso": "Papel",
+   "protocolos": [
+    "13-fobia-especifica"
+   ]
+  },
+  {
+   "id": "fobia-cuestionarios-por-tipo",
+   "nombre": "Cuestionarios por tipo de fobia (FSQ, SPQ, ansiedad dental, EmetQ-13, sangre-inyección)",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "13-fobia-especifica"
+   ]
   }
  ]
 }

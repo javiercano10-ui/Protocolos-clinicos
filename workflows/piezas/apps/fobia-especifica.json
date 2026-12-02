@@ -1,0 +1,58 @@
+{
+ "A-FOB-SEM": {
+  "titulo": "Mi semana con el miedo",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "Esto necesita atención",
+  "aviso_riesgo": "- Si te has desmayado y te has golpeado la cabeza, te cuesta despertar del todo o notas dolor en el pecho: **112** o urgencias ahora.\n- Si fue un desmayo breve sin golpe: **avisa a tu médico** y cuéntamelo en la próxima sesión.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa en tu semana y en aquello a lo que tienes miedo. Nos sirve para ver juntos cómo cambia; no es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Semana del", "tipo": "fecha"},
+   {"id": "me_acerque", "etiqueta": "Veces que me acerqué a lo que temo a propósito", "corta": "Me acerqué", "tipo": "numero", "min": 0},
+   {"id": "evite", "etiqueta": "Veces que lo evité o me fui", "corta": "Evité", "tipo": "numero", "min": 0},
+   {"id": "lo_mas_cerca", "etiqueta": "Lo más cerca que llegué", "corta": "Lo más cerca", "tipo": "texto"},
+   {"id": "miedo", "etiqueta": "Miedo en el peor momento", "corta": "Miedo", "tipo": "escala", "min": 0, "max": 10},
+   {"id": "seguridad", "etiqueta": "¿Usé alguna protección (no mirar, distraerme, ir acompañado, tomar algo antes)?", "corta": "Protecciones", "tipo": "si_no"},
+   {"id": "desmayo", "etiqueta": "¿Me he desmayado o casi desmayado esta semana?", "corta": "Desmayo", "tipo": "opcion", "opciones": ["No", "Casi me desmayo", "Me desmayé sin golpearme", "Me desmayé y me golpeé"], "riesgo": {"opciones": ["Me desmayé sin golpearme", "Me desmayé y me golpeé"]}}
+  ],
+  "metricas_extra": [{"id": "pct_protecciones", "tipo": "proporcion_si", "campo": "seguridad"}],
+  "mostrar": [
+   {"metrica": "entradas", "etiqueta": "Semanas registradas"},
+   {"metrica": "me_acerque_media", "etiqueta": "Veces que me acerqué por semana"},
+   {"metrica": "evite_media", "etiqueta": "Veces que evité por semana"}
+  ]
+ },
+ "A-FOB-TA": {
+  "titulo": "Práctica de tensión aplicada",
+  "subtitulo": "Un registro por práctica.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Practica cada día como te enseñé: tensa brazos, piernas y tronco unos 10-15 segundos, hasta notar calor en la cara, y suelta sin relajarte del todo. Repite varias veces. Si tienes un problema de corazón o tensión alta, pregúntalo antes a tu médico.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+   {"id": "repeticiones", "etiqueta": "Repeticiones", "tipo": "numero", "min": 0},
+   {"id": "donde", "etiqueta": "Dónde la practiqué", "corta": "Dónde", "tipo": "opcion", "opciones": ["En casa, sin nada delante", "Mirando fotos o vídeos", "Ante algo real (análisis, herida, aguja)"]},
+   {"id": "mareo", "etiqueta": "Mareo máximo", "corta": "Mareo", "tipo": "escala", "min": 0, "max": 10},
+   {"id": "nota", "etiqueta": "Qué noté", "tipo": "texto"}
+  ],
+  "mostrar": [
+   {"metrica": "dias_registrados", "etiqueta": "Días de práctica"},
+   {"metrica": "mareo_media", "etiqueta": "Mareo medio"}
+  ]
+ },
+ "A-FOB-PREV": {
+  "titulo": "Mi plan para no perder lo ganado",
+  "subtitulo": "Lo terminamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Después de un tiempo sin contacto, el miedo puede volver un poco. Es normal y no significa empezar de cero. Este plan te ayuda a seguir practicando.",
+  "campos": [
+   {"id": "lo_conseguido", "etiqueta": "Lo que he conseguido", "tipo": "texto_largo"},
+   {"id": "lo_aprendido", "etiqueta": "Lo que he aprendido sobre mi miedo", "tipo": "texto_largo"},
+   {"id": "practica", "etiqueta": "Cómo seguiré practicando (qué, cada cuánto, en qué sitios distintos)", "tipo": "texto_largo"},
+   {"id": "proximo", "etiqueta": "Mi próximo objetivo (vacuna, dentista, vuelo, excursión…)", "tipo": "texto_largo"},
+   {"id": "si_vuelve", "etiqueta": "Qué haré si vuelve el miedo", "tipo": "texto_largo"},
+   {"id": "como_volver", "etiqueta": "Cuándo pediré una sesión de refuerzo", "tipo": "texto_largo"}
+  ]
+ }
+}

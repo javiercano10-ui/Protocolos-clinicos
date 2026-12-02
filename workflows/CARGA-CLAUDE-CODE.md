@@ -67,6 +67,7 @@ Cada archivo de `carga/` es una transacción: borra los workflows de la cuenta c
 | Burnout | bat-12, phq-9, gad-7 | bat-12 privado (texto de la versión española de *Current Psychology*, 2025; sin modificar). Pasa a global solo si los autores confirman el uso en software comercial |
 | TEPT | pcl-5, phq-9, itq, des-b | pcl-5 y des-b globales por cargar; itq privado (pasa a global si se confirma su uso en software) |
 | TAG | gad-7, phq-9, pswq | pswq privado (PSWQ-11 español; confirmar derechos de la traducción) |
+| Fobia específica | phq-9 | Ninguno nuevo en Trazo: la medida APA, en papel hasta tener permiso; BAT en sesión |
 | Agorafobia | apa-agorafobia, phq-9, pdss-sr (si hay pánico) | apa-agorafobia y pdss-sr privados, ya en la lista; Mobility Inventory en papel |
 | Ansiedad social | phq-9 | Ninguno nuevo en Trazo: SPIN y LSAS-SR tienen copyright y van en papel solo con permiso |
 

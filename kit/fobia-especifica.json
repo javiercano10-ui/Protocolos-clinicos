@@ -1,0 +1,662 @@
+{
+ "trastorno": "fobia_especifica",
+ "version": "1",
+ "nombre": "Fobia específica",
+ "codigo": [
+  "F40.2 (CIE-10)",
+  "6B03 (CIE-11)",
+  "300.29 (DSM-5-TR)"
+ ],
+ "tipos_DSM": [
+  "animal",
+  "entorno_natural",
+  "sangre_inyeccion_dano",
+  "situacional",
+  "otro"
+ ],
+ "CIE11_sin_subtipos": true,
+ "investigacion": "busqueda_propia_12_busquedas_no_investigacion_avanzada",
+ "poblacion": {
+  "edad": "adultos",
+  "ambito": "ambulatorio_privado",
+  "terapeutas": 1
+ },
+ "asignacion": {
+  "decide": "clinico",
+  "por": "encaje_clinico",
+  "requiere_diagnostico_completo": false,
+  "estado_diagnostico": [
+   "completo",
+   "subumbral",
+   "pendiente_de_aclarar"
+  ],
+  "registrar": [
+   "estado_diagnostico",
+   "motivo_encaje"
+  ],
+  "kit_propone_salida_por_criterios_no_cumplidos": false,
+  "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+  "remision_diagnostica_solo_si_completo_al_inicio": true,
+  "sistema_diagnostico": {
+   "registrar": "DSM-5-TR_con_tipo_o_CIE-11",
+   "remision_mismo_sistema": true
+  },
+  "encaje": [
+   {
+    "si": "fobia_especifica",
+    "protocolo": "fobia_especifica"
+   },
+   {
+    "si": "subumbral_con_evitacion",
+    "protocolo": "fobia_especifica",
+    "version": "objetivos_y_dosis_individuales"
+   }
+  ],
+  "derivaciones_por_encaje": [
+   {
+    "si": "varias_situaciones_miedo_a_no_escapar",
+    "protocolo": "agorafobia"
+   },
+   {
+    "si": "miedo_a_sensaciones_o_ataques",
+    "protocolo": "panico"
+   },
+   {
+    "si": "claves_trauma_con_TEPT",
+    "protocolo": "tept"
+   },
+   {
+    "si": "vomito_o_atragantamiento_con_restriccion",
+    "accion": "valoracion_medica_y_diferencial_TCA_antes_de_exponer"
+   },
+   {
+    "si": "contaminacion_con_rituales",
+    "protocolo": "toc"
+   }
+  ]
+ },
+ "precedencia": {
+  "sobre": "catalogo_instrumentos",
+  "campos": [
+   "principal",
+   "modalidad",
+   "cadencia",
+   "criterios",
+   "alertas"
+  ],
+  "no_importar": [
+   "alerta_inmediata_item9_catalogo",
+   "criterios_genericos_cambio_fiable_catalogo"
+  ]
+ },
+ "decisiones": {
+  "modo": "propuesta_pendiente_aprobacion_clinica",
+  "registrar": [
+   "motivo",
+   "aprobado_por",
+   "fecha_revision"
+  ],
+  "excepcion_seguridad": true
+ },
+ "derecho_a_parar": {
+  "en_cualquier_momento": true,
+  "sesion_cierre_obligatoria": false,
+  "ofrecer": [
+   "sesion_final_opcional",
+   "informe_con_plan_seguridad_y_como_volver"
+  ],
+  "dentro_de_un_ensayo": true,
+  "pactar_antes_en_sesion_unica": true
+ },
+ "seguridad": {
+  "estratificacion_por_escalas": false,
+  "formulacion_riesgo_cada_valoracion": true,
+  "preguntar_directo": [
+   "ideacion",
+   "intencion",
+   "planes",
+   "intentos",
+   "autolesion",
+   "acceso_medios_incluida_medicacion",
+   "consumo",
+   "agitacion_inicio_antidepresivo",
+   "psicosis",
+   "hipomania",
+   "riesgo_a_otros",
+   "hijos_a_cargo"
+  ],
+  "item9_PHQ9": {
+   "si": "> 0",
+   "accion": "valoracion_misma_sesion",
+   "es_puntuacion_riesgo": false,
+   "cero_descarta": false
+  },
+  "plan_seguridad": {
+   "modelo": "Stanley_Brown",
+   "cuando": "primera_sesion_si_ideacion_o_autolesion",
+   "incluye_medicacion_en_casa": true
+  },
+  "tras_autolesion": {
+   "si_preocupacion_persistente": {
+    "seguimiento_max_horas": 48,
+    "fuente": "NICE_NG225"
+   },
+   "atencion_fisica_urgente": "la_necesaria_112_si_procede",
+   "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
+   "urgencia_no_espera_48h": true
+  },
+  "recursos": {
+   "emergencia": "112",
+   "apoyo": "024"
+  },
+  "no_excluir_ni_derivar_por_etiqueta": true,
+  "circuito_alertas": "comun_TLP_v3.1",
+  "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
+  "consentimiento": [
+   "diagnostico_y_estado",
+   "alternativas",
+   "duracion_estimada",
+   "resultado_no_garantizado",
+   "coordinacion_medico",
+   "que_hace_el_kit",
+   "derecho_a_parar"
+  ],
+  "deterioro_no_espera_umbral": true,
+  "desmayo_SID": {
+   "preguntar_siempre": true,
+   "si_historia": [
+    "tension_aplicada",
+    "exposicion_sentado_o_recostado_al_inicio",
+    "no_de_pie_sin_apoyo",
+    "no_conducir_tras_sesion_intensa"
+   ],
+   "valoracion_medica_si": [
+    "desmayo_sin_desencadenante",
+    "cardiopatia",
+    "convulsiones"
+   ]
+  },
+  "estimulos_reales": "sin_peligro_objetivo_animales_manejados_por_profesionales_alturas_con_barandilla_agujas_con_personal_sanitario",
+  "sesiones_fuera_consulta": {
+   "consentimiento_especifico": [
+    "lugar",
+    "duracion",
+    "privacidad",
+    "plan_crisis_o_problema_medico"
+   ],
+   "registro": true,
+   "seguro_y_colegio": "pendiente_verificar",
+   "terapeuta_no_conduce_ni_transporta": true
+  },
+  "benzodiacepinas": "conducta_de_seguridad_coordinar_con_prescriptor_sedacion_urgente_la_decide_el_medico",
+  "registro_efectos_adversos": [
+   "desmayo_y_lesion",
+   "crisis_intensa_en_ensayo",
+   "empeoramiento_evitacion",
+   "abandono_con_motivo"
+  ]
+ },
+ "nucleo": {
+  "por_defecto": "exposicion_in_vivo_con_modelado_participante",
+  "marco": "aprendizaje_inhibitorio",
+  "formatos": [
+   {
+    "id": "sesion_unica_OST",
+    "duracion_max_horas": 3,
+    "si": [
+     "fobia_circunscrita",
+     "estimulo_disponible",
+     "preferencia"
+    ]
+   },
+   {
+    "id": "varias_sesiones",
+    "sesiones": [
+     4,
+     8
+    ],
+    "si": [
+     "estimulo_no_disponible_en_una_sesion",
+     "varias_fobias",
+     "comorbilidad",
+     "emetofobia",
+     "preferencia"
+    ]
+   }
+  ],
+  "formatos_equivalentes_demostrados": false,
+  "alternativas": [
+   {
+    "id": "EMDR_protocolo_fobias_de_Jongh",
+    "si": [
+     "origen_en_suceso_concreto_con_recuerdo_activo",
+     "rechazo_informado_exposicion"
+    ],
+    "seguido_de": "exposicion_in_vivo",
+    "respaldo": "un_ECA_dental_n31_frente_lista_espera_menor_que_exposicion"
+   }
+  ]
+ },
+ "rutas_por_tipo": {
+  "sangre_inyeccion_dano": [
+   "M-TA_si_desmayo",
+   "exposicion_sentado",
+   "procedimiento_real_coordinado"
+  ],
+  "dental": [
+   "dentista_colaborador",
+   "EMDR_si_origen_traumatico"
+  ],
+  "vomito": [
+   "varias_sesiones_aprox_12",
+   "imagenes_y_recuerdos",
+   "descartar_restriccion"
+  ],
+  "atragantamiento": [
+   "valoracion_deglucion",
+   "diferencial_TCA",
+   "texturas_graduadas"
+  ],
+  "volar_alturas_cerrados_conducir": [
+   "varias_sesiones",
+   "pasos_previos",
+   "estimulo_real",
+   "seguridad_fisica"
+  ]
+ },
+ "dosis": {
+  "tipo": "horizonte",
+  "sesion_unica": "hasta_3h_mas_1_2_revision",
+  "varias": [
+   4,
+   8
+  ],
+  "emetofobia": "aprox_12_de_1h"
+ },
+ "farmaco": {
+  "papel_establecido": false,
+  "benzodiacepinas": "pueden_interferir",
+  "d_cicloserina": "experimental_no_disponible"
+ },
+ "instrumentos": {
+  "principal": {
+   "id": "BAT_idiografico",
+   "registrar": [
+    "pasos",
+    "paso_mas_alto",
+    "miedo_0_100",
+    "expectativa_0_100"
+   ]
+  },
+  "gravedad": {
+   "id": "apa-fobia-especifica",
+   "ambito": "papel_hasta_permiso_APA_para_Trazo",
+   "frecuencia": [
+    "C0",
+    "C1",
+    "C2",
+    "seguimientos"
+   ],
+   "corte_clinico": "no_validado",
+   "validacion_espanola": "no_localizada"
+  },
+  "especificos_opcionales": {
+   "id": [
+    "FSQ",
+    "SPQ",
+    "ansiedad_dental",
+    "EmetQ-13",
+    "sangre_inyeccion"
+   ],
+   "uso": "papel_solo_con_permiso",
+   "licencias": "sin_verificar"
+  },
+  "depresion": {
+   "id": "PHQ-9",
+   "ambito": "global",
+   "frecuencia": "C0_y_si_comorbilidad"
+  },
+  "proceso": {
+   "id": [
+    "A-FOB-SEM",
+    "A-PAN-EXP",
+    "A-FOB-TA"
+   ]
+  },
+  "reglas": {
+   "reglas_propias_de_cada_instrumento": true,
+   "faltante_no_es_cero": true,
+   "no_empalmar": true,
+   "registrar": [
+    "version",
+    "idioma",
+    "denominador"
+   ]
+  }
+ },
+ "sintomas_probables": [
+  {
+   "prioridad": 0,
+   "sintoma": "riesgo_suicida",
+   "accion": "puerta_seguridad"
+  },
+  {
+   "prioridad": 1,
+   "sintoma": "desmayo_SID",
+   "accion": "M-TA"
+  },
+  {
+   "prioridad": 2,
+   "sintoma": "restriccion_alimentaria",
+   "accion": "valoracion_medica_diferencial_TCA"
+  },
+  {
+   "prioridad": 3,
+   "sintoma": "procedimiento_necesario_evitado",
+   "accion": "M-MED"
+  },
+  {
+   "prioridad": 4,
+   "sintoma": "origen_en_suceso_con_recuerdo_activo",
+   "accion": "M-EMDR"
+  },
+  {
+   "prioridad": 5,
+   "sintoma": "conductas_seguridad",
+   "accion": "nucleo"
+  },
+  {
+   "prioridad": 6,
+   "sintoma": "asco_intenso",
+   "accion": "nucleo_exposicion_asco"
+  },
+  {
+   "prioridad": 7,
+   "sintoma": "varias_fobias_o_comorbilidad",
+   "accion": "varias_sesiones_o_protocolo_correspondiente"
+  }
+ ],
+ "fases": [
+  {
+   "n": 1,
+   "nombre": "evaluacion_preparacion",
+   "sesiones_estimadas": [
+    1,
+    1
+   ],
+   "insercion": [
+    "M-TA",
+    "M-MED"
+   ]
+  },
+  {
+   "n": "2a",
+   "nombre": "sesion_unica_prolongada",
+   "horas_max": 3
+  },
+  {
+   "n": "2b",
+   "nombre": "varias_sesiones",
+   "sesiones_estimadas": [
+    4,
+    8
+   ],
+   "insercion": [
+    "M-TA",
+    "M-EMDR"
+   ]
+  },
+  {
+   "n": 3,
+   "nombre": "mantenimiento_autoexposicion",
+   "sesiones_estimadas": [
+    1,
+    2
+   ]
+  }
+ ],
+ "regla_inicio_modulos": {
+  "excepciones_desde_inicio": [
+   "M-TA_si_desmayo",
+   "M-MED"
+  ],
+  "resto": "tras_revisar_dosis_fidelidad_diseno"
+ },
+ "max_modulos_activos": {
+  "n": 2,
+  "nota": "activos_no_simultaneos_alternar"
+ },
+ "complementos": [
+  {
+   "id": "M-TA",
+   "indicacion": "SID_con_desmayo_o_casi_desmayo",
+   "procedimiento": "tension_aplicada_10_15s_practica_diaria",
+   "medida": {
+    "id": [
+     "desmayos",
+     "paso_BAT"
+    ]
+   },
+   "revision": "cada_sesion",
+   "salida": [
+    "exposicion_sin_desmayo"
+   ],
+   "evidencia": "ensayos_Ost_cifras_pendientes_revision_critica_Ritz_2010"
+  },
+  {
+   "id": "M-MED",
+   "indicacion": "procedimiento_evitado_sintomas_medicos_restriccion",
+   "procedimiento": "coordinar_e_incluir_procedimiento_real",
+   "medida": {
+    "id": [
+     "procedimiento_hecho"
+    ]
+   },
+   "salida": [
+    "procedimiento_realizado_o_fecha"
+   ],
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-EMDR",
+   "indicacion": "recuerdo_de_origen_activo",
+   "procedimiento": "protocolo_fobias_de_Jongh_seguido_de_exposicion",
+   "medida": {
+    "id": [
+     "malestar_recuerdo_0_10",
+     "BAT"
+    ]
+   },
+   "revision": "2_3_sesiones",
+   "salida": [
+    "malestar_bajo_y_avance_BAT",
+    "sin_cambio"
+   ],
+   "evidencia": "ECA_dental_n31_frente_lista_espera"
+  },
+  {
+   "id": "M-DEP",
+   "indicacion": "PHQ9_>=10_no_baja",
+   "procedimiento": "activacion_conductual_o_protocolo_depresion",
+   "medida": {
+    "id": [
+     "PHQ-9"
+    ]
+   },
+   "revision": "4_sesiones",
+   "salida": [
+    "PHQ9_<10",
+    "cambio"
+   ],
+   "evidencia": "extrapolacion"
+  }
+ ],
+ "lenguaje_formulacion": {
+  "id": "partes_IFS",
+  "horas_propias": 0,
+  "veto_sobre_nucleo_o_plan_seguridad": false,
+  "permiso_a_partes": false,
+  "busqueda_dirigida_recuerdos": false
+ },
+ "progreso": {
+  "dimensiones": [
+   "aprendizaje",
+   "conducta",
+   "sintomas",
+   "funcionalidad"
+  ],
+  "aprendizaje_mide": [
+   "expectativa_antes_despues"
+  ],
+  "conducta_mide": [
+   "BAT_paso_mas_alto",
+   "evitaciones_semana"
+  ],
+  "sintomas_mide": [
+   "apa-fobia-especifica",
+   "miedo_BAT"
+  ],
+  "funcionalidad_mide": [
+   "objetivos_funcionales"
+  ]
+ },
+ "criterios": {
+  "tipo": "convenciones_locales",
+  "respuesta": "paso_mas_alto_BAT_u_objetivo_sin_conductas_seguridad_con_expectativa_menor",
+  "resultado_mixto": true,
+  "escala": "descriptiva_sin_RCI",
+  "remision_diagnostica": {
+   "metodo": "entrevista",
+   "mismo_sistema": true,
+   "solo_si_completo_al_inicio": true
+  }
+ },
+ "revision_sin_cambio": {
+  "orden": [
+   "seguridad_causa_medica",
+   "dosis",
+   "fidelidad",
+   "diseno",
+   "asco_o_desmayo_sin_tratar",
+   "cambio_formato_o_EMDR_o_derivacion"
+  ]
+ },
+ "reentrada": {
+  "si": [
+   "vuelve_la_evitacion_del_estimulo_u_objetivo"
+  ],
+  "accion": "sesion_refuerzo",
+  "naturaleza": "convencion_de_apoyo_no_obligacion",
+  "vuelta_del_miedo_esperable": true
+ },
+ "checkpoints": [
+  {
+   "id": "C0",
+   "instrumentos": [
+    "estado_diagnostico",
+    "BAT",
+    "apa-fobia-especifica_papel",
+    "PHQ-9",
+    "objetivos",
+    "historia_desmayos"
+   ]
+  },
+  {
+   "id": "durante_exposicion",
+   "instrumentos": [
+    "miedo_y_expectativa_por_paso"
+   ]
+  },
+  {
+   "id": "C1",
+   "cuando": "tras_sesion_unica_o_sesion_3_4",
+   "instrumentos": [
+    "BAT",
+    "apa-fobia-especifica",
+    "A-FOB-SEM",
+    "dosis_real"
+   ]
+  },
+  {
+   "id": "C2",
+   "instrumentos": [
+    "BAT",
+    "apa-fobia-especifica",
+    "objetivos"
+   ]
+  },
+  {
+   "id": "C3",
+   "cuando": "modulo"
+  },
+  {
+   "id": "C4_C5",
+   "meses": [
+    1,
+    6
+   ],
+   "instrumentos": [
+    "BAT_u_objetivo",
+    "apa-fobia-especifica",
+    "A-FOB-SEM"
+   ]
+  }
+ ],
+ "grafico_paciente": [
+  "BAT_paso_mas_alto"
+ ],
+ "publicacion_paciente": "tras_revision_clinico",
+ "alertas": [
+  {
+   "si": "PHQ-9.item9 > 0",
+   "accion": "valoracion_misma_sesion",
+   "circuito": "comun_TLP_v3.1",
+   "estado": "desactivada_hasta_simulaciones"
+  },
+  {
+   "si": "A-FOB-SEM.desmayo_con_golpe",
+   "accion": "revisar_al_empezar_sesion",
+   "estado": "desactivada_hasta_simulaciones"
+  }
+ ],
+ "portal_no_vigilado_visible": true,
+ "derivaciones": [
+  {
+   "id": "centro_salud_dentista",
+   "si": [
+    "procedimiento_evitado"
+   ]
+  },
+  {
+   "id": "medicina_cardiologia",
+   "si": [
+    "desmayo_sin_desencadenante",
+    "cardiopatia",
+    "convulsiones"
+   ]
+  },
+  {
+   "id": "TCA",
+   "si": [
+    "restriccion_alimentaria"
+   ]
+  },
+  {
+   "id": "prescriptor",
+   "si": [
+    "benzodiacepinas"
+   ]
+  }
+ ],
+ "fuera_del_protocolo": [
+  "farmacos_como_tratamiento",
+  "d_cicloserina",
+  "realidad_virtual_no_disponible",
+  "relajacion_o_respiracion_cuando_neutralizan",
+  "somatico_polivagal",
+  "DBT",
+  "TFP",
+  "IFS_como_tratamiento",
+  "ACT_como_nucleo"
+ ]
+}

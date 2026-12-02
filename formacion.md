@@ -49,6 +49,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno de ansiedad generalizada ([enlace](https://claude.ai/artifact/2gF4cNKKuwCFvVLTDRcdUn); en el repositorio, `manuales/10-tag.md`)
 - [x] Manual del protocolo de trastorno de ansiedad social ([enlace](https://claude.ai/artifact/F2CscDQeqQCoK8QXwYBMjt); en el repositorio, `manuales/11-ansiedad-social.md`)
 - [x] Manual del protocolo de agorafobia ([enlace](https://claude.ai/artifact/W3vFkimKLMrWjpjHhZaGoz); en el repositorio, `manuales/12-agorafobia.md`)
+- [x] Manual del protocolo de fobia específica ([enlace](https://claude.ai/artifact/LyjaQk6yiP2ZMMQztcwdxZ); en el repositorio, `manuales/13-fobia-especifica.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -156,6 +157,15 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Formación práctica en exposición para pánico y agorafobia con supervisión de casos (no se localizó acreditación española específica; verificar)
 - [ ] Eifert y Forsyth, *Acceptance and Commitment Therapy for Anxiety Disorders* (edición por verificar) (núcleo alternativo ACT)
 - [ ] Telepsicología y protección de datos para sesiones por vídeo y fuera de la consulta (guías del Consejo General de la Psicología; por verificar)
+
+### Fobia específica
+
+- [x] Manual del protocolo de fobia específica (formación propia)
+- [ ] Davis, Ollendick y Öst (eds.), *Intensive One-Session Treatment of Specific Phobias* (Springer, 2012; edición por verificar) (núcleo)
+- [ ] Zlomke y Davis (2008), descripción de la sesión única, *Behavior Therapy* (núcleo)
+- [ ] Tensión aplicada: artículos originales de Öst (por verificar) y revisión de Ritz, Meuret y Ayala (2010) (módulo M-TA)
+- [ ] De Jongh y ten Broeke (2007), protocolo de EMDR para fobias (alternativa)
+- [ ] Veale (2009), TCC para el miedo al vómito (ruta de emetofobia)
 
 ## Formación transversal de los módulos compartidos
 

@@ -42,7 +42,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] Agorafobia (protocolo propio que reutiliza el núcleo de exposición de pánico)
   - [x] Investigación avanzada hecha el 2 de diciembre
   - [x] Protocolo v1 (TCC con exposición guiada como núcleo, ACT alternativa), workflow y manual del protocolo
-- [ ] Fobia específica
+- [x] Fobia específica
+  - [x] Búsqueda propia hecha el 2 de diciembre (no investigación avanzada)
+  - [x] Protocolo v1 (exposición in vivo como núcleo, sesión única o varias; EMDR alternativa), workflow y manual del protocolo
 - [ ] Ansiedad por enfermedad
 - [ ] Insomnio
 - [ ] Duelo prolongado
@@ -121,3 +123,5 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Workflow de agorafobia (workflows/12): 13 workflows, 4 documentos y 2 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 
 - [ ] Medidas APA (agorafobia, pánico, nivel 1): la APA permite su uso clínico en papel o en el sistema propio, pero pide permiso para una aplicación comercial como Trazo; pedirlo antes de cargarlas
+- [ ] Fobia específica: permiso de la APA para cargar su medida en Trazo; verificar cifras de los ensayos de tensión aplicada; licencias y versiones españolas de los cuestionarios por tipo
+- [ ] Workflow de fobia específica (workflows/13): 9 workflows, 3 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes

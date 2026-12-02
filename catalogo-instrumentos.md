@@ -45,6 +45,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Distimia | PHQ-9 (seguimiento mensual) | Libre total | Comprobado | Sí | Sí |
 | TAG | GAD-7 | Libre total | Comprobado | Sí | Sí |
 | TEPT | PCL-5 | Libre total | Comprobado | Sí | Sí |
+| Fobia específica | BAT idiográfico + medida APA (papel) | Propio / APA con permiso para Trazo | — | Papel y sesión | No |
 | Agorafobia | Mobility Inventory (solo) | Libre para investigación; no para venta | Comprobado en la página de la autora | Papel | No (uso en software por confirmar) |
 | Ansiedad social | SPIN o LSAS-SR | Con licencia (permiso del autor) | Comprobado el aviso de copyright | Papel, solo con permiso | No |
 | Síntomas somáticos | PHQ-15 | Libre total | Comprobado | Sí | Sí |
@@ -238,6 +239,16 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | M-MED · Coordinación médica | Miedo a caer, vértigo, cardiopatía, colon irritable | — | Módulo |
 | M-DOM · Inicio en casa o por vídeo | No llega a la consulta | — | Módulo |
 | M-ACOMP · Acompañante | Acomodación observable | — | Módulo |
+
+**Añadidos desde el protocolo de fobia específica**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| BAT idiográfico | Principal: paso más alto, miedo y expectativa | Propio | Sesión |
+| Medida APA de gravedad de la fobia específica | C0, C1, alta y seguimientos | La APA permite uso clínico en papel o sistema propio; pide permiso para app comercial o traducción | Papel hasta permiso |
+| Cuestionarios por tipo (FSQ, SPQ, ansiedad dental, EmetQ-13, sangre-inyección) | Opcionales | Sin verificar | Papel con permiso |
+| Mi semana con el miedo; tensión aplicada; plan | Medidas propias | Propias | Privado (Trazo) |
+| M-TA · Tensión aplicada | Sangre-inyección-daño con desmayo | — | Módulo |
 
 ## Huecos y cómo cubrirlos
 

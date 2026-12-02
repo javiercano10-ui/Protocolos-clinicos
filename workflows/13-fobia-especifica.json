@@ -1,0 +1,368 @@
+{
+ "protocolo": "13-fobia-especifica",
+ "version": "1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Fobia específica",
+ "protocolo_ref": "protocolos/13-fobia-especifica.md",
+ "notas": "Reutiliza D-PAN-EXP y A-PAN-EXP. La sesión única prolongada se hace en consulta y no tiene pieza propia; lo importante va después (D-FOB-03). Menos es más: una tarea nueva por semana más el registro; la tensión aplicada es de seguridad y no cuenta en el límite. M-MED es coordinación en sesión, sin pieza.",
+ "workflows_trazo": [
+  {
+   "nombre": "FOB · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9 e historia breve. El BAT se hace en sesión; la medida APA, en papel hasta tener permiso para Trazo.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-01",
+     "titulo": "Cómo funcionan las tareas entre sesiones"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-07",
+     "titulo": "Antes de empezar: tu historia en breve"
+    }
+   ]
+  },
+  {
+   "nombre": "FOB · Mi semana con el miedo (12 semanas)",
+   "descripcion": "Registro semanal en paralelo. El campo de desmayo muestra el aviso (112, médico) en el momento.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    }
+   ]
+  },
+  {
+   "nombre": "FOB · 1 · Entender la fobia",
+   "descripcion": "Fase 1: psicoeducación y preparación de la exposición.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-FOB-01",
+     "titulo": "Qué es una fobia y cómo se trata"
+    }
+   ]
+  },
+  {
+   "nombre": "FOB · 2 · Exposición por sesiones",
+   "descripcion": "Formato de varias sesiones: autoexposición entre sesiones con finalidad acordada (dosis).",
+   "cuando_asignar": "inicio_fase2b",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-PAN-EXP",
+     "titulo": "Exposición: aprender que lo temido no pasa"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    }
+   ]
+  },
+  {
+   "nombre": "FOB · 3 · Después de la sesión larga",
+   "descripcion": "Tras la sesión única o al final del formato de varias sesiones: generalización y autoexposición.",
+   "cuando_asignar": "tras_sesion_unica_o_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-FOB-03",
+     "titulo": "Después de la sesión de exposición: cómo no perder lo ganado"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-PREV",
+     "titulo": "Mi plan para no perder lo ganado"
+    }
+   ]
+  },
+  {
+   "nombre": "FOB · Seguimiento 6 meses",
+   "descripcion": "Tras el alta: semana con el miedo y señales de aviso a 1 y 6 meses. BAT u objetivo funcional y medida APA (papel) en la sesión de seguimiento.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-04",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 30,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 150,
+     "pieza": "A-FOB-SEM",
+     "titulo": "Mi semana con el miedo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    }
+   ]
+  },
+  {
+   "nombre": "FOB · M-TA · Tensión aplicada",
+   "descripcion": "Sangre-inyección-daño con historia de desmayo: desde la primera sesión. Pieza de seguridad, fuera del límite de una tarea por semana.",
+   "cuando_asignar": "al_activar_M-TA",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-FOB-02",
+     "titulo": "Tensión aplicada: para no desmayarte con la sangre o las agujas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-FOB-TA",
+     "titulo": "Práctica de tensión aplicada"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-TA",
+     "titulo": "Práctica de tensión aplicada"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-FOB-TA",
+     "titulo": "Práctica de tensión aplicada"
+    }
+   ]
+  },
+  {
+   "nombre": "FOB · M-EMDR · Recuerdo de origen",
+   "descripcion": "Fobia que empezó con un suceso concreto cuyo recuerdo sigue activo. Siempre seguido de exposición in vivo.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR"
+    }
+   ]
+  },
+  {
+   "nombre": "FOB · M-DEP · Depresión",
+   "descripcion": "PHQ-9 de 10 o más que no baja.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-ACT",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 si hay comorbilidad."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "experimento",
+   "tipo": "app",
+   "pieza": "A-PAN-EXP",
+   "descripcion": "Registro de exposición suelto para la autoexposición."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Medida APA de gravedad de la fobia específica",
+   "motivo": "La APA pide permiso para una aplicación comercial",
+   "uso": "Papel en C0, C1, C2 y seguimientos"
+  },
+  {
+   "id": "BAT idiográfico",
+   "motivo": "Prueba conductual en sesión",
+   "uso": "C0, durante la exposición, C2 y seguimiento"
+  },
+  {
+   "id": "Cuestionarios por tipo",
+   "motivo": "Licencias y versiones españolas sin verificar",
+   "uso": "Papel, opcional, con permiso"
+  }
+ ]
+}
