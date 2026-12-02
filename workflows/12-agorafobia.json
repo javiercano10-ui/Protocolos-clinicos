@@ -1,0 +1,670 @@
+{
+ "protocolo": "12-agorafobia",
+ "version": "1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Agorafobia",
+ "protocolo_ref": "protocolos/12-agorafobia.md",
+ "notas": "Reutiliza las piezas de exposición del protocolo de pánico (D-PAN-EXP, A-PAN-JER, A-PAN-EXP). Menos es más: una tarea nueva por semana más el registro semanal; la autoexposición se repite (dosis). M-MED es coordinación en sesión, sin pieza. El aviso médico de A-AGO-SEM es de seguridad y no cuenta en el límite.",
+ "workflows_trazo": [
+  {
+   "nombre": "AGO · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, medida APA de agorafobia, PHQ-9 e historia breve. El Mobility Inventory va en papel en sesión. La PDSS-SR, solo si hay pánico (asignación suelta).",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-01",
+     "titulo": "Cómo funcionan las tareas entre sesiones"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-07",
+     "titulo": "Antes de empezar: tu historia en breve"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · Mi semana de salidas (16 semanas)",
+   "descripcion": "Registro semanal en paralelo, con la medida APA de agorafobia cada semana. El campo de evento médico muestra el aviso (112, médico) en el momento.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · 1 · Entender la agorafobia",
+   "descripcion": "Fase 1: psicoeducación y lista de situaciones, tras la formulación compartida.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-AGO-01",
+     "titulo": "Qué es la agorafobia y cómo vamos a trabajarla"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-PAN-JER",
+     "titulo": "Mi lista de situaciones"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · 2 · Sensaciones y primeras salidas",
+   "descripcion": "Fase 2: exposición interoceptiva al síntoma temido y autoexposición tras la primera salida acompañada. Se repite (dosis).",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-PAN-EXP",
+     "titulo": "Exposición: aprender que lo temido no pasa"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · 3 · Salir cada vez más solo",
+   "descripcion": "Fase 3: retirada del terapeuta y de las protecciones; autoexposición casi diaria con finalidad acordada y variación de contextos.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-AGO-02",
+     "titulo": "Salir cada vez más solo: soltar las protecciones"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · 4 · Prevención",
+   "descripcion": "Fase 4: plan de mantenimiento que se termina en sesión. Refuerzos a 1, 3 y 6 meses.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-AGO-PREV",
+     "titulo": "Mi plan para seguir saliendo"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · Seguimiento 12 meses",
+   "descripcion": "Tras el alta: medida APA, PHQ-9, semana de salidas y señales de aviso a 1, 3, 6 y 12 meses. El MI, en papel en la sesión de seguimiento.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-04",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 30,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 60,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 90,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 180,
+     "test_id": "apa-agorafobia",
+     "titulo": "Gravedad de la agorafobia (APA)"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-AGO-SEM",
+     "titulo": "Mi semana de salidas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · ACT · Núcleo alternativo",
+   "descripcion": "Solo si se elige ACT: sustituye a la reestructuración, nunca a la exposición. Se mantienen los workflows de exposición de las fases 2-3.",
+   "cuando_asignar": "al_elegir_ACT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EE",
+     "titulo": "Hacer lo que importa aunque haya malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · M-DOM · Salir de casa por escalones",
+   "descripcion": "No puede llegar a la consulta: inicio en casa o por vídeo y escalones de umbral. Hasta que llegue sola a la consulta.",
+   "cuando_asignar": "al_activar_M-DOM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-AGO-04",
+     "titulo": "Salir de casa por escalones"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · M-ACOMP · Acompañante",
+   "descripcion": "Convive con el paciente y hay acomodación observable. La hoja se comparte con el acompañante solo con consentimiento del paciente.",
+   "cuando_asignar": "al_activar_M-ACOMP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-AGO-03",
+     "titulo": "Para quien acompaña"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · M-EMDR · Recuerdo que bloquea",
+   "descripcion": "Recuerdo concreto con intrusiones que frena la exposición, tras revisar dosis y fidelidad. Siempre seguido de exposición in vivo.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · M-DEP · Depresión",
+   "descripcion": "PHQ-9 de 10 o más que no baja o anhedonia que impide exponerse.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-ACT",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    }
+   ]
+  },
+  {
+   "nombre": "AGO · M-LAB · Trabajo",
+   "descripcion": "Módulo M-LAB (fase 4 del protocolo de burnout). No autoriza trabajo parcial durante una baja (IT): antes de ejecutar escalones se confirma el alta o la habilitación con el recurso competente.",
+   "cuando_asignar": "al_activar_M-LAB",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-BRN-04",
+     "titulo": "Volver al trabajo (o cambiarlo) paso a paso"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-BRN-RTW",
+     "titulo": "Mi plan de vuelta al trabajo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-PROB",
+     "titulo": "Resolver un problema paso a paso"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "pdss",
+   "tipo": "test",
+   "test_id": "pdss-sr",
+   "descripcion": "PDSS-SR en C0, cada 4 sesiones y seguimiento, solo si hay pánico."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 cada 2 sesiones."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "sensaciones",
+   "tipo": "documento",
+   "pieza": "D-PAN-SA",
+   "descripcion": "Si predomina el miedo a las sensaciones del cuerpo."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Mobility Inventory",
+   "motivo": "Libre para investigación y no para venta; uso en software pendiente de confirmar",
+   "uso": "Papel en C0, cada 4 sesiones, alta y seguimientos"
+  },
+  {
+   "id": "WSAS",
+   "motivo": "Permiso pendiente",
+   "uso": "Papel"
+  },
+  {
+   "id": "ACQ, BSQ",
+   "motivo": "Libres para investigación, no para venta",
+   "uso": "Papel, opcional"
+  },
+  {
+   "id": "PAS",
+   "motivo": "Comercial",
+   "uso": "No se usa"
+  },
+  {
+   "id": "BAT",
+   "motivo": "Prueba conductual en sesión",
+   "uso": "Ruta estándar en C0 y C2"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "A-AGO-SEM": {
+  "titulo": "Mi semana de salidas",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "Esto necesita atención",
+  "aviso_riesgo": "- Si tienes dolor en el pecho, te has desmayado, te has hecho daño al caer o notas un síntoma físico nuevo e intenso: **112** o urgencias ahora.\n- Si fue algo leve o ya pasó: **avisa a tu médico** y cuéntamelo en la próxima sesión.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa en tu semana. Nos sirve para ver juntos cómo cambia tu movilidad con el tiempo; no es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Semana del", "tipo": "fecha"},
+   {"id": "salidas_solo", "etiqueta": "Salidas que hice yo solo esta semana", "corta": "Salidas solo", "tipo": "numero", "min": 0},
+   {"id": "salidas_acompanado", "etiqueta": "Salidas que hice acompañado", "corta": "Acompañado", "tipo": "numero", "min": 0},
+   {"id": "lo_mas_dificil", "etiqueta": "Lo más difícil que conseguí hacer", "corta": "Lo más difícil", "tipo": "texto"},
+   {"id": "evite", "etiqueta": "Algo que evité o dejé que otro hiciera por mí", "corta": "Evité", "tipo": "texto"},
+   {"id": "seguridad", "etiqueta": "Lo que llevé o hice para sentirme seguro", "corta": "Conductas de seguridad", "tipo": "multiple", "opciones": ["Ir acompañado", "Llevar pastillas por si acaso", "Tomar una pastilla o alcohol antes", "Llevar el móvil en la mano o llamar a alguien", "Ir solo por rutas o sitios conocidos", "Estar cerca de una salida o un baño", "Ninguna"]},
+   {"id": "miedo", "etiqueta": "Miedo en el peor momento de la semana", "corta": "Miedo", "tipo": "escala", "min": 0, "max": 10},
+   {"id": "evento_medico", "etiqueta": "¿Has tenido esta semana una caída, un desmayo o un síntoma físico nuevo?", "corta": "Evento médico", "tipo": "si_no", "riesgo": {}}
+  ],
+  "mostrar": [
+   {"metrica": "entradas", "etiqueta": "Semanas registradas"},
+   {"metrica": "salidas_solo_ultimo", "etiqueta": "Salidas solo (última semana)"},
+   {"metrica": "salidas_solo_media", "etiqueta": "Salidas solo por semana (media)"}
+  ]
+ },
+ "A-AGO-PREV": {
+  "titulo": "Mi plan para seguir saliendo",
+  "subtitulo": "Lo terminamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Tener un mal día o volver a sentir miedo en un sitio nuevo no es una recaída. Este plan te ayuda a seguir moviéndote y a notar a tiempo si empiezas a encogerte otra vez.",
+  "campos": [
+   {"id": "lo_conseguido", "etiqueta": "Lo que he conseguido", "tipo": "texto_largo"},
+   {"id": "lo_aprendido", "etiqueta": "Lo que he aprendido sobre mi miedo", "tipo": "texto_largo"},
+   {"id": "zona_comoda", "etiqueta": "Cómo saldré de mi zona cómoda cada semana", "tipo": "texto_largo"},
+   {"id": "senales", "etiqueta": "Mis señales de aviso (vuelvo a ir acompañado, a usar rutas fijas, a llevar pastillas por si acaso)", "tipo": "texto_largo"},
+   {"id": "plan", "etiqueta": "Qué haré si aparecen", "tipo": "texto_largo"},
+   {"id": "como_volver", "etiqueta": "Cuándo pediré una sesión de refuerzo", "tipo": "texto_largo"}
+  ]
+ }
+}

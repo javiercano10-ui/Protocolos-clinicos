@@ -151,6 +151,7 @@
    "escala": "0-4",
    "verificar_con_manual": true,
    "protocolos": [
+    "12-agorafobia",
     "panico"
    ]
   },
@@ -165,6 +166,7 @@
    "puntuacion": "suma 0-28; alta con 5 o menos según el protocolo",
    "verificar_con_manual": true,
    "protocolos": [
+    "12-agorafobia",
     "panico"
    ]
   },
@@ -313,7 +315,8 @@
    "licencia": "Sin verificar",
    "uso_mientras": "papel",
    "protocolos": [
-    "11-ansiedad-social"
+    "11-ansiedad-social",
+    "12-agorafobia"
    ]
   },
   {
@@ -591,6 +594,37 @@
    "uso": "Papel opcional",
    "protocolos": [
     "11-ansiedad-social"
+   ]
+  },
+  {
+   "id": "mi-chambless",
+   "nombre": "Mobility Inventory (Chambless)",
+   "ambito": "fuera",
+   "licencia": "Libre para investigación; no para venta (laboratorio de Chambless). Uso en software pendiente de confirmar",
+   "uso": "Papel",
+   "puntuacion": "Media por ítem 1-5; NHS Talking Therapies: caso ≥2,3 y cambio fiable 0,73 (verificar)",
+   "protocolos": [
+    "12-agorafobia"
+   ]
+  },
+  {
+   "id": "acq-bsq",
+   "nombre": "ACQ y BSQ (Chambless)",
+   "ambito": "fuera",
+   "licencia": "Libres para investigación; no para venta",
+   "uso": "Papel opcional",
+   "protocolos": [
+    "12-agorafobia"
+   ]
+  },
+  {
+   "id": "pas",
+   "nombre": "PAS (Panic and Agoraphobia Scale, Bandelow)",
+   "ambito": "fuera",
+   "licencia": "Comercial (Hogrefe)",
+   "uso": "No se usa",
+   "protocolos": [
+    "12-agorafobia"
    ]
   }
  ]
