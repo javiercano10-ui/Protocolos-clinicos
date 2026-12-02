@@ -1,0 +1,513 @@
+{
+ "protocolo": "14-ansiedad-por-enfermedad",
+ "version": "1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Ansiedad por enfermedad",
+ "protocolo_ref": "protocolos/14-ansiedad-por-enfermedad.md",
+ "notas": "Reutiliza A-PAN-EXP, D-PAN-SA, A-TAG-EXPI (guion de preocupación) y los módulos compartidos (A-MOD-EXP, ACT, EMDR, autocompasión, depresión). Menos es más: una tarea nueva por semana más el registro; los registros de exposición se repiten porque son la dosis. M-AP (coordinación con atención primaria) es trabajo del clínico, sin pieza. La regla de síntomas nuevos se escribe en sesión; A-SAL-SEM muestra el aviso médico en el momento.",
+ "workflows_trazo": [
+  {
+   "nombre": "AE · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, PHQ-15 e historia breve. El SHAI-18 va en papel y solo con permiso de los autores.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-01",
+     "titulo": "Cómo funcionan las tareas entre sesiones"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-15",
+     "titulo": "PHQ-15 (síntomas físicos)"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-07",
+     "titulo": "Antes de empezar: tu historia en breve"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · Mi semana con la salud (12 semanas)",
+   "descripcion": "Registro semanal en paralelo: chequeos, reafirmación, búsquedas, consultas, evitación, preocupación y convicción. La primera semana es la línea base. El campo de señales para el médico muestra el aviso (médico de referencia, 112) en el momento.",
+   "cuando_asignar": "en_C0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · 1 · Entender el círculo",
+   "descripcion": "Fase 2: psicoeducación, círculo personal, regla de síntomas nuevos y experimento de reafirmación.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SAL-01",
+     "titulo": "Qué es la ansiedad por la salud y cómo vamos a trabajarla"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SAL-CIRC",
+     "titulo": "Mi círculo de la preocupación por la salud"
+    },
+    {
+     "tipo": "documento",
+     "delay_dias": 7,
+     "pieza": "D-SAL-04",
+     "titulo": "Ir al médico sin que la ansiedad decida"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EXP",
+     "titulo": "Experimento conductual"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · 2 · Soltar comprobaciones y exponerse",
+   "descripcion": "Fase 3: retirada planificada de comprobaciones, exposición a lo evitado y guion de preocupación. Los registros se repiten porque la práctica es la dosis.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SAL-02",
+     "titulo": "Revisarse, preguntar y buscar: por qué alivian y luego atrapan"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "documento",
+     "delay_dias": 7,
+     "pieza": "D-SAL-03",
+     "titulo": "Vivir con la incertidumbre sobre la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-TAG-EXPI",
+     "titulo": "Exposición al «¿y si…?»"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-TAG-EXPI",
+     "titulo": "Exposición al «¿y si…?»"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-TAG-EXPI",
+     "titulo": "Exposición al «¿y si…?»"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · 3 · Prevención de recaídas",
+   "descripcion": "Fase 4: plan escrito, regla de síntomas nuevos para después del alta y detonantes previstos.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SAL-PREV",
+     "titulo": "Mi plan para cuidar mi salud sin que mande la ansiedad"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 7,
+     "test_id": "phq-15",
+     "titulo": "PHQ-15 (síntomas físicos)"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · Seguimiento 12 meses",
+   "descripcion": "Tras el alta: semana con la salud a 1, 3, 6 y 12 meses y revisión de señales de aviso a 6 y 12 meses. El SHAI-18, en papel y con permiso, en las sesiones de refuerzo.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-04",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 30,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 60,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 90,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 180,
+     "pieza": "A-SAL-SEM",
+     "titulo": "Mi semana con la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · ACT · Núcleo alternativo",
+   "descripcion": "Rechazo informado o abandono de la exposición, carga somática alta, preocupación difusa o recaída tras TCC completa. Menos respaldo que la TCC. Sustituye a «AE · 1 · Entender el círculo» y «AE · 2 · Soltar comprobaciones y exponerse»; el registro semanal y la regla de síntomas nuevos siguen.",
+   "cuando_asignar": "al_elegir_ACT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EE",
+     "titulo": "Hacer lo que importa aunque haya malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · M-FAM · Familia",
+   "descripcion": "Reafirmación diaria de convivientes. Guía para compartir si el paciente quiere, antes de la sesión conjunta.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SAL-FAM",
+     "titulo": "Para quien convive: acompañar sin tranquilizar"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · M-INT · Sensaciones del cuerpo",
+   "descripcion": "Miedo a las sensaciones en sí o pánico comórbido. Ejercicios del cuerpo solo los acordados en sesión y con valoración médica si hay patología cardiaca o respiratoria.",
+   "cuando_asignar": "al_activar_M-INT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-PAN-SA",
+     "titulo": "Las sensaciones del cuerpo no son peligrosas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-PAN-EXP",
+     "titulo": "Registro de exposición"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · M-EMDR · Recuerdo médico",
+   "descripcion": "Recuerdo médico traumático activo que no cede con 4-6 sesiones de núcleo. Nunca sobre la sensación actual. Después se vuelve a la exposición.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · M-AC · Autocompasión",
+   "descripcion": "Vergüenza o autocrítica intensa que frena el trabajo. No se usa para calmarse ante un síntoma.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-AC",
+     "titulo": "La voz crítica y la voz que cuida"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-AC",
+     "titulo": "Responder como a un amigo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-AC",
+     "titulo": "Responder como a un amigo"
+    }
+   ]
+  },
+  {
+   "nombre": "AE · M-DEP · Depresión",
+   "descripcion": "PHQ-9 de 10 o más que no baja. Valorar ISRS con el médico.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-ACT",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 en C1, alta o si hay comorbilidad."
+  },
+  {
+   "id": "phq15",
+   "tipo": "test",
+   "test_id": "phq-15",
+   "descripcion": "PHQ-15 en C1 si hay carga somática alta."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "experimento",
+   "tipo": "app",
+   "pieza": "A-MOD-EXP",
+   "descripcion": "Experimento conductual suelto (reafirmación, atención, chequeo frente a no chequeo)."
+  },
+  {
+   "id": "exposicion",
+   "tipo": "app",
+   "pieza": "A-PAN-EXP",
+   "descripcion": "Registro de exposición suelto."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "SHAI-18",
+   "motivo": "Sin licencia pública; hace falta permiso escrito de los autores (original y versión española) para papel y para software",
+   "uso": "Papel en C0, C1, C2 y refuerzos, solo con permiso"
+  },
+  {
+   "id": "Whiteley-7/8, CSS-12, SSD-12, SSS-8, HAPYS",
+   "motivo": "Licencias sin verificar; «descarga libre» no es permiso para software comercial",
+   "uso": "Papel, opcional, solo con permiso"
+  },
+  {
+   "id": "WSAS",
+   "motivo": "Copyright de Isaac Marks; permiso pendiente",
+   "uso": "Papel solo con permiso"
+  },
+  {
+   "id": "Lista propia de criterios",
+   "motivo": "Diagnóstico en entrevista",
+   "uso": "Kit, en sesión"
+  },
+  {
+   "id": "Carta al médico de referencia (M-AP)",
+   "motivo": "Coordinación del clínico con permiso del paciente",
+   "uso": "Fase 1"
+  }
+ ]
+}

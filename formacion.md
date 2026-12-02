@@ -50,6 +50,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno de ansiedad social ([enlace](https://claude.ai/artifact/F2CscDQeqQCoK8QXwYBMjt); en el repositorio, `manuales/11-ansiedad-social.md`)
 - [x] Manual del protocolo de agorafobia ([enlace](https://claude.ai/artifact/W3vFkimKLMrWjpjHhZaGoz); en el repositorio, `manuales/12-agorafobia.md`)
 - [x] Manual del protocolo de fobia específica ([enlace](https://claude.ai/artifact/LyjaQk6yiP2ZMMQztcwdxZ); en el repositorio, `manuales/13-fobia-especifica.md`)
+- [x] Manual del protocolo de ansiedad por enfermedad ([enlace](https://claude.ai/artifact/Q2BkFa4T9bbpDzbViSeV6W); en el repositorio, `manuales/14-ansiedad-por-enfermedad.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -166,6 +167,17 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Tensión aplicada: artículos originales de Öst (por verificar) y revisión de Ritz, Meuret y Ayala (2010) (módulo M-TA)
 - [ ] De Jongh y ten Broeke (2007), protocolo de EMDR para fobias (alternativa)
 - [ ] Veale (2009), TCC para el miedo al vómito (ruta de emetofobia)
+
+### Ansiedad por enfermedad
+
+- [x] Manual del protocolo de ansiedad por enfermedad (formación propia)
+- [ ] Furer, Walker y Stein, *Treating Health Anxiety and Fear of Death: A Practitioner's Guide* (Springer, 2007; editorial y año por verificar) (núcleo; exposición al miedo a la muerte)
+- [ ] Taylor y Asmundson, *Treating Health Anxiety: A Cognitive-Behavioral Approach* (Guilford Press, 2004; por verificar) (núcleo)
+- [ ] Hedman-Lagerlöf (ed.), *The Clinician's Guide to Treating Health Anxiety* (Academic Press, 2019), sobre todo el capítulo de TCC de Hedman-Lagerlöf y Axelsson (núcleo y formato online)
+- [ ] Surawy, McManus, Muse y Williams (2014), MBCT para la ansiedad por la salud, *Mindfulness* (acceso abierto) (adaptación de la atención plena sin escaneo)
+- [ ] Eilenberg y colaboradores (2016), ACT en grupo para ansiedad por la salud grave, *Psychological Medicine* (núcleo alternativo; no se localizó manual publicado)
+- [ ] Willson y Veale, *Overcoming Health Anxiety* (Robinson, 2009; 2.ª ed. 2022) (autoayuda para pacientes, en inglés)
+- Formación acreditada: no se localizó formación específica en España; no es requisito del protocolo. No se encontraron traducciones al castellano de estos libros.
 
 ## Formación transversal de los módulos compartidos
 

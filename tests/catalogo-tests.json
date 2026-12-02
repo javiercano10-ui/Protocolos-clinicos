@@ -19,7 +19,8 @@
     "distimia",
     "tlp",
     "tnp",
-    "anorexia"
+    "anorexia",
+    "ansiedad_por_enfermedad"
    ]
   },
   {
@@ -312,11 +313,12 @@
    "id": "wsas",
    "nombre": "WSAS",
    "ambito": "pendiente",
-   "licencia": "Sin verificar",
+   "licencia": "Copyright de Isaac Marks; pedir permiso (también para software comercial)",
    "uso_mientras": "papel",
    "protocolos": [
     "11-ansiedad-social",
-    "12-agorafobia"
+    "12-agorafobia",
+    "14-ansiedad-por-enfermedad"
    ]
   },
   {
@@ -646,6 +648,72 @@
    "uso": "Papel solo con permiso",
    "protocolos": [
     "13-fobia-especifica"
+   ]
+  },
+  {
+   "id": "shai-18",
+   "nombre": "SHAI-18 (Short Health Anxiety Inventory; Salkovskis y colaboradores, 2002)",
+   "ambito": "pendiente",
+   "licencia": "Sin licencia pública localizada; documentos del NHS lo reproducen «con permiso de los autores». Pedir permiso a los autores del original y de la versión española (Arnáez, García-Soriano, López-Santiago y Belloch, 2019) para uso clínico y para software",
+   "uso": "Papel solo con permiso; fuera de Trazo hasta tener permiso escrito para software",
+   "puntuacion": {
+    "original": "0-3 por ítem, rango 0-54",
+    "espanola": "1-4 por ítem, rango 18-72, corte 40,5",
+    "verificar_con_original": true,
+    "no_comparar_formas": true
+   },
+   "protocolos": [
+    "14-ansiedad-por-enfermedad"
+   ]
+  },
+  {
+   "id": "whiteley-7",
+   "nombre": "Whiteley Index (WI-14, WI-7/8)",
+   "ambito": "pendiente",
+   "licencia": "No verificada; contactar con el grupo de Fink (Aarhus) para WI-7",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "14-ansiedad-por-enfermedad"
+   ]
+  },
+  {
+   "id": "css-12",
+   "nombre": "CSS-12 (Cyberchondria Severity Scale, forma breve)",
+   "ambito": "pendiente",
+   "licencia": "Versión española descrita como de uso libre; uso comercial no explícito",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "14-ansiedad-por-enfermedad"
+   ]
+  },
+  {
+   "id": "ssd-12",
+   "nombre": "SSD-12 (criterio B del trastorno de síntomas somáticos; Toussaint 2016)",
+   "ambito": "pendiente",
+   "licencia": "Descarga libre en el UKE; uso en software comercial no verificado; sin versión española localizada",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "14-ansiedad-por-enfermedad"
+   ]
+  },
+  {
+   "id": "sss-8",
+   "nombre": "SSS-8 (Somatic Symptom Scale-8; Gierk 2014)",
+   "ambito": "pendiente",
+   "licencia": "Descarga libre en el UKE; uso en software comercial no verificado",
+   "uso": "Papel solo con permiso; PHQ-15 como alternativa libre",
+   "protocolos": [
+    "14-ansiedad-por-enfermedad"
+   ]
+  },
+  {
+   "id": "hapys",
+   "nombre": "HAPYS (ansiedad por la salud por poderes; Ingeman 2021)",
+   "ambito": "pendiente",
+   "licencia": "No verificada; sin versión española localizada",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "14-ansiedad-por-enfermedad"
    ]
   }
  ]

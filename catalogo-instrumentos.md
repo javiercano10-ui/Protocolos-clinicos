@@ -250,6 +250,20 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Mi semana con el miedo; tensión aplicada; plan | Medidas propias | Propias | Privado (Trazo) |
 | M-TA · Tensión aplicada | Sangre-inyección-daño con desmayo | — | Módulo |
 
+**Añadidos desde el protocolo de ansiedad por enfermedad**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| SHAI-18 (Salkovskis 2002; versión española de Arnáez, García-Soriano, López-Santiago y Belloch, 2019) | Principal: C0, C1, alta y refuerzos | Sin licencia pública; pedir permiso a los autores del original y de la versión española | Papel solo con permiso; fuera de Trazo |
+| Whiteley-7/8; CSS-12; SSD-12; SSS-8; HAPYS | Opcionales (cibercondría, carga somática, por poderes) | No verificadas; descarga libre no es permiso para software | Papel solo con permiso |
+| PHQ-15 | Carga somática en C0 y alta | Libre total (Pfizer) | Global (ya en Trazo) |
+| WSAS | Funcionalidad | Copyright de Isaac Marks | Papel solo con permiso |
+| Lista propia de criterios de ansiedad por enfermedad | Diagnóstico | Texto propio con referencia al DSM-5-TR | Sesión (Kit) |
+| Mi semana con la salud; mi círculo; plan de prevención | Medidas propias | Propias | Privado (Trazo) |
+| M-AP · Coordinación con atención primaria | Consultas, pruebas o urgencias repetidas; síntomas somáticos | — | Módulo |
+| M-FAM · Familia y reafirmación | Reafirmación diaria de convivientes | — | Módulo |
+| M-INT · Exposición interoceptiva | Miedo a las sensaciones o pánico comórbido | — | Módulo (del protocolo de pánico) |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.
