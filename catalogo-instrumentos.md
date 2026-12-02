@@ -45,6 +45,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Distimia | PHQ-9 (seguimiento mensual) | Libre total | Comprobado | Sí | Sí |
 | TAG | GAD-7 | Libre total | Comprobado | Sí | Sí |
 | TEPT | PCL-5 | Libre total | Comprobado | Sí | Sí |
+| Agorafobia | Mobility Inventory (solo) | Libre para investigación; no para venta | Comprobado en la página de la autora | Papel | No (uso en software por confirmar) |
 | Ansiedad social | SPIN o LSAS-SR | Con licencia (permiso del autor) | Comprobado el aviso de copyright | Papel, solo con permiso | No |
 | Síntomas somáticos | PHQ-15 | Libre total | Comprobado | Sí | Sí |
 | TDAH adulto | ASRS v1.1 (cribado de 6 preguntas) + DIVA-5 (entrevista) | Libre total / libre clínico | Comprobado | Sí (ASRS); DIVA-5 en sesión | ASRS sí; DIVA-5 no |
@@ -223,6 +224,20 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Mi semana social; atención fuera; experimento social; plan | Medidas propias | Propias | Privado (Trazo) |
 | M-HHSS · Habilidades sociales | Déficit observable en vídeo | — | Módulo |
 | M-SUST · Sustancias como conducta de seguridad | Consumo antes o durante situaciones sociales | — | Módulo |
+
+**Añadidos desde el protocolo de agorafobia**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Mobility Inventory (MI) | Principal (evitación, subescala solo); caso ≥ 2,3 y cambio 0,73 según NHS Talking Therapies | Libre para investigación; no para venta; uso en software por confirmar | Fuera; papel |
+| Medida APA de gravedad de la agorafobia | Semanal | Uso clínico libre según la APA (por verificar) | Privado |
+| PDSS-SR | Solo si hay pánico; remisión con agorafobia ≤ 7 | Libre clínica (por verificar) | Privado |
+| ACQ y BSQ | Mecanismo, opcional | Libres para investigación; no para venta | Papel |
+| PAS (Bandelow) | — | Comercial | Fuera |
+| Semana de salidas; plan para seguir saliendo | Medidas propias | Propias | Privado (Trazo) |
+| M-MED · Coordinación médica | Miedo a caer, vértigo, cardiopatía, colon irritable | — | Módulo |
+| M-DOM · Inicio en casa o por vídeo | No llega a la consulta | — | Módulo |
+| M-ACOMP · Acompañante | Acomodación observable | — | Módulo |
 
 ## Huecos y cómo cubrirlos
 

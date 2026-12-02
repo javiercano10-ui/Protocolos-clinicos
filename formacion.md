@@ -48,6 +48,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno de estrés postraumático ([enlace](https://claude.ai/artifact/5urMtCUrU521kQNzZMX8Hd); en el repositorio, `manuales/09-tept.md`)
 - [x] Manual del protocolo de trastorno de ansiedad generalizada ([enlace](https://claude.ai/artifact/2gF4cNKKuwCFvVLTDRcdUn); en el repositorio, `manuales/10-tag.md`)
 - [x] Manual del protocolo de trastorno de ansiedad social ([enlace](https://claude.ai/artifact/F2CscDQeqQCoK8QXwYBMjt); en el repositorio, `manuales/11-ansiedad-social.md`)
+- [x] Manual del protocolo de agorafobia ([enlace](https://claude.ai/artifact/W3vFkimKLMrWjpjHhZaGoz); en el repositorio, `manuales/12-agorafobia.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -145,6 +146,16 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] NICE CG159 (2013)
 - [ ] Hope, Heimberg y Turk, *Managing Social Anxiety* (Oxford University Press; edición por verificar) (alternativa TCC)
 - [ ] Manual de ACT específico para ansiedad social: no verificado (núcleo alternativo; pendiente)
+
+### Agorafobia
+
+- [x] Manual del protocolo de agorafobia (formación propia)
+- [ ] Craske y Barlow, *Mastery of Your Anxiety and Panic*, guía del terapeuta (Oxford University Press; edición y traducción por verificar) (núcleo)
+- [ ] Craske y colaboradores (2014), «Maximizing exposure therapy: an inhibitory learning approach», *Behaviour Research and Therapy* (núcleo)
+- [ ] Gloster y colaboradores (2011), ensayo MAC; manual del estudio en alemán (Hogrefe; por verificar) (exposición guiada por el terapeuta)
+- [ ] Formación práctica en exposición para pánico y agorafobia con supervisión de casos (no se localizó acreditación española específica; verificar)
+- [ ] Eifert y Forsyth, *Acceptance and Commitment Therapy for Anxiety Disorders* (edición por verificar) (núcleo alternativo ACT)
+- [ ] Telepsicología y protección de datos para sesiones por vídeo y fuera de la consulta (guías del Consejo General de la Psicología; por verificar)
 
 ## Formación transversal de los módulos compartidos
 

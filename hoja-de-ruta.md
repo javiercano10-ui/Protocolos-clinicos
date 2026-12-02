@@ -39,7 +39,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] TEPT
   - [x] Investigación avanzada hecha el 2 de diciembre
   - [x] Protocolo v1 (EMDR como núcleo por defecto), workflow y manual del protocolo
-- [ ] Agorafobia (valorar integrarla en pánico)
+- [x] Agorafobia (protocolo propio que reutiliza el núcleo de exposición de pánico)
+  - [x] Investigación avanzada hecha el 2 de diciembre
+  - [x] Protocolo v1 (TCC con exposición guiada como núcleo, ACT alternativa), workflow y manual del protocolo
 - [ ] Fobia específica
 - [ ] Ansiedad por enfermedad
 - [ ] Insomnio
@@ -115,3 +117,6 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Workflow de TAG (workflows/10): 15 workflows, 5 documentos y 5 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 - [ ] Ansiedad social: pedir permiso de uso de la SPIN (J. Davidson) y de la LSAS (M. R. Liebowitz); confirmar el permiso del WSAS; preparar el consentimiento del vídeo-feedback
 - [ ] Workflow de ansiedad social (workflows/11): 13 workflows, 4 documentos y 4 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
+- [ ] Agorafobia: confirmar con D. Chambless el uso clínico del Mobility Inventory (y si hay versión española validada); confirmar seguro y Colegio para sesiones fuera de la consulta y en domicilio; preparar el consentimiento específico
+- [ ] Workflow de agorafobia (workflows/12): 13 workflows, 4 documentos y 2 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
+- [ ] Pánico: revisar el criterio de remisión (PDSS ≤ 5 corresponde a pánico sin agorafobia; con agorafobia, ≤ 7 según Furukawa 2009)
