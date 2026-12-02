@@ -1,0 +1,733 @@
+{
+ "trastorno": "tag",
+ "version": 1,
+ "nombre": "Trastorno de ansiedad generalizada",
+ "codigo": [
+  "F41.1 (CIE-10)",
+  "6B00 (CIE-11)",
+  "300.02 (DSM-5-TR)"
+ ],
+ "poblacion": {
+  "edad": "adultos",
+  "ambito": "ambulatorio_privado",
+  "terapeutas": 1
+ },
+ "asignacion": {
+  "decide": "clinico",
+  "por": "encaje_clinico",
+  "requiere_diagnostico_completo": false,
+  "estado_diagnostico": [
+   "completo",
+   "subumbral",
+   "pendiente_de_aclarar"
+  ],
+  "registrar": [
+   "estado_diagnostico",
+   "motivo_encaje"
+  ],
+  "kit_propone_salida_por_criterios_no_cumplidos": false,
+  "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+  "remision_diagnostica_solo_si_completo_al_inicio": true,
+  "encaje": [
+   {
+    "si": "TAG_completo",
+    "protocolo": "tag"
+   },
+   {
+    "si": "subumbral_con_deterioro",
+    "protocolo": "tag",
+    "version": "breve",
+    "sesiones": [
+     8,
+     10
+    ]
+   },
+   {
+    "si": "leve_prefiere_autoayuda",
+    "protocolo": "tag",
+    "version": "autoayuda_guiada",
+    "revision_semanas": [
+     4,
+     6
+    ]
+   },
+   {
+    "si": "depresion_predominante",
+    "protocolo": "depresion_mayor"
+   },
+   {
+    "si": "panico_principal",
+    "protocolo": "panico"
+   },
+   {
+    "si": "consumo_perjudicial",
+    "accion": "tratar_o_derivar_primero"
+   }
+  ]
+ },
+ "precedencia": {
+  "sobre": "catalogo_instrumentos",
+  "no_importar": [
+   "alerta_inmediata_item9_catalogo"
+  ]
+ },
+ "decisiones": {
+  "modo": "propuesta_pendiente_aprobacion_clinica",
+  "registrar": [
+   "motivo",
+   "aprobado_por",
+   "fecha_revision"
+  ],
+  "excepcion_seguridad": true
+ },
+ "derecho_a_parar": {
+  "en_cualquier_momento": true,
+  "sesion_cierre_obligatoria": false,
+  "ofrecer": [
+   "sesion_final_opcional",
+   "informe_con_plan_seguridad_y_como_volver"
+  ]
+ },
+ "seguridad": {
+  "estratificacion_por_escalas": false,
+  "formulacion_riesgo_cada_valoracion": true,
+  "preguntar_directo": [
+   "ideacion",
+   "intencion",
+   "planes",
+   "intentos",
+   "autolesion",
+   "acceso_medios_incluida_medicacion",
+   "consumo",
+   "agitacion_inicio_antidepresivo",
+   "psicosis",
+   "hipomania",
+   "riesgo_a_otros",
+   "hijos_a_cargo"
+  ],
+  "item9_PHQ9": {
+   "si": "> 0",
+   "accion": "valoracion_misma_sesion",
+   "es_puntuacion_riesgo": false,
+   "cero_descarta": false
+  },
+  "C-SSRS": {
+   "uso": "opcional_orienta_entrevista",
+   "ambito": "papel_o_historia_propia",
+   "kit": "pendiente_Columbia_Clario"
+  },
+  "plan_seguridad": {
+   "modelo": "Stanley_Brown",
+   "cuando": "primera_sesion_si_ideacion_o_autolesion",
+   "incluye_medicacion_en_casa": true
+  },
+  "tras_autolesion": {
+   "primero": "atencion_fisica_urgencias_112_si_procede",
+   "despues": "valoracion_psicosocial",
+   "si_preocupacion_persistente": {
+    "seguimiento_max_horas": 48,
+    "fuente": "NICE_NG225"
+   }
+  },
+  "recursos": {
+   "emergencia": "112",
+   "apoyo": "024"
+  },
+  "antidepresivo_menor_25_o_riesgo": "pedir_revision_prescriptor_a_la_semana",
+  "no_excluir_ni_derivar_por_etiqueta": true,
+  "circuito_alertas": "comun_TLP_v3.1",
+  "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
+  "mientras_desactivadas": {
+   "PHQ9_workflow": "dia_sesion_o_vispera",
+   "paciente_ve_recursos_al_marcar_item9": true,
+   "aviso_no_canal_crisis": true
+  },
+  "consentimiento": [
+   "diagnostico_y_estado",
+   "alternativas",
+   "duracion_estimada",
+   "resultado_no_garantizado",
+   "coordinacion_medico",
+   "que_hace_el_kit",
+   "derecho_a_parar"
+  ],
+  "registro_efectos_adversos": [
+   "GAD7_+4",
+   "autolesion",
+   "urgencias",
+   "abandono_con_motivo"
+  ],
+  "diferencial_medico": [
+   "tiroides",
+   "farmacos_activadores",
+   "cafeina",
+   "alcohol",
+   "cannabis",
+   "cocaina",
+   "estimulantes"
+  ],
+  "farmacos": "coordinar_con_prescriptor_retirada_no_la_pauta_el_psicologo"
+ },
+ "nucleo": {
+  "por_defecto": "TCC_TAG_intolerancia_incertidumbre",
+  "motivo": "primera_linea_mejor_respaldada_y_dominada",
+  "alternativas": [
+   {
+    "id": "ACT_ABBT",
+    "si": [
+     "preferencia",
+     "sin_respuesta_semanas_4_6",
+     "evitacion_experiencial_predominante"
+    ],
+    "respaldo": "efecto_agudo_comparable_sin_mantenimiento_demostrado"
+   },
+   {
+    "id": "MCT",
+    "si": "formacion_especifica",
+    "respaldo": "ensayos_pequenos_lealtad_investigador"
+   }
+  ],
+  "evidencia_clave": "Papola2023_unica_superior_3_12_meses",
+  "componentes": [
+   "psicoeducacion",
+   "monitorizacion_tipos_preocupacion",
+   "exposicion_incertidumbre",
+   "experimentos_conductas_seguridad",
+   "creencias_sobre_preocupacion",
+   "resolucion_problemas",
+   "exposicion_imaginacion",
+   "prevencion_recaidas"
+  ]
+ },
+ "gravedad": {
+  "instrumento": "GAD-7",
+  "diagnostico_por_escala": false
+ },
+ "dosis": {
+  "tipo": "horizonte_organizativo",
+  "sesiones": [
+   12,
+   15
+  ],
+  "minutos": 60,
+  "respuesta_rapida": [
+   8,
+   12
+  ],
+  "revision_obligatoria_semanas": [
+   4,
+   6
+  ],
+  "final": "espaciado_quincenal_mensual",
+  "formato_video": "no_inferior_un_ensayo_fuente_secundaria"
+ },
+ "farmaco": {
+  "primera": [
+   "ISRS",
+   "IRSN"
+  ],
+  "segunda": "pregabalina",
+  "benzodiacepinas": "solo_crisis_corto_plazo",
+  "mantener_meses": [
+   6,
+   12
+  ],
+  "menores_30": "vigilancia_primer_mes",
+  "decide": "prescriptor_y_paciente"
+ },
+ "instrumentos": {
+  "principal": {
+   "id": "GAD-7",
+   "ambito": "global",
+   "frecuencia": "cada_sesion"
+  },
+  "depresion": {
+   "id": "PHQ-9",
+   "ambito": "global",
+   "frecuencia": "cada_sesion_o_2"
+  },
+  "preocupacion": {
+   "id": "PSWQ",
+   "ambito": "privado_hasta_confirmar",
+   "frecuencia": [
+    "C0",
+    "mensual",
+    "C2",
+    "seguimiento"
+   ]
+  },
+  "proceso": {
+   "IUS-12": "pendiente_papel",
+   "MCQ-30": "fuera_solo_modulo_MCT"
+  },
+  "panico": {
+   "id": "apa-panico",
+   "ambito": "privado"
+  },
+  "pendientes": [
+   "PSWQ-A",
+   "IUS-12",
+   "Sheehan"
+  ],
+  "registros_propios": [
+   "registro_preocupaciones",
+   "conductas_seguridad_semana",
+   "experimentos",
+   "areas_valiosas"
+  ],
+  "no_empalmar_instrumentos": true
+ },
+ "sintomas_probables": [
+  {
+   "prioridad": 0,
+   "sintoma": "riesgo_suicida",
+   "accion": "puerta_seguridad"
+  },
+  {
+   "prioridad": 1,
+   "sintoma": "causa_medica_o_sustancias",
+   "accion": "valoracion_medica"
+  },
+  {
+   "prioridad": 2,
+   "sintoma": "depresion_mayor",
+   "accion": "protocolo_depresion"
+  },
+  {
+   "prioridad": 3,
+   "sintoma": "panico",
+   "accion": "protocolo_panico"
+  },
+  {
+   "prioridad": 4,
+   "sintoma": "reafirmacion_conductas_seguridad",
+   "accion": "nucleo_experimentos"
+  },
+  {
+   "prioridad": 5,
+   "sintoma": "incontrolabilidad",
+   "modulo": "M-POS"
+  },
+  {
+   "prioridad": 6,
+   "sintoma": "tension_muscular",
+   "modulo": "M-RELAX"
+  },
+  {
+   "prioridad": 7,
+   "sintoma": "insomnio",
+   "modulo": "M-INS"
+  },
+  {
+   "prioridad": 8,
+   "sintoma": "evitacion_experiencial",
+   "modulo": "M-EE_o_ACT_nucleo"
+  },
+  {
+   "prioridad": 9,
+   "sintoma": "autocritica_perfeccionismo",
+   "modulo": "M-AC"
+  },
+  {
+   "prioridad": 10,
+   "sintoma": "imagenes_intrusivas",
+   "modulo": "M-EMDR"
+  },
+  {
+   "prioridad": 11,
+   "sintoma": "baja_laboral",
+   "modulo": "M-LAB"
+  }
+ ],
+ "fases": [
+  {
+   "n": 1,
+   "nombre": "evaluacion_formulacion_psicoeducacion",
+   "sesiones_estimadas": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 2,
+   "nombre": "monitorizacion_tipos_preocupacion",
+   "sesiones_estimadas": [
+    1,
+    2
+   ],
+   "insercion": [
+    "M-RELAX",
+    "M-POS"
+   ]
+  },
+  {
+   "n": 3,
+   "nombre": "incertidumbre_y_conductas_seguridad",
+   "sesiones_estimadas": [
+    3,
+    4
+   ]
+  },
+  {
+   "n": "revision",
+   "semanas": [
+    4,
+    6
+   ]
+  },
+  {
+   "n": 4,
+   "nombre": "creencias_sobre_preocupacion",
+   "sesiones_estimadas": [
+    1,
+    2
+   ],
+   "insercion": [
+    "M-POS",
+    "M-AC"
+   ]
+  },
+  {
+   "n": 5,
+   "nombre": "resolucion_problemas_y_exposicion_preocupacion",
+   "sesiones_estimadas": [
+    2,
+    4
+   ],
+   "insercion": [
+    "M-INS"
+   ]
+  },
+  {
+   "n": 6,
+   "nombre": "prevencion_recaidas",
+   "sesiones_estimadas": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": "seguimiento",
+   "meses": [
+    1,
+    3,
+    6,
+    12
+   ]
+  }
+ ],
+ "regla_inicio_modulos": {
+  "tras_sesiones_nucleo": 4,
+  "excepciones": [
+   "puerta_seguridad",
+   "M-RELAX_o_M-POS_si_impiden_trabajo"
+  ]
+ },
+ "max_modulos_activos": {
+  "n": 2,
+  "no_cuentan": [
+   "M-RA",
+   "M-VT",
+   "lenguaje_partes"
+  ],
+  "minutos_por_tramo": [
+   15,
+   20
+  ]
+ },
+ "nucleo_protegido": {
+  "registrar": [
+   "revision_PHQ9_y_registro",
+   "trabajo_nucleo",
+   "tarea"
+  ],
+  "sesiones_seguidas_sin_nucleo_para_revisar": 3
+ },
+ "complementos": [
+  {
+   "id": "M-RELAX",
+   "indicacion": "tension_muscular_impide_trabajo",
+   "procedimiento": "relajacion_aplicada_por_senal",
+   "medida": {
+    "id": [
+     "minutos_hasta_relajarse",
+     "tension_0_10"
+    ]
+   },
+   "primera_revision": "4_sesiones",
+   "salida": [
+    "relajacion_por_senal_en_real"
+   ],
+   "responsable": "clinico",
+   "evidencia": "NICE_equiparable_pierde_superioridad_sin_alto_sesgo"
+  },
+  {
+   "id": "M-POS",
+   "indicacion": "preocupacion_invade_dia_incontrolabilidad",
+   "procedimiento": "preocupacion_pospuesta_mindfulness_desapegado",
+   "medida": {
+    "id": "episodios_aplazados_total"
+   },
+   "primera_revision": "3_semanas",
+   "salida": [
+    "aplaza_mayoria"
+   ],
+   "responsable": "clinico",
+   "evidencia": "componente_sin_ensayo_aislado"
+  },
+  {
+   "id": "M-INS",
+   "indicacion": "insomnio_persiste_tras_semanas_4_6",
+   "procedimiento": "TCC-I_restriccion_en_sesion_tras_descartar_apnea",
+   "medida": {
+    "id": "diario_sueno"
+   },
+   "primera_revision": "4_semanas",
+   "salida": [
+    "eficiencia_recuperada"
+   ],
+   "responsable": "clinico",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-EE",
+   "indicacion": "evitacion_experiencial_o_sin_respuesta_TCC",
+   "procedimiento": "ACT",
+   "medida": {
+    "id": "acciones_valiosas_semana"
+   },
+   "primera_revision": "4_sesiones",
+   "salida": [
+    "acciones_hechas"
+   ],
+   "responsable": "clinico",
+   "evidencia": "tercera_ola_sin_mantenimiento_demostrado"
+  },
+  {
+   "id": "M-AC",
+   "indicacion": "autocritica_perfeccionismo",
+   "procedimiento": "CFT_y_experimentos_suficientemente_bueno",
+   "medida": {
+    "id": "interferencia_0_10"
+   },
+   "primera_revision": "4_sesiones",
+   "salida": [
+    "interferencia_baja"
+   ],
+   "responsable": "clinico",
+   "evidencia": "muy_baja"
+  },
+  {
+   "id": "M-EMDR",
+   "indicacion": "imagenes_o_recuerdos_alimentan_preocupacion_no_ceden_exposicion",
+   "procedimiento": "EMDR_estandar_sobre_dianas",
+   "medida": {
+    "id": [
+     "SUD",
+     "GAD-7"
+    ]
+   },
+   "primera_revision": "3_sesiones",
+   "salida": [
+    "SUD_0_1",
+    "sin_utilidad"
+   ],
+   "responsable": "clinico",
+   "evidencia": "muy_baja"
+  },
+  {
+   "id": "M-LAB",
+   "indicacion": "baja_o_rendimiento",
+   "procedimiento": "fase4_burnout",
+   "medida": {
+    "id": "situacion_laboral"
+   },
+   "primera_revision": "4_sesiones",
+   "salida": [
+    "plan_en_marcha"
+   ],
+   "responsable": "clinico",
+   "evidencia": "extrapolacion"
+  }
+ ],
+ "lenguaje_formulacion": {
+  "id": "partes_IFS",
+  "horas_propias": 0,
+  "veto_sobre_nucleo_o_plan_seguridad": false,
+  "permiso_a_partes": false,
+  "busqueda_dirigida_recuerdos": false
+ },
+ "progreso": {
+  "dimensiones": [
+   "aprendizaje",
+   "conducta",
+   "sintomas",
+   "funcionalidad"
+  ],
+  "conducta_mide": [
+   "conductas_seguridad_semana",
+   "experimentos"
+  ],
+  "sintomas_mide": [
+   "GAD-7",
+   "PSWQ",
+   "PHQ-9"
+  ],
+  "funcionalidad_mide": [
+   "objetivos_funcionales",
+   "areas_valiosas"
+  ]
+ },
+ "criterios": {
+  "tipo": "convencion_local_NHS_Talking_Therapies",
+  "mejoria_fiable_GAD7": 4,
+  "mejoria_fiable_PHQ9": 6,
+  "recuperacion": "GAD7_>=8_a_<8",
+  "recuperacion_fiable": "recuperacion_y_mejoria_fiable",
+  "empeoramiento_fiable_GAD7": 4,
+  "respuesta": "mejoria_fiable_y_mejora_funcional",
+  "resultado_mixto": true,
+  "RCI_propio": "pendiente_DE_clinica_recalcular_con_30_pacientes",
+  "remision_diagnostica": {
+   "metodo": "entrevista",
+   "solo_si_completo_al_inicio": true
+  }
+ },
+ "revision_sin_cambio": {
+  "orden": [
+   "seguridad",
+   "adherencia",
+   "conductas_seguridad_ocultas",
+   "diseno_nucleo",
+   "depresion_consumo",
+   "cambio_ACT",
+   "farmaco"
+  ]
+ },
+ "reentrada": {
+  "si": [
+   "GAD7_>=8_dos_semanas",
+   "GAD7_+4_desde_alta"
+  ],
+  "accion": "sesion_refuerzo"
+ },
+ "checkpoints": [
+  {
+   "id": "C0",
+   "instrumentos": [
+    "estado_diagnostico",
+    "GAD-7",
+    "PHQ-9",
+    "PSWQ",
+    "objetivos_funcionales",
+    "conductas_seguridad_semana"
+   ]
+  },
+  {
+   "id": "cada_sesion",
+   "instrumentos": [
+    "GAD-7",
+    "PHQ-9"
+   ]
+  },
+  {
+   "id": "mensual",
+   "instrumentos": [
+    "PSWQ",
+    "objetivos_funcionales"
+   ]
+  },
+  {
+   "id": "C1",
+   "semanas": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "C2",
+   "sesiones": [
+    12,
+    15
+   ]
+  },
+  {
+   "id": "C3",
+   "evento": "modulo"
+  },
+  {
+   "id": "C4_C7",
+   "meses": [
+    1,
+    3,
+    6,
+    12
+   ],
+   "instrumentos": [
+    "GAD-7",
+    "PHQ-9",
+    "PSWQ"
+   ]
+  }
+ ],
+ "grafico_paciente": [
+  "GAD-7"
+ ],
+ "publicacion_paciente": "tras_revision_clinico",
+ "alertas": [
+  {
+   "si": "PHQ-9.item9 > 0",
+   "accion": "valoracion_misma_sesion",
+   "circuito": "comun_TLP_v3.1",
+   "estado": "desactivada_hasta_simulaciones"
+  },
+  {
+   "si": "GAD7_+4",
+   "accion": "proponer_revision",
+   "estado": "desactivada_hasta_simulaciones"
+  },
+  {
+   "si": "C1_sin_respuesta",
+   "accion": "cambio_ACT_o_farmaco"
+  },
+  {
+   "si": "tres_sesiones_sin_nucleo",
+   "accion": "revisar_plan"
+  }
+ ],
+ "derivaciones": [
+  {
+   "id": "medico_familia",
+   "si": [
+    "sintomas_fisicos",
+    "inicio_tardio",
+    "preferencia_farmaco",
+    "sin_respuesta_C1"
+   ]
+  },
+  {
+   "id": "prescriptor",
+   "si": [
+    "benzodiacepinas_prolongadas",
+    "retirada_antidepresivo"
+   ]
+  },
+  {
+   "id": "salud_mental",
+   "si": [
+    "TAG_grave",
+    "ideacion_con_plan",
+    "dependencia",
+    "persistencia_12_semanas"
+   ]
+  }
+ ],
+ "fuera_del_protocolo": [
+  "psicodinamica_breve",
+  "TFP",
+  "polivagal_somatico_como_tratamiento",
+  "IFS_como_tratamiento",
+  "tranquilizar_reafirmar",
+  "benzodiacepinas_prolongadas"
+ ]
+}

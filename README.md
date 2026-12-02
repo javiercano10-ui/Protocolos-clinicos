@@ -31,6 +31,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | Trastorno depresivo mayor | v1 | Investigación avanzada; pendiente de auditoría |
 | Síndrome de burnout (QD85, factor) | v1 | Investigación avanzada; pendiente de auditoría |
 | Trastorno de estrés postraumático | v1 | Investigación avanzada; EMDR como núcleo por defecto; pendiente de auditoría |
+| Trastorno de ansiedad generalizada | v1 | Investigación avanzada; TCC (intolerancia a la incertidumbre) como núcleo, ACT alternativa; pendiente de auditoría |
 
 ## Principios comunes
 
