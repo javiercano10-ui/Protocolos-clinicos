@@ -1,5 +1,7 @@
 # Protocolo de Trastorno Depresivo Mayor
 
+**Versión vigente: 1.1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md).
+
 Dec 1, 2026 · @Javier
 
 ## Cambios v1.1 tras la auditoría de Manus (issue #10)

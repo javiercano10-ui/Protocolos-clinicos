@@ -2,6 +2,10 @@
 
 Guía para el revisor externo. Escribe en castellano, con frases cortas.
 
+## Antes de empezar
+
+Mira [`auditorias/ESTADO.md`](auditorias/ESTADO.md): dice qué protocolos se pueden auditar, qué SHA exacto y si toca auditoría inicial o reevaluación focal. Manda sobre la fecha de los commits. Si un protocolo está «En construcción» o «Cerrado», no abras una revisión.
+
 ## Qué revisar
 
 1. **Cifras y citas.** Cada dato numérico (n, tasas, efectos, puntos de corte, fiabilidades) debe coincidir con la fuente original enlazada. Si no se puede comprobar, márcalo.

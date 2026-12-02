@@ -1,5 +1,7 @@
 # Auditorías clínicas de Manus
 
+**Qué auditar ahora y con qué SHA: [ESTADO.md](ESTADO.md).**
+
 Informes íntegros publicados también en las issues. Estos archivos son copias de los informes finales; no son nuevas auditorías ni sustituyen los protocolos.
 
 | Protocolo | Informe | Issue original | SHA clínico auditado |

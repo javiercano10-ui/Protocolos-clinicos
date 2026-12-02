@@ -1,5 +1,7 @@
 # Protocolo de trastorno de estrés postraumático
 
+**Versión vigente: 1.1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md).
+
 Dec 2, 2026 · @Javier
 
 Copia del documento de Claude Docs: https://claude.ai/artifact/GivniP9BeEfPRJTro3wCBJ

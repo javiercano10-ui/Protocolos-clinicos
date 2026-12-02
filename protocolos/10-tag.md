@@ -1,5 +1,7 @@
 # Protocolo de trastorno de ansiedad generalizada
 
+**Versión vigente: 1.1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md).
+
 Copia del documento de Claude Docs: https://claude.ai/artifact/MKphzDtKURQsNgjaW8Lkqm
 
 ## Cambios v1.1 tras la auditoría de Manus (issue #13)

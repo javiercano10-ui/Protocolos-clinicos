@@ -1,5 +1,7 @@
 # Protocolo de síndrome de burnout
 
+**Versión vigente: 1.1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md).
+
 Dec 2, 2026 · @Javier
 
 Copia del documento de Claude Docs: https://claude.ai/artifact/CjkTdRff7pFAH12rM2GXLR
