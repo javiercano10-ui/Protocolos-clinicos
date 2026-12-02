@@ -1,0 +1,801 @@
+{
+ "trastorno": "agorafobia",
+ "version": "1",
+ "nombre": "Agorafobia",
+ "codigo": [
+  "F40.00 (CIE-10-MC)",
+  "6B02 (CIE-11)",
+  "300.22 (DSM-5-TR)"
+ ],
+ "relacion_panico": {
+  "tipo": "protocolo_propio_reutiliza_nucleo_exposicion_panico",
+  "reglas": [
+   {
+    "si": "panico_principal_evitacion_leve",
+    "protocolo": "panico"
+   },
+   {
+    "si": "evitacion_agorafobica_principal_con_o_sin_panico",
+    "protocolo": "agorafobia"
+   },
+   {
+    "si": "ambos_peso_similar",
+    "protocolo": "agorafobia",
+    "secundaria": "PDSS-SR"
+   }
+  ],
+  "agorafobia_sin_panico": "extrapolacion_sin_ensayos"
+ },
+ "poblacion": {
+  "edad": "adultos",
+  "ambito": "ambulatorio_privado",
+  "terapeutas": 1
+ },
+ "asignacion": {
+  "decide": "clinico",
+  "por": "encaje_clinico",
+  "requiere_diagnostico_completo": false,
+  "estado_diagnostico": [
+   "completo",
+   "subumbral",
+   "pendiente_de_aclarar"
+  ],
+  "registrar": [
+   "estado_diagnostico",
+   "motivo_encaje"
+  ],
+  "kit_propone_salida_por_criterios_no_cumplidos": false,
+  "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+  "remision_diagnostica_solo_si_completo_al_inicio": true,
+  "revisar_estado": "sesion_4",
+  "encaje": [
+   {
+    "si": "agorafobia_completa",
+    "protocolo": "agorafobia"
+   },
+   {
+    "si": "subumbral_con_restriccion",
+    "protocolo": "agorafobia",
+    "version": "objetivos_y_dosis_individuales"
+   },
+   {
+    "si": "una_sola_situacion",
+    "accion": "valorar_fobia_especifica"
+   },
+   {
+    "si": "miedo_caer_vertigo_cardiopatia_colon",
+    "protocolo": "agorafobia",
+    "modulo": "M-MED"
+   },
+   {
+    "si": "confinado_en_casa",
+    "protocolo": "agorafobia",
+    "modulo": "M-DOM"
+   }
+  ],
+  "derivaciones_por_encaje": [
+   {
+    "si": "evitacion_por_claves_de_trauma",
+    "protocolo": "tept"
+   },
+   {
+    "si": "depresion_grave_anhedonia_impide_exponerse",
+    "decision": "prioridad_por_relacion_funcional_capacidad_preferencia"
+   }
+  ],
+  "diferenciales": [
+   "fobia_especifica",
+   "ansiedad_social",
+   "TEPT",
+   "TOC",
+   "depresion",
+   "ideas_delirantes",
+   "causa_medica"
+  ]
+ },
+ "precedencia": {
+  "sobre": "catalogo_instrumentos",
+  "campos": [
+   "principal",
+   "modalidad",
+   "cadencia",
+   "criterios",
+   "alertas"
+  ],
+  "no_importar": [
+   "alerta_inmediata_item9_catalogo",
+   "criterios_genericos_cambio_fiable_catalogo",
+   "remision_PDSS_5_del_protocolo_panico"
+  ]
+ },
+ "decisiones": {
+  "modo": "propuesta_pendiente_aprobacion_clinica",
+  "registrar": [
+   "motivo",
+   "aprobado_por",
+   "fecha_revision"
+  ],
+  "excepcion_seguridad": true
+ },
+ "derecho_a_parar": {
+  "en_cualquier_momento": true,
+  "sesion_cierre_obligatoria": false,
+  "ofrecer": [
+   "sesion_final_opcional",
+   "informe_con_plan_seguridad_y_como_volver"
+  ],
+  "dentro_de_un_ensayo": true
+ },
+ "seguridad": {
+  "estratificacion_por_escalas": false,
+  "formulacion_riesgo_cada_valoracion": true,
+  "preguntar_directo": [
+   "ideacion",
+   "intencion",
+   "planes",
+   "intentos",
+   "autolesion",
+   "acceso_medios_incluida_medicacion",
+   "consumo",
+   "agitacion_inicio_antidepresivo",
+   "psicosis",
+   "hipomania",
+   "riesgo_a_otros",
+   "hijos_a_cargo"
+  ],
+  "item9_PHQ9": {
+   "si": "> 0",
+   "accion": "valoracion_misma_sesion",
+   "es_puntuacion_riesgo": false,
+   "cero_descarta": false
+  },
+  "plan_seguridad": {
+   "modelo": "Stanley_Brown",
+   "cuando": "primera_sesion_si_ideacion_o_autolesion",
+   "incluye_medicacion_en_casa": true
+  },
+  "tras_autolesion": {
+   "primero": "atencion_fisica_urgencias_112_si_procede",
+   "despues": "valoracion_psicosocial",
+   "si_preocupacion_persistente": {
+    "seguimiento_max_horas": 48,
+    "fuente": "NICE_NG225"
+   }
+  },
+  "recursos": {
+   "emergencia": "112",
+   "apoyo": "024"
+  },
+  "no_excluir_ni_derivar_por_etiqueta": true,
+  "circuito_alertas": "comun_TLP_v3.1",
+  "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
+  "consentimiento": [
+   "diagnostico_y_estado",
+   "alternativas",
+   "duracion_estimada",
+   "resultado_no_garantizado",
+   "coordinacion_medico",
+   "que_hace_el_kit",
+   "derecho_a_parar"
+  ],
+  "deterioro_no_espera_umbral": true,
+  "valoracion_medica_antes_de_exponer": [
+   "sintomas_nuevos",
+   "inicio_tardio",
+   "caidas",
+   "vertigo",
+   "dolor_toracico",
+   "cardiopatia",
+   "digestivo_sin_estudiar"
+  ],
+  "ayudas_prescritas_no_son_conductas_seguridad": [
+   "baston",
+   "andador"
+  ],
+  "benzodiacepinas_alcohol_a_demanda": "conducta_de_seguridad_retirada_coordinada_con_prescriptor",
+  "sesiones_fuera_consulta": {
+   "consentimiento_especifico": [
+    "lugar",
+    "duracion",
+    "privacidad",
+    "plan_crisis_o_problema_medico"
+   ],
+   "registro": true,
+   "seguro_y_colegio": "pendiente_verificar",
+   "terapeuta_no_conduce_ni_transporta": true
+  },
+  "video": {
+   "plan_si_se_corta": true
+  },
+  "registro_efectos_adversos": [
+   "empeoramiento_evitacion_por_medida_funcion_entrevista",
+   "caida_o_evento_medico_en_exposicion",
+   "crisis_intensa_en_ensayo",
+   "urgencias",
+   "autolesion",
+   "abandono_con_motivo"
+  ],
+  "menores_30_inicio_ISRS": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1"
+ },
+ "nucleo": {
+  "por_defecto": "TCC_exposicion_in_vivo_guiada_por_terapeuta_luego_autoexposicion",
+  "componentes": [
+   "exposicion_interoceptiva_al_sintoma_temido",
+   "reestructuracion_breve_de_predicciones",
+   "retirada_conductas_seguridad_y_acompanante",
+   "variacion_de_contextos"
+  ],
+  "marco": "aprendizaje_inhibitorio_expectativa_no_SUDS",
+  "motivo": "primera_linea_mejor_respaldada_y_TCC_dominada",
+  "alternativas": [
+   {
+    "id": "ACT_con_exposicion",
+    "si": [
+     "exposicion_bien_dosificada_sin_respuesta",
+     "control_experiencial_neutraliza",
+     "preferencia_informada"
+    ],
+    "respaldo": "ECA_N43_frente_lista_espera_MI_no_significativo_sin_comparacion_directa",
+    "mantiene_exposicion": true
+   }
+  ]
+ },
+ "dosis": {
+  "tipo": "horizonte_por_objetivos",
+  "perfiles": [
+   {
+    "perfil": "leve_moderada",
+    "sesiones": [
+     10,
+     14
+    ],
+    "revision": [
+     6
+    ]
+   },
+   {
+    "perfil": "grave_dependiente_acompanante",
+    "sesiones": [
+     14,
+     20
+    ],
+    "revision": [
+     6,
+     12
+    ],
+    "sesiones_largas_acompanadas": [
+     3,
+     4
+    ]
+   },
+   {
+    "perfil": "confinado_en_casa",
+    "sesiones": ">20",
+    "revision": [
+     4,
+     10,
+     20
+    ]
+   }
+  ],
+  "exposicion_acompanada": {
+   "sesiones": [
+    2,
+    4
+   ],
+   "minutos": [
+    90,
+    120
+   ],
+   "retirada_programada": true
+  },
+  "NICE": "7_14_horas_pendiente_verificar",
+  "video": "via_de_entrega_menor_respaldo_que_presencial"
+ },
+ "farmaco": {
+  "benzodiacepinas": "retirada_gradual_coordinada_sin_toma_a_demanda_en_ensayos_si_el_medico_lo_considera_seguro",
+  "ISRS": "dosis_estable_durante_nucleo",
+  "decide": "prescriptor_y_paciente"
+ },
+ "instrumentos": {
+  "principal": {
+   "id": "MI_solo",
+   "ambito": "fuera_de_Trazo",
+   "uso": "papel",
+   "licencia": "investigacion_no_venta_uso_en_software_pendiente",
+   "frecuencia": [
+    "C0_doble",
+    "cada_4_sesiones",
+    "C2",
+    "seguimientos"
+   ],
+   "validacion_espanola": "no_localizada"
+  },
+  "gravedad_semanal": {
+   "id": "apa-agorafobia",
+   "ambito": "privado",
+   "frecuencia": "semanal",
+   "corte_clinico": "no_validado"
+  },
+  "panico": {
+   "id": "pdss-sr",
+   "ambito": "privado",
+   "si": "hay_panico",
+   "remision_con_agorafobia": "<=7",
+   "respuesta": "reduccion_>=40_pct"
+  },
+  "depresion": {
+   "id": "PHQ-9",
+   "ambito": "global",
+   "frecuencia": "C0_y_cada_2_sesiones"
+  },
+  "proceso": {
+   "id": [
+    "A-PAN-EXP",
+    "A-AGO-SEM"
+   ],
+   "registro": [
+    "expectativa_antes_despues",
+    "solo_o_acompanado",
+    "conductas_seguridad"
+   ]
+  },
+  "funcion": {
+   "id": "WSAS",
+   "estado": "permiso_pendiente"
+  },
+  "mecanismo_opcional": {
+   "id": [
+    "ACQ",
+    "BSQ"
+   ],
+   "uso": "papel"
+  },
+  "fuera": [
+   "PAS_comercial"
+  ],
+  "reglas": {
+   "total_solo_completo": true,
+   "faltante_no_es_cero": true,
+   "no_empalmar": true,
+   "registrar": [
+    "version",
+    "idioma",
+    "modalidad",
+    "completitud"
+   ],
+   "no_autorizado": "registrar_no_disponible"
+  }
+ },
+ "sintomas_probables": [
+  {
+   "prioridad": 0,
+   "sintoma": "riesgo_suicida",
+   "accion": "puerta_seguridad"
+  },
+  {
+   "prioridad": 1,
+   "sintoma": "causa_medica_o_limite_fisico",
+   "accion": "M-MED"
+  },
+  {
+   "prioridad": 2,
+   "sintoma": "confinamiento_en_casa",
+   "accion": "M-DOM"
+  },
+  {
+   "prioridad": 3,
+   "sintoma": "benzodiacepinas_alcohol_a_demanda",
+   "accion": "coordinar_prescriptor_y_conducta_seguridad"
+  },
+  {
+   "prioridad": 4,
+   "sintoma": "depresion",
+   "activa_si": "PHQ9_>=10_no_baja_o_anhedonia",
+   "accion": "M-DEP_o_protocolo_depresion"
+  },
+  {
+   "prioridad": 5,
+   "sintoma": "miedo_a_sensaciones",
+   "accion": "interocepcion_nucleo"
+  },
+  {
+   "prioridad": 6,
+   "sintoma": "acompanante_como_seguridad",
+   "accion": "nucleo_o_M-ACOMP"
+  },
+  {
+   "prioridad": 7,
+   "sintoma": "recuerdo_que_bloquea",
+   "accion": "M-EMDR"
+  },
+  {
+   "prioridad": 8,
+   "sintoma": "control_experiencial",
+   "accion": "fidelidad_o_ACT"
+  },
+  {
+   "prioridad": 9,
+   "sintoma": "ambivalencia",
+   "accion": "lenguaje_partes"
+  },
+  {
+   "prioridad": 10,
+   "sintoma": "baja_laboral",
+   "accion": "M-LAB"
+  }
+ ],
+ "fases": [
+  {
+   "n": 1,
+   "nombre": "evaluacion_formulacion_psicoeducacion",
+   "sesiones_estimadas": [
+    1,
+    2
+   ],
+   "insercion": [
+    "M-MED",
+    "M-DOM"
+   ]
+  },
+  {
+   "n": 2,
+   "nombre": "interocepcion_y_primera_salida_acompanada",
+   "sesiones_estimadas": [
+    2,
+    3
+   ]
+  },
+  {
+   "n": 3,
+   "nombre": "jerarquia_in_vivo_retirada_terapeuta",
+   "sesiones_estimadas": [
+    4,
+    8
+   ],
+   "insercion": [
+    "M-ACOMP",
+    "M-EMDR"
+   ]
+  },
+  {
+   "n": 4,
+   "nombre": "consolidacion_prevencion",
+   "sesiones_estimadas": [
+    1,
+    3
+   ],
+   "refuerzos_meses": [
+    1,
+    3,
+    6
+   ]
+  }
+ ],
+ "regla_inicio_modulos": {
+  "tras_sesiones_nucleo": 4,
+  "excepciones": [
+   "puerta_seguridad",
+   "M-MED",
+   "M-DOM",
+   "barrera_funcional_temprana_con_objetivo_dosis_y_revision"
+  ]
+ },
+ "max_modulos_activos": {
+  "n": 2,
+  "nota": "activos_no_simultaneos_alternar"
+ },
+ "nucleo_protegido": {
+  "registrar": [
+   "exposiciones_reales_por_semana",
+   "solo_o_acompanado",
+   "minutos",
+   "modulo_activo_vs_aplicado"
+  ],
+  "sesiones_seguidas_sin_nucleo_para_revisar": 3
+ },
+ "complementos": [
+  {
+   "id": "M-MED",
+   "indicacion": "miedo_caer_vertigo_cardiopatia_colon_incontinencia_sintomas_nuevos",
+   "procedimiento": "valoracion_y_limites_antes_de_exponer",
+   "medida": {
+    "id": [
+     "limites_escritos",
+     "caidas_eventos"
+    ]
+   },
+   "revision": "cada_checkpoint",
+   "salida": [
+    "limites_claros_exposicion_en_marcha"
+   ],
+   "evidencia": "miedo_caer_STRIDE_Zijlstra_resto_extrapolacion"
+  },
+  {
+   "id": "M-DOM",
+   "indicacion": "no_llega_a_consulta",
+   "procedimiento": "inicio_casa_o_video_escalones_de_umbral_salidas_acompanadas",
+   "medida": {
+    "id": [
+     "escalon_alcanzado"
+    ]
+   },
+   "revision": "sesiones_4_10_20",
+   "salida": [
+    "llega_sola_a_consulta"
+   ],
+   "evidencia": "casos_y_ensayo_no_aleatorizado"
+  },
+  {
+   "id": "M-ACOMP",
+   "indicacion": "convive_y_acomodacion_observable",
+   "procedimiento": "1_3_sesiones_conjuntas_coterapeuta_retirada_programada",
+   "medida": {
+    "id": [
+     "escalones_sin_acompanante"
+    ]
+   },
+   "revision": "3_sesiones",
+   "salida": [
+    "nivel_acordado_sin_acompanante"
+   ],
+   "evidencia": "revision_12_estudios_sin_ventaja_anadida_clara",
+   "consentimiento_paciente": true
+  },
+  {
+   "id": "M-EMDR",
+   "indicacion": "recuerdo_concreto_con_intrusiones_que_bloquea_tras_revisar_dosis_fidelidad",
+   "procedimiento": "protocolo_estandar_seguido_de_exposicion_in_vivo",
+   "medida": {
+    "id": [
+     "malestar_recuerdo_0_10",
+     "MI"
+    ]
+   },
+   "revision": "3_sesiones",
+   "salida": [
+    "malestar_0_1",
+    "sin_cambio_en_3"
+   ],
+   "evidencia": "Horst_2017_MI_no_concluyente"
+  },
+  {
+   "id": "M-DEP",
+   "indicacion": "PHQ9_>=10_no_baja_o_anhedonia",
+   "procedimiento": "activacion_conductual",
+   "medida": {
+    "id": [
+     "PHQ-9"
+    ]
+   },
+   "revision": "4_sesiones",
+   "salida": [
+    "PHQ9_<10",
+    "cambio_protocolo"
+   ],
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-LAB",
+   "indicacion": "baja_o_rendimiento_muy_deteriorado",
+   "procedimiento": "fase_4_burnout",
+   "condicion": "confirmar_alta_o_habilitacion_antes_de_escalones",
+   "evidencia": "extrapolacion"
+  }
+ ],
+ "lenguaje_formulacion": {
+  "id": "partes_IFS",
+  "horas_propias": 0,
+  "veto_sobre_nucleo_o_plan_seguridad": false,
+  "permiso_a_partes": false,
+  "busqueda_dirigida_recuerdos": false
+ },
+ "progreso": {
+  "dimensiones": [
+   "aprendizaje",
+   "conducta",
+   "sintomas",
+   "funcionalidad"
+  ],
+  "aprendizaje_mide": [
+   "expectativa_antes_despues",
+   "ACQ_opcional"
+  ],
+  "conducta_mide": [
+   "MI_solo",
+   "pct_jerarquia_solo_sin_seguridad",
+   "BAT"
+  ],
+  "sintomas_mide": [
+   "apa-agorafobia",
+   "pdss-sr_si_panico"
+  ],
+  "funcionalidad_mide": [
+   "objetivos_funcionales",
+   "WSAS_si_permiso"
+  ]
+ },
+ "criterios": {
+  "tipo": "convenciones_locales_no_indices_espanoles",
+  "MI_cambio_descriptivo": 0.73,
+  "MI_salida_umbral": "de_>=2.3_a_<2.3",
+  "remision_protocolo": {
+   "MI_solo": "<2.3",
+   "jerarquia_solo_sin_seguridad_pct": 80,
+   "PDSS_si_panico": "<=7",
+   "objetivos_funcionales": true,
+   "validado": false
+  },
+  "respuesta": "cambio_descriptivo_y_mejora_jerarquia_o_objetivo",
+  "resultado_mixto": true,
+  "sin_MI": "describir_jerarquia_BAT_funcion_sin_etiquetas",
+  "alta_con_evitacion_residual": false,
+  "remision_diagnostica": {
+   "metodo": "entrevista",
+   "solo_si_completo_al_inicio": true
+  }
+ },
+ "revision_sin_cambio": {
+  "orden": [
+   "seguridad_causa_medica",
+   "dosis",
+   "fidelidad_acompanante_seguridad_benzodiacepinas_rutas",
+   "diseno_expectativas_contextos",
+   "depresion_consumo",
+   "modulo_o_ACT"
+  ]
+ },
+ "reentrada": {
+  "si": [
+   "reaparece_acompanante",
+   "rutas_fijas",
+   "medicacion_a_demanda",
+   "MI_>=2.3"
+  ],
+  "accion": "sesion_refuerzo",
+  "naturaleza": "convencion_de_apoyo_no_obligacion"
+ },
+ "checkpoints": [
+  {
+   "id": "C0",
+   "doble": true,
+   "instrumentos": [
+    "estado_diagnostico",
+    "MI",
+    "apa-agorafobia",
+    "pdss-sr_si_panico",
+    "PHQ-9",
+    "jerarquia",
+    "BAT",
+    "objetivos",
+    "WSAS_si_permiso"
+   ]
+  },
+  {
+   "id": "semanal",
+   "instrumentos": [
+    "apa-agorafobia",
+    "A-AGO-SEM",
+    "A-PAN-EXP"
+   ]
+  },
+  {
+   "id": "cada_4_sesiones",
+   "instrumentos": [
+    "MI_solo",
+    "jerarquia",
+    "pdss-sr_si_procede",
+    "PHQ-9"
+   ]
+  },
+  {
+   "id": "C1",
+   "sesiones": [
+    6,
+    12
+   ]
+  },
+  {
+   "id": "C2",
+   "instrumentos": [
+    "bateria_C0",
+    "BAT"
+   ]
+  },
+  {
+   "id": "C3",
+   "cuando": "modulo"
+  },
+  {
+   "id": "C4_C7",
+   "meses": [
+    1,
+    3,
+    6,
+    12
+   ],
+   "instrumentos": [
+    "MI",
+    "apa-agorafobia",
+    "PHQ-9",
+    "pdss-sr_si_procede",
+    "A-AGO-SEM"
+   ]
+  }
+ ],
+ "grafico_paciente": [
+  "apa-agorafobia",
+  "A-AGO-SEM.salidas_solo"
+ ],
+ "publicacion_paciente": "tras_revision_clinico",
+ "alertas": [
+  {
+   "si": "PHQ-9.item9 > 0",
+   "accion": "valoracion_misma_sesion",
+   "circuito": "comun_TLP_v3.1",
+   "estado": "desactivada_hasta_simulaciones"
+  },
+  {
+   "si": "A-AGO-SEM.evento_medico",
+   "accion": "revisar_al_empezar_sesion_y_valoracion_medica",
+   "estado": "desactivada_hasta_simulaciones"
+  },
+  {
+   "si": "C1_estancamiento",
+   "accion": "revisar_dosis_fidelidad_diseno",
+   "estado": "desactivada_hasta_simulaciones"
+  }
+ ],
+ "portal_no_vigilado_visible": true,
+ "derivaciones": [
+  {
+   "id": "prescriptor",
+   "si": [
+    "benzodiacepinas",
+    "ISRS",
+    "inicio_ISRS_menor_30"
+   ]
+  },
+  {
+   "id": "medicina_fisioterapia_especialista",
+   "si": [
+    "sintomas_nuevos",
+    "caidas"
+   ]
+  },
+  {
+   "id": "salud_mental_o_adicciones",
+   "si": [
+    "depresion_grave",
+    "ideacion_con_plan",
+    "dependencia"
+   ]
+  },
+  {
+   "id": "psiquiatria",
+   "si": [
+    "sin_respuesta_tras_revision"
+   ]
+  },
+  {
+   "id": "PFPP",
+   "si": [
+    "rechazo_toda_exposicion"
+   ]
+  }
+ ],
+ "fuera_del_protocolo": [
+  "relajacion_muscular",
+  "respiracion_como_afrontamiento",
+  "somatico_polivagal",
+  "mindfulness_aislado",
+  "autocompasion_aislada",
+  "DBT",
+  "TFP",
+  "realidad_virtual",
+  "PFPP_dentro",
+  "intensivo_Bergen_grupal",
+  "benzodiacepinas_a_demanda"
+ ],
+ "nota_panico": "remision_PDSS_5_del_protocolo_panico_corresponde_a_sin_agorafobia_revisar_en_futura_version"
+}
