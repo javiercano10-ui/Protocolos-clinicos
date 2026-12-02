@@ -21,6 +21,7 @@
     {"id": "cia", "nombre": "CIA 3.0", "ambito": "privado", "estado": "por_cargar", "licencia": "Igual que la EDE-Q", "items": 16, "escala": "0-3", "puntuacion": "suma 0-48", "verificar_con_manual": true, "protocolos": ["anorexia"]},
     {"id": "pid-5-bf", "nombre": "PID-5-BF", "ambito": "privado", "estado": "por_cargar", "licencia": "APA: libre para uso clínico con tus pacientes; apps con permiso", "items": 25, "escala": "0-3", "puntuacion": "5 dominios", "verificar_con_manual": true, "protocolos": ["tnp", "tlp"]},
     {"id": "bat-12", "nombre": "BAT-12 (Burnout Assessment Tool, versión corta)", "ambito": "privado", "estado": "por_cargar", "licencia": "Uso gratuito sin pedir permiso, sin modificar y citando la fuente; el uso dentro de software comercial no se menciona: confirmar por escrito con los autores antes de pasarlo a global", "items": 12, "puntuacion": "media o suma según el manual; total solo con todos los ítems", "fuente_texto": "Versión española publicada en Current Psychology (2025); copiar los ítems de la fuente oficial", "verificar_con_manual": true, "protocolos": ["burnout"]},
+    {"id": "itq", "nombre": "ITQ (International Trauma Questionnaire, TEPT y TEPT complejo CIE-11)", "ambito": "privado", "estado": "por_cargar", "licencia": "Libre en dominio público sin modificaciones según sus autores; confirmar el uso en software antes de pasarlo a global", "fuente_texto": "Versión española validada (n = 141); copiar los ítems de la fuente oficial", "verificar_con_manual": true, "protocolos": ["tept"]},
     {"id": "pg-13-r", "nombre": "PG-13-R", "ambito": "pendiente", "licencia": "Gratis tras solicitarlo a los autores", "accion": "Solicitar en https://endoflife.weill.cornell.edu/pg-13"},
     {"id": "c-ssrs", "nombre": "C-SSRS", "ambito": "pendiente", "licencia": "Gratis en atención clínica, también en la historia del proveedor; en un producto comercial, aclarar con Columbia y Clario", "uso_mientras": "papel o historia propia; solo orienta la entrevista, nunca estratifica"},
     {"id": "wsas", "nombre": "WSAS", "ambito": "pendiente", "licencia": "Sin verificar", "uso_mientras": "papel"},
@@ -41,6 +42,9 @@
     {"id": "lpfs-bf", "nombre": "LPFS-BF 2.0", "ambito": "pendiente", "licencia": "De Viersprong: papel gratis solo si no se cobra al paciente; electrónica con permiso"},
     {"id": "keds", "nombre": "KEDS (Karolinska Exhaustion Disorder Scale)", "ambito": "pendiente", "licencia": "Sin verificar"},
     {"id": "cbi", "nombre": "CBI (Copenhagen Burnout Inventory)", "ambito": "pendiente", "licencia": "Contradictoria: dominio público frente a uso no comercial"},
+    {"id": "ptci", "nombre": "PTCI (cogniciones postraumáticas)", "ambito": "pendiente", "licencia": "Sin verificar; usar con permiso de los autores"},
+    {"id": "trgi", "nombre": "TRGI (culpa relacionada con el trauma)", "ambito": "pendiente", "licencia": "Sin verificar"},
+    {"id": "egs-r", "nombre": "EGS-R (Escala de Gravedad de Síntomas del TEPT revisada, entrevista)", "ambito": "pendiente", "licencia": "Sin verificar; entrevista, uso en sesión"},
     {"id": "olbi", "nombre": "OLBI", "ambito": "pendiente", "licencia": "Sin verificar"},
     {"id": "smbm", "nombre": "SMBM", "ambito": "pendiente", "licencia": "Sin verificar"},
     {"id": "pss-10", "nombre": "PSS-10", "ambito": "pendiente", "licencia": "Sin verificar"},
@@ -53,6 +57,7 @@
     {"id": "mdq", "nombre": "MDQ", "ambito": "fuera", "licencia": "Jones & Bartlett; la copia académica prohíbe el uso comercial"},
     {"id": "lsas", "nombre": "LSAS", "ambito": "fuera", "licencia": "Sin licencia clara para uso comercial"},
     {"id": "mbi", "nombre": "MBI", "ambito": "fuera", "licencia": "Mind Garden, de pago"},
-    {"id": "cesqt", "nombre": "CESQT", "ambito": "fuera", "licencia": "TEA Ediciones, de pago"}
+    {"id": "cesqt", "nombre": "CESQT", "ambito": "fuera", "licencia": "TEA Ediciones, de pago"},
+    {"id": "caps-5", "nombre": "CAPS-5", "ambito": "fuera", "licencia": "Gratuita solo por solicitud al National Center for PTSD; entrevista; no en software"}
   ]
 }

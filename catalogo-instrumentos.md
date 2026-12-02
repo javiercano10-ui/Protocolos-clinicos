@@ -181,6 +181,22 @@ En este protocolo el ítem 9 del PHQ-9 pide una valoración en la misma sesión 
 
 El burnout (QD85) no es un trastorno mental: ninguna escala de burnout hace el diferencial con la depresión, que se valora en entrevista y con el PHQ-9.
 
+**Añadidos desde el protocolo de TEPT**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| PCL-5 | Medida principal en cada sesión; corte 31-33; 10 puntos como cambio relevante (extrapolado del PCL) | Dominio público | Global |
+| ITQ | TEPT complejo (CIE-11) en C0, fin del núcleo y alta | Libre sin modificar; uso en software por confirmar | Privado hasta confirmar |
+| CAPS-5 | Entrevista diagnóstica e informes | Por solicitud al National Center for PTSD | Fuera de Trazo |
+| EGS-R | Entrevista española de gravedad del TEPT | Sin verificar | Pendiente; en sesión |
+| PTCI, TRGI | Cogniciones postraumáticas y culpa | Sin verificar | Pendiente |
+| Registro de pesadillas; registro de exposición en vivo | Medidas de M-PES y de la fase 4 | Propios | Global |
+| M-REG · Regulación breve | Solo con indicación observable; no es fase obligatoria | — | Módulo |
+| M-PES · Pesadillas | Ensayo en imaginación (evidencia insuficiente) | — | Módulo |
+| M-COPE · Consumo | Prevención de recaídas integrada | — | Módulo |
+
+En TEPT, EMDR es núcleo (por defecto) y no módulo.
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.

@@ -1,0 +1,532 @@
+{
+ "protocolo": "tept",
+ "version": 1,
+ "destino": {
+  "plataforma": "Trazo",
+  "cuenta": "privada_Javier",
+  "publicado": false,
+  "biblioteca_comun": false,
+  "kit": "solo_lee_progreso"
+ },
+ "nombre": "Trastorno de estrés postraumático",
+ "protocolo_ref": "protocolos/09-tept.md",
+ "notas": "EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manual oficial y van en papel. El PCL-5 de cada sesión va como workflow de un paso hasta R1. Los recursos de anclaje y M-REG son estabilización y quedan fuera del límite de una tarea nueva por semana. El plan de seguridad es el workflow común A-COM-02.",
+ "workflows_trazo": [
+  {
+   "nombre": "TEPT · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PCL-5, PHQ-9 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 (estrés postraumático)",
+     "test_id": "pcl-5",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo)",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · PCL-5 de la sesión",
+   "descripcion": "Un paso: PCL-5 (versión de la última semana) el día de la sesión o la víspera. Se reasigna en cada sesión hasta que Trazo ancle tests a las citas (R1).",
+   "cuando_asignar": "cada_sesion",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 (estrés postraumático)",
+     "test_id": "pcl-5",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · 1 · Entender y prepararse",
+   "descripcion": "Fase 1: psicoeducación y recursos de anclaje (pieza de estabilización, fuera del límite de una tarea por semana).",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Qué es el estrés postraumático y cómo se trata",
+     "pieza": "D-TEPT-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Volver al presente: recursos de anclaje",
+     "pieza": "D-TEPT-02",
+     "delay_dias": 2
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · 2 · Procesamiento con EMDR",
+   "descripcion": "Fases 2-3 con EMDR como núcleo: qué es normal entre sesiones y registro semanal. Con CPT o PE como núcleo, se usan las hojas del manual oficial en papel.",
+   "cuando_asignar": "inicio_procesamiento_EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 1",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 2",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 3",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 4",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 5",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 6",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 7",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 8",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · 4 · Volver a lo que evitas",
+   "descripcion": "Fase 4: exposición en vivo repetida (la repetición es la dosis).",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver a lo que evitas",
+     "pieza": "D-TEPT-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de lo que vuelvo a hacer · semana 1",
+     "pieza": "A-TEPT-EVIT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de lo que vuelvo a hacer · semana 2",
+     "pieza": "A-TEPT-EVIT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de lo que vuelvo a hacer · semana 3",
+     "pieza": "A-TEPT-EVIT",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · 5 · Prevención",
+   "descripcion": "Fase 5: plan escrito que se termina en sesión.",
+   "cuando_asignar": "inicio_fase5",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para después de la terapia",
+     "pieza": "A-TEPT-PREV",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · Seguimiento 12 meses",
+   "descripcion": "Tras el alta: PCL-5, PHQ-9 y revisión de señales al mes y a los 3, 6 y 12 meses (fechas aproximadas).",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 (estrés postraumático) · 1 mes",
+     "test_id": "pcl-5",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 1 mes",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 1 mes",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 (estrés postraumático) · 3 meses",
+     "test_id": "pcl-5",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 3 meses",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 3 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 (estrés postraumático) · 6 meses",
+     "test_id": "pcl-5",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 6 meses",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 6 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5 (estrés postraumático) · 12 meses",
+     "test_id": "pcl-5",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 12 meses",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 12 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · M-REG · Regulación breve",
+   "descripcion": "Módulo M-REG (estabilización): habilidades para crisis y registro. Fuera del límite de tareas.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 1",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 2",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades · semana 3",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · M-PES · Pesadillas",
+   "descripcion": "Módulo M-PES: ensayo en imaginación y registro de cada mañana.",
+   "cuando_asignar": "al_activar_M-PES",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de pesadillas · línea base",
+     "pieza": "A-TEPT-PES",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Pesadillas: cambiar el guion",
+     "pieza": "D-TEPT-04",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de pesadillas · semana 2",
+     "pieza": "A-TEPT-PES",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de pesadillas · semana 3",
+     "pieza": "A-TEPT-PES",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de pesadillas · semana 4",
+     "pieza": "A-TEPT-PES",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · M-INS · Insomnio",
+   "descripcion": "Módulo M-INS: material y registro mientras está activo.",
+   "cuando_asignar": "al_activar_M-INS",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · línea base",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · semana 2",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · semana 3",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · semana 4",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · M-AC · Autocrítica y vergüenza",
+   "descripcion": "Módulo M-AC.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo · semana 2",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · M-EE · Aceptación y valores",
+   "descripcion": "Módulo M-EE.",
+   "cuando_asignar": "al_activar_M-EE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar · semana 2",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · M-ACT · Activación",
+   "descripcion": "Módulo M-ACT: depresión que bloquea la asistencia o las tareas.",
+   "cuando_asignar": "al_activar_M-ACT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de actividad y ánimo",
+     "pieza": "A-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TEPT · M-LAB · Trabajo",
+   "descripcion": "Módulo M-LAB (del protocolo de burnout).",
+   "cuando_asignar": "al_activar_M-LAB",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver al trabajo (o cambiarlo) paso a paso",
+     "pieza": "D-BRN-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de vuelta al trabajo",
+     "pieza": "A-BRN-RTW",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "pieza": "A-MOD-PROB",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9_cada_2",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 cada 2 sesiones; la marca del ítem 9 se revisa al empezar."
+  },
+  {
+   "id": "itq_C0",
+   "tipo": "test",
+   "test_id": "itq",
+   "descripcion": "ITQ en C0, al final del núcleo y al alta, si hay sospecha de TEPT complejo (cuando esté cargado)."
+  },
+  {
+   "id": "des_b",
+   "tipo": "test",
+   "test_id": "des-b",
+   "descripcion": "DES-B en C0 si hay disociación (cuando esté cargado)."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión; se revisa antes de cada sesión de procesamiento."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "CAPS-5",
+   "motivo": "Por solicitud al National Center for PTSD; entrevista",
+   "uso": "Sesión, informes"
+  },
+  {
+   "id": "EGS-R",
+   "motivo": "Entrevista; licencia sin verificar",
+   "uso": "Sesión"
+  },
+  {
+   "id": "DES-II",
+   "motivo": "Permiso de los autores para uso clínico",
+   "uso": "Papel en C0"
+  },
+  {
+   "id": "PTCI, TRGI, WSAS",
+   "motivo": "Licencia sin verificar",
+   "uso": "Papel"
+  },
+  {
+   "id": "Hojas de CPT y PE",
+   "motivo": "Material del manual oficial",
+   "uso": "Papel, si el núcleo es CPT o PE"
+  },
+  {
+   "id": "M-COPE",
+   "motivo": "Prevención de recaídas integrada en sesión",
+   "uso": "Sesión"
+  }
+ ]
+}

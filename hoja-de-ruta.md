@@ -32,7 +32,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
    - [x] Protocolo v1
 - [ ] TAG
 - [ ] Ansiedad social
-- [ ] TEPT
+- [x] TEPT
+  - [x] Investigación avanzada hecha el 2 de diciembre
+  - [x] Protocolo v1 (EMDR como núcleo por defecto), workflow y manual del protocolo
 - [ ] Agorafobia (valorar integrarla en pánico)
 - [ ] Fobia específica
 - [ ] Ansiedad por enfermedad
@@ -102,3 +104,6 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Burnout: pedir a los autores del BAT confirmación escrita del uso del BAT-12 dentro de software (Trazo) y verificar sus cortes clínicos; conseguir el texto oficial de la versión española para cargarlo como test privado
 - [ ] Burnout: confirmar licencias de KEDS, CBI, ERI y WSAS
 - [ ] Workflow de burnout (workflows/08): 15 workflows, 5 documentos y 5 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
+- [ ] TEPT: conseguir el texto oficial español del PCL-5 y del ITQ para cargarlos; confirmar el uso del ITQ en software; pedir la CAPS-5 al National Center for PTSD si se quiere para informes
+- [ ] TEPT: verificar teléfonos y nombres de los recursos de Murcia (red CAVI, centro de crisis de violencia sexual, oficinas de víctimas) antes de ponerlos en materiales para pacientes
+- [ ] Workflow de TEPT (workflows/09): 14 workflows, 4 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes

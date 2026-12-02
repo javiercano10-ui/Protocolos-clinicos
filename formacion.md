@@ -45,6 +45,7 @@ Checklist de manuales:
 - [ ] Manual del protocolo de TNP
 - [ ] Manual del protocolo de anorexia nerviosa
 - [x] Manual del protocolo de síndrome de burnout ([enlace](https://claude.ai/artifact/9vyXdPwr8mtvpymWsu4wE4); en el repositorio, `manuales/08-burnout.md`)
+- [x] Manual del protocolo de trastorno de estrés postraumático ([enlace](https://claude.ai/artifact/5urMtCUrU521kQNzZMX8Hd); en el repositorio, `manuales/09-tept.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -111,6 +112,17 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Guía holandesa NVAB de trastornos adaptativos y agotamiento (retorno al trabajo)
 - [ ] INSST, NTP 704 y 705 (marco español y riesgos psicosociales)
 - [ ] Artículos: Salomonsson (2017, 2020), Arends (2012, Cochrane), Glise (2020), Sonnentag y Fritz (2007)
+
+### Trastorno de estrés postraumático
+
+- [x] Manual del protocolo de TEPT (formación propia)
+- [ ] Shapiro, *Eye Movement Desensitization and Reprocessing (EMDR) Therapy: Basic Principles, Protocols, and Procedures* (3.ª ed., verificar) (núcleo por defecto)
+- [ ] Formación acreditada en EMDR (EMDR Europe a través de la Asociación EMDR España; confirmar requisitos vigentes), con supervisión de casos de TEPT complejo
+- [ ] Resick, Monson y Chard, *Cognitive Processing Therapy for PTSD: A Comprehensive Manual* (verificar) y formación en CPT si se quiere ofrecer como núcleo alternativo
+- [ ] Foa, Hembree, Rothbaum y Rauch, *Prolonged Exposure Therapy for PTSD* (2.ª ed., verificar título) y formación en PE si se quiere ofrecer
+- [ ] Cloitre, Cohen y Koenen, *Treating Survivors of Childhood Abuse* (verificar edición) (STAIR; M-REG)
+- [ ] Sloan y Marx, *Written Exposure Therapy for PTSD* (formato breve)
+- [ ] Lecturas: guía APA 2025 del TEPT; De Jongh y colaboradores (2016) sobre TEPT complejo; Bohus y colaboradores (2020) sobre DBT-PTSD
 
 ## Formación transversal de los módulos compartidos
 
