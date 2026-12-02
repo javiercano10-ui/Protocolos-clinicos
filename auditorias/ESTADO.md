@@ -15,11 +15,11 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 
 | Protocolo | Versión vigente | SHA a auditar | Auditoría inicial | Reevaluación focal | Estado |
 |---|---|---|---|---|---|
-| Depresión mayor | 1.1 | `422dd15586690ea8b3a58a8abbaad3e2e319c83b` | #10 (SHA `53271b0`) | #14 (en curso) | Reevaluación focal en curso; al cerrarla, «Cerrado» |
-| Burnout | 1.1 | `422dd15586690ea8b3a58a8abbaad3e2e319c83b` | #11 (SHA `6f7d536`) | #15 (en curso) | Reevaluación focal en curso; al cerrarla, «Cerrado» |
-| TEPT | 1.1 | `422dd15586690ea8b3a58a8abbaad3e2e319c83b` | #12 | #16 (en curso) | Reevaluación focal en curso; al cerrarla, «Cerrado» |
+| Depresión mayor | 1.1 | — | #10 (SHA `53271b0`) | #14 (SHA `422dd15`, 7,6/10) | **Cerrado** tras dos rondas |
+| Burnout | 1.1 | — | #11 (SHA `6f7d536`) | #15 (SHA `422dd15`, 7,7/10) | **Cerrado** tras dos rondas |
+| TEPT | 1.1 | — | #12 | #16 (SHA `422dd15`, 7,5/10) | **Cerrado** tras dos rondas. El residuo C4 del Kit se ha corregido después, sin pedir otra ronda |
 | TAG | 1.1 | — | #13 (SHA `6d077c0`) | #17 (SHA `422dd15`, solo H7) | **Cerrado.** Las correcciones de H1–H6 están en `a0030dffb724d4b1cde07592fcc845ccb2b2354f`, sin verificación externa. No se pide tercera ronda |
-| Ansiedad social | 1 | `28f6905f024eb4c4ae70395c5b5a3db212bc4e63` | — | — | **Listo para auditoría inicial.** Ciclo completo: protocolo, Kit, workflow con piezas y manual |
+| Ansiedad social | 1.1 | __SHA__ | #18 (SHA `9bfdcc1`, 7,3/10) | Pendiente | **Listo para reevaluación focal** de H01–H08 de #18, sobre el SHA indicado |
 | Pánico, TOC, distimia, TLP, narcisista y anorexia | — | — | #1–#9 | — | Sin revisión pendiente. No auditar salvo que esta tabla lo pida |
 
-Las reevaluaciones #14, #15 y #16 son válidas sobre `422dd15`, que ya contiene la versión 1.1 de esos tres protocolos. El commit posterior `a0030df` solo cambia TAG (y su dependencia M-LAB) y no las afecta.
+Nota: la auditoría inicial de ansiedad social (#18) se hizo sobre `9bfdcc1`, cuando este archivo lo marcaba «En construcción». Sus hallazgos se han aplicado igualmente. **Recordatorio: comprobar este archivo antes de abrir cualquier revisión.**

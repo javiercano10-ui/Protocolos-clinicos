@@ -745,7 +745,16 @@
   },
   {
    "id": "C4",
-   "evento": "alta"
+   "evento": "alta",
+   "cuando": "al_cerrar_fase_5",
+   "instrumentos": [
+    "PCL-5_misma_version_y_periodo_que_la_serie",
+    "PHQ-9",
+    "objetivos_funcionales",
+    "estado_diagnostico_por_entrevista"
+   ],
+   "ITQ": "solo_si_sospecha_TEPT_complejo",
+   "decide": "alta_o_seguimiento"
   },
   {
    "id": "C5_C8",

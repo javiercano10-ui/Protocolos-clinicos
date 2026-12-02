@@ -180,7 +180,7 @@
   },
   {
    "nombre": "SOC · 4 · Experimentos sociales",
-   "descripcion": "Fase 4: experimentos fuera de la consulta. Se repiten (dosis) aunque no aporten nada nuevo.",
+   "descripcion": "Fase 4: experimentos fuera de la consulta. Se repiten para consolidar, generalizar o probar otra predicción, con una finalidad acordada.",
    "cuando_asignar": "inicio_fase4",
    "pasos": [
     {

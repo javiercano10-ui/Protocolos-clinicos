@@ -2,6 +2,8 @@
 
 Documento editable: https://claude.ai/artifact/F2CscDQeqQCoK8QXwYBMjt
 
+> **Versión 1.1 (auditoría de Manus, issue #18).** Rutas del Kit propias de ansiedad social; un solo contrato de medición y el deterioro se atiende sin esperar a ningún umbral; la depresión no es motivo empírico para elegir ACT; las barreras tempranas (consumo, depresión, autocrítica) pueden abordarse antes de la sesión 4; las sesiones cortas son una adaptación no validada; EMDR es un adjunto exploratorio; los experimentos se repiten con finalidad y el repaso no se prohíbe; precisiones de la LSAS. Detalle en la sección «Cambios v1.1» del protocolo.
+
 ## 1. Para qué sirve y cómo leerlo
 
 Este manual explica, en prosa, el porqué y el cómo de cada parte del protocolo de ansiedad social. El protocolo manda sobre el manual: si algo no coincide, vale lo que dice el protocolo. El workflow de Trazo contiene lo que el paciente recibe entre sesiones; aquí se indica qué pieza sale de cada técnica.
@@ -36,7 +38,7 @@ Muchas veces la autoimagen procede de un recuerdo temprano (burlas, humillacione
 | 5. Antes y después; recuerdos | Dejar el repaso; actualizar la imagen | Plan breve, «¿con qué datos?», reescritura de imágenes | D-SOC-04 |
 | 6. Creencias y prevención | Consolidar | Contraste de creencias, plan escrito, refuerzos | A-SOC-PREV |
 
-Dosis de referencia: hasta 14 sesiones de 90 minutos en unos 4 meses (NICE). Con sesiones de 50-60 minutos, se reservan sesiones dobles para los experimentos fuera de la consulta. ACT es la alternativa si el paciente la elige informado o tiene depresión comórbida; entonces sustituye a las fases 2-5.
+Dosis de referencia: hasta 14 sesiones de 90 minutos en unos 4 meses (NICE). Con sesiones de 50-60 minutos, se reservan sesiones dobles para los experimentos fuera de la consulta. ACT es la alternativa si el paciente la elige informado y encaja en la formulación; entonces sustituye a las fases 2-5.
 
 ## 4. Fichas de técnicas del núcleo
 
@@ -115,7 +117,7 @@ Dosis de referencia: hasta 14 sesiones de 90 minutos en unos 4 meses (NICE). Con
 
 **Por qué funciona.** El ensayo anticipatorio aumenta la ansiedad y la «autopsia» posterior construye recuerdos sesgados. No hay datos aislados sobre la técnica (pendiente de verificar).
 
-**Cómo se hace.** Se identifica con el registro semanal (campo «repaso»). Se comparan ventajas e inconvenientes del repaso; se hace un experimento de ir sin preparar en exceso y otro de no repasar después. Ante la autopsia, la pregunta es «¿con qué datos?».
+**Cómo se hace.** Se identifica con el registro semanal (campo «repaso»). Se comparan ventajas e inconvenientes del repaso; se hace un experimento de ir sin preparar en exceso y otro de desengancharse del repaso después: si aparece, se nota, se revisan los datos brevemente («¿con qué datos?») y se vuelve a la actividad.
 
 **Errores.** Prohibir pensar en la situación: se trata de no repasar en bucle, no de suprimir.
 
@@ -142,7 +144,7 @@ Dosis de referencia: hasta 14 sesiones de 90 minutos en unos 4 meses (NICE). Con
 
 **De dónde viene.** Terapia de aceptación y compromiso (Hayes y colaboradores), probada en ansiedad social frente a TCC por Craske y colaboradores (2014, N = 87).
 
-**Por qué puede funcionar.** Trabaja la evitación experiencial y la acción valiosa. En ese ensayo no hubo diferencias con la TCC hasta 12 meses, pero el estudio no estaba diseñado para demostrar equivalencia. Moderadores exploratorios: ACT fue mejor con trastorno del ánimo comórbido y la TCC con evitación alta.
+**Por qué puede funcionar.** Trabaja la evitación experiencial y la acción valiosa. En ese ensayo no hubo diferencias con la TCC hasta 12 meses, pero el estudio no estaba diseñado para demostrar equivalencia. La depresión no moderó la comparación (predijo peor resultado en ambos grupos); la evitación alta fue un moderador exploratorio a favor de la TCC. La TCC del ensayo era sobre todo del modelo de Hope y Heimberg, no CT-SAD.
 
 **Cómo se hace.** Valores sociales concretos, disposición a sentir ansiedad, defusión de los juicios sobre uno mismo y exposición al servicio de los valores. Sustituye a las fases 2-5; no se suma.
 

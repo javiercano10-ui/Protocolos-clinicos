@@ -1,6 +1,6 @@
 {
  "trastorno": "ansiedad_social",
- "version": "1",
+ "version": "1.1",
  "nombre": "Trastorno de ansiedad social",
  "codigo": [
   "F40.10 (CIE-10-MC)",
@@ -33,45 +33,71 @@
   "remision_diagnostica_solo_si_completo_al_inicio": true,
   "encaje": [
    {
-    "si": "TAG_completo",
-    "protocolo": "tag"
+    "si": "TAS_completo",
+    "protocolo": "ansiedad_social",
+    "version": "nucleo_completo"
    },
    {
     "si": "subumbral_con_deterioro",
-    "protocolo": "tag",
-    "version": "breve",
-    "sesiones": [
-     8,
-     10
-    ]
+    "protocolo": "ansiedad_social",
+    "version": "objetivos_y_dosis_individuales",
+    "hereda_resultados_ensayos": false,
+    "revision": "C1"
    },
    {
-    "si": "leve_prefiere_autoayuda",
-    "protocolo": "tag",
-    "version": "autoayuda_guiada",
-    "revision_semanas": [
-     4,
-     6
-    ]
+    "si": "solo_actuacion",
+    "protocolo": "ansiedad_social",
+    "version": "experimentos_de_actuacion_objetivos_individuales",
+    "evidencia": "extrapolacion"
    },
    {
-    "si": "depresion_predominante",
+    "si": "diagnostico_pendiente",
+    "accion": "formulacion_y_experimento_atencion_mientras_se_aclara"
+   }
+  ],
+  "diferenciales": [
+   "autismo",
+   "dismorfico_corporal",
+   "TDAH",
+   "depresion",
+   "panico",
+   "TAG",
+   "personalidad_evitativa_no_excluye"
+  ],
+  "derivaciones_por_encaje": [
+   {
+    "si": "depresion_grave_o_predominante",
+    "decision": "prioridad_por_relacion_funcional_capacidad_preferencia_no_etiqueta",
     "protocolo": "depresion_mayor"
    },
    {
-    "si": "panico_principal",
-    "protocolo": "panico"
+    "si": "defecto_fisico_concreto",
+    "protocolo": "dismorfico_corporal"
    },
    {
-    "si": "consumo_perjudicial",
-    "accion": "tratar_o_derivar_primero"
+    "si": "TEPT_por_humillacion",
+    "protocolo": "tept"
+   },
+   {
+    "si": "consumo_perjudicial_o_dependencia",
+    "accion": "intervencion_breve_o_derivacion_y_mantener_TAS_si_viable",
+    "exigir_remision": false,
+    "abstinencia_brusca": false
    }
   ]
  },
  "precedencia": {
   "sobre": "catalogo_instrumentos",
+  "campos": [
+   "principal",
+   "modalidad",
+   "cadencia",
+   "criterios",
+   "alertas"
+  ],
   "no_importar": [
-   "alerta_inmediata_item9_catalogo"
+   "alerta_inmediata_item9_catalogo",
+   "criterios_genericos_cambio_fiable_catalogo"
   ]
  },
  "decisiones": {
@@ -136,7 +162,6 @@
    "emergencia": "112",
    "apoyo": "024"
   },
-  "antidepresivo_menor_30_o_riesgo": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1",
   "no_excluir_ni_derivar_por_etiqueta": true,
   "circuito_alertas": "comun_TLP_v3.1",
   "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
@@ -155,21 +180,18 @@
    "derecho_a_parar"
   ],
   "registro_efectos_adversos": [
-   "GAD7_+4",
+   "empeoramiento_TAS_por_instrumento_disponible_funcion_entrevista_eventos",
    "autolesion",
    "urgencias",
+   "malestar_intenso_tras_experimento",
    "abandono_con_motivo"
   ],
   "diferencial_medico": [
-   "tiroides",
-   "farmacos_activadores",
-   "cafeina",
-   "alcohol",
-   "cannabis",
-   "cocaina",
-   "estimulantes"
+   "sustancias_y_farmacos_antes_de_situaciones_sociales"
   ],
-  "farmacos": "coordinar_con_prescriptor_retirada_no_la_pauta_el_psicologo"
+  "farmacos": "coordinar_con_prescriptor_retirada_no_la_pauta_el_psicologo",
+  "deterioro_no_espera_umbral": true,
+  "menores_30_inicio_ISRS": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1"
  },
  "nucleo": {
   "por_defecto": "CT-SAD_Clark_Wells_individual",
@@ -178,11 +200,13 @@
    {
     "id": "ACT_ansiedad_social",
     "si": [
-     "rechazo_informado_CT-SAD",
-     "depresion_comorbida",
+     "preferencia_informada_o_rechazo_CT-SAD",
+     "encaje_formulacion",
      "sin_respuesta_con_dosis_y_fidelidad"
     ],
-    "respaldo": "un_ECA_N87_sin_diseno_equivalencia_menor_que_CT-SAD"
+    "respaldo": "un_ECA_100_aleatorizados_87_analizados_TCC_Hope_Heimberg_sin_equivalencia",
+    "depresion_moderador": false,
+    "evitacion_alta": "moderador_exploratorio_a_favor_TCC_no_algoritmo"
    }
   ],
   "formato": [
@@ -199,9 +223,10 @@
  "dosis": {
   "tipo": "horizonte_organizativo",
   "referencia_NICE": "hasta_14_sesiones_90_min_en_4_meses",
-  "si_sesiones_50_60": "declarar_adaptacion_y_sesiones_dobles_para_experimentos",
+  "si_sesiones_50_60": "adaptacion_no_validada_registrar_minutos_contenido_aprendizaje",
   "refuerzos": "hasta_3_en_3_meses",
-  "minimo_obligatorio": false
+  "minimo_obligatorio": false,
+  "sesiones_ampliadas": "cuando_cumplen_funcion_no_por_principio"
  },
  "farmaco": {
   "NICE": "ISRS_escitalopram_o_sertralina_si_rechaza_TCC",
@@ -221,13 +246,14 @@
     "C1",
     "C2",
     "seguimientos"
-   ]
+   ],
+   "no_autorizado": "registrar_no_disponible"
   },
   "principal_alternativo": {
    "id": "LSAS-SR",
    "ambito": "fuera_de_Trazo",
    "uso": "papel_solo_con_permiso_Liebowitz",
-   "validacion_espanola": "Bobes_1999_por_entrevista"
+   "validacion_espanola": "Bobes_1999_entrevista_CCI_0.82_0.89;Caballo_2019_LSAS-SR_164_espanoles"
   },
   "proceso": {
    "id": "A-SOC-SEM",
@@ -381,7 +407,8 @@
  "regla_inicio_modulos": {
   "tras_sesiones_nucleo": 4,
   "excepciones": [
-   "puerta_seguridad"
+   "puerta_seguridad",
+   "barrera_funcional_temprana_con_objetivo_dosis_y_revision"
   ]
  },
  "max_modulos_activos": {
@@ -416,9 +443,16 @@
     "malestar_bajo_y_significado_actualizado",
     "sin_cambio_tras_2"
    ],
-   "evidencia": "caso_unico_n8_sin_efecto_confirmatorio",
+   "evidencia": "exploratorio_Endhoven_flashforwards_no_significativo_no_prueba_ineficacia",
    "si_TEPT": "protocolo_TEPT",
-   "responsable": "clinico"
+   "responsable": "clinico",
+   "naturaleza": "adjunto_exploratorio",
+   "revisar": [
+    "malestar_recuerdo",
+    "conducta",
+    "funcion"
+   ],
+   "despues": "volver_a_experimentos"
   },
   {
    "id": "M-AC",
@@ -485,7 +519,7 @@
     "experimentos_sin_sustancia"
    ],
    "evidencia": "extrapolacion",
-   "si_dependencia": "tratar_o_derivar_primero",
+   "si_dependencia": "intervencion_breve_o_derivacion_mantener_TAS_si_viable_sin_abstinencia_brusca",
    "responsable": "clinico"
   },
   {
@@ -545,7 +579,7 @@
   "SPIN_cambio_descriptivo": 10,
   "SPIN_salida_umbral": "de_>=19_a_<19",
   "SPIN_senal_empeoramiento": 10,
-  "LSAS_remision": "<=30",
+  "LSAS_remision": "umbral_externo_<=30_SOPHO-NET_entrevistador_extrapolado_a_LSAS-SR",
   "LSAS_respuesta": "reduccion_>=31_pct",
   "RCI_propio": "no_calculado_DE_pendiente",
   "respuesta": "cambio_descriptivo_y_mejora_funcional",
@@ -554,7 +588,8 @@
   "remision_diagnostica": {
    "metodo": "entrevista",
    "solo_si_completo_al_inicio": true
-  }
+  },
+  "NHS_version": "v8_2026_mantiene_19_y_10"
  },
  "revision_sin_cambio": {
   "orden": [
@@ -591,7 +626,7 @@
    "id": "semanal",
    "instrumentos": [
     "A-SOC-SEM",
-    "PHQ-9_cada_2"
+    "PHQ-9_cada_2_o_cada_sesion_si_depresion"
    ]
   },
   {
@@ -607,7 +642,14 @@
   },
   {
    "id": "C2",
-   "cuando": "hacia_14_sesiones"
+   "cuando": "hacia_14_sesiones",
+   "instrumentos": [
+    "SPIN_o_LSAS-SR_autorizado_o_no_disponible",
+    "PHQ-9",
+    "A-SOC-SEM",
+    "objetivos_funcionales",
+    "situaciones_evitadas"
+   ]
   },
   {
    "id": "C3",
@@ -620,6 +662,12 @@
     3,
     6,
     12
+   ],
+   "instrumentos": [
+    "SPIN_o_LSAS-SR_autorizado_o_no_disponible",
+    "PHQ-9",
+    "A-SOC-SEM",
+    "objetivos_funcionales"
    ]
   }
  ],
@@ -688,5 +736,7 @@
   "TCC_grupo",
   "tranquilizar_reafirmar",
   "benzodiacepinas_betabloqueantes_por_si_acaso"
- ]
+ ],
+ "experimentos_repeticion": "consolidar_generalizar_o_nueva_prediccion_con_finalidad",
+ "repaso_posterior": "desengancharse_revisar_datos_breve_no_prohibir"
 }

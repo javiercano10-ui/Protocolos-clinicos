@@ -21,7 +21,7 @@ Un experimento es una forma de poner a prueba lo que temes. No hace falta que cr
 ## Antes y después del evento
 
 - **Antes:** si te pones a ensayar o a imaginar todo lo que puede salir mal, para y haz un plan breve («saludo, pregunto, escucho»).
-- **Después:** si empiezas a repasar buscando fallos, pregúntate: «¿con qué datos?». La mayoría de las veces el repaso se hace con lo que sentías, no con lo que pasó.
+- **Después:** si te descubres repasando y buscando fallos, no pasa nada: nótalo, pregúntate «¿con qué datos?» y vuelve a lo que estabas haciendo. No se trata de prohibirte pensar, sino de no quedarte dando vueltas.
 
 ## Algunas ideas de experimentos
 
@@ -30,4 +30,4 @@ Un experimento es una forma de poner a prueba lo que temes. No hace falta que cr
 - Preguntar a varias personas qué piensan cuando ven a alguien ponerse rojo.
 - Ir a una reunión sin preparar temas de conversación.
 
-Los experimentos se repiten: hacer el mismo varias veces es parte del tratamiento, aunque ya no aporte nada nuevo. Ningún experimento debe ponerte en riesgo ni perjudicarte en el trabajo o con otras personas; si tienes dudas, lo hablamos antes.
+Los experimentos se repiten: hacer el mismo varias veces ayuda a que lo aprendido se asiente y sirva en más situaciones. Antes de repetir, piensa qué quieres comprobar esta vez. Ningún experimento debe ponerte en riesgo ni perjudicarte en el trabajo o con otras personas; si tienes dudas, lo hablamos antes.

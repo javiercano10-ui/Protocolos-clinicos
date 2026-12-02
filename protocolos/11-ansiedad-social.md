@@ -1,6 +1,24 @@
 # Protocolo de trastorno de ansiedad social
 
-**Versión vigente: 1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md). Documento editable: https://claude.ai/artifact/4KsQnh63tfPefGphcbn1Hw
+**Versión vigente: 1.1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md). Documento editable: https://claude.ai/artifact/4KsQnh63tfPefGphcbn1Hw
+
+## Cambios v1.1 tras la auditoría de Manus (issue #18)
+
+Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del 02/12/2026 (sobre el primer corte, protocolo y Kit): favorable con modificaciones importantes delimitadas, 7,3/10, sin críticos.
+
+**Importantes (antes de usar el Kit o presentar opciones al paciente)**
+
+- **H01 · Rutas propias de ansiedad social.** Las rutas de asignación del Kit venían copiadas de TAG; se sustituyen por las de este protocolo: TAS completo (núcleo completo), subumbral con deterioro y solo actuación (CT-SAD con objetivos y dosis individuales, sin heredar sin más los resultados de los ensayos con TAS completo), diagnóstico pendiente, y diferenciales y derivaciones aparte. No hay ruta de autoayuda heredada de TAG.
+- **H02 · Un solo contrato de medición.** Este perfil manda sobre el catálogo general en instrumento principal, modalidad, cadencia, criterios y alertas. C2 y los seguimientos llevan: instrumento principal autorizado (SPIN o LSAS-SR) o «no disponible», PHQ-9, registro semanal y función. PHQ-9 cada sesión si hay depresión comórbida. El efecto adverso ya no es «GAD-7 +4»: es un empeoramiento de la ansiedad social valorado con el instrumento disponible, la función, la entrevista y los eventos. **Nunca se espera a 10 puntos de SPIN ni a otro umbral** para atender un deterioro clínicamente relevante. Sin instrumento autorizado se registra «no disponible» y se describe, sin etiquetas de respuesta.
+- **H03 · La depresión no es un motivo empírico para elegir ACT.** En Craske 2014 la depresión no moderó la comparación (predijo peor resultado en ambos grupos); la ventaja citada venía de un estudio previo en ansiedad mixta. Se aleatorizaron 100 y se analizaron 87; la TCC era sobre todo del modelo de Hope y Heimberg, no CT-SAD; los 12 meses se cuentan desde la línea base. ACT se ofrece por preferencia informada, formulación y encaje, con menor respaldo comparativo declarado. La evitación alta fue un moderador exploratorio a favor de la TCC, no un algoritmo.
+- **H04 · Las barreras tempranas no esperan al calendario.** La regla de «ningún módulo antes de 4 sesiones» admite una excepción motivada por barrera funcional (consumo, depresión, autocrítica) con objetivo, dosis y fecha de revisión. El consumo no impide tratar la ansiedad social: se ofrece intervención breve o derivación y se mantiene el TAS cuando sea viable, sin exigir que la dependencia haya remitido, sin abstinencia brusca potencialmente peligrosa y sin cambios farmacológicos sin el médico. La depresión grave puede tener prioridad, decidida por relación funcional, capacidad y preferencias, no por etiqueta.
+
+**Moderados y menores**
+
+- **H05 · Duración de sesión.** La diferencia entre sesiones completas y acortadas del metaanálisis en red compara estudios distintos: no demuestra que la duración sea la causa ni que una sesión doble lo compense. Las sesiones de 50-60 minutos son una adaptación no validada; se registran minutos, contenido y aprendizaje. Las sesiones ampliadas se usan cuando cumplen una función (experimentos útiles), no por principio.
+- **H06 · Imágenes y EMDR.** La reescritura sigue dentro del núcleo (NICE). El metaanálisis de Thunnissen dio d −0,50 (IC 95 % −0,86 a −0,13; ocho estudios, diez efectos, sobre todo reescritura, heterogéneo y con muestras en parte subclínicas). El estudio de Endhoven aplicó EMDR a imágenes temidas del futuro (y relacionadas), no exactamente a recuerdos humillantes dentro de CT-SAD; sus resultados no significativos no prueban ineficacia, y la revisión de Thunnissen incluye otras variantes. M-EMDR queda como adjunto exploratorio: diana explícita, preferencia y vuelta a los experimentos; se revisa también la conducta y la función, no solo el malestar del recuerdo.
+- **H07 · Repetir con propósito; desengancharse del repaso.** Los experimentos se repiten para consolidar, generalizar o poner a prueba otra predicción, con una finalidad acordada. El repaso no se prohíbe: si aparece, se nota, se revisan los datos brevemente y se vuelve a la actividad, sin tranquilizarse en bucle; que aparezca un pensamiento no es un incumplimiento.
+- **H08 · Precisión psicométrica.** En Bobes 1999 el CCI de la LSAS fue 0,82-0,89 (el 0,63 era de otra escala) y no hay CCI del total. Para la LSAS-SR, Caballo y colaboradores (2019): 529 pacientes de varios países, 164 españoles, desde 16 años. Ninguna da un índice de cambio fiable español. «Remisión ≤ 30» pasa a **remisión sintomática por umbral externo** (SOPHO-NET usó la LSAS por entrevistador: aplicarlo a la LSAS-SR es extrapolación), separada de la entrevista y la función. El manual de NHS Talking Therapies v8 (2026) mantiene SPIN 19 y 10.
 
 ## Cómo usar este protocolo
 
@@ -11,7 +29,7 @@ Versión 1, hecha con la investigación avanzada del 2 de diciembre de 2026 y co
 | Núcleo | Cuándo | Respaldo |
 | --- | --- | --- |
 | **CT-SAD individual (por defecto)** | TAS completo o subumbral con miedo a la evaluación | Metaanálisis en red de Mayo-Wilson y colaboradores (2014; 101 ensayos, 13.164 participantes): TCC individual frente a lista de espera DME −1,19; modelo de Clark y Wells −1,56 (3 ensayos, n = 97, casi todos del grupo autor). La TCC individual fue la única terapia psicológica que superó al placebo psicológico (−0,56). Ensayos directos: superior a exposición con relajación aplicada (Clark 2006, n = 62) y a TIP (Stangier 2011, n = 117). NICE CG159 la recomienda en primera línea |
-| ACT para ansiedad social (alternativa) | Rechazo informado de CT-SAD; depresión comórbida; sin respuesta a CT-SAD con dosis y fidelidad adecuadas | Un ensayo (Craske 2014, N = 87) sin diferencias frente a TCC hasta 12 meses; no tenía diseño de equivalencia, así que no demuestra equivalencia. Moderadores exploratorios: ACT mejor con trastorno del ánimo comórbido; TCC mejor con evitación alta. Respaldo claramente menor que CT-SAD |
+| ACT para ansiedad social (alternativa) | Preferencia informada o rechazo de CT-SAD; encaje en la formulación; sin respuesta a CT-SAD con dosis y fidelidad adecuadas | Un ensayo (Craske 2014, N = 87) sin diferencias frente a TCC hasta 12 meses; no tenía diseño de equivalencia, así que no demuestra equivalencia. La depresión no moderó la comparación; la evitación alta fue un moderador exploratorio a favor de la TCC. Respaldo claramente menor que CT-SAD |
 
 **Asignación por encaje clínico**
 
@@ -34,7 +52,7 @@ Se registra el estado diagnóstico (completo, subumbral o pendiente de aclarar).
 - **IFS:** solo lenguaje de formulación (por ejemplo, «la parte que vigila cómo te ven»). Ninguna parte tiene veto sobre el núcleo.
 - **EMDR:** solo módulo selectivo para un recuerdo social humillante concreto. En ansiedad social solo hay un estudio de caso único (n = 8) sin efecto confirmatorio; no es núcleo alternativo.
 
-**Reglas de inserción.** Máximo dos módulos activos; activos no significa simultáneos: se alternan o se reserva una sesión, protegiendo el tiempo del núcleo. Ningún módulo antes de 4 sesiones de núcleo, salvo la puerta de seguridad. La reescritura de imágenes es parte del núcleo, no un módulo. El Kit propone y el clínico aprueba.
+**Reglas de inserción.** Máximo dos módulos activos; activos no significa simultáneos: se alternan o se reserva una sesión, protegiendo el tiempo del núcleo. Ningún módulo antes de 4 sesiones de núcleo, salvo la puerta de seguridad o una barrera funcional temprana con objetivo, dosis y fecha de revisión. La reescritura de imágenes es parte del núcleo, no un módulo. El Kit propone y el clínico aprueba.
 
 **Derecho a parar.** El paciente puede pausar o dejar la terapia cuando quiera, sin sesión de cierre obligatoria. Se registra sin penalización.
 
@@ -65,7 +83,7 @@ Tres cosas separadas:
 | Uso | Instrumento | Datos | Licencia | Ámbito |
 | --- | --- | --- | --- | --- |
 | Principal, en checkpoints | SPIN (17 ítems, 0-68) | Caso ≥ 19; mejoría fiable ≥ 10 (manual de NHS Talking Therapies). Validación española en adultos pendiente de verificar (hay datos en adolescentes españoles y en México) | Copyright de J. Davidson: el uso requiere permiso del titular | Fuera de Trazo; papel solo con permiso |
-| Alternativa principal | LSAS-SR / LSAS | Remisión ≤ 30 y respuesta con reducción ≥ 31 % (criterios de SOPHO-NET). Validación española por entrevista: Bobes 1999 (57 pacientes y 57 controles; retest a 15 días CCI 0,63-0,88 por subescala) | Copyright de M. R. Liebowitz: no se reproduce sin permiso | Fuera de Trazo; papel solo con permiso |
+| Alternativa principal | LSAS-SR / LSAS | Remisión ≤ 30 y respuesta con reducción ≥ 31 % (criterios de SOPHO-NET). Validación española por entrevista: Bobes 1999 (57 pacientes y 57 controles; retest a 15 días, CCI de la LSAS 0,82-0,89; LSAS-SR: Caballo 2019, 164 españoles) | Copyright de M. R. Liebowitz: no se reproduce sin permiso | Fuera de Trazo; papel solo con permiso |
 | Proceso, cada semana | Registro semanal propio (A-SOC-SEM) | Creencia en el temor principal, atención autofocalizada, conductas de seguridad, evitación y repaso posterior. No es un test validado ni da un total | Propio | Privado (Trazo) |
 | Depresión y seguridad | PHQ-9 | C0 y cada 2 sesiones; cada sesión si hay depresión comórbida | Libre total | Global |
 | Funcionalidad | WSAS | Usada en NHS Talking Therapies con la SPIN | Permiso pendiente de confirmar | Pendiente |
@@ -127,7 +145,7 @@ Frecuencia semanal; final espaciado. Ningún punto es una puerta: el paciente pu
 **Criterios de cambio** (convenciones locales; no son índices de cambio fiable españoles)
 
 - **SPIN:** mejoría de 10 puntos o más (criterio de NHS Talking Therapies) como **cambio descriptivo relevante**; salida del umbral: de ≥ 19 a < 19 (convención local, no la recuperación conjunta de NHS). Señal de empeoramiento para revisión: subida de 10 o más.
-- **LSAS:** remisión ≤ 30 y respuesta con reducción ≥ 31 % según los criterios de SOPHO-NET. La DE clínica y la fiabilidad del total en población española están pendientes: no se calcula un índice de cambio fiable local.
+- **LSAS:** remisión sintomática por umbral externo ≤ 30 y respuesta con reducción ≥ 31 % según los criterios de SOPHO-NET. La DE clínica y la fiabilidad del total en población española están pendientes: no se calcula un índice de cambio fiable local.
 - **Respuesta en el protocolo:** cambio descriptivo relevante **y** mejora en algún objetivo funcional; si una mejora y otra empeora, **resultado mixto**. Un cambio menor no demuestra ausencia de beneficio.
 - **Remisión diagnóstica:** en entrevista, solo si cumplía el diagnóstico al empezar.
 - Sin instrumento principal disponible, el resultado se describe con entrevista, registro semanal y función, sin etiquetas de respuesta.
@@ -168,14 +186,14 @@ Sigue el modelo de Clark y Wells: en las situaciones sociales, la persona pasa a
 - En sesión y fuera: conversaciones, pedir algo en una tienda, hablar en una reunión, llamar por teléfono. Por vídeo, experimentos con terceros conectados o en el entorno real del paciente.
 - **Encuestas:** preguntar a otras personas qué piensan cuando alguien se ruboriza o se queda en blanco; el paciente compara con su predicción.
 - **Mostrar síntomas a propósito:** dejar que se vea el temblor o hacer una pausa larga, para comprobar qué hacen los demás.
-- Sesiones dobles para salir de la consulta cuando haga falta. Los experimentos se repiten (dosis) aunque no aporten nada nuevo a la sesión.
+- Sesiones dobles para salir de la consulta cuando haga falta. Los experimentos se repiten para consolidar, generalizar o probar otra predicción, con una finalidad acordada.
 - Frase: «No hace falta que te lo creas para hacerlo: basta con hacerlo y mirar qué pasa».
 - Señales de alarma: experimentos «hechos» sin dejar las conductas de seguridad sutiles (ensayar mentalmente, preparar temas, no mirar); malestar intenso tras un experimento; consecuencias sociales reales. Se revisan en la siguiente sesión.
 
 ### Fase 5 · Repaso antes y después; reescritura de imágenes (1-3 sesiones)
 
 - **Antes del evento:** identificar el ensayo anticipatorio y sustituirlo por un plan breve; experimentos de ir sin preparar en exceso.
-- **Después:** la «autopsia» suele construirse con la imagen interna, no con datos. Se acuerda no repasar y, si aparece, preguntar «¿con qué datos?».
+- **Después:** la «autopsia» suele construirse con la imagen interna, no con datos. Si aparece el repaso, se nota, se revisan los datos brevemente («¿con qué datos?») y se vuelve a la actividad; no es un pensamiento prohibido.
 - **Reescritura de imágenes:** si la autoimagen se liga a un recuerdo concreto (por ejemplo, burlas en el colegio), se trabaja en sesión: revivir el recuerdo, actualizar su significado con lo que sabe ahora como adulto y, si encaja, entrar en la escena para cambiar lo que pasa. Forma parte de CT-SAD según NICE. Un metaanálisis de intervenciones breves (Thunnissen 2024) halló un efecto controlado moderado (d = −0,50, k = 10). Si no basta o el recuerdo tiene rasgos postraumáticos, M-EMDR; si cumple TEPT, protocolo de TEPT.
 - Señales de alarma: disociación o malestar que excede lo acordado; se para y se estabiliza.
 
