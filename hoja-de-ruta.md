@@ -39,7 +39,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [ ] Insomnio
 - [ ] Duelo prolongado
 - [ ] Adaptativo
-- [ ] Síndrome de burnout (CIE-11 QD85: fenómeno ocupacional, no trastorno mental; diferenciar de depresión y adaptativo)
+- [x] Síndrome de burnout (CIE-11 QD85: fenómeno ocupacional, no trastorno mental; diferenciar de depresión y adaptativo)
+  - [x] Investigación avanzada hecha el 2 de diciembre
+  - [x] Protocolo v1, workflow y manual del protocolo
 - [ ] Estrés agudo
 
 ## Tanda 3 · Menos frecuentes
@@ -97,3 +99,6 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Cargar en Trazo con Claude Code siguiendo workflows/CARGA-CLAUDE-CODE.md: tests globales (PCL-5, DES-B, ASRS-6), tests privados (requisito R5) y después los workflows
 - [ ] Conseguir el texto oficial en español de los tests privados (medidas APA, PDSS-SR, DOCS, DES-II, QIDS-SR16, EDE-Q, CIA, PID-5-BF) y de PCL-5, DES-B y ASRS-6
 - [ ] Decidir qué hacer con el WHO-5 en la biblioteca común (permiso de la OMS o ámbito privado)
+- [ ] Burnout: pedir a los autores del BAT confirmación escrita del uso del BAT-12 dentro de software (Trazo) y verificar sus cortes clínicos; conseguir el texto oficial de la versión española para cargarlo como test privado
+- [ ] Burnout: confirmar licencias de KEDS, CBI, ERI y WSAS
+- [ ] Workflow de burnout (workflows/08): 15 workflows, 5 documentos y 5 apps nuevas; revisar su texto clínico antes de usarlo con pacientes

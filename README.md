@@ -14,6 +14,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | `workflows/` | Workflow del paciente de cada protocolo (tests, tareas y materiales), para cargar en la cuenta privada de Trazo; el Kit solo lee el progreso |
 | `hoja-de-ruta.md` | Estado de los 32 protocolos previstos y tareas transversales |
 | `formacion.md` | Hoja de ruta de formación: manual propio de cada protocolo, lecturas y formación acreditada |
+| `manuales/` | Manual propio de cada protocolo (técnicas, de dónde vienen, cómo se hacen en sesión y qué pieza del workflow sale de ellas) |
 | `catalogo-instrumentos.md` | Instrumentos de evaluación, licencias y política de distribución en Trazo |
 | `REVISION.md` | Cómo revisar un protocolo |
 
@@ -28,6 +29,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | Trastorno narcisista de la personalidad | v1.1 | Investigación avanzada + auditoría de Manus (issue #7) |
 | Anorexia nerviosa | v1 | Investigación avanzada; requiere médico responsable |
 | Trastorno depresivo mayor | v1 | Investigación avanzada; pendiente de auditoría |
+| Síndrome de burnout (QD85, factor) | v1 | Investigación avanzada; pendiente de auditoría |
 
 ## Principios comunes
 

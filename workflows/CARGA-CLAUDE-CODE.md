@@ -41,7 +41,7 @@ Hoy los tests de Trazo están en el código y son iguales para todos. Hace falta
 - El selector de tests del editor de workflows muestra los privados solo a su dueño, y duplicar un workflow nunca los copia a otra cuenta.
 - Aplica el estilo de migraciones del repositorio y revisa la RLS como en la auditoría.
 
-Después se cargan las definiciones de `apa-panico`, `apa-agorafobia`, `apa-nivel1`, `pdss-sr`, `docs`, `des-ii`, `qids-sr16`, `ede-q`, `cia` y `pid-5-bf`, **con el texto oficial que aporte Javier**. Sin texto oficial no se cargan. Los workflows de pánico, TOC, distimia, TNP y anorexia los necesitan (ver la tabla de abajo).
+Después se cargan las definiciones de `apa-panico`, `apa-agorafobia`, `apa-nivel1`, `pdss-sr`, `docs`, `des-ii`, `qids-sr16`, `ede-q`, `cia`, `pid-5-bf` y `bat-12`, **con el texto oficial que aporte Javier**. Sin texto oficial no se cargan. Los workflows de pánico, TOC, distimia, TNP, anorexia y burnout los necesitan (ver la tabla de abajo).
 
 Los tests `pendiente` y `fuera` **no se cargan**.
 
@@ -64,6 +64,7 @@ Cada archivo de `carga/` es una transacción: borra los workflows de la cuenta c
 | TLP | phq-9, gad-7, pcl-5, des-b | pcl-5 y des-b globales por cargar |
 | TNP | phq-9, pid-5-bf, pcl-5 | pid-5-bf privado; pcl-5 global |
 | Anorexia | phq-9, gad-7, ede-q, cia | ede-q y cia privados |
+| Burnout | bat-12, phq-9, gad-7 | bat-12 privado (texto de la versión española de *Current Psychology*, 2025; sin modificar). Pasa a global solo si los autores confirman el uso en software comercial |
 
 Si algún test aún no se puede cargar, carga solo los protocolos cuyos tests ya existen y avisa a Javier.
 

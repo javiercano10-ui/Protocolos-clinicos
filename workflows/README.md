@@ -25,15 +25,16 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `04-trastorno-limite-personalidad` | TLP | 11 | 54 |
 | `05-trastorno-narcisista` | TNP | 12 | 60 |
 | `06-anorexia-nerviosa` | Anorexia | 11 | 65 |
-| `07-depresion-mayor` | Depresión mayor | 12 | 55 |
+| `07-depresion-mayor` | Depresión mayor (incluye M-LAB) | 13 | 58 |
+| `08-burnout` | Síndrome de burnout | 15 | 69 |
 
-Piezas: 50 apps y 30 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
+Piezas: 55 apps y 35 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 
 ## Cómo está organizado cada protocolo
 
 - **Inicio:** se asigna al dar la primera cita (consentimiento de tareas, tests de línea base, historia breve).
 - **Un workflow por fase del núcleo**, que se asigna al empezar cada fase.
-- **Registros semanales en paralelo** (ataques, rituales, tarjeta diaria, comidas, conductas objetivo), porque en Trazo los pasos de un workflow van uno detrás de otro y estos registros conviven con las tareas de la fase.
+- **Registros semanales en paralelo** (ataques, rituales, tarjeta diaria, comidas, conductas objetivo, energía y recuperación), porque en Trazo los pasos de un workflow van uno detrás de otro y estos registros conviven con las tareas de la fase.
 - **Seguimiento** tras el alta.
 - **Un workflow por módulo**, que se asigna al activarlo y se retira al cerrarlo.
 

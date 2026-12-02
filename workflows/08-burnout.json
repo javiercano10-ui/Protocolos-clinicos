@@ -1,0 +1,588 @@
+{
+ "protocolo": "burnout",
+ "version": 1,
+ "destino": {
+  "plataforma": "Trazo",
+  "cuenta": "privada_Javier",
+  "publicado": false,
+  "biblioteca_comun": false,
+  "kit": "solo_lee_progreso"
+ },
+ "nombre": "Síndrome de burnout",
+ "protocolo_ref": "protocolos/08-burnout.md",
+ "notas": "El registro de energía corre en paralelo (workflow propio asignado a la vez que las fases). El BAT-12 de cada sesión va como workflow de un paso hasta R1; mientras el BAT-12 no esté cargado, la gravedad se sigue con el PHQ-9 y el registro de energía. Una tarea nueva por semana más el registro; la seguridad (plan de seguridad) queda fuera del límite.",
+ "workflows_trazo": [
+  {
+   "nombre": "BRN · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, BAT-12, PHQ-9, GAD-7 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "delay_dias": 0,
+     "pieza": "D-COM-01"
+    },
+    {
+     "tipo": "test",
+     "titulo": "BAT-12 (agotamiento)",
+     "delay_dias": 0,
+     "test_id": "bat-12"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo)",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 (ansiedad)",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "delay_dias": 0,
+     "pieza": "A-COM-07"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · Registro de energía (12 semanas)",
+   "descripcion": "En paralelo a las fases: una semana de registro por paso. Se asigna en C0 y se retira al cerrar la fase activa.",
+   "cuando_asignar": "tras_C0",
+   "paralelo": true,
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 1",
+     "delay_dias": 0,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 4",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 5",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 6",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 7",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 8",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 9",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 10",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 11",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de energía y recuperación · semana 12",
+     "delay_dias": 7,
+     "pieza": "A-BRN-ENER"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · 1 · Entender el agotamiento",
+   "descripcion": "Fase 1: qué es el burnout y mapa del trabajo (exigencias, control, recompensa, apoyo).",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Qué es el burnout y qué no es",
+     "delay_dias": 0,
+     "pieza": "D-BRN-01"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi trabajo, pieza a pieza",
+     "delay_dias": 7,
+     "pieza": "A-BRN-CTX"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · 2 · Recuperar energía",
+   "descripcion": "Fase 2: dosificar, pausas, experiencias de recuperación y sueño; un paso concreto la semana siguiente.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Recuperar energía: ritmo, pausas y desconexión",
+     "delay_dias": 0,
+     "pieza": "D-BRN-02"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "delay_dias": 7,
+     "pieza": "A-COM-08"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · 3 · Exigencia y experimentos",
+   "descripcion": "Fase 3: reglas de rendimiento y sobrecompromiso puestas a prueba con experimentos conductuales.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Exigencia, sobrecompromiso y creencias sobre el rendimiento",
+     "delay_dias": 0,
+     "pieza": "D-BRN-03"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento conductual",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento conductual · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento conductual · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EXP"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · 4 · Vuelta o cambio laboral",
+   "descripcion": "Fase 4 (se asigna desde la fase 2): plan por escalones y resolución de barreras. El plan se termina en sesión.",
+   "cuando_asignar": "desde_fase2_al_decidir_objetivo",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver al trabajo (o cambiarlo) paso a paso",
+     "delay_dias": 0,
+     "pieza": "D-BRN-04"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de vuelta al trabajo",
+     "delay_dias": 0,
+     "pieza": "A-BRN-RTW"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "delay_dias": 7,
+     "pieza": "A-MOD-PROB"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-MOD-PROB"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · 5 · Prevención de recaídas",
+   "descripcion": "Fase 5: plan escrito que se termina en sesión.",
+   "cuando_asignar": "inicio_fase5",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para no volver a quemarme",
+     "delay_dias": 0,
+     "pieza": "A-BRN-PREV"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · Seguimiento 12 meses",
+   "descripcion": "Tras el alta: BAT-12, PHQ-9 y revisión de señales de aviso al mes y a los 3, 6 y 12 meses (fechas aproximadas).",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "delay_dias": 0,
+     "pieza": "D-COM-04"
+    },
+    {
+     "tipo": "test",
+     "titulo": "BAT-12 (agotamiento) · 1 mes",
+     "delay_dias": 30,
+     "test_id": "bat-12"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 1 mes",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 1 mes",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    },
+    {
+     "tipo": "test",
+     "titulo": "BAT-12 (agotamiento) · 3 meses",
+     "delay_dias": 60,
+     "test_id": "bat-12"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 3 meses",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 3 meses",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    },
+    {
+     "tipo": "test",
+     "titulo": "BAT-12 (agotamiento) · 6 meses",
+     "delay_dias": 90,
+     "test_id": "bat-12"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 6 meses",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 6 meses",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    },
+    {
+     "tipo": "test",
+     "titulo": "BAT-12 (agotamiento) · 12 meses",
+     "delay_dias": 180,
+     "test_id": "bat-12"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 (ánimo) · 12 meses",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso · 12 meses",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · BAT-12 de la sesión",
+   "descripcion": "Un paso: BAT-12 el día de la sesión o la víspera. Se reasigna en cada sesión hasta que Trazo ancle tests a las citas (R1).",
+   "cuando_asignar": "cada_sesion",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "BAT-12 (agotamiento)",
+     "delay_dias": 0,
+     "test_id": "bat-12"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · M-INS · Insomnio",
+   "descripcion": "Módulo M-INS: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-INS",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · línea base",
+     "delay_dias": 0,
+     "pieza": "A-MOD-INS"
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "delay_dias": 7,
+     "pieza": "D-MOD-INS"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · semana 2",
+     "delay_dias": 0,
+     "pieza": "A-MOD-INS"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño · semana 4",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · M-PERF · Perfeccionismo y sobrecompromiso",
+   "descripcion": "Módulo M-PERF: experimentos con las reglas de rendimiento. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-PERF",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Experimento con mi regla",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento con mi regla · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento con mi regla · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento con mi regla · semana 4",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EXP"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · M-ASER · Límites y asertividad",
+   "descripcion": "Módulo M-ASER: material y registro de límites. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-ASER",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Poner límites y decir que no",
+     "delay_dias": 0,
+     "pieza": "D-BRN-05"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de límites · semana 1",
+     "delay_dias": 0,
+     "pieza": "A-BRN-LIM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de límites · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-BRN-LIM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de límites · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-BRN-LIM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de límites · semana 4",
+     "delay_dias": 7,
+     "pieza": "A-BRN-LIM"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · M-EE · Aceptación, valores y atención",
+   "descripcion": "Módulo M-EE: material y registro mientras está activo; con rumiación laboral, también el registro de rumiación.",
+   "cuando_asignar": "al_activar_M-EE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EE"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EE"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación",
+     "delay_dias": 7,
+     "pieza": "A-MOD-RUM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · M-AC · Autocrítica",
+   "descripcion": "Módulo M-AC: material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "delay_dias": 0,
+     "pieza": "D-MOD-AC"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "delay_dias": 0,
+     "pieza": "A-MOD-AC"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-MOD-AC"
+    }
+   ]
+  },
+  {
+   "nombre": "BRN · M-EMDR · Entre sesiones",
+   "descripcion": "Módulo M-EMDR (trauma laboral): material y registro mientras está activo. Se retira al cerrar el módulo.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EMDR"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 1",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EMDR"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EMDR"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EMDR"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9_cada_2",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 cada 2 sesiones y siempre que empeore el BAT-12; la marca de alerta del ítem 9 se revisa al empezar."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Mi plan de seguridad (A-COM-02): se rellena en sesión si hay ideación o autolesión y se deja asignado."
+  },
+  {
+   "id": "gad7_C4",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 al final de la fase activa."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "WSAS",
+   "motivo": "Licencia sin verificar",
+   "uso": "Papel o historia propia en C0, C4 y seguimiento"
+  },
+  {
+   "id": "KEDS",
+   "motivo": "Licencia sin verificar",
+   "uso": "Alternativa de gravedad cuando se confirme"
+  },
+  {
+   "id": "CBI, OLBI, SMBM, PSS-10, ERI",
+   "motivo": "Licencia sin verificar o contradictoria",
+   "uso": "Mientras, el mapa del trabajo (A-BRN-CTX)"
+  },
+  {
+   "id": "MBI, CESQT",
+   "motivo": "De pago (Mind Garden, TEA)",
+   "uso": "—"
+  },
+  {
+   "id": "Situación laboral, horas y días de baja",
+   "motivo": "Se recogen en el registro de energía y en el Kit",
+   "uso": "Kit"
+  },
+  {
+   "id": "Objetivos funcionales",
+   "motivo": "Se acuerdan y puntúan en sesión",
+   "uso": "Kit"
+  }
+ ]
+}

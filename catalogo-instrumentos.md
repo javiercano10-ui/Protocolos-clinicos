@@ -164,6 +164,23 @@ El protocolo de pánico depende de ASI-3 y AAQ-II para activar sus dos módulos 
 
 En este protocolo el ítem 9 del PHQ-9 pide una valoración en la misma sesión y no lanza una alerta inmediata: las alertas siguen desactivadas hasta las simulaciones, como en TLP v3.1. Esa regla prevalece sobre las reglas automáticas de este catálogo.
 
+**Añadidos desde el protocolo de síndrome de burnout**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| BAT-12 (Burnout Assessment Tool, versión corta) | Gravedad principal, cada sesión; versión española en *Current Psychology* (2025) | Uso gratuito sin permiso, sin modificar y citando; uso en software comercial no mencionado | Privado; global si los autores lo confirman por escrito |
+| KEDS (Karolinska) | Alternativa de gravedad; cambio fiable local ≥ 5 (cálculo propio) | Sin verificar | Pendiente |
+| CBI (Copenhagen) | Línea base y cierre | Contradictoria (dominio público frente a uso no comercial) | Pendiente |
+| ERI (Siegrist) | Contexto laboral | Registro con el autor; sin verificar | Pendiente; mientras, el mapa de exigencias propio |
+| OLBI, SMBM, PSS-10 | Alternativas | Sin verificar | Pendiente |
+| MBI, CESQT | — | De pago (Mind Garden, TEA) | Fuera |
+| Registro de energía y trabajo; mapa de exigencias; registro de límites | Conducta, funcionalidad (situación laboral, horas, días de baja) y contexto | Propios | Global |
+| M-PERF · Perfeccionismo y sobrecompromiso | Experimentos con reglas de rendimiento | — | Módulo |
+| M-ASER · Límites y asertividad | Guion, ensayo y práctica graduada | — | Módulo |
+| M-LAB · Trabajo | Fase de retorno del protocolo de burnout, como módulo en otros protocolos (ya en depresión mayor) | — | Módulo transversal |
+
+El burnout (QD85) no es un trastorno mental: ninguna escala de burnout hace el diferencial con la depresión, que se valora en entrevista y con el PHQ-9.
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.

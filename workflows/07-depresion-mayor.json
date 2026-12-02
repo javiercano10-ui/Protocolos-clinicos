@@ -425,6 +425,31 @@
      "delay_dias": 7
     }
    ]
+  },
+  {
+   "nombre": "TDM · M-LAB · Trabajo",
+   "descripcion": "Módulo M-LAB (del protocolo de burnout): baja o trabajo como mantenedor. Plan por escalones y resolución de barreras.",
+   "cuando_asignar": "al_activar_M-LAB",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver al trabajo (o cambiarlo) paso a paso",
+     "delay_dias": 0,
+     "pieza": "D-BRN-04"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de vuelta al trabajo",
+     "delay_dias": 0,
+     "pieza": "A-BRN-RTW"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "delay_dias": 7,
+     "pieza": "A-MOD-PROB"
+    }
+   ]
   }
  ],
  "asignaciones_sueltas": [

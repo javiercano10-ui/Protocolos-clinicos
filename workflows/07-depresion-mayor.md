@@ -22,6 +22,7 @@ El PHQ-9 de cada sesión va como asignación suelta hasta que Trazo permita test
 | TDM · M-INT · Interpersonal | al_activar_M-INT | Mi objetivo con los demás (A-COM-08); Resolver un problema paso a paso (A-MOD-PROB) +3; Mi objetivo con los demás · seguimiento (A-COM-08) +7 |
 | TDM · M-DBT · Regulación emocional | al_activar_M-DBT | Habilidades para los momentos de crisis (D-MOD-DBT); Registro de conductas y habilidades · semana 1 (A-MOD-DBT); Registro de conductas y habilidades · semana 2 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 3 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 4 (A-MOD-DBT) +7 |
 | TDM · M-EMDR · Entre sesiones | al_activar_M-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 3 (A-MOD-EMDR) +7 |
+| TDM · M-LAB · Trabajo | al_activar_M-LAB | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
 
 ## Asignaciones sueltas
 
@@ -71,3 +72,5 @@ El PHQ-9 de cada sesión va como asignación suelta hasta que Trazo permita test
 | A-MOD-DBT | Registro de conductas y habilidades | App (entradas) | fecha, emocion, intensidad, impulso, conductas, ideacion, habilidad, me_ayudo |
 | D-MOD-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer | Documento | — |
 | A-MOD-EMDR | Entre sesiones de EMDR | App (entradas) | fecha, intrusiones, malestar, suenos, que_noto, desbordado, pensar_hacerme_dano |
+| D-BRN-04 | Volver al trabajo (o cambiarlo) paso a paso | Documento | — |
+| A-BRN-RTW | Mi plan de vuelta al trabajo | App (ficha) | objetivo, por_que, escalon_1, escalon_2, escalon_3, subir, parar, barreras, adaptaciones, conversacion, apoyos, confianza |

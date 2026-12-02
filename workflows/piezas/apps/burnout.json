@@ -1,0 +1,104 @@
+{
+  "A-BRN-ENER": {
+    "titulo": "Registro de energía y recuperación",
+    "subtitulo": "Un minuto al final del día.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Rellénalo cada noche, también los días buenos y los de descanso. Sirve para ver cómo se mueve tu energía y qué te ayuda a recuperarla.\n- **Energía:** 0 es sin nada de energía; 10, con toda la energía que sueles tener cuando estás bien.\n- **Recuperación:** cualquier cosa que te haya dejado algo mejor que antes (pasear, descansar sin pantallas, quedar con alguien, una afición).\n- **Desconexión:** cuánto has conseguido no pensar en el trabajo fuera de él.\n- Si un día no lo rellenas, no pasa nada: sigue al día siguiente. Nadie lo revisa entre sesiones.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "situacion", "etiqueta": "Hoy he estado…", "corta": "Situación", "tipo": "opcion", "opciones": ["Trabajando jornada completa", "Trabajando jornada parcial", "De baja", "De vacaciones o día libre", "Sin trabajo"]},
+      {"id": "horas_trabajadas", "etiqueta": "Horas trabajadas hoy (incluye correos y llamadas fuera de horario)", "corta": "Horas", "tipo": "numero", "min": 0, "max": 24},
+      {"id": "energia_manana", "etiqueta": "Energía al levantarme", "corta": "Energía mañana", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Ninguna", "Como cuando estoy bien"]},
+      {"id": "energia_noche", "etiqueta": "Energía al final del día", "corta": "Energía noche", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Ninguna", "Como cuando estoy bien"]},
+      {"id": "pausas", "etiqueta": "¿Hice pausas a lo largo del día?", "corta": "Pausas", "tipo": "si_no"},
+      {"id": "recuperacion", "etiqueta": "¿Qué hice que me recuperara algo?", "corta": "Recuperación", "tipo": "texto"},
+      {"id": "desconexion", "etiqueta": "Desconexión del trabajo fuera de él", "corta": "Desconexión", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Nada", "Del todo"]},
+      {"id": "nota", "etiqueta": "Algo que quiera comentar en sesión", "tipo": "texto_largo"}
+    ],
+    "metricas_extra": [{"id": "pct_dias_con_pausas", "tipo": "proporcion_si", "campo": "pausas"}],
+    "mostrar": [
+      {"metrica": "dias_registrados", "etiqueta": "Días registrados"},
+      {"metrica": "energia_noche_media", "etiqueta": "Energía media al final del día"},
+      {"metrica": "desconexion_media", "etiqueta": "Desconexión media"},
+      {"metrica": "pct_dias_con_pausas", "etiqueta": "Días con pausas", "sufijo": " %"}
+    ]
+  },
+  "A-BRN-CTX": {
+    "titulo": "Mi trabajo, pieza a pieza",
+    "subtitulo": "Un mapa de lo que te desgasta y de lo que te sostiene.",
+    "modo": "ficha",
+    "intro": "El agotamiento casi nunca depende solo de la persona. Este mapa ayuda a ver qué parte viene del trabajo y qué parte está en tus manos. Escribe con tus palabras; no hace falta rellenarlo todo. Lo revisamos juntos en sesión.",
+    "campos": [
+      {"id": "puesto", "etiqueta": "Mi puesto y lo que hago en un día normal", "tipo": "texto_largo"},
+      {"id": "exigencias", "etiqueta": "Exigencias: carga, ritmo, horarios, plazos, lo emocional (atender a personas, conflictos)", "tipo": "texto_largo"},
+      {"id": "exigencia_nivel", "etiqueta": "¿Cuánto me pesan las exigencias?", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Nada", "Muchísimo"]},
+      {"id": "control", "etiqueta": "Control: qué puedo decidir yo (cómo, cuándo, en qué orden)", "tipo": "texto_largo"},
+      {"id": "control_nivel", "etiqueta": "¿Cuánto control tengo?", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Ninguno", "Mucho"]},
+      {"id": "recompensa", "etiqueta": "Recompensa: sueldo, reconocimiento, estabilidad, sentido", "tipo": "texto_largo"},
+      {"id": "recompensa_nivel", "etiqueta": "¿Recibo a cambio lo que doy?", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Nada", "Del todo"]},
+      {"id": "apoyo", "etiqueta": "Apoyo: compañeros, responsables, a quién puedo pedir ayuda", "tipo": "texto_largo"},
+      {"id": "conflicto", "etiqueta": "Conflictos, trato injusto o acoso (si los hay)", "tipo": "texto_largo"},
+      {"id": "valores", "etiqueta": "Lo que me importa de mi trabajo y lo que choca con mis valores", "tipo": "texto_largo"},
+      {"id": "depende_de_mi", "etiqueta": "Lo que depende de mí (cómo me organizo, pausas, límites, pedir ayuda)", "tipo": "texto_largo"},
+      {"id": "no_depende_de_mi", "etiqueta": "Lo que no depende de mí (lo que tendría que cambiar la empresa)", "tipo": "texto_largo"}
+    ]
+  },
+  "A-BRN-LIM": {
+    "titulo": "Registro de límites",
+    "subtitulo": "Situaciones en las que decir que no, negociar o pedir ayuda.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Apunta las situaciones en las que te habría gustado poner un límite, lo hayas puesto o no. No se trata de hacerlo perfecto: cada intento cuenta.\n- Anota también lo que pasó **después**: a menudo es menos grave de lo que temíamos.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+      {"id": "situacion", "etiqueta": "Situación (quién me pidió qué)", "corta": "Situación", "tipo": "texto", "requerido": true},
+      {"id": "que_hice", "etiqueta": "Qué hice", "corta": "Qué hice", "tipo": "opcion", "opciones": ["Dije que no", "Negocié (plazo, parte, ayuda)", "Pedí ayuda", "Dije que sí aunque no quería", "No dije nada"]},
+      {"id": "temia", "etiqueta": "Qué temía que pasara", "tipo": "texto"},
+      {"id": "paso", "etiqueta": "Qué pasó en realidad", "tipo": "texto"},
+      {"id": "malestar", "etiqueta": "Malestar en ese momento", "tipo": "escala", "min": 0, "max": 10},
+      {"id": "lo_puse", "etiqueta": "¿Puse el límite que quería?", "corta": "Límite puesto", "tipo": "si_no"}
+    ],
+    "metricas_extra": [{"id": "pct_limites_puestos", "tipo": "proporcion_si", "campo": "lo_puse"}],
+    "mostrar": [
+      {"metrica": "dias_registrados", "etiqueta": "Días con situaciones"},
+      {"metrica": "pct_limites_puestos", "etiqueta": "Límites puestos", "sufijo": " %"},
+      {"metrica": "malestar_media", "etiqueta": "Malestar medio"}
+    ]
+  },
+  "A-BRN-RTW": {
+    "titulo": "Mi plan de vuelta al trabajo",
+    "subtitulo": "Por escalones, con señales para subir y para parar.",
+    "modo": "ficha",
+    "intro": "Este plan lo vamos construyendo en sesión. No hace falta estar del todo bien para empezar a volver: hace falta un plan que puedas sostener. La baja y el alta las decide tu médico; este plan sirve para preparar la conversación con él y con tu empresa.",
+    "campos": [
+      {"id": "objetivo", "etiqueta": "Mi objetivo", "tipo": "opcion", "opciones": ["Volver a mi puesto", "Volver con adaptaciones", "Cambiar de puesto en la empresa", "Cambiar de trabajo", "Aún no lo sé"]},
+      {"id": "por_que", "etiqueta": "Por qué es importante para mí", "tipo": "texto_largo"},
+      {"id": "escalon_1", "etiqueta": "Escalón 1 (horas o jornada, tareas, desde cuándo)", "tipo": "texto_largo"},
+      {"id": "escalon_2", "etiqueta": "Escalón 2", "tipo": "texto_largo"},
+      {"id": "escalon_3", "etiqueta": "Escalón 3", "tipo": "texto_largo"},
+      {"id": "subir", "etiqueta": "Señales de que puedo subir de escalón", "tipo": "texto_largo"},
+      {"id": "parar", "etiqueta": "Señales de que tengo que parar o bajar", "tipo": "texto_largo"},
+      {"id": "barreras", "etiqueta": "Lo que me lo puede poner difícil y qué haré", "tipo": "texto_largo"},
+      {"id": "adaptaciones", "etiqueta": "Adaptaciones que quiero pedir", "tipo": "texto_largo"},
+      {"id": "conversacion", "etiqueta": "Qué contaré en la empresa y qué no", "tipo": "texto_largo"},
+      {"id": "apoyos", "etiqueta": "Con quién cuento (médico, servicio de prevención, compañeros, familia)", "tipo": "texto_largo"},
+      {"id": "confianza", "etiqueta": "Confianza en poder seguir este plan", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Ninguna", "Total"]}
+    ]
+  },
+  "A-BRN-PREV": {
+    "titulo": "Mi plan para no volver a quemarme",
+    "subtitulo": "Lo terminamos juntos en sesión.",
+    "modo": "ficha",
+    "intro": "Este plan recoge lo que has aprendido y qué hacer si el agotamiento empieza a volver. Durante un tiempo, el estrés puede afectarte más que antes: eso no es una recaída, es una razón más para cuidar tus límites.",
+    "campos": [
+      {"id": "lo_aprendido", "etiqueta": "Lo que he aprendido sobre mí y mi trabajo", "tipo": "texto_largo"},
+      {"id": "limites_carga", "etiqueta": "Mis límites de carga (horas, disponibilidad, tareas que no asumo)", "tipo": "texto_largo"},
+      {"id": "rutinas", "etiqueta": "Mis rutinas de recuperación (pausas, desconexión, sueño, actividades)", "tipo": "texto_largo"},
+      {"id": "senales", "etiqueta": "Mis señales de aviso (dormir mal, no desconectar, irritabilidad, olvidos, dejar lo que me gusta)", "tipo": "texto_largo"},
+      {"id": "plan_por_senal", "etiqueta": "Qué haré ante cada señal", "tipo": "texto_largo"},
+      {"id": "situaciones_riesgo", "etiqueta": "Situaciones previsibles de más carga (cierres, campañas, cambios de equipo)", "tipo": "texto_largo"},
+      {"id": "como_volver", "etiqueta": "Cómo y cuándo pediré ayuda (consulta, médico, servicio de prevención)", "tipo": "texto_largo"}
+    ]
+  }
+}

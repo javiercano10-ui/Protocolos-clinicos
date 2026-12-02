@@ -20,6 +20,7 @@
     {"id": "ede-q", "nombre": "EDE-Q 6.0", "ambito": "privado", "estado": "por_cargar", "licencia": "Libre para uso clínico no comercial sin pedir permiso (CBTe/CREDO); dentro de software, pendiente de CREDO", "items": 28, "puntuacion": "global = media de 4 subescalas (22 ítems, 0-6) + 6 ítems de frecuencia", "verificar_con_manual": true, "protocolos": ["anorexia"]},
     {"id": "cia", "nombre": "CIA 3.0", "ambito": "privado", "estado": "por_cargar", "licencia": "Igual que la EDE-Q", "items": 16, "escala": "0-3", "puntuacion": "suma 0-48", "verificar_con_manual": true, "protocolos": ["anorexia"]},
     {"id": "pid-5-bf", "nombre": "PID-5-BF", "ambito": "privado", "estado": "por_cargar", "licencia": "APA: libre para uso clínico con tus pacientes; apps con permiso", "items": 25, "escala": "0-3", "puntuacion": "5 dominios", "verificar_con_manual": true, "protocolos": ["tnp", "tlp"]},
+    {"id": "bat-12", "nombre": "BAT-12 (Burnout Assessment Tool, versión corta)", "ambito": "privado", "estado": "por_cargar", "licencia": "Uso gratuito sin pedir permiso, sin modificar y citando la fuente; el uso dentro de software comercial no se menciona: confirmar por escrito con los autores antes de pasarlo a global", "items": 12, "puntuacion": "media o suma según el manual; total solo con todos los ítems", "fuente_texto": "Versión española publicada en Current Psychology (2025); copiar los ítems de la fuente oficial", "verificar_con_manual": true, "protocolos": ["burnout"]},
     {"id": "pg-13-r", "nombre": "PG-13-R", "ambito": "pendiente", "licencia": "Gratis tras solicitarlo a los autores", "accion": "Solicitar en https://endoflife.weill.cornell.edu/pg-13"},
     {"id": "c-ssrs", "nombre": "C-SSRS", "ambito": "pendiente", "licencia": "Gratis en atención clínica, también en la historia del proveedor; en un producto comercial, aclarar con Columbia y Clario", "uso_mientras": "papel o historia propia; solo orienta la entrevista, nunca estratifica"},
     {"id": "wsas", "nombre": "WSAS", "ambito": "pendiente", "licencia": "Sin verificar", "uso_mientras": "papel"},
@@ -38,12 +39,20 @@
     {"id": "ctq", "nombre": "CTQ", "ambito": "pendiente", "licencia": "Sin verificar"},
     {"id": "audit", "nombre": "AUDIT", "ambito": "pendiente", "licencia": "OMS; verificar"},
     {"id": "lpfs-bf", "nombre": "LPFS-BF 2.0", "ambito": "pendiente", "licencia": "De Viersprong: papel gratis solo si no se cobra al paciente; electrónica con permiso"},
+    {"id": "keds", "nombre": "KEDS (Karolinska Exhaustion Disorder Scale)", "ambito": "pendiente", "licencia": "Sin verificar"},
+    {"id": "cbi", "nombre": "CBI (Copenhagen Burnout Inventory)", "ambito": "pendiente", "licencia": "Contradictoria: dominio público frente a uso no comercial"},
+    {"id": "olbi", "nombre": "OLBI", "ambito": "pendiente", "licencia": "Sin verificar"},
+    {"id": "smbm", "nombre": "SMBM", "ambito": "pendiente", "licencia": "Sin verificar"},
+    {"id": "pss-10", "nombre": "PSS-10", "ambito": "pendiente", "licencia": "Sin verificar"},
+    {"id": "eri", "nombre": "ERI (desequilibrio esfuerzo-recompensa)", "ambito": "pendiente", "licencia": "Registro con el autor (Siegrist); sin verificar"},
     {"id": "y-bocs", "nombre": "Y-BOCS", "ambito": "fuera", "licencia": "Licencia para uso digital"},
     {"id": "isi", "nombre": "ISI", "ambito": "fuera", "licencia": "Mapi Research Trust"},
     {"id": "bdi-ii", "nombre": "BDI-II", "ambito": "fuera", "licencia": "Pearson"},
     {"id": "hads", "nombre": "HADS", "ambito": "fuera", "licencia": "GL Assessment / Mapi"},
     {"id": "sds", "nombre": "Sheehan Disability Scale", "ambito": "fuera", "licencia": "DASH Neuroscience, de pago"},
     {"id": "mdq", "nombre": "MDQ", "ambito": "fuera", "licencia": "Jones & Bartlett; la copia académica prohíbe el uso comercial"},
-    {"id": "lsas", "nombre": "LSAS", "ambito": "fuera", "licencia": "Sin licencia clara para uso comercial"}
+    {"id": "lsas", "nombre": "LSAS", "ambito": "fuera", "licencia": "Sin licencia clara para uso comercial"},
+    {"id": "mbi", "nombre": "MBI", "ambito": "fuera", "licencia": "Mind Garden, de pago"},
+    {"id": "cesqt", "nombre": "CESQT", "ambito": "fuera", "licencia": "TEA Ediciones, de pago"}
   ]
 }

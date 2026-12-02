@@ -44,6 +44,7 @@ Checklist de manuales:
 - [ ] Manual del protocolo de TLP
 - [ ] Manual del protocolo de TNP
 - [ ] Manual del protocolo de anorexia nerviosa
+- [x] Manual del protocolo de síndrome de burnout ([enlace](https://claude.ai/artifact/9vyXdPwr8mtvpymWsu4wE4); en el repositorio, `manuales/08-burnout.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -99,6 +100,17 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Schmidt, Startup y Treasure. Manual del modelo Maudsley (MANTRA) (verificar).
 - [ ] Manual o capítulo de referencia del SSCM (McIntosh y colaboradores) (verificar).
 - [ ] Royal College of Psychiatrists (2022). Guía MEED de urgencias médicas en trastornos de la conducta alimentaria.
+
+### Síndrome de burnout
+
+- [x] Manual del protocolo de síndrome de burnout (formación propia)
+- [ ] Nezu, Nezu y D'Zurilla, *Problem-Solving Therapy: A Treatment Manual* (resolución de problemas; fase 4 y M-LAB)
+- [ ] Flaxman, Bond y Livheim, *The Mindful and Effective Employee* (verificar) (ACT en el trabajo; M-EE)
+- [ ] Schaufeli y Enzmann, *The Burnout Companion to Study and Practice* (verificar) (marco conceptual y medida)
+- [ ] Manual del BAT (Schaufeli, De Witte y Desart) y versión española en *Current Psychology* (2025) (medida principal; cortes)
+- [ ] Guía holandesa NVAB de trastornos adaptativos y agotamiento (retorno al trabajo)
+- [ ] INSST, NTP 704 y 705 (marco español y riesgos psicosociales)
+- [ ] Artículos: Salomonsson (2017, 2020), Arends (2012, Cochrane), Glise (2020), Sonnentag y Fritz (2007)
 
 ## Formación transversal de los módulos compartidos
 
