@@ -334,7 +334,7 @@
   },
   {
    "nombre": "SOC · ACT · Núcleo alternativo",
-   "descripcion": "Solo si se elige ACT como núcleo (rechazo informado de CT-SAD, depresión comórbida o no respuesta con dosis y fidelidad). Sustituye a las fases 2-5; no se suma a ellas.",
+   "descripcion": "Solo si se elige ACT como núcleo (preferencia informada, formulación y encaje, o no respuesta con dosis y fidelidad adecuadas; nunca solo por depresión). Sustituye a las fases 2-5; no se suma a ellas.",
    "cuando_asignar": "al_elegir_ACT",
    "pasos": [
     {

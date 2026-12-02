@@ -1,14 +1,14 @@
 {
  "protocolo": "12-agorafobia",
- "version": "1",
+ "version": "1.1",
  "destino": "cuenta_privada_javier_publicado_false",
  "nombre": "Agorafobia",
  "protocolo_ref": "protocolos/12-agorafobia.md",
- "notas": "Reutiliza las piezas de exposición del protocolo de pánico (D-PAN-EXP, A-PAN-JER, A-PAN-EXP). Menos es más: una tarea nueva por semana más el registro semanal; la autoexposición se repite (dosis). M-MED es coordinación en sesión, sin pieza. El aviso médico de A-AGO-SEM es de seguridad y no cuenta en el límite.",
+ "notas": "Reutiliza las piezas de exposición del protocolo de pánico (D-PAN-EXP, A-PAN-JER, A-PAN-EXP). Menos es más: una tarea nueva por semana más el registro semanal; la autoexposición se repite (dosis). M-MED es coordinación en sesión, sin pieza. El aviso médico de A-AGO-SEM es de seguridad y no cuenta en el límite. v1.1: la medida APA y la PDSS-SR no se cargan en Trazo sin permiso escrito; mientras tanto, en papel con el formulario autorizado. El Mobility Inventory no se usa hasta tener permiso clínico.",
  "workflows_trazo": [
   {
    "nombre": "AGO · 0 · Inicio",
-   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, medida APA de agorafobia, PHQ-9 e historia breve. El Mobility Inventory va en papel en sesión. La PDSS-SR, solo si hay pánico (asignación suelta).",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, medida APA de agorafobia, PHQ-9 e historia breve. El Mobility Inventory solo con permiso clínico del titular. La PDSS-SR, solo si hay pánico (asignación suelta).",
    "cuando_asignar": "al_dar_la_primera_cita",
    "pasos": [
     {
@@ -350,7 +350,7 @@
   },
   {
    "nombre": "AGO · Seguimiento 12 meses",
-   "descripcion": "Tras el alta: medida APA, PHQ-9, semana de salidas y señales de aviso a 1, 3, 6 y 12 meses. El MI, en papel en la sesión de seguimiento.",
+   "descripcion": "Tras el alta: medida APA, PHQ-9, semana de salidas y señales de aviso a 1, 3, 6 y 12 meses. El MI, solo con permiso clínico.",
    "cuando_asignar": "al_alta",
    "pasos": [
     {
@@ -643,8 +643,8 @@
  "fuera_de_trazo": [
   {
    "id": "Mobility Inventory",
-   "motivo": "Libre para investigación y no para venta; uso en software pendiente de confirmar",
-   "uso": "Papel en C0, cada 4 sesiones, alta y seguimientos"
+   "motivo": "Declaración pública solo para investigación; falta permiso clínico",
+   "uso": "No se usa hasta tener permiso; mientras, jerarquía, BAT y función"
   },
   {
    "id": "WSAS",

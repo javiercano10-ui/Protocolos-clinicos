@@ -1,6 +1,22 @@
 # Protocolo de agorafobia
 
-**Versión vigente: 1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md). Documento editable: https://claude.ai/artifact/7SVryGY6HXBzbL2uzCrxFN
+**Versión vigente: 1.1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md). Documento editable: https://claude.ai/artifact/7SVryGY6HXBzbL2uzCrxFN
+
+## Cambios v1.1 tras la auditoría de Manus (issue #20)
+
+Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del 02/12/2026 (sobre el primer corte, protocolo y Kit): favorable con modificaciones importantes delimitadas, 7,6/10, sin críticos.
+
+**Importantes**
+
+- **H01 · La PDSS ≤ 7 no es remisión.** Se retira la atribución a Furukawa 2009 en todo el documento y el Kit. En ese estudio, 3-7 es la banda «límite» con agorafobia; la remisión que propone es ≤ 5 en la PDSS del clínico, y no considera en remisión a quien tiene agorafobia actual. No está validado en la PDSS-SR. Se separan tres cosas: la mejoría del pánico (descriptiva), el compuesto local del protocolo (sin número de PDSS) y la remisión diagnóstica por entrevista. También se retira la nota que proponía cambiar el protocolo de pánico: su criterio (PDSS ≤ 5 y sin evitación agorafóbica) es coherente con Furukawa.
+- **H02 · Permisos acreditados, no supuestos.** Para cada instrumento se documentan titular, formulario español, permiso y modalidad. El Mobility Inventory solo tiene una declaración pública para investigación: **no se usa, ni en papel, hasta obtener permiso clínico de su titular**; mientras tanto, la evitación se mide con la jerarquía idiográfica, el BAT y la función. La medida APA permite reproducción clínica en papel o en el sistema propio del clínico para sus pacientes, pero pide permiso para una aplicación o historia clínica comercial, traducción o modificación: **en Trazo no se carga sin permiso de la APA**; mientras tanto, en papel con el formulario autorizado. El permiso de la PDSS-SR no está acreditado: no se usa en Trazo hasta confirmarlo. «Papel» o «privado» no son licencias por sí mismos.
+
+**Moderados**
+
+- **H03 · Versiones y reglas de puntuación propias.** Se identifican versión, idioma, procedencia y ventana temporal de cada instrumento, y no se empalman formularios. El MI tiene versiones distintas (la de 1985 y otra posterior con 26 situaciones acompañado y 27 solo); se registra cuál se usa. Se aplican las reglas de cada instrumento: el MI admite situaciones no aplicables y la medida APA admite cierto prorrateo; se distingue «no aplicable», «omitido» y «evitado», y se registra el denominador. La exigencia de todos los ítems es una política local más estricta y se nombra así. Lo ausente nunca cuenta como cero. Los datos españoles de la medida APA usaron un marco temporal distinto del semanal.
+- **H04 · DSM y CIE-11 por separado.** Se registra qué sistema se usa y sus requisitos; la regla de «al menos dos de cinco situaciones» es del DSM-5-TR, no de la CIE-11, que describe múltiples situaciones sin esa lista cerrada. La remisión diagnóstica se valora con el mismo sistema. Una bajada de escala no equivale a perder el diagnóstico.
+- **H05 · Inferencias más prudentes.** El metaanálisis de componentes da estimaciones favorables pero imprecisas para el formato presencial y la interocepción; no demuestra que una salida acompañada por videollamada sea peor, ni que sea equivalente. Lo presencial se prefiere por motivos clínicos y logísticos cuando conviene. Relajación y respiración no son lo mismo: **se retiran cuando neutralizan la exposición o impiden comprobar la predicción**, no por su nombre, y tampoco se añaden al núcleo. La realidad virtual queda fuera porque no está disponible. Las ausencias de evidencia se expresan como «no localizado en la búsqueda del 2 de diciembre de 2026».
+- **H06 · Autolesión sin secuencia rígida.** Se atiende la urgencia física necesaria y la evaluación psicosocial empieza sin demora, a la vez cuando sea posible. Si persiste la preocupación, la siguiente atención es dentro de las 48 horas desde esa evaluación; la urgencia inmediata no espera ese plazo.
 
 ## Cómo usar este protocolo
 
@@ -63,7 +79,7 @@ Se registra el estado diagnóstico (completo, subumbral o pendiente) y se revisa
 
 Tres cosas separadas:
 
-- **Diagnóstico:** entrevista con los criterios del DSM-5-TR y la CIE-11 (miedo o evitación en al menos dos de las cinco situaciones); historia de pánico o de ataques limitados; diferencial con fobia específica, ansiedad social, TEPT, TOC, depresión, ideas delirantes y causa médica.
+- **Diagnóstico:** entrevista con el sistema que se registre (DSM-5-TR: miedo o evitación en al menos dos de cinco situaciones; CIE-11: múltiples situaciones, sin esa lista cerrada); historia de pánico o de ataques limitados; diferencial con fobia específica, ansiedad social, TEPT, TOC, depresión, ideas delirantes y causa médica.
 - **Gravedad:** evitación (Mobility Inventory en papel), medida APA de gravedad de la agorafobia y, si hay pánico, PDSS-SR.
 - **Funcionamiento:** objetivos funcionales propios (trabajo, compras, transporte), jerarquía idiográfica y prueba conductual de aproximación (BAT) con una ruta estándar; WSAS cuando se confirme su permiso.
 
@@ -73,14 +89,14 @@ Tres cosas separadas:
 | --- | --- | --- | --- | --- |
 | Principal: evitación, C0, cada 4 sesiones, alta y seguimientos | Mobility Inventory (MI; Chambless 1985), subescala «solo» | 26 situaciones, 1-5. NHS Talking Therapies: caso desde 2,3 de media por ítem; cambio fiable 0,73. Retest 0,75-0,90 según subescala e intervalo. Sin validación española publicada localizada (hay versión española en un compendio) | Libre para investigación y no para venta según la autora; uso clínico en software pendiente de confirmar | Fuera de Trazo; papel |
 | Gravedad, cada semana | Medida APA de gravedad de la agorafobia (10 ítems, últimos 7 días) | Sin punto de corte clínico validado; datos españoles solo en jóvenes no clínicos | Uso clínico libre según la APA (pendiente de verificar) | Privado (ya en el catálogo) |
-| Pánico, si lo hay | PDSS-SR | Remisión con agorafobia ≤ 7 y respuesta con reducción ≥ 40 % (Furukawa 2009); validación española: Santacana 2014 (124 pacientes) | Descrita como libre clínica (sin declaración primaria verificada) | Privado (ya en el catálogo) |
+| Pánico, si lo hay | PDSS-SR | Respuesta con reducción ≥ 40 % (Furukawa 2009, PDSS del clínico); sin umbral de remisión propio en la PDSS-SR; validación española: Santacana 2014 (124 pacientes) | Descrita como libre clínica (sin declaración primaria verificada) | Privado (ya en el catálogo) |
 | Depresión y seguridad | PHQ-9 | C0 y cada 2 sesiones | Libre total | Global |
 | Proceso | Registro de exposiciones (A-PAN-EXP) y semana de salidas (A-AGO-SEM) | Expectativa y probabilidad antes y después; solo o acompañado; conductas de seguridad | Propios | Privado (Trazo) |
 | Funcionalidad | WSAS | España: Vázquez Morejón 2021 (441 pacientes mixtos; retest 0,78) | Permiso pendiente de confirmar | Pendiente |
 | Mecanismo (opcional) | ACQ y BSQ | Usados en ensayos | Libres para investigación, no para venta | Papel |
 | No se usa | PAS (Bandelow) | — | Comercial | Fuera |
 
-Reglas de puntuación: la media o el total solo con todos los ítems; lo que falta no es cero; instrumentos distintos no se empalman; se registran versión, idioma, modalidad y completitud. Este perfil manda sobre el catálogo general en principal, cadencia, criterios y alertas.
+Reglas de puntuación: las de cada instrumento (el MI admite situaciones no aplicables; la medida APA, cierto prorrateo), con versión y denominador registrados; exigir todos los ítems es una política local más estricta; lo que falta no es cero; instrumentos distintos no se empalman; se registran versión, idioma, modalidad y completitud. Este perfil manda sobre el catálogo general en principal, cadencia, criterios y alertas.
 
 **Síntomas probables a evaluar**
 
@@ -133,7 +149,7 @@ Reglas de puntuación: la media o el total solo con todos los ítems; lo que fal
 **Criterios de cambio** (convenciones locales, no índices españoles)
 
 - **Cambio en la evitación:** bajada del MI (solo) de 0,73 o más (convención de NHS Talking Therapies) como cambio descriptivo relevante; salida del umbral: de ≥ 2,3 a < 2,3.
-- **Remisión del protocolo** (criterio propio, sin validar): MI (solo) < 2,3; al menos el 80 % de la jerarquía hecho solo y sin conductas de seguridad; si hay pánico, PDSS ≤ 7; objetivos funcionales conseguidos.
+- **Remisión del protocolo** (criterio propio, sin validar): MI (solo) < 2,3; al menos el 80 % de la jerarquía hecho solo y sin conductas de seguridad; si hay pánico, mejoría descriptiva de la PDSS-SR, sin umbral de remisión; objetivos funcionales conseguidos.
 - **Respuesta:** cambio descriptivo relevante y mejora en la jerarquía o en un objetivo funcional; si una mejora y otra empeora, resultado mixto.
 - Un cambio menor no demuestra ausencia de beneficio, y un empeoramiento relevante se atiende sin esperar a ningún umbral. Sin MI disponible, se describe con la jerarquía, el BAT y la función, sin etiquetas de respuesta.
 - **Remisión diagnóstica:** en entrevista, solo si cumplía el diagnóstico al empezar.
@@ -228,10 +244,6 @@ ACT como núcleo alternativo no es un módulo: si se elige, sustituye a la reest
 
 El JSON completo está en `kit/agorafobia.json`. Lo esencial: relación con pánico y reglas de asignación; núcleo TCC con exposición guiada y retirada del terapeuta, interocepción al síntoma temido y aprendizaje inhibitorio; ACT como alternativa con exposición; dosis como horizontes por perfil; MI (solo) en papel como principal, medida APA semanal y PDSS-SR si hay pánico (remisión ≤ 7 con agorafobia); criterios como convenciones locales; módulos M-MED, M-DOM, M-ACOMP, M-EMDR, M-DEP y M-LAB; reglas para sesiones fuera de la consulta; alertas desactivadas hasta simulaciones.
 
-## Nota para el protocolo de pánico
-
-El protocolo de pánico usa como remisión PDSS ≤ 5 «y sin evitación agorafóbica». En Furukawa 2009, ≤ 5 corresponde a pánico sin agorafobia; con agorafobia, ≤ 7. Queda anotado para una futura revisión del protocolo de pánico; no se cambia aquí.
-
 ## Evidencia y fuentes
 
 | Afirmación | Fuente | Qué se leyó | Nota |
@@ -247,7 +259,7 @@ El protocolo de pánico usa como remisión PDSS ≤ 5 «y sin evitación agoraf�
 | Confinamiento en casa por vídeo | [Lindner y colaboradores, 2014](https://www.semanticscholar.org/paper/The-Use-of-Videoconference-in-the-Treatment-of-With-Lindner-Lacefield/a7d331b47fe2f8bdf3c3881d229d2c71e36bb7f5) | Resumen | Caso único |
 | Mantenimiento y evitación residual | [White y colaboradores, 2013](https://www.academia.edu/95257274/Does_maintenance_CBT_contribute_to_long_term_treatment_response_of_panic_disorder_with_or_without_agoraphobia_A_randomized_controlled_clinical_trial) (157 aleatorizados) | Fragmentos | Recaída 5,2 % frente a 18,4 % |
 | Alprazolam y exposición | [Başoğlu y colaboradores, 1994](https://www.researchgate.net/publication/15276951_Alprazolam_and_exposure_for_panic_disorder_with_agoraphobia_Attribution_of_improvement_predicts_subsequent_relapse) y [revisión de 1997](https://psychiatryonline.org/doi/pdf/10.1176/ajp.154.6.773?download=true) | Resumen | Datos en conflicto |
-| PDSS: remisión ≤ 7 con agorafobia | [Furukawa y colaboradores, 2009](https://www.researchgate.net/publication/23470602_Evidence-based_Guidelines_for_Interpretation_of_the_Panic_Disorder_Severity_Scale) (n = 568) | Resumen | — |
+| PDSS: respuesta ≥ 40 %; 3-7 banda límite con agorafobia; remisión ≤ 5 sin agorafobia actual | [Furukawa y colaboradores, 2009](https://www.researchgate.net/publication/23470602_Evidence-based_Guidelines_for_Interpretation_of_the_Panic_Disorder_Severity_Scale) (n = 568) | Resumen | — |
 | PDSS-SR española | [Santacana y colaboradores, 2014](https://www.sciencedirect.com/science/article/abs/pii/S0010440X14000947) (124 pacientes) | Resumen | — |
 | MI: licencia | [Laboratorio de Chambless](https://web.sas.upenn.edu/dchamb/questionnaires/) | Página completa | Investigación; no para venta |
 | MI: umbral y cambio | [Manual de NHS Talking Therapies v8](https://babcp.com/wp-content/uploads/2026/11/NHS-Talking-Therapies-Manual-V8-2026.pdf) | Fragmentos | 2,3 y 0,73 |

@@ -1,6 +1,6 @@
 {
  "trastorno": "agorafobia",
- "version": "1",
+ "version": "1.1",
  "nombre": "Agorafobia",
  "codigo": [
   "F40.00 (CIE-10-MC)",
@@ -91,7 +91,13 @@
    "depresion",
    "ideas_delirantes",
    "causa_medica"
-  ]
+  ],
+  "sistema_diagnostico": {
+   "registrar": "DSM-5-TR_o_CIE-11",
+   "DSM": "dos_de_cinco_situaciones",
+   "CIE11": "multiples_situaciones_sin_lista_cerrada",
+   "remision_mismo_sistema": true
+  }
  },
  "precedencia": {
   "sobre": "catalogo_instrumentos",
@@ -104,8 +110,7 @@
   ],
   "no_importar": [
    "alerta_inmediata_item9_catalogo",
-   "criterios_genericos_cambio_fiable_catalogo",
-   "remision_PDSS_5_del_protocolo_panico"
+   "criterios_genericos_cambio_fiable_catalogo"
   ]
  },
  "decisiones": {
@@ -155,12 +160,13 @@
    "incluye_medicacion_en_casa": true
   },
   "tras_autolesion": {
-   "primero": "atencion_fisica_urgencias_112_si_procede",
-   "despues": "valoracion_psicosocial",
    "si_preocupacion_persistente": {
     "seguimiento_max_horas": 48,
     "fuente": "NICE_NG225"
-   }
+   },
+   "atencion_fisica_urgente": "la_necesaria_112_si_procede",
+   "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
+   "urgencia_no_espera_48h": true
   },
   "recursos": {
    "emergencia": "112",
@@ -238,7 +244,8 @@
     "respaldo": "ECA_N43_frente_lista_espera_MI_no_significativo_sin_comparacion_directa",
     "mantiene_exposicion": true
    }
-  ]
+  ],
+  "conductas_seguridad_criterio": "se_retiran_cuando_neutralizan_o_impiden_comprobar"
  },
  "dosis": {
   "tipo": "horizonte_por_objetivos",
@@ -290,7 +297,7 @@
    "retirada_programada": true
   },
   "NICE": "7_14_horas_pendiente_verificar",
-  "video": "via_de_entrega_menor_respaldo_que_presencial"
+  "video": "incertidumbre_sin_inferioridad_ni_equivalencia_demostradas_presencial_por_preferencia_clinica"
  },
  "farmaco": {
   "benzodiacepinas": "retirada_gradual_coordinada_sin_toma_a_demanda_en_ensayos_si_el_medico_lo_considera_seguro",
@@ -301,7 +308,7 @@
   "principal": {
    "id": "MI_solo",
    "ambito": "fuera_de_Trazo",
-   "uso": "papel",
+   "uso": "no_usar_hasta_permiso_clinico_del_titular",
    "licencia": "investigacion_no_venta_uso_en_software_pendiente",
    "frecuencia": [
     "C0_doble",
@@ -309,20 +316,30 @@
     "C2",
     "seguimientos"
    ],
-   "validacion_espanola": "no_localizada"
+   "validacion_espanola": "no_localizada",
+   "alternativa": [
+    "jerarquia_idiografica",
+    "BAT",
+    "funcion"
+   ],
+   "versiones": "1985_o_posterior_26_acompanado_27_solo_registrar_cual",
+   "no_aplicable_omitido_evitado": "distinguir_y_registrar_denominador"
   },
   "gravedad_semanal": {
    "id": "apa-agorafobia",
-   "ambito": "privado",
+   "ambito": "papel_hasta_permiso_APA_para_Trazo",
    "frecuencia": "semanal",
-   "corte_clinico": "no_validado"
+   "corte_clinico": "no_validado",
+   "permiso": "APA_permite_papel_o_sistema_propio_pide_permiso_para_app_comercial_traduccion_modificacion",
+   "prorrateo": "segun_reglas_APA",
+   "datos_espanoles": "marco_temporal_distinto"
   },
   "panico": {
    "id": "pdss-sr",
-   "ambito": "privado",
+   "ambito": "no_en_Trazo_hasta_permiso",
    "si": "hay_panico",
-   "remision_con_agorafobia": "<=7",
-   "respuesta": "reduccion_>=40_pct"
+   "respuesta": "reduccion_>=40_pct",
+   "remision": "sin_umbral_en_PDSS-SR_mejoria_descriptiva"
   },
   "depresion": {
    "id": "PHQ-9",
@@ -364,7 +381,15 @@
     "modalidad",
     "completitud"
    ],
-   "no_autorizado": "registrar_no_disponible"
+   "no_autorizado": "registrar_no_disponible",
+   "reglas_propias_de_cada_instrumento": true,
+   "todos_los_items": "politica_local_mas_estricta",
+   "documentar": [
+    "titular",
+    "formulario_espanol",
+    "permiso",
+    "modalidad"
+   ]
   }
  },
  "sintomas_probables": [
@@ -622,9 +647,9 @@
   "remision_protocolo": {
    "MI_solo": "<2.3",
    "jerarquia_solo_sin_seguridad_pct": 80,
-   "PDSS_si_panico": "<=7",
    "objetivos_funcionales": true,
-   "validado": false
+   "validado": false,
+   "panico": "mejoria_descriptiva_PDSS-SR_sin_umbral"
   },
   "respuesta": "cambio_descriptivo_y_mejora_jerarquia_o_objetivo",
   "resultado_mixto": true,
@@ -633,7 +658,12 @@
   "remision_diagnostica": {
    "metodo": "entrevista",
    "solo_si_completo_al_inicio": true
-  }
+  },
+  "separar": [
+   "mejoria_panico",
+   "compuesto_local",
+   "remision_diagnostica_entrevista"
+  ]
  },
  "revision_sin_cambio": {
   "orden": [
@@ -785,17 +815,15 @@
   }
  ],
  "fuera_del_protocolo": [
-  "relajacion_muscular",
-  "respiracion_como_afrontamiento",
   "somatico_polivagal",
   "mindfulness_aislado",
   "autocompasion_aislada",
   "DBT",
   "TFP",
-  "realidad_virtual",
   "PFPP_dentro",
   "intensivo_Bergen_grupal",
-  "benzodiacepinas_a_demanda"
- ],
- "nota_panico": "remision_PDSS_5_del_protocolo_panico_corresponde_a_sin_agorafobia_revisar_en_futura_version"
+  "benzodiacepinas_a_demanda",
+  "relajacion_o_respiracion_cuando_neutralizan",
+  "realidad_virtual_no_disponible"
+ ]
 }

@@ -229,9 +229,9 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| Mobility Inventory (MI) | Principal (evitación, subescala solo); caso ≥ 2,3 y cambio 0,73 según NHS Talking Therapies | Libre para investigación; no para venta; uso en software por confirmar | Fuera; papel |
-| Medida APA de gravedad de la agorafobia | Semanal | Uso clínico libre según la APA (por verificar) | Privado |
-| PDSS-SR | Solo si hay pánico; remisión con agorafobia ≤ 7 | Libre clínica (por verificar) | Privado |
+| Mobility Inventory (MI) | Principal (evitación, subescala solo) si hay permiso; caso ≥ 2,3 y cambio 0,73 según NHS Talking Therapies | Declaración pública solo para investigación | No se usa hasta permiso clínico del titular |
+| Medida APA de gravedad de la agorafobia | Semanal | La APA permite uso clínico en papel o sistema propio; pide permiso para app comercial, traducción o modificación | Papel hasta permiso de la APA para Trazo |
+| PDSS-SR | Solo si hay pánico; mejoría descriptiva, sin umbral de remisión propio | Permiso no acreditado | Papel hasta confirmar |
 | ACQ y BSQ | Mecanismo, opcional | Libres para investigación; no para venta | Papel |
 | PAS (Bandelow) | — | Comercial | Fuera |
 | Semana de salidas; plan para seguir saliendo | Medidas propias | Propias | Privado (Trazo) |

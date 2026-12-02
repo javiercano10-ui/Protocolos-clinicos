@@ -151,12 +151,13 @@
    "incluye_medicacion_en_casa": true
   },
   "tras_autolesion": {
-   "primero": "atencion_fisica_urgencias_112_si_procede",
-   "despues": "valoracion_psicosocial",
    "si_preocupacion_persistente": {
     "seguimiento_max_horas": 48,
     "fuente": "NICE_NG225"
-   }
+   },
+   "atencion_fisica_urgente": "la_necesaria_112_si_procede",
+   "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
+   "urgencia_no_espera_48h": true
   },
   "recursos": {
    "emergencia": "112",

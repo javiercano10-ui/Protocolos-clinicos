@@ -1,10 +1,10 @@
 # Workflow del paciente · Agorafobia
 
-Versión 1 · Protocolo: `protocolos/12-agorafobia.md` · Archivo generado desde `12-agorafobia.json` por `_motor/construir.py`. No editar a mano.
+Versión 1.1 · Protocolo: `protocolos/12-agorafobia.md` · Archivo generado desde `12-agorafobia.json` por `_motor/construir.py`. No editar a mano.
 
 Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
 
-Reutiliza las piezas de exposición del protocolo de pánico (D-PAN-EXP, A-PAN-JER, A-PAN-EXP). Menos es más: una tarea nueva por semana más el registro semanal; la autoexposición se repite (dosis). M-MED es coordinación en sesión, sin pieza. El aviso médico de A-AGO-SEM es de seguridad y no cuenta en el límite.
+Reutiliza las piezas de exposición del protocolo de pánico (D-PAN-EXP, A-PAN-JER, A-PAN-EXP). Menos es más: una tarea nueva por semana más el registro semanal; la autoexposición se repite (dosis). M-MED es coordinación en sesión, sin pieza. El aviso médico de A-AGO-SEM es de seguridad y no cuenta en el límite. v1.1: la medida APA y la PDSS-SR no se cargan en Trazo sin permiso escrito; mientras tanto, en papel con el formulario autorizado. El Mobility Inventory no se usa hasta tener permiso clínico.
 
 ## Qué se asigna y cuándo
 
@@ -35,7 +35,7 @@ Reutiliza las piezas de exposición del protocolo de pánico (D-PAN-EXP, A-PAN-J
 
 | Medida | Motivo | Uso |
 | --- | --- | --- |
-| Mobility Inventory | Libre para investigación y no para venta; uso en software pendiente de confirmar | Papel en C0, cada 4 sesiones, alta y seguimientos |
+| Mobility Inventory | Declaración pública solo para investigación; falta permiso clínico | No se usa hasta tener permiso; mientras, jerarquía, BAT y función |
 | WSAS | Permiso pendiente | Papel |
 | ACQ, BSQ | Libres para investigación, no para venta | Papel, opcional |
 | PAS | Comercial | No se usa |

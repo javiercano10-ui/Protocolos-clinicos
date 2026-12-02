@@ -41,7 +41,7 @@ Hoy los tests de Trazo están en el código y son iguales para todos. Hace falta
 - El selector de tests del editor de workflows muestra los privados solo a su dueño, y duplicar un workflow nunca los copia a otra cuenta.
 - Aplica el estilo de migraciones del repositorio y revisa la RLS como en la auditoría.
 
-Después se cargan las definiciones de `apa-panico`, `apa-agorafobia`, `apa-nivel1`, `pdss-sr`, `docs`, `des-ii`, `qids-sr16`, `ede-q`, `cia`, `pid-5-bf`, `bat-12`, `itq` y `pswq`, **con el texto oficial que aporte Javier**. Sin texto oficial no se cargan. Los workflows de pánico, TOC, distimia, TNP, anorexia, burnout, TEPT y TAG los necesitan (ver la tabla de abajo).
+Después se cargan las definiciones de `apa-panico`, `apa-agorafobia`, `apa-nivel1`, `pdss-sr`, `docs`, `des-ii`, `qids-sr16`, `ede-q`, `cia`, `pid-5-bf`, `bat-12`, `itq` y `pswq`, **con el texto oficial que aporte Javier**. Sin texto oficial no se cargan. **Medidas APA (`apa-panico`, `apa-agorafobia`, `apa-nivel1`) y PDSS-SR:** la APA permite su uso clínico en papel o en el sistema propio del clínico, pero pide permiso para una aplicación comercial; no se cargan en Trazo hasta tener ese permiso por escrito (auditoría de Manus #20, H02). Lo mismo para la PDSS-SR mientras su permiso no esté acreditado. Los workflows de pánico, TOC, distimia, TNP, anorexia, burnout, TEPT y TAG los necesitan (ver la tabla de abajo).
 
 Los tests `pendiente` y `fuera` **no se cargan**.
 

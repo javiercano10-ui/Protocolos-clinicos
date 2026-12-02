@@ -2,6 +2,8 @@
 
 Documento editable: https://claude.ai/artifact/W3vFkimKLMrWjpjHhZaGoz
 
+> **Versión 1.1 (auditoría de Manus, issue #20).** La PDSS ≤ 7 no es remisión (Furukawa 2009 la sitúa como banda límite con agorafobia); el Mobility Inventory no se usa hasta tener permiso clínico, y la medida APA no se carga en Trazo sin permiso de la APA; versiones y reglas de puntuación de cada instrumento; DSM y CIE-11 por separado; las protecciones se retiran cuando neutralizan la exposición; tras una autolesión, evaluación psicosocial sin demora. Detalle en la sección «Cambios v1.1» del protocolo.
+
 ## 1. Para qué sirve y cómo leerlo
 
 Este manual explica el porqué y el cómo de cada parte del protocolo de agorafobia. El protocolo manda sobre el manual; el workflow de Trazo contiene lo que recibe el paciente entre sesiones, y aquí se indica qué pieza sale de cada técnica. Comparte núcleo con el protocolo de pánico: donde la técnica es la misma, se remite a él.
@@ -114,7 +116,7 @@ Horizontes: 10-14 sesiones si la evitación es leve o moderada; 14-20 si es grav
 
 ## 5. Casos ilustrativos ficticios
 
-**Inicio · Carmen, 46 años, administrativa.** Desde un ataque de pánico en el autobús hace dos años, solo sale acompañada por su marido y por rutas fijas; lleva un ansiolítico en el bolso «por si acaso». MI (solo) 3,4. Jerarquía de 12 situaciones; BAT: llega sola hasta la esquina. Se coordina con su médica un plan para el ansiolítico. Primera tarea: D-AGO-01 y la lista de situaciones.
+**Inicio · Carmen, 46 años, administrativa.** Desde un ataque de pánico en el autobús hace dos años, solo sale acompañada por su marido y por rutas fijas; lleva un ansiolítico en el bolso «por si acaso». MI (solo) 3,4 (con permiso del titular). Jerarquía de 12 situaciones; BAT: llega sola hasta la esquina. Se coordina con su médica un plan para el ansiolítico. Primera tarea: D-AGO-01 y la lista de situaciones.
 
 **Atasco · Carmen, sesión 6.** Hace autoexposición a diario, pero el MI apenas baja (3,1). Revisión en orden: la dosis es buena; la fidelidad no: siempre lleva el móvil en la mano con el número de su marido marcado y solo va a tiendas con dos salidas; el diseño tampoco: no ha variado horarios ni ha combinado sensaciones. Se pactan experimentos sin el móvil en la mano, una tienda con una sola salida y tomar un café antes; una sesión conjunta con su marido (M-ACOMP), que dejaba de acompañarla solo si ella estaba bien. A la sesión 10, MI 2,4.
 
