@@ -19,7 +19,7 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 | Burnout | 1.1 | `422dd15586690ea8b3a58a8abbaad3e2e319c83b` | #11 (SHA `6f7d536`) | #15 (en curso) | Reevaluación focal en curso; al cerrarla, «Cerrado» |
 | TEPT | 1.1 | `422dd15586690ea8b3a58a8abbaad3e2e319c83b` | #12 | #16 (en curso) | Reevaluación focal en curso; al cerrarla, «Cerrado» |
 | TAG | 1.1 | — | #13 (SHA `6d077c0`) | #17 (SHA `422dd15`, solo H7) | **Cerrado.** Las correcciones de H1–H6 están en `a0030dffb724d4b1cde07592fcc845ccb2b2354f`, sin verificación externa. No se pide tercera ronda |
-| Ansiedad social | 1 | — | — | — | **En construcción.** No auditar hasta que este archivo diga «Listo para auditoría inicial» |
+| Ansiedad social | 1 | — | — | — | **En construcción** (protocolo y Kit subidos; faltan workflow y manual). No auditar hasta que este archivo diga «Listo para auditoría inicial» |
 | Pánico, TOC, distimia, TLP, narcisista y anorexia | — | — | #1–#9 | — | Sin revisión pendiente. No auditar salvo que esta tabla lo pida |
 
 Las reevaluaciones #14, #15 y #16 son válidas sobre `422dd15`, que ya contiene la versión 1.1 de esos tres protocolos. El commit posterior `a0030df` solo cambia TAG (y su dependencia M-LAB) y no las afecta.
