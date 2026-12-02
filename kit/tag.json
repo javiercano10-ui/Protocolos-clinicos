@@ -547,7 +547,8 @@
     "plan_en_marcha"
    ],
    "responsable": "clinico",
-   "evidencia": "extrapolacion"
+   "evidencia": "extrapolacion",
+   "condicion": "confirmar_alta_o_habilitacion_antes_de_escalones"
   }
  ],
  "lenguaje_formulacion": {

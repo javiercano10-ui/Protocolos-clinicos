@@ -2,6 +2,32 @@
 
 Dec 1, 2026 · @Javier
 
+## Cambios v1.1 tras la auditoría de Manus (issue #10)
+
+Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del 01-02/12/2026: favorable con modificaciones, 7,6/10, sin críticos.
+
+**Importantes (antes del uso afectado)**
+
+- **T01 · Cronicidad.** Dos años o más ya no envía automáticamente al protocolo de distimia. Activa una alerta de cronicidad y una entrevista sobre continuidad, recuperación entre episodios, depresión doble, otras causas, función y preferencias. Se registra el estado (completo, subumbral o pendiente) y se elige con el paciente: seguir en TDM, ruta crónica (CBASP si hay competencia, o TCC centrada en la cronicidad) u otra atención. Nadie sale del tratamiento por esta decisión.
+- **T02 · Gravedad, dosis y combinación separadas.** Un PHQ-9 de 16 o más informa, no asigna. La intensidad, la derivación para fármaco y la combinación se deciden con gravedad clínica, curso, duración, función, seguridad, antecedentes y preferencia. La combinación de fármaco y TCC no mostró superioridad significativa frente a la TCC sola en el metaanálisis de 2023 (g 0,19; IC 95 % −0,11 a 0,50): se describe cada comparación con su incertidumbre, sin afirmar igualdad por no significación.
+- **T08 · Cambio del PHQ-9.** «Cambio descriptivo de 5 puntos» pasa a llamarse **cambio descriptivo de al menos 5 puntos**, y «señal de empeoramiento» pasa a **señal de empeoramiento para revisión**. Es una convención local, no un índice de cambio descriptivo español. Un cambio menor no demuestra ausencia de beneficio, y un deterioro relevante se atiende aunque no llegue a 5. El gráfico se acompaña de función y entrevista.
+- **T10 · M-INS.** Antes de restringir el tiempo en cama: diario de sueño, duración, oportunidad de sueño, impacto diurno y evaluación dirigida de apnea (derivación médica si se sospecha, sin esperar). Si procede la restricción, se calcula la ventana inicial y se ajusta cada semana con somnolencia, caídas, conducción y trabajo; se adapta, demora o suspende según riesgo. Lo que se hace en tramos breves son componentes de TCC-I, no el curso completo; si no puede darse con competencia, se deriva. Salida por sueño y función.
+- **T11 · M-EMDR.** Se elige el formato: curso completo manualizado (como EDEN, 15 ± 3 sesiones) o adjunto exploratorio delimitado, sin heredar resultados de EDEN. Se registran contenido, minutos, núcleo mantenido y competencia. Se adapta o pausa el procesamiento si la reacción excede lo acordado, hay disociación incapacitante o aumentan la ideación o el deterioro; las intrusiones que motivan la indicación no son por sí solas motivo de parada. Si hay TEPT, se usa el protocolo de TEPT (ya disponible).
+- **T14 · M-DBT puente.** Es un complemento consentido, no DBT completa ni destino por etiqueta. Un diagnóstico de TLP orienta la ruta, no transfiere ni excluye. Revisión temprana de frecuencia, gravedad y función; se ofrece un recurso especializado en cualquier momento si el riesgo o la complejidad lo piden, sin esperar dos revisiones, y se mantiene la continuidad mientras tanto.
+
+**Moderadas y menores**
+
+- **T03 · Maltrato infantil.** Se registra en la formulación; puede asociarse a más gravedad y cronicidad, sin asumir menor beneficio ni respuesta más lenta. No retrasa, no cambia el núcleo ni indica EMDR por sí solo.
+- **T04 · M-RUM.** El ensayo de RFCBT fue compatible con la mediación de la rumiación; no demuestra un mecanismo causal único. La remisión del 62 % frente al 21 % es de la RFCBT completa (hasta 12 sesiones de 60 minutos), no de M-RUM en tramos.
+- **T05 · MBCT.** En lugar de «NICE la desaconseja en fase aguda»: puede resultar difícil con pensamientos intensos o al centrarse en el cuerpo; se explora la tolerancia y se adapta, apoya o elige otra opción.
+- **T06 · Ventanas temporales.** Se registran fecha de inicio, semanas transcurridas, sesiones efectivas, frecuencia y pausas. Las revisiones van por semanas, en la consulta disponible dentro de la ventana, y antes si hay deterioro o riesgo.
+- **T07 · Tiempo real.** Agenda por sesión: revisión y seguridad según necesidad, núcleo, tarea integrada y, si cabe, un tramo de módulo. Dos módulos activos no significa aplicar los dos en cada sesión: se alterna y se registran minutos reales y módulo activo frente a aplicado. «Pausar una fase» no suspende las habilidades de activación ya aprendidas.
+- **T09 · Anhedonia.** Salida por tendencia semanal, anticipación, participación y función, confirmadas en entrevista, no por una media de placer. Las actividades valiosas se mantienen aunque aún no den placer.
+- **T12 · Ejercicio.** Se registran modalidad, minutos, frecuencia, intensidad tolerada, barreras y efectos adversos. Si es menos que un programa estudiado, se llama activación física gradual.
+- **T13 · Instrumentos.** La validación de Barraca (2011) es de la BADS de 25 ítems, no de la BADS-SF; no se transfieren propiedades. El permiso del WSAS se confirma antes de usarlo.
+- **T15 · Continuidad y urgencia.** Ante psicosis o inestabilidad se pospone solo el núcleo que necesita estabilidad, no el apoyo ni la coordinación. La atención médica se gradúa según la presentación, con urgencia ante confusión, deterioro agudo, intoxicación o abstinencia.
+- **T16 · Retirada de fármacos.** Tras reducir un antidepresivo puede haber síntomas de retirada, vuelta de la depresión o ambos: se valoran con el prescriptor. El psicólogo observa, registra y comunica; no pauta, reduce ni reinicia.
+
 ## Cómo usar este protocolo
 
 Versión 1, hecha con la investigación avanzada del 1 de diciembre de 2026 y con las reglas de las auditorías de TLP v3.1, TNP v1.1 y anorexia v1. Mantiene el estándar común: puerta de seguridad delante de todo, el Kit propone y el clínico decide, y cada módulo con su ficha. Es un diseño operativo informado por guías y ensayos, no un manual validado ni una combinación ensayada como conjunto.
@@ -63,7 +89,7 @@ Qué se evalúa, al inicio y de forma continua: ideación e intención suicida, 
 
 **Consentimiento informado.** Incluye el diagnóstico y su estado (completo, subumbral o pendiente de aclarar), las alternativas (AC sola, TIP, combinación con antidepresivo, autoayuda guiada, grupos), la duración estimada, que el resultado no está garantizado, la coordinación con el médico y qué se comparte, qué hacen y qué no hacen las herramientas digitales, y el derecho a parar en cualquier momento.
 
-**Registro de efectos adversos.** Cada evento con fecha, qué pasó, contexto (fase, módulo activo, cambios de medicación), relación con el tratamiento (probable, posible, improbable o desconocida), acción y seguimiento. Incluye empeoramiento fiable, autolesión, intentos, urgencias, ingresos, viraje a euforia y abandonos con su motivo. Que no haya eventos no prueba seguridad.
+**Registro de efectos adversos.** Cada evento con fecha, qué pasó, contexto (fase, módulo activo, cambios de medicación), relación con el tratamiento (probable, posible, improbable o desconocida), acción y seguimiento. Incluye señal de empeoramiento, autolesión, intentos, urgencias, ingresos, viraje a euforia y abandonos con su motivo. Que no haya eventos no prueba seguridad.
 
 ## Ficha del trastorno (lo que el Kit propone al seleccionarlo)
 
@@ -164,8 +190,8 @@ El PHQ-9 se pasa en cada sesión; los demás, por eventos. Los checkpoints son o
 
 **Criterios de cambio** (convenciones locales y descriptivas)
 
-- **Cambio fiable en el PHQ-9:** 5 puntos o más, la convención del catálogo. No está calculado con datos clínicos españoles: falta la DE clínica y el test-retest español. Un cambio menor no demuestra que no haya beneficio.
-- **Empeoramiento fiable:** el PHQ-9 sube 5 puntos o más sobre la línea base o sobre el último valor comparable. Se revisa en sesión y se anota en efectos adversos.
+- **Cambio descriptivo en el PHQ-9:** 5 puntos o más, la convención del catálogo. No está calculado con datos clínicos españoles: falta la DE clínica y el test-retest español. Un cambio menor no demuestra que no haya beneficio.
+- **Señal de empeoramiento:** el PHQ-9 sube 5 puntos o más sobre la línea base o sobre el último valor comparable. Se revisa en sesión y se anota en efectos adversos.
 - **Respuesta:** el PHQ-9 baja un 50 % o más respecto a la línea base del propio paciente. Si la línea base es menor de 5 o falta, no se calcula el porcentaje y se describe el cambio absoluto.
 - **Resultado mixto:** el PHQ-9 mejora pero empeora otra dimensión (WSAS, objetivos funcionales, aparición de autolesión o de consumo). Se registra como mixto, no como respuesta.
 - **Remisión sintomática:** PHQ-9 por debajo de 5 en dos mediciones seguidas (convención habitual, sin verificar en la fuente).

@@ -12,7 +12,7 @@ Muchas personas con burnout viven en ciclos: un día con algo de energía hacen 
 
 ## Cuatro formas de recuperarse
 
-La investigación sobre recuperación del estrés habla de cuatro experiencias que ayudan. Busca un poco de cada una a lo largo de la semana:
+La investigación sobre recuperación del estrés describe cuatro experiencias que pueden ayudar. Son opciones, no obligaciones: elige las que te sirvan y te resulten llevaderas esta semana.
 
 1. **Desconexión:** no pensar en el trabajo fuera de él. Ayuda tener un ritual de cierre (apuntar lo pendiente para mañana, cerrar el portátil, cambiarse de ropa) y no mirar el correo fuera de horario.
 2. **Relajación:** actividades con poco esfuerzo que te calman: pasear sin prisa, música, un baño, respirar despacio.

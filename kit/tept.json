@@ -1,6 +1,6 @@
 {
  "trastorno": "tept",
- "version": 1,
+ "version": "1.1",
  "nombre": "Trastorno de estrés postraumático",
  "codigo": [
   "F43.1 (CIE-10)",
@@ -173,7 +173,12 @@
   "procesos_judiciales": {
    "retrasar_por_sistema": false,
    "rol_perito": false
-  }
+  },
+  "decision_procesar": [
+   "riesgo_manejable",
+   "capacidad_participar",
+   "consentimiento"
+  ]
  },
  "nucleo": {
   "por_defecto": "EMDR",
@@ -249,7 +254,8 @@
     6,
     7
    ]
-  }
+  },
+  "contar": "sesiones_de_procesamiento_recibidas"
  },
  "farmaco": {
   "linea": "segunda",
@@ -271,7 +277,14 @@
    "id": "PCL-5",
    "ambito": "global",
    "frecuencia": "cada_sesion",
-   "total_solo_items_completos": true
+   "total_solo_items_completos": true,
+   "registrar": [
+    "archivo",
+    "proveedor",
+    "idioma",
+    "periodo"
+   ],
+   "series_mensual_semanal_separadas": true
   },
   "complejo": {
    "id": "ITQ",
@@ -352,7 +365,7 @@
   {
    "prioridad": 5,
    "sintoma": "consumo",
-   "modulo": "M-COPE"
+   "modulo": "M-PRC"
   },
   {
    "prioridad": 6,
@@ -414,7 +427,7 @@
    "insercion": [
     "M-PES",
     "M-INS",
-    "M-COPE"
+    "M-PRC"
    ]
   },
   {
@@ -491,15 +504,15 @@
    },
    "primera_revision_sesiones": 3,
    "salida": [
-    "motivo_desaparece"
+    "mejora_suficiente_de_la_barrera"
    ],
    "responsable": "clinico",
    "evidencia": "ECA_mixtos_Cloitre2010_Oprel2021"
   },
   {
-   "id": "M-COPE",
+   "id": "M-PRC",
    "indicacion": "trastorno_consumo",
-   "procedimiento": "prevencion_recaidas_integrada",
+   "procedimiento": "prevencion_recaidas_adaptada_desencadenantes_deseo_alternativas",
    "tiempo": {
     "minutos": [
      15,
@@ -507,7 +520,11 @@
     ]
    },
    "medida": {
-    "id": "dias_consumo_semana"
+    "id": [
+     "dias",
+     "cantidad",
+     "consecuencias"
+    ]
    },
    "primera_revision_sesiones": 4,
    "salida": [
@@ -515,7 +532,8 @@
     "derivacion"
    ],
    "responsable": "clinico",
-   "evidencia": "ECA_Back2019_n81"
+   "evidencia": "extrapolacion_con_EMDR_COPE_completo_es_otro_programa",
+   "abstinencia_automatica": false
   },
   {
    "id": "M-PES",
@@ -550,7 +568,16 @@
    },
    "primera_revision_semanas": 4,
    "responsable": "clinico",
-   "evidencia": "extrapolacion"
+   "evidencia": "extrapolacion",
+   "precauciones": [
+    "conduccion_ocupacion_peligrosa",
+    "mania",
+    "epilepsia",
+    "somnolencia_excesiva"
+   ],
+   "salida": [
+    "sintomas_y_funcion"
+   ]
   },
   {
    "id": "M-AC",
@@ -572,7 +599,7 @@
    },
    "primera_revision_sesiones": 4,
    "responsable": "clinico",
-   "evidencia": "MBSR_weak_for_VA"
+   "evidencia": "ACT_pendiente_MBSR_no_se_traslada"
   },
   {
    "id": "M-ACT",
@@ -597,7 +624,8 @@
    },
    "primera_revision_sesiones": 4,
    "responsable": "clinico",
-   "evidencia": "extrapolacion"
+   "evidencia": "extrapolacion",
+   "condicion": "confirmar_alta_o_habilitacion_antes_de_escalones"
   },
   {
    "id": "M-TEPT",
@@ -635,16 +663,17 @@
  },
  "criterios": {
   "tipo": "convencion_local_descriptiva",
-  "PCL5_cambio_relevante": 10,
+  "PCL5_cambio_relevante": "10_respuesta_no_cambio_fiable_universal",
   "PCL5_fuente": "PCL_DSM-IV_extrapolado_indices_PCL5_por_fijar",
   "PCL5_cambio_fiable": "pendiente_DE_clinica",
   "respuesta": "PCL5_baja_10_y_mejora_funcional",
   "resultado_mixto": true,
-  "remision_sintomatica": "PCL5_<31-33_y_baja_10",
   "remision_diagnostica": {
    "metodo": "entrevista",
    "solo_si_completo_al_inicio": true
-  }
+  },
+  "respuesta_bajo_corte_cribado": "PCL5_<33_y_baja_10",
+  "corte_cribado": 33
  },
  "revision_sin_cambio": {
   "si": "<10_puntos_tras_~8_sesiones_nucleo",
@@ -662,7 +691,7 @@
  "reentrada": {
   "si": [
    "PCL5_sube_10_desde_alta",
-   "PCL5_>=31-33",
+   "PCL5_>=33",
    "senal_aviso"
   ],
   "accion": "proponer_sesion_refuerzo"
@@ -797,5 +826,9 @@
   "TCC-T_grupal_como_nucleo",
   "MDMA",
   "rol_perito"
- ]
+ ],
+ "rechazo_nucleo": {
+  "accion": "revisar_preferencias_y_ofrecer_ruta_no_centrada_en_trauma_PCT",
+  "reconsiderar": true
+ }
 }

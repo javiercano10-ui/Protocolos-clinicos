@@ -4,6 +4,44 @@ Dec 2, 2026 · @Javier
 
 Copia del documento de Claude Docs: https://claude.ai/artifact/CjkTdRff7pFAH12rM2GXLR
 
+## Cambios v1.1 tras la auditoría de Manus (issue #11)
+
+Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del 02/12/2026: favorable con modificaciones, 7/10, sin críticos.
+
+**Medición (antes de cargar o interpretar)**
+
+- **H12 · BAT-12: una sola métrica.** La puntuación que se interpreta es la **media** (la suma solo como dato derivado), siguiendo las reglas oficiales sin modificar el instrumento. Se registran versión, idioma, modalidad y completitud.
+- **H13 · BAT-12 no es BAT-23.** Las cifras de fiabilidad citadas eran del BAT-23. Las propiedades del BAT-12 español (consistencia, test-retest, muestra) quedan pendientes y se identificará la versión oficial exacta. El alfa no sirve como test-retest ni para un índice de cambio fiable.
+- **H14 · Banda no es cambio fiable.** Pasar de una banda del manual a otra es un dato auxiliar con su población y versión; no se llama cambio fiable ni clínicamente importante. Se describen la media y la función.
+- **H15 · KEDS.** Sigue pendiente. El corte 19 orienta en el trastorno por agotamiento sueco, no diagnostica QD85. El umbral de 5 puntos es una convención exploratoria basada en consistencia interna de una muestra mixta, no un cambio fiable confirmado ni un requisito de progreso.
+- **H16 · Licencias.** «Privado» no es una licencia: se aclaran las condiciones antes de cualquier distribución comercial, sin bloquear el uso lícito en papel. Si se incorpora el CBI, se usan sus tres medias 0-100 por separado, no un total.
+- **H07 · Cadencias.** GAD-7 unificado como opcional (C0, C4, seguimiento) en protocolo, Kit y workflow. Un BAT-12 no administrado se registra como «no disponible», nunca como cero.
+
+**Seguridad y trabajo**
+
+- **H23 · Baja (IT), alta y retorno no son intercambiables.** No se da por hecho que se pueda trabajar a tiempo parcial durante una incapacidad temporal: la ley prevé la pérdida o suspensión del subsidio por trabajar (LGSS, art. 175.1.b). Antes de ejecutar escalones del plan de retorno se confirman el alta o la habilitación y la figura laboral con el recurso competente. Mientras tanto se preparan barreras, decisiones y coordinación. El psicólogo no autoriza la baja, el alta ni un porcentaje de jornada, y no se presume que siempre decida el médico de familia.
+- **H24 · Comunicación con la empresa.** Se limita a capacidades, limitaciones, adaptaciones y revisión; nunca diagnóstico, puntuaciones ni historia por rutina. Consentimiento separado con destinatario, datos, finalidad, plazo y forma de revocarlo.
+- **H09 · Amenaza real no es un error cognitivo.** Antes de un experimento con una regla de rendimiento se distingue la regla de una contingencia real (despido, represalia). Si es real, la respuesta es protección, prevención o asesoría, no reestructuración. Ningún experimento con riesgo de daño o perjuicio profesional.
+- **H21 · Pausa médica.** Síntomas físicos nuevos, intensos o progresivos detienen los aumentos de actividad y se valoran por la vía sanitaria según urgencia; una fatiga no explicada no se cierra como burnout. Se pregunta por empeoramiento diferido tras el esfuerzo; si se sospecha malestar postesfuerzo, se mantiene, reduce o redistribuye la actividad con revisión médica, sin cuotas.
+- **H22 · Restricción del tiempo en cama.** Antes: diario, somnolencia, conducción y ocupación de riesgo, apnea, manía o hipomanía, epilepsia mal controlada, sueño muy corto y medicación. Se adapta, pospone o coordina. La higiene del sueño sola no es TCC-I.
+- **H19 · Menon.** Describe una asociación transversal, no causalidad. Se explora la depresión sin reducir a ella el riesgo; la pregunta directa y la preocupación clínica mandan con cualquier puntuación.
+- **H20 · 48 horas.** Atención física indicada y evaluación psicosocial sin demora; la atención posterior, dentro de las 48 horas desde esa evaluación si persiste la preocupación, antes si hace falta. Se registran responsable, vía y continuidad.
+- **H18 · Portal no vigilado.** Se dice de forma visible que las apps no se monitorizan. Si algún día se activa vigilancia: responsable, horario, alternativa fuera de cobertura, plazos y simulaciones.
+
+**Evidencia y diseño**
+
+- **H01.** El trastorno por agotamiento es una categoría sueca con criterios y población propios, usada como referencia de los estudios, no como equivalente de QD85 ni del trastorno adaptativo.
+- **H02.** Las afirmaciones del núcleo llevan población, comparador y desenlace. «Único ensayo localizado» se refiere a esta búsqueda. Las dosis (8-25 sesiones de los ensayos suecos) quedan pendientes de verificar; las locales son horizontes adaptables. No se promete menos baja.
+- **H03 · Pronóstico.** La cifra de Glise va con su población y selección. Se explica la variabilidad individual y se revisa por síntomas y función, sin anunciar una duración necesaria.
+- **H04 · M-INS.** Se activa por insomnio que interfiere y se declara extrapolación; la mediación del sueño en los ensayos no valida un M-INS breve.
+- **H25.** Se corrige la certeza de las revisiones Cochrane con su población, comparador y desenlace exactos (Arends 2012: un estudio, n = 192, en trastorno adaptativo). Las guías holandesas (NVAB 2018/2020 y la multidisciplinar de 2011) son contexto extranjero.
+- **H05 · Tiempo real.** Dos módulos activos no son dos simultáneos: se alternan o se usa una sesión ampliada si se pacta y se tolera. Una tarea prioritaria por semana; al pausar, las tareas vencidas se congelan o cancelan y se reabre una tras revisar la capacidad.
+- **H06 · Versión breve.** Mínimos: evaluación y diferencial, la recuperación necesaria, una diana laboral, revisión antes de cerrar y prevención. Se cambia de ruta si cambia el encaje.
+- **H08 · Sin cambio persistente.** Se registra la decisión (continuar con hipótesis revisada, cambiar encaje, coordinar o derivar, pausar por causa, cerrar con plan) con motivo, responsable y fecha.
+- **H10 · Recuperación.** Las cuatro experiencias de recuperación son opciones que pueden ayudar, elegidas por utilidad y tolerancia; no son cuatro obligaciones semanales ni un tratamiento causal demostrado.
+- **H11 · Módulos.** Etiquetas de evidencia precisas; EMDR solo con indicación traumática y competencia; lo que no se pueda cubrir con competencia se supervisa o deriva.
+- **H17.** Se mantiene el criterio local mostrando el perfil por dimensiones y la fecha. El PHQ-9 mide depresión, no burnout.
+
 ## Cómo usar este protocolo
 
 Versión 1, hecha con la investigación avanzada del 2 de diciembre de 2026 y con las reglas de TLP v3.1, TNP v1.1, anorexia v1 y depresión mayor v1. Es un diseño operativo informado por guías, revisiones y pocos ensayos en población clínica, no un manual validado.
@@ -69,7 +107,7 @@ Al seleccionar «Síndrome de burnout (QD85, factor)», el Kit abre la puerta de
 
 | Uso | Instrumento | Datos | Licencia | Ámbito |
 | --- | --- | --- | --- | --- |
-| Principal, cada sesión | BAT-12 (Burnout Assessment Tool, versión corta; Schaufeli, De Witte y Desart) | 12 ítems: agotamiento, distancia mental, deterioro cognitivo y emocional. α total por encima de 0,90. Versión española publicada en *Current Psychology* (2025). Cortes por percentiles y clínicos en el manual (valores por verificar) | Uso gratuito sin pedir permiso, sin modificar y citando. No menciona el software comercial: confirmar por escrito antes de la biblioteca común | Privado (cuenta de Javier); global pendiente |
+| Principal, cada sesión | BAT-12 (Burnout Assessment Tool, versión corta; Schaufeli, De Witte y Desart) | 12 ítems: agotamiento, distancia mental, deterioro cognitivo y emocional. Propiedades del BAT-12 español pendientes (las citadas antes eran del BAT-23). Se interpreta la media. Versión española publicada en *Current Psychology* (2025). Cortes por percentiles y clínicos en el manual (valores por verificar) | Uso gratuito sin pedir permiso, sin modificar y citando. No menciona el software comercial: confirmar por escrito antes de la biblioteca común | Privado (cuenta de Javier); global pendiente |
 | Depresión y seguridad | PHQ-9 | Cada 2 sesiones, en C0 y siempre que empeore el BAT-12 | Libre total | Global |
 | Ansiedad | GAD-7 | C0, C4 y seguimiento | Libre total | Global |
 | Funcionamiento en el Kit | Situación laboral, horas trabajadas, % de jornada, días de baja; objetivos funcionales | Registro propio semanal | Propio | Global |
@@ -140,8 +178,8 @@ Frecuencia: semanal en las fases 1-3; después quincenal mientras se ejecuta el 
 
 **Criterios de cambio** (convenciones locales y descriptivas)
 
-- **BAT-12:** el cambio fiable está pendiente de calcular (falta la DE clínica y la fiabilidad test-retest de la versión española). Mientras, el cambio se describe, y el paso de una banda del manual a otra (percentiles o cortes clínicos, por verificar) se registra como cambio clínicamente relevante.
-- **KEDS, si se usa:** 5 puntos o más como cambio fiable. Es un cálculo propio con la DE clínica de 6,6 y α = 0,94; usa la consistencia interna, no el test-retest.
+- **BAT-12:** el cambio fiable está pendiente de calcular (falta la DE clínica y la fiabilidad test-retest de la versión española). Mientras, el cambio se describe, y el paso de una banda del manual a otra se registra solo como dato auxiliar, no como cambio fiable ni clínicamente importante.
+- **KEDS, si se usa:** 5 puntos o más como convención exploratoria (no cambio fiable confirmado). Es un cálculo propio con la DE clínica de 6,6 y α = 0,94; usa la consistencia interna, no el test-retest.
 - **PHQ-9:** 5 puntos, como en el catálogo.
 - **Respuesta:** mejora de la gravedad **y** de la funcionalidad (WSAS, horas trabajadas o paso a un escalón superior del plan de retorno). Si una mejora y otra empeora, se registra como **resultado mixto**.
 - **Remisión diagnóstica:** solo si cumplía un diagnóstico al empezar (trastorno adaptativo, cuadro de agotamiento); se valora en entrevista.

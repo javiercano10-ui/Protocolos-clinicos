@@ -32,11 +32,12 @@ Cada obstáculo (cómo explicarlo, qué pasa con los correos atrasados, cómo de
 
 ## Hablar con la empresa
 
-Prepararemos y ensayaremos la conversación: qué contar (no tienes que dar detalles de tu salud), qué adaptaciones pedir y cómo. Si tu empresa tiene **servicio de prevención** o medicina del trabajo, pueden ayudar a adaptar el puesto; con tu permiso, puedo coordinarme con ellos.
+Prepararemos y ensayaremos la conversación: qué contar (no tienes que dar detalles de tu salud), qué adaptaciones pedir y cómo. Si tu empresa tiene **servicio de prevención** o medicina del trabajo, pueden ayudar a adaptar el puesto. Si quieres que me coordine con ellos, te pediré un permiso aparte que diga a quién, qué datos (solo capacidades, limitaciones y adaptaciones, nunca diagnóstico ni puntuaciones), para qué y hasta cuándo; puedes retirarlo cuando quieras.
 
 ## Quién decide qué
 
-- La **baja y el alta** las decide tu médico. Yo puedo enviarle un informe con el plan.
+- La **baja y el alta** las decide el profesional sanitario o el organismo que corresponda en tu caso. Yo no las autorizo, ni tampoco un porcentaje de jornada. Con tu permiso, puedo enviar un informe con el plan.
+- **Estar de baja no es lo mismo que poder trabajar a ratos.** Trabajar durante una baja puede hacerte perder la prestación. Antes de dar los escalones del plan, confirmaremos el alta o la fórmula que te permita volver (por ejemplo, con el médico, la mutua o el INSS). Mientras tanto, preparamos el plan y las barreras.
 - Las **adaptaciones** las decide la empresa, con el servicio de prevención.
 - Tú decides **qué quieres y qué compartes.**
 

@@ -1,6 +1,6 @@
 {
  "protocolo": "tept",
- "version": 1,
+ "version": "1.1",
  "destino": {
   "plataforma": "Trazo",
   "cuenta": "privada_Javier",
@@ -447,7 +447,7 @@
   },
   {
    "nombre": "TEPT · M-LAB · Trabajo",
-   "descripcion": "Módulo M-LAB (del protocolo de burnout).",
+   "descripcion": "Módulo M-LAB (del protocolo de burnout). No autoriza trabajo parcial durante una baja (IT): antes de ejecutar escalones se confirma el alta o la habilitación con el recurso competente.",
    "cuando_asignar": "al_activar_M-LAB",
    "pasos": [
     {
@@ -524,7 +524,7 @@
    "uso": "Papel, si el núcleo es CPT o PE"
   },
   {
-   "id": "M-COPE",
+   "id": "M-PRC",
    "motivo": "Prevención de recaídas integrada en sesión",
    "uso": "Sesión"
   }

@@ -4,6 +4,25 @@ Dec 2, 2026 · @Javier
 
 Copia del documento de Claude Docs: https://claude.ai/artifact/GivniP9BeEfPRJTro3wCBJ
 
+## Cambios v1.1 tras la auditoría de Manus (issue #12)
+
+Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del 02/12/2026: favorable con modificaciones, 7,5/10, sin críticos. Manus considera defendible EMDR como núcleo por defecto por dominio del clínico y decisión compartida, sin que demuestre superioridad.
+
+**Importantes**
+
+- **H01 · Cribado no es remisión.** «Remisión sintomática» pasa a llamarse **respuesta con puntuación bajo el corte de cribado**. Se fija un único corte: **33** (el más alto del intervalo 31-33), usado también en la regla de reentrada. Los 10 puntos se mantienen como criterio de respuesta (el National Center for PTSD los sugiere, con evidencia limitada), no como cambio fiable universal. La remisión diagnóstica sigue siendo por entrevista.
+- **H04 · Consumo.** M-PRC pasa a llamarse **M-PRC · prevención de recaídas adaptada**. COPE es un programa de 12 sesiones de 90 minutos que integra PE; con EMDR como núcleo, añadir prevención de recaídas es una extrapolación. Contenido: desencadenantes, manejo del deseo de consumir, acciones alternativas y revisión. Se registran cantidad y consecuencias además de días, sin exigir abstinencia automática. Si se ofrece COPE, es el programa completo con PE.
+- **H06 · Restricción del tiempo en cama.** Horario, práctica y ajuste se acuerdan y revisan en sesión. Diario basal, pauta individual y revisión semanal de somnolencia y función. Se adapta o evita ante conducción u ocupación peligrosa, predisposición a manía, epilepsia mal controlada o somnolencia excesiva. Salida por síntomas y funcionamiento. Lo que se hace en tramos breves es una adaptación, no TCC-I completa.
+- **H09 · M-LAB y baja.** El plan de retorno no autoriza a trabajar parcialmente durante una incapacidad temporal (LGSS, art. 175.1.b). Antes de ejecutar escalones se confirman el alta o la habilitación y la figura laboral con el recurso competente; el psicólogo no autoriza baja, alta ni porcentaje.
+
+**Moderados**
+
+- **H02 · Versión y periodo del PCL-5.** Se registran archivo, proveedor, idioma y periodo (último mes o última semana). La línea base se pasa en la misma versión que la serie de seguimiento (existe formulario semanal oficial); las series mensual y semanal no se mezclan. La validación española citada usó la traducción de CENTER-TBI con marco mensual en lesión cerebral (el artículo da n = 233 o 253 y α 0,95 o 0,94 según la sección). La validación del ITQ citada es de población general paraguaya online. El consorcio del ITQ lo declara de dominio público; la equivalencia de traducciones no está verificada. ITQ en C0, C2 y C4 cuando hay sospecha de TEPT complejo.
+- **H03 · Guías.** No hay fundamento para declarar un vencedor general entre terapias centradas en el trauma; puede haber diferencias en poblaciones concretas. NICE incluye síntomas clínicamente importantes subumbrales; la APA no revisó cuadros subumbrales. La versión breve local no está ensayada.
+- **H05 · ACT.** La recomendación de MBSR no se traslada a ACT. ACT se mantiene para barreras y acciones valiosas, con evidencia específica pendiente. Si el paciente rechaza el núcleo, se revisan sus preferencias y se ofrece una ruta informada no centrada en el trauma (como la terapia centrada en el presente, sugerida por el VA/DoD) o intervenciones dirigidas, con objetivos y revisión, y se puede reconsiderar más adelante el trabajo con el trauma.
+- **H07 · Pausas y derivación.** La decisión de procesar se toma por riesgo manejable, capacidad de participar y consentimiento, no solo por ausencia de intención o plan: también cuentan la señal de stop, la incapacidad de participar, problemas médicos y la desconexión persistente. M-REG termina con mejora suficiente de la barrera, no con ausencia total de síntomas. Durante una derivación se mantiene la atención y se verifica el recurso antes de prometerlo. La alarma de 3 semanas del PCL-5 nunca retrasa una valoración urgente. Las 48 horas se cuentan desde la evaluación psicosocial si persiste la preocupación.
+- **H08 · Dosis y Kit.** Se cuenta la dosis real del núcleo (sesiones de procesamiento recibidas) y se declaran los solapamientos de fases. C1 se adelanta si hay deterioro. Registros mínimos, C4, tiempos y salidas coinciden en prosa y JSON.
+
 ## Cómo usar este protocolo
 
 Versión 1, hecha con la investigación avanzada del 2 de diciembre de 2026 y con las reglas de TLP v3.1, depresión mayor v1 y burnout v1. Es un diseño operativo basado en guías (APA 2025, VA/DoD 2023, NICE NG116, ISTSS 2019) y ensayos, no un manual validado. Adultos, consulta privada, un terapeuta.
@@ -93,7 +112,7 @@ Reglas de puntuación: el total solo con todos los ítems; lo que falta no cuent
 | 2 | Desregulación que impide la tarea | Entrevista; registro | Autolesión en las últimas semanas, disociación que interrumpe la sesión o crisis que impide asistir | M-REG (regulación breve) |
 | 3 | TLP con conducta suicida o autolesión frecuente | Entrevista | Cumple criterios | Protocolo de TLP + M-TEPT |
 | 4 | Disociación | DES-II, observación | Desconexión en sesión | Anclaje dentro de la sesión; no cambia el núcleo |
-| 5 | Consumo de sustancias | Entrevista | Trastorno por consumo | M-COPE (prevención de recaídas integrada) |
+| 5 | Consumo de sustancias | Entrevista | Trastorno por consumo | M-PRC (prevención de recaídas integrada) |
 | 6 | Depresión mayor | PHQ-9; entrevista | 10 o más, o criterios | Vigilar; M-ACT si bloquea la asistencia o las tareas |
 | 7 | Pesadillas | Registro de noches | Más de 1 noche por semana a mitad del núcleo | M-PES (ensayo en imaginación) |
 | 8 | Insomnio | Diario de sueño | Persiste tras el núcleo o impide el tratamiento | M-INS |
@@ -109,7 +128,7 @@ Total orientativo: 12-16 sesiones (trauma único: 8-12 de núcleo; traumas múlt
 | --- | --- | --- | --- | --- |
 | 1. Evaluación y preparación | 2-3 | Diagnóstico y su estado, seguridad, línea base, formulación, elección compartida del núcleo, psicoeducación, recursos de anclaje | M-REG si hay indicación | Formulación compartida, línea base completa, núcleo elegido, plan de seguridad si procede |
 | 2. Plan de dianas (EMDR) o preparación del núcleo alternativo | 1-2 | Historia de traumas, mapa de dianas (pasado, disparadores presentes, plantilla de futuro), lugar seguro y contenedor | — | Plan de dianas acordado y recursos probados en sesión |
-| 3. Procesamiento | 6-10 | Procesar las dianas del plan (EMDR fases 3-7), o CPT o PE según el núcleo elegido | M-PES, M-INS, M-COPE | Dianas con SUD 0-1 y VOC 6-7, o los objetivos del manual de CPT o PE |
+| 3. Procesamiento | 6-10 | Procesar las dianas del plan (EMDR fases 3-7), o CPT o PE según el núcleo elegido | M-PES, M-INS, M-PRC | Dianas con SUD 0-1 y VOC 6-7, o los objetivos del manual de CPT o PE |
 | 4. Disparadores presentes y plantilla de futuro | 1-3 | Procesar disparadores actuales y ensayar el futuro; exposición en vivo a lo evitado | M-LAB, M-AC | Afronta las situaciones evitadas acordadas |
 | 5. Cierre y prevención | 1-2 + seguimiento | Plan escrito: disparadores previsibles (aniversarios, juicios), señales tempranas, qué hacer | — | Plan acordado |
 | Seguimiento | 1, 3, 6 y 12 meses | Mantener lo logrado | — | Regla de reentrada |
@@ -142,14 +161,14 @@ Frecuencia: semanal; 2-3 por semana en el formato semi-intensivo. El procesamien
 
 - **PCL-5:** 10 puntos como cambio clínicamente relevante. Es una cifra que viene del PCL para el DSM-IV; los índices del PCL-5 están aún por fijar según el National Center for PTSD. El cambio fiable propio queda pendiente de una DE clínica publicada (con r = 0,82 el umbral sería unas 1,2 DE).
 - **Respuesta:** baja de 10 puntos o más en el PCL-5 **y** mejora en algún objetivo funcional. Si una mejora y la otra empeora, **resultado mixto**.
-- **Remisión sintomática:** PCL-5 por debajo de 31-33 y baja de 10 puntos o más. **Remisión diagnóstica:** pérdida del diagnóstico en entrevista, solo si lo cumplía al empezar.
+- **Respuesta con puntuación bajo el corte de cribado:** PCL-5 por debajo de 33 y baja de 10 puntos o más. **Remisión diagnóstica:** pérdida del diagnóstico en entrevista, solo si lo cumplía al empezar.
 - **Empeoramiento:** subida de 10 puntos o más mantenida 3 semanas: revisión de seguridad.
 
 Un dato ausente no es cero ni mejoría.
 
 **Revisión estructurada sin cambio** (menos de 10 puntos tras unas 8 sesiones de núcleo). En este orden: seguridad y amenaza actual; adherencia y evitación oculta (dentro y fuera de sesión); diana equivocada o recuerdo ancla sin procesar; disociación que bloquea el procesamiento; consumo; proceso judicial que mantiene la activación; cambiar de núcleo (de EMDR a CPT o PE, o al revés); coordinar con psiquiatría.
 
-**Regla de reentrada.** En el seguimiento, el Kit propone una revisión si el PCL-5 sube 10 puntos o más respecto al alta, si vuelve a superar 31-33 o si el paciente marca una señal de aviso. Se ofrece una sesión de refuerzo (sin evidencia específica de refuerzos en TEPT; extrapolación). La reentrada no es un fracaso.
+**Regla de reentrada.** En el seguimiento, el Kit propone una revisión si el PCL-5 sube 10 puntos o más respecto al alta, si vuelve a 33 o más o si el paciente marca una señal de aviso. Se ofrece una sesión de refuerzo (sin evidencia específica de refuerzos en TEPT; extrapolación). La reentrada no es un fracaso.
 
 ## Fases del núcleo
 
@@ -228,7 +247,7 @@ Máximo dos activos. El responsable es siempre el clínico: el Kit propone y el 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | M-REG · Regulación breve | Autolesión reciente que impide la tarea; disociación que interrumpe la sesión y no remite con anclaje; consumo que impide asistir sobrio; crisis que impide asistir | Habilidades DBT de tolerancia y regulación, estilo STAIR breve; anclaje | 2-6 sesiones, por objetivos | Episodios por semana; sesiones interrumpidas | 3 sesiones | Desaparece el motivo y se empieza o retoma el núcleo | ECA mixtos: a favor (Cloitre 2010, n = 104); sin beneficio añadido (Oprel 2021). No es requisito universal |
 | M-TEPT / DBT-PTSD | TLP o rasgos límite con conducta suicida o autolesión frecuente y TEPT por abuso infantil | Protocolo de TLP con M-TEPT; DBT-PTSD solo con formación | Programa propio | Según TLP | — | — | Un ECA (Bohus 2020, n = 193): DBT-PTSD superó a CPT. No se traslada a añadir habilidades sueltas |
-| M-COPE · Consumo | Trastorno por consumo comórbido | Prevención de recaídas integrada en el núcleo, mismo terapeuta | 15-20 min por sesión | Días de consumo por semana | 4 sesiones | Consumo estable o derivación | ECA (Back 2019, n = 81): bajó TEPT y consumo; la exposición no empeoró el consumo |
+| M-PRC · Prevención de recaídas adaptada (consumo) | Trastorno por consumo comórbido | Prevención de recaídas integrada en el núcleo, mismo terapeuta | 15-20 min por sesión | Días de consumo por semana | 4 sesiones | Consumo estable o derivación | ECA (Back 2019, n = 81): bajó TEPT y consumo; la exposición no empeoró el consumo |
 | M-PES · Pesadillas | Más de 1 noche por semana con pesadillas a mitad del núcleo | Ensayo en imaginación: reescribir la pesadilla y ensayarla despierto | 15-20 min, 3-6 sesiones | Noches con pesadilla por semana | 3 semanas | Menos de 1 noche por semana | Evidencia insuficiente (APA 2025, VA/DoD 2023); manual. Se dice al paciente |
 | M-INS · Insomnio | Insomnio que persiste tras el núcleo o impide el tratamiento | TCC-I (restricción solo en sesión) | 15-20 min, 4-6 sesiones | Diario de sueño | 4 semanas | Eficiencia recuperada | Extrapolación |
 | M-AC · Autocrítica y vergüenza | Vergüenza o autocrítica que persisten al final del núcleo | Piezas de la terapia centrada en la compasión, voluntarias | 15-20 min, 4 sesiones | Interferencia 0-10 | 4 sesiones | Interferencia baja | Extrapolación |
@@ -271,7 +290,7 @@ El JSON completo está en el repositorio: `kit/tept.json` (mismo formato que `ki
 - `nucleo.por_defecto: EMDR`, con CPT, PE y WET/NET/CT-PTSD como alternativas, el rango de EMDR en cada guía y `superioridad_entre_activas: no_demostrada_no_equivalencia`; `estabilizacion_obligatoria: false`.
 - `seguridad.ideacion_contraindica_nucleo: false`; posponer el procesamiento solo con intención o plan inminente o amenaza actual; alarma si el PCL-5 sube 10 puntos durante 3 semanas.
 - `gravedad`: PCL-5 cada sesión (global), ITQ en C0, C2 y C4 (privado hasta confirmar), PHQ-9 cada 2 sesiones; `diagnostico_por_escala: false`.
-- Módulos: M-REG, M-COPE, M-PES, M-INS, M-AC, M-EE, M-ACT, M-LAB y M-TEPT; máximo dos activos.
+- Módulos: M-REG, M-PRC, M-PES, M-INS, M-AC, M-EE, M-ACT, M-LAB y M-TEPT; máximo dos activos.
 - `criterios`: 10 puntos del PCL-5 como cambio relevante (extrapolado del PCL para DSM-IV); cambio fiable pendiente; respuesta = PCL-5 **y** funcionalidad; resultado mixto.
 - `alertas`: `desactivada_hasta_simulaciones` (circuito común TLP v3.1).
 

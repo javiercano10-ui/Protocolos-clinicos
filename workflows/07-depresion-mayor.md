@@ -1,6 +1,6 @@
 # Workflow del paciente · Trastorno depresivo mayor
 
-Versión 1 · Protocolo: `protocolos/07-depresion-mayor.md` · Archivo generado desde `07-depresion-mayor.json` por `_motor/construir.py`. No editar a mano.
+Versión 1.1 · Protocolo: `protocolos/07-depresion-mayor.md` · Archivo generado desde `07-depresion-mayor.json` por `_motor/construir.py`. No editar a mano.
 
 Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
 

@@ -1,6 +1,6 @@
 {
  "trastorno": "burnout",
- "version": 1,
+ "version": "1.1",
  "nombre": "Síndrome de burnout (agotamiento por estrés laboral)",
  "codigo": [
   "QD85 (CIE-11, factor)",
@@ -172,7 +172,9 @@
     "infecciones",
     "farmacos_sustancias"
    ]
-  }
+  },
+  "pausa_medica": "sintomas_nuevos_o_progresivos_detienen_aumentos_y_valoracion_sanitaria",
+  "portal_no_vigilado_visible": true
  },
  "nucleo": {
   "modelo": "TCC_estres_laboral_y_agotamiento_con_retorno_laboral",
@@ -226,7 +228,17 @@
    "mientras_no_cargado": [
     "PHQ-9",
     "registro_energia"
-   ]
+   ],
+   "puntuacion_interpretada": "media",
+   "suma": "derivada",
+   "registrar": [
+    "version",
+    "idioma",
+    "modalidad",
+    "completitud"
+   ],
+   "no_administrado": "no_disponible_nunca_cero",
+   "propiedades_espanolas": "pendientes_no_BAT23"
   },
   "depresion": {
    "id": "PHQ-9",
@@ -236,11 +248,7 @@
   "ansiedad": {
    "id": "GAD-7",
    "ambito": "global",
-   "frecuencia": [
-    "C0",
-    "C4",
-    "seguimiento"
-   ]
+   "frecuencia": "opcional_C0_C4_seguimiento"
   },
   "funcionamiento_kit": {
    "id": [
@@ -698,8 +706,8 @@
  "criterios": {
   "tipo": "convencion_local_descriptiva",
   "BAT12_cambio_fiable": "pendiente_DE_clinica_y_test_retest",
-  "BAT12_cambio_relevante": "paso_de_banda_del_manual_por_verificar",
-  "KEDS_cambio_fiable": 5,
+  "BAT12_cambio_relevante": "banda_solo_dato_auxiliar",
+  "KEDS_cambio_fiable": "convencion_exploratoria_5",
   "KEDS_fuente": "calculo_propio_DE_6.6_alfa_0.94",
   "cambio_fiable_PHQ9": 5,
   "respuesta": "mejora_gravedad_y_funcionalidad",
@@ -930,5 +938,11 @@
   "esperar_remision_para_hablar_del_trabajo",
   "tratar_solo_al_individuo",
   "decisiones_medicas_y_laborales"
- ]
+ ],
+ "retorno_laboral": {
+  "IT_trabajo_parcial_presumido": false,
+  "antes_de_escalones": "confirmar_alta_o_habilitacion_con_recurso_competente",
+  "psicologo_autoriza": false,
+  "comunicacion_empresa": "capacidades_limitaciones_adaptaciones_con_consentimiento_separado"
+ }
 }

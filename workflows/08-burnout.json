@@ -1,6 +1,6 @@
 {
  "protocolo": "burnout",
- "version": 1,
+ "version": "1.1",
  "destino": {
   "plataforma": "Trazo",
   "cuenta": "privada_Javier",
@@ -200,7 +200,7 @@
   },
   {
    "nombre": "BRN · 4 · Vuelta o cambio laboral",
-   "descripcion": "Fase 4 (se asigna desde la fase 2): plan por escalones y resolución de barreras. El plan se termina en sesión.",
+   "descripcion": "Fase 4 (se asigna desde la fase 2): plan por escalones y resolución de barreras. El plan se termina en sesión. Los escalones se ejecutan solo tras confirmar alta o habilitación; el psicólogo no autoriza baja, alta ni porcentaje.",
    "cuando_asignar": "desde_fase2_al_decidir_objetivo",
    "pasos": [
     {

@@ -503,7 +503,7 @@
   },
   {
    "nombre": "TAG · M-LAB · Trabajo",
-   "descripcion": "Módulo M-LAB.",
+   "descripcion": "Módulo M-LAB. No autoriza trabajo parcial durante una baja (IT): antes de ejecutar escalones se confirma el alta o la habilitación con el recurso competente.",
    "cuando_asignar": "al_activar_M-LAB",
    "pasos": [
     {

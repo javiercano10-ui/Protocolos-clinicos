@@ -4,6 +4,8 @@ Dec 2, 2026 · @Javier
 
 Copia del documento de Claude Docs: https://claude.ai/artifact/9vyXdPwr8mtvpymWsu4wE4
 
+> **Versión 1.1 (auditoría de Manus, issue #11).** BAT-12 se interpreta por la media; las bandas no son cambio fiable; KEDS 5 puntos es convención exploratoria; las experiencias de recuperación son opciones; la baja (IT) no permite presumir trabajo parcial, y antes de los escalones del retorno se confirma el alta o la habilitación; la comunicación con la empresa va con consentimiento separado y solo capacidades y adaptaciones. Detalle en la sección «Cambios v1.1» del protocolo.
+
 ## 1. Para qué sirve y cómo leerlo
 
 Este manual explica, técnica por técnica, el protocolo de síndrome de burnout: de dónde viene cada pieza, por qué se espera que funcione, cómo se hace en sesión y qué tarea del workflow de Trazo sale de ella. **No sustituye a la formación acreditada ni a la supervisión.** Donde el protocolo marca algo como pendiente de verificar, aquí sigue pendiente.

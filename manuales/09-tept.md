@@ -2,6 +2,8 @@
 
 Copia del documento de Claude Docs: https://claude.ai/artifact/5urMtCUrU521kQNzZMX8Hd
 
+> **Versión 1.1 (auditoría de Manus, issue #12).** «Remisión sintomática» pasa a «respuesta con puntuación bajo el corte de cribado» (PCL-5 < 33 y baja de 10); M-COPE pasa a M-PRC (prevención de recaídas adaptada, extrapolación); la serie del PCL-5 mantiene versión y periodo; ACT no hereda la evidencia de MBSR; ante rechazo del núcleo se ofrece una ruta no centrada en el trauma; restricción de sueño con precauciones; M-LAB no autoriza trabajar durante la baja. Detalle en la sección «Cambios v1.1» del protocolo.
+
 ## 1. Para qué sirve y cómo leerlo
 
 Este manual explica, técnica por técnica, el protocolo de TEPT: de dónde viene cada pieza, por qué se espera que funcione, cómo se hace en sesión y qué tarea del workflow de Trazo sale de ella. **No sustituye a la formación acreditada en EMDR, CPT o PE ni a la supervisión.** Lo que el protocolo marca como pendiente de verificar sigue pendiente aquí.
@@ -48,7 +50,7 @@ Las tres terapias núcleo atacan estos tres puntos desde ángulos distintos, y p
 | 4. Disparadores presentes y futuro (1-3 s.) | Recuperar lo evitado | 4.6 Plantilla de futuro y exposición en vivo | TEPT · 4 (D-TEPT-03, A-TEPT-EVIT) |
 | 5. Cierre (1-2 s. + seguimiento) | Plan escrito | 4.7 Prevención | TEPT · 5 (A-TEPT-PREV); seguimiento |
 
-**Módulos:** M-REG (ficha 4.8), M-PES (4.9), M-COPE (4.10) y los compartidos (4.11). Regla de tareas: una nueva por semana más el registro; los recursos de anclaje, M-REG y el plan de seguridad son estabilización y quedan fuera del límite.
+**Módulos:** M-REG (ficha 4.8), M-PES (4.9), M-PRC (4.10) y los compartidos (4.11). Regla de tareas: una nueva por semana más el registro; los recursos de anclaje, M-REG y el plan de seguridad son estabilización y quedan fuera del límite.
 
 ## 4. Fichas de técnicas
 
@@ -160,9 +162,9 @@ Plan escrito en sesión: lo logrado, lo que ayuda, disparadores previsibles (ani
 
 **Pieza.** D-TEPT-04 y A-TEPT-PES.
 
-### 4.10 M-COPE · Consumo
+### 4.10 M-PRC · Prevención de recaídas adaptada (consumo)
 
-PE con prevención de recaídas integrada, mismo terapeuta (Back y colaboradores). Un ECA (n = 81, veteranos) redujo TEPT y consumo, y la exposición no empeoró el consumo. Con EMDR como núcleo, la integración es una extrapolación. Se hace en sesión; no tiene pieza en Trazo.
+Inspirado en COPE (Back y colaboradores): PE con prevención de recaídas integrada, 12 sesiones de 90 minutos, mismo terapeuta; un ECA (n = 81, veteranos) redujo TEPT y consumo. M-PRC no es COPE: con EMDR como núcleo, añadir prevención de recaídas es una extrapolación. Contenido: desencadenantes, manejo del deseo de consumir, acciones alternativas y revisión; se registran días, cantidad y consecuencias, sin exigir abstinencia automática. Si se quiere COPE, se da el programa completo con PE. Se hace en sesión; no tiene pieza en Trazo.
 
 ### 4.11 Módulos compartidos (fichas breves)
 
@@ -170,7 +172,7 @@ PE con prevención de recaídas integrada, mismo terapeuta (Back y colaboradores
 - **M-AC:** autocompasión para vergüenza residual, con D-MOD-AC y A-MOD-AC. Manual transversal **pendiente**.
 - **M-EE:** ACT para evitación experiencial residual, con D-MOD-EE y A-MOD-EE. Complemento, nunca sustituto del núcleo. Manual transversal **pendiente**.
 - **M-ACT:** activación conductual si la depresión bloquea la asistencia.
-- **M-LAB:** retorno al trabajo; ver el manual de burnout.
+- **M-LAB:** retorno al trabajo; ver el manual de burnout. No autoriza trabajar a ratos durante una baja: antes de los escalones se confirma el alta o la habilitación.
 
 ## 5. Casos ilustrativos ficticios
 
@@ -186,12 +188,12 @@ Hace 8 meses, choque en autovía. No conduce, se sobresalta con frenazos y tiene
 
 Tras 8 sesiones de EMDR, el PCL-5 ha bajado de 58 a 54. La revisión estructurada muestra que sigue saliendo solo de noche acompañado y que bebe para dormir. Aparece además un recuerdo infantil de violencia en casa que no estaba en el plan.
 
-- **Decisión:** se añade M-COPE, se reformula el plan con el recuerdo infantil como ancla y se pacta exposición en vivo. Si en 4 sesiones no hay cambio, se ofrece CPT.
+- **Decisión:** se añade M-PRC, se reformula el plan con el recuerdo infantil como ancla y se pacta exposición en vivo. Si en 4 sesiones no hay cambio, se ofrece CPT.
 - **Lección:** antes de cambiar de núcleo, revisar dianas, evitación oculta y consumo.
 
 ### Cierre · Sara, 27 años, agresión sexual
 
-Tras 12 sesiones (EMDR con las dianas y plantilla de futuro), el PCL-5 pasa de 61 a 18 y ha vuelto a la universidad. Respuesta y remisión sintomática.
+Tras 12 sesiones (EMDR con las dianas y plantilla de futuro), el PCL-5 pasa de 61 a 18 y ha vuelto a la universidad. Respuesta con puntuación bajo el corte de cribado (33); la remisión diagnóstica se confirma por entrevista.
 
 - **Plan de prevención:** aniversario y juicio como fechas de riesgo; señales: volver a evitar el campus y dormir mal.
 - **Seguimiento:** a los 3 meses el PCL-5 sube a 30 tras declarar en el juicio; se ofrece una sesión de refuerzo (regla de reentrada).

@@ -1,6 +1,6 @@
 # Workflow del paciente · Trastorno de estrés postraumático
 
-Versión 1 · Protocolo: `protocolos/09-tept.md` · Archivo generado desde `09-tept.json` por `_motor/construir.py`. No editar a mano.
+Versión 1.1 · Protocolo: `protocolos/09-tept.md` · Archivo generado desde `09-tept.json` por `_motor/construir.py`. No editar a mano.
 
 Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
 
@@ -41,7 +41,7 @@ EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manua
 | DES-II | Permiso de los autores para uso clínico | Papel en C0 |
 | PTCI, TRGI, WSAS | Licencia sin verificar | Papel |
 | Hojas de CPT y PE | Material del manual oficial | Papel, si el núcleo es CPT o PE |
-| M-COPE | Prevención de recaídas integrada en sesión | Sesión |
+| M-PRC | Prevención de recaídas integrada en sesión | Sesión |
 
 ## Piezas que usa
 

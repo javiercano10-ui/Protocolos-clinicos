@@ -1,6 +1,6 @@
 {
  "protocolo": "depresion-mayor",
- "version": 1,
+ "version": "1.1",
  "destino": {
   "plataforma": "Trazo",
   "cuenta": "privada_Javier",
@@ -428,7 +428,7 @@
   },
   {
    "nombre": "TDM · M-LAB · Trabajo",
-   "descripcion": "Módulo M-LAB (del protocolo de burnout): baja o trabajo como mantenedor. Plan por escalones y resolución de barreras.",
+   "descripcion": "Módulo M-LAB (del protocolo de burnout): baja o trabajo como mantenedor. Plan por escalones y resolución de barreras. No autoriza trabajo parcial durante una baja (IT): antes de ejecutar escalones se confirma el alta o la habilitación con el recurso competente.",
    "cuando_asignar": "al_activar_M-LAB",
    "pasos": [
     {

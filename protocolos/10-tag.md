@@ -206,7 +206,7 @@ Máximo dos activos. El Kit propone y el clínico aprueba.
 | M-EE · Aceptación y valores | Evitación experiencial; restricción vital; sin respuesta a la TCC | ACT: defusión, disposición, acción valiosa | 15-20 min, 4-6 sesiones | Acciones valiosas por semana | 4 sesiones | Acciones hechas | Tercera ola, efecto agudo moderado; sin mantenimiento demostrado |
 | M-AC · Autocrítica | Autocrítica intensa; perfeccionismo | Piezas de CFT voluntarias; experimentos de «suficientemente bueno» | 15-20 min, 4 sesiones | Interferencia 0-10 | 4 sesiones | Interferencia baja | Muy baja en TAG |
 | M-EMDR · Selectivo | Recuerdos o imágenes de futuro concretos que alimentan la preocupación y no ceden con exposición en imaginación | Protocolo estándar de EMDR sobre esas dianas; con TEPT, protocolo de TEPT | Sesiones propias | SUD de la diana; GAD-7 | 3 sesiones | Dianas a SUD 0-1 o sin utilidad | Muy baja: serie de 4 casos y un ECA pequeño con datos inconsistentes |
-| M-LAB · Trabajo | Baja o rendimiento deteriorado | Fase 4 del protocolo de burnout | 15-20 min, 3-6 sesiones | Situación laboral | 4 sesiones | Plan en marcha | Extrapolación |
+| M-LAB · Trabajo | Baja o rendimiento deteriorado | Fase 4 del protocolo de burnout (v1.1: no autoriza trabajo parcial durante la baja; antes de los escalones se confirma alta o habilitación) | 15-20 min, 3-6 sesiones | Situación laboral | 4 sesiones | Plan en marcha | Extrapolación |
 
 La intolerancia a la incertidumbre (M-IU) forma parte del núcleo. DBT y rumiación (M-RUM) se usan como en los demás protocolos si hay desregulación intensa o depresión con rumiación sobre el pasado.
 
