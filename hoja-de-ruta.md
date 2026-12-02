@@ -33,7 +33,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] TAG
   - [x] Investigación avanzada hecha el 2 de diciembre
   - [x] Protocolo v1 (TCC como núcleo, ACT alternativa), workflow y manual del protocolo
-- [ ] Ansiedad social
+- [x] Ansiedad social
+  - [x] Investigación avanzada hecha el 2 de diciembre
+  - [x] Protocolo v1 (CT-SAD como núcleo, ACT alternativa), workflow y manual del protocolo
 - [x] TEPT
   - [x] Investigación avanzada hecha el 2 de diciembre
   - [x] Protocolo v1 (EMDR como núcleo por defecto), workflow y manual del protocolo
@@ -111,3 +113,5 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Workflow de TEPT (workflows/09): 14 workflows, 4 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 - [ ] TAG: conseguir el texto oficial del PSWQ-11 español y confirmar los derechos de la traducción; verificar licencias de IUS-12 y PSWQ-A
 - [ ] Workflow de TAG (workflows/10): 15 workflows, 5 documentos y 5 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
+- [ ] Ansiedad social: pedir permiso de uso de la SPIN (J. Davidson) y de la LSAS (M. R. Liebowitz); confirmar el permiso del WSAS; preparar el consentimiento del vídeo-feedback
+- [ ] Workflow de ansiedad social (workflows/11): 13 workflows, 4 documentos y 4 apps nuevas; revisar su texto clínico antes de usarlo con pacientes

@@ -47,6 +47,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de síndrome de burnout ([enlace](https://claude.ai/artifact/9vyXdPwr8mtvpymWsu4wE4); en el repositorio, `manuales/08-burnout.md`)
 - [x] Manual del protocolo de trastorno de estrés postraumático ([enlace](https://claude.ai/artifact/5urMtCUrU521kQNzZMX8Hd); en el repositorio, `manuales/09-tept.md`)
 - [x] Manual del protocolo de trastorno de ansiedad generalizada ([enlace](https://claude.ai/artifact/2gF4cNKKuwCFvVLTDRcdUn); en el repositorio, `manuales/10-tag.md`)
+- [x] Manual del protocolo de trastorno de ansiedad social ([enlace](https://claude.ai/artifact/F2CscDQeqQCoK8QXwYBMjt); en el repositorio, `manuales/11-ansiedad-social.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -133,6 +134,17 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Manual de ABBT de Roemer y Orsillo (verificar título) (núcleo alternativo ACT)
 - [ ] Wells, *Metacognitive Therapy for Anxiety and Depression* (Guilford, 2009), y formación específica en MCT si se quiere ofrecer como núcleo alternativo
 - [ ] Relajación aplicada (Öst; Borkovec): procedimiento para M-RELAX (fuente por verificar)
+
+### Trastorno de ansiedad social
+
+- [x] Manual del protocolo de ansiedad social (formación propia)
+- [ ] Clark y Wells (1995), «A cognitive model of social phobia», en Heimberg y colaboradores (eds.), *Social Phobia: Diagnosis, Assessment, and Treatment* (Guilford) (núcleo)
+- [ ] Materiales gratuitos de OxCADAT (oxcadatresources.com): artículos, hojas de trabajo y vídeo del taller clínico de CT-SAD (núcleo)
+- [ ] Warnock-Parkes y colaboradores (2017), vídeo-feedback, y (2020), CT-SAD por videoconferencia (núcleo)
+- [ ] Supervisión con alguien formado en CT-SAD (no se localizó acreditación formal específica; verificar)
+- [ ] NICE CG159 (2013)
+- [ ] Hope, Heimberg y Turk, *Managing Social Anxiety* (Oxford University Press; edición por verificar) (alternativa TCC)
+- [ ] Manual de ACT específico para ansiedad social: no verificado (núcleo alternativo; pendiente)
 
 ## Formación transversal de los módulos compartidos
 

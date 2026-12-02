@@ -45,6 +45,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Distimia | PHQ-9 (seguimiento mensual) | Libre total | Comprobado | Sí | Sí |
 | TAG | GAD-7 | Libre total | Comprobado | Sí | Sí |
 | TEPT | PCL-5 | Libre total | Comprobado | Sí | Sí |
+| Ansiedad social | SPIN o LSAS-SR | Con licencia (permiso del autor) | Comprobado el aviso de copyright | Papel, solo con permiso | No |
 | Síntomas somáticos | PHQ-15 | Libre total | Comprobado | Sí | Sí |
 | TDAH adulto | ASRS v1.1 (cribado de 6 preguntas) + DIVA-5 (entrevista) | Libre total / libre clínico | Comprobado | Sí (ASRS); DIVA-5 en sesión | ASRS sí; DIVA-5 no |
 | Despersonalización / desrealización | DES-B (medida APA de síntomas disociativos) + DES-II | Libre total / libre clínico | Comprobado | Sí | DES-B sí; DES-II con permiso |
@@ -209,6 +210,19 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Registro de preocupaciones; exposición en imaginación; relajación; preocupación aplazada | Medidas propias | Propias | Global |
 | M-RELAX · Relajación aplicada | Tensión muscular que impide el trabajo | — | Módulo |
 | M-POS · Preocupación pospuesta | Incontrolabilidad | — | Módulo |
+
+**Añadidos desde el protocolo de ansiedad social**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| SPIN | Principal en checkpoints; corte 19 y cambio 10 según NHS Talking Therapies (convención local) | Copyright de J. Davidson; requiere permiso | Fuera; papel con permiso |
+| LSAS / LSAS-SR | Alternativa principal; validación española por entrevista (Bobes 1999) | Copyright de M. R. Liebowitz; requiere permiso | Fuera; papel con permiso |
+| Mini-SPIN | Cribado | Probablemente igual que la SPIN | Fuera |
+| WSAS | Funcionalidad | Permiso pendiente | Pendiente |
+| SPWSS, SBQ, SCQ (Oxford) | Proceso y mecanismo | Condiciones pendientes | Pendiente; papel |
+| Mi semana social; atención fuera; experimento social; plan | Medidas propias | Propias | Privado (Trazo) |
+| M-HHSS · Habilidades sociales | Déficit observable en vídeo | — | Módulo |
+| M-SUST · Sustancias como conducta de seguridad | Consumo antes o durante situaciones sociales | — | Módulo |
 
 ## Huecos y cómo cubrirlos
 
