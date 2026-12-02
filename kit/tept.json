@@ -1,0 +1,801 @@
+{
+ "trastorno": "tept",
+ "version": 1,
+ "nombre": "Trastorno de estrés postraumático",
+ "codigo": [
+  "F43.1 (CIE-10)",
+  "6B40 TEPT y 6B41 TEPT complejo (CIE-11)",
+  "309.81 (DSM-5-TR)"
+ ],
+ "poblacion": {
+  "edad": "adultos",
+  "ambito": "ambulatorio_privado",
+  "terapeutas": 1
+ },
+ "asignacion": {
+  "decide": "clinico",
+  "por": "encaje_clinico",
+  "requiere_diagnostico_completo": false,
+  "estado_diagnostico": [
+   "completo",
+   "subumbral",
+   "pendiente_de_aclarar"
+  ],
+  "registrar": [
+   "estado_diagnostico",
+   "motivo_encaje"
+  ],
+  "kit_propone_salida_por_criterios_no_cumplidos": false,
+  "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+  "remision_diagnostica_solo_si_completo_al_inicio": true,
+  "encaje": [
+   {
+    "si": "TEPT_completo",
+    "protocolo": "tept"
+   },
+   {
+    "si": "TEPT_complejo",
+    "protocolo": "tept",
+    "modulo_si_indicacion": "M-REG",
+    "linea_base_extra": [
+     "ITQ"
+    ]
+   },
+   {
+    "si": "subumbral_con_deterioro",
+    "protocolo": "tept",
+    "version": "breve_por_objetivos"
+   },
+   {
+    "si": "TLP_con_conducta_suicida_o_autolesion_frecuente",
+    "protocolo": "tlp",
+    "modulo": "M-TEPT"
+   },
+   {
+    "si": "pendiente",
+    "fases_permitidas": [
+     1
+    ]
+   }
+  ]
+ },
+ "precedencia": {
+  "sobre": "catalogo_instrumentos",
+  "no_importar": [
+   "alerta_inmediata_item9_catalogo"
+  ]
+ },
+ "decisiones": {
+  "modo": "propuesta_pendiente_aprobacion_clinica",
+  "registrar": [
+   "motivo",
+   "aprobado_por",
+   "fecha_revision"
+  ],
+  "excepcion_seguridad": true
+ },
+ "derecho_a_parar": {
+  "en_cualquier_momento": true,
+  "sesion_cierre_obligatoria": false,
+  "ofrecer": [
+   "sesion_final_opcional",
+   "informe_con_plan_seguridad_y_como_volver"
+  ],
+  "senal_stop_en_procesamiento": true
+ },
+ "seguridad": {
+  "estratificacion_por_escalas": false,
+  "formulacion_riesgo_cada_valoracion": true,
+  "preguntar_directo": [
+   "ideacion",
+   "intencion",
+   "planes",
+   "intentos",
+   "autolesion",
+   "acceso_medios_incluida_medicacion",
+   "consumo",
+   "agitacion_inicio_antidepresivo",
+   "psicosis",
+   "hipomania",
+   "riesgo_a_otros",
+   "hijos_a_cargo"
+  ],
+  "item9_PHQ9": {
+   "si": "> 0",
+   "accion": "valoracion_clinica_misma_sesion",
+   "es_puntuacion_riesgo": false,
+   "cero_descarta": false
+  },
+  "C-SSRS": {
+   "uso": "opcional_orienta_entrevista",
+   "ambito": "papel_o_historia_propia",
+   "kit": "pendiente_Columbia_Clario"
+  },
+  "plan_seguridad": {
+   "modelo": "Stanley_Brown",
+   "cuando": "primera_sesion_si_ideacion_o_autolesion",
+   "incluye_medicacion_en_casa": true
+  },
+  "tras_autolesion": {
+   "primero": "atencion_fisica_urgencias_112_si_procede",
+   "despues": "valoracion_psicosocial",
+   "si_preocupacion_persistente": {
+    "seguimiento_max_horas": 48,
+    "fuente": "NICE_NG225"
+   }
+  },
+  "recursos": {
+   "emergencia": "112",
+   "apoyo": "024"
+  },
+  "antidepresivo_menor_25_o_riesgo": "pedir_revision_prescriptor_a_la_semana",
+  "no_excluir_ni_derivar_por_etiqueta": true,
+  "circuito_alertas": "comun_TLP_v3.1",
+  "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
+  "mientras_desactivadas": {
+   "PHQ9_workflow": "dia_sesion_o_vispera",
+   "paciente_ve_recursos_al_marcar_item9": true,
+   "aviso_no_canal_crisis": true
+  },
+  "consentimiento": [
+   "diagnostico_y_estado",
+   "alternativas",
+   "duracion_estimada",
+   "resultado_no_garantizado",
+   "coordinacion_medico",
+   "que_hace_el_kit",
+   "derecho_a_parar"
+  ],
+  "registro_efectos_adversos": [
+   "empeoramiento_fiable_sostenido",
+   "disociacion_no_remite",
+   "autolesion",
+   "urgencias",
+   "abandono_con_motivo"
+  ],
+  "ideacion_contraindica_nucleo": false,
+  "posponer_procesamiento_si": [
+   "intencion_o_plan_inminente",
+   "amenaza_actual_real"
+  ],
+  "pregunta_ideacion_cada_sesion": true,
+  "plan_seguridad_revisado_antes_de_procesar": true,
+  "cierre_sesion": [
+   "anclaje_presente",
+   "contenedor_si_incompleta",
+   "plan_proximas_horas"
+  ],
+  "empeoramiento_alarma": {
+   "PCL5_sube": 10,
+   "semanas": 3,
+   "accion": "revision_seguridad_y_plan"
+  },
+  "procesos_judiciales": {
+   "retrasar_por_sistema": false,
+   "rol_perito": false
+  }
+ },
+ "nucleo": {
+  "por_defecto": "EMDR",
+  "motivo": "primera_linea_que_domina_el_clinico",
+  "alternativas": [
+   {
+    "id": "CPT",
+    "si": "culpa_verguenza_autoculpa_o_preferencia_o_EMDR_sin_respuesta"
+   },
+   {
+    "id": "PE",
+    "si": "evitacion_extensa_o_preferencia"
+   },
+   {
+    "id": "WET_NET_CT-PTSD",
+    "si": "formacion_especifica",
+    "linea": "segunda"
+   }
+  ],
+  "rango_guias": {
+   "EMDR": {
+    "APA_2025": "segunda_linea",
+    "VA_DoD_2023": "primera",
+    "ISTSS_2019": "primera",
+    "NICE_NG116": "primera_no_combate"
+   },
+   "CPT": "primera_en_todas",
+   "PE": "primera_en_todas"
+  },
+  "superioridad_entre_activas": "no_demostrada_no_equivalencia",
+  "eleccion": "compartida",
+  "estabilizacion_obligatoria": false
+ },
+ "gravedad": {
+  "instrumento": "PCL-5",
+  "marco": "ultima_semana_en_seguimiento",
+  "diagnostico_por_escala": false
+ },
+ "dosis": {
+  "tipo": "horizonte_organizativo_no_validado",
+  "nucleo_trauma_unico": [
+   8,
+   12
+  ],
+  "total": [
+   12,
+   16
+  ],
+  "minutos_procesamiento": [
+   60,
+   90
+  ],
+  "semi_intensivo": {
+   "sesiones_semana": [
+    2,
+    3
+   ],
+   "semanas": [
+    3,
+    4
+   ],
+   "si": [
+    "riesgo_abandono_por_evitacion",
+    "urgencia_funcional"
+   ]
+  },
+  "objetivo_EMDR": {
+   "SUD": [
+    0,
+    1
+   ],
+   "VOC": [
+    6,
+    7
+   ]
+  }
+ },
+ "farmaco": {
+  "linea": "segunda",
+  "opciones": [
+   "fluoxetina",
+   "paroxetina",
+   "sertralina",
+   "venlafaxina"
+  ],
+  "en_contra": [
+   "benzodiacepinas",
+   "cannabis"
+  ],
+  "prazosina": "solo_pesadillas_debil_ensayo_PACT_negativo",
+  "decide": "prescriptor_y_paciente"
+ },
+ "instrumentos": {
+  "principal": {
+   "id": "PCL-5",
+   "ambito": "global",
+   "frecuencia": "cada_sesion",
+   "total_solo_items_completos": true
+  },
+  "complejo": {
+   "id": "ITQ",
+   "ambito": "privado_hasta_confirmar",
+   "frecuencia": [
+    "C0",
+    "C2",
+    "C4"
+   ]
+  },
+  "depresion": {
+   "id": "PHQ-9",
+   "ambito": "global",
+   "frecuencia": "cada_2_sesiones"
+  },
+  "disociacion": {
+   "id": [
+    "DES-II",
+    "DES-B"
+   ],
+   "ambito": {
+    "DES-II": "privado",
+    "DES-B": "global"
+   },
+   "frecuencia": [
+    "C0"
+   ]
+  },
+  "diagnostico": {
+   "id": [
+    "entrevista",
+    "CAPS-5",
+    "EGS-R"
+   ],
+   "kit": false
+  },
+  "pendientes": [
+   "PTCI",
+   "TRGI",
+   "WSAS",
+   "EGS-R"
+  ],
+  "registros_propios": [
+   "noches_pesadilla",
+   "registro_evitacion",
+   "diario_EMDR",
+   "diario_sueno",
+   "episodios_regulacion"
+  ],
+  "no_empalmar_instrumentos": true
+ },
+ "sintomas_probables": [
+  {
+   "prioridad": 0,
+   "sintoma": "riesgo_suicida_autolesion",
+   "accion": "puerta_seguridad"
+  },
+  {
+   "prioridad": 1,
+   "sintoma": "amenaza_actual",
+   "accion": "seguridad_y_derivacion_antes_de_procesar"
+  },
+  {
+   "prioridad": 2,
+   "sintoma": "desregulacion_que_impide_tarea",
+   "modulo": "M-REG"
+  },
+  {
+   "prioridad": 3,
+   "sintoma": "TLP_conducta_suicida",
+   "accion": "protocolo_TLP_M-TEPT"
+  },
+  {
+   "prioridad": 4,
+   "sintoma": "disociacion",
+   "accion": "anclaje_en_sesion"
+  },
+  {
+   "prioridad": 5,
+   "sintoma": "consumo",
+   "modulo": "M-COPE"
+  },
+  {
+   "prioridad": 6,
+   "sintoma": "depresion",
+   "instrumento": "PHQ-9",
+   "modulo": "M-ACT_si_bloquea"
+  },
+  {
+   "prioridad": 7,
+   "sintoma": "pesadillas",
+   "regla": ">1_noche_semana_a_mitad",
+   "modulo": "M-PES"
+  },
+  {
+   "prioridad": 8,
+   "sintoma": "insomnio",
+   "modulo": "M-INS"
+  },
+  {
+   "prioridad": 9,
+   "sintoma": "culpa_verguenza",
+   "accion": "CPT_nucleo_o_M-AC_residual"
+  },
+  {
+   "prioridad": 10,
+   "sintoma": "duelo_traumatico",
+   "accion": "valorar_duelo_prolongado"
+  },
+  {
+   "prioridad": 11,
+   "sintoma": "baja_laboral",
+   "modulo": "M-LAB"
+  }
+ ],
+ "fases": [
+  {
+   "n": 1,
+   "nombre": "evaluacion_y_preparacion",
+   "sesiones_estimadas": [
+    2,
+    3
+   ]
+  },
+  {
+   "n": 2,
+   "nombre": "plan_de_dianas_y_recursos",
+   "sesiones_estimadas": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 3,
+   "nombre": "procesamiento",
+   "sesiones_estimadas": [
+    6,
+    10
+   ],
+   "insercion": [
+    "M-PES",
+    "M-INS",
+    "M-COPE"
+   ]
+  },
+  {
+   "n": 4,
+   "nombre": "disparadores_presentes_y_futuro",
+   "sesiones_estimadas": [
+    1,
+    3
+   ],
+   "insercion": [
+    "M-LAB",
+    "M-AC"
+   ]
+  },
+  {
+   "n": 5,
+   "nombre": "cierre_y_prevencion",
+   "sesiones_estimadas": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": "seguimiento",
+   "meses": [
+    1,
+    3,
+    6,
+    12
+   ]
+  }
+ ],
+ "max_modulos_activos": {
+  "n": 2,
+  "no_cuentan": [
+   "M-RA",
+   "M-VT",
+   "lenguaje_partes"
+  ],
+  "minutos_por_tramo": [
+   15,
+   20
+  ]
+ },
+ "nucleo_protegido": {
+  "registrar": [
+   "revision_PHQ9_y_registro",
+   "trabajo_nucleo",
+   "tarea"
+  ],
+  "sesiones_seguidas_sin_nucleo_para_revisar": 3
+ },
+ "complementos": [
+  {
+   "id": "M-REG",
+   "indicacion": [
+    "autolesion_reciente_impide_tarea",
+    "disociacion_interrumpe_sesion",
+    "consumo_impide_asistir_sobrio",
+    "crisis_impide_asistir"
+   ],
+   "procedimiento": "habilidades_DBT_estilo_STAIR_breve",
+   "tiempo": {
+    "sesiones": [
+     2,
+     6
+    ]
+   },
+   "medida": {
+    "id": [
+     "episodios_semana",
+     "sesiones_interrumpidas"
+    ]
+   },
+   "primera_revision_sesiones": 3,
+   "salida": [
+    "motivo_desaparece"
+   ],
+   "responsable": "clinico",
+   "evidencia": "ECA_mixtos_Cloitre2010_Oprel2021"
+  },
+  {
+   "id": "M-COPE",
+   "indicacion": "trastorno_consumo",
+   "procedimiento": "prevencion_recaidas_integrada",
+   "tiempo": {
+    "minutos": [
+     15,
+     20
+    ]
+   },
+   "medida": {
+    "id": "dias_consumo_semana"
+   },
+   "primera_revision_sesiones": 4,
+   "salida": [
+    "consumo_estable",
+    "derivacion"
+   ],
+   "responsable": "clinico",
+   "evidencia": "ECA_Back2019_n81"
+  },
+  {
+   "id": "M-PES",
+   "indicacion": ">1_noche_semana_a_mitad_nucleo",
+   "procedimiento": "ensayo_en_imaginacion",
+   "tiempo": {
+    "minutos": [
+     15,
+     20
+    ],
+    "sesiones": [
+     3,
+     6
+    ]
+   },
+   "medida": {
+    "id": "noches_pesadilla"
+   },
+   "primera_revision_semanas": 3,
+   "salida": [
+    "<1_noche_semana"
+   ],
+   "responsable": "clinico",
+   "evidencia": "insuficiente_APA_VA_manual"
+  },
+  {
+   "id": "M-INS",
+   "indicacion": "insomnio_persiste_o_impide",
+   "procedimiento": "TCC-I",
+   "medida": {
+    "id": "diario_sueno"
+   },
+   "primera_revision_semanas": 4,
+   "responsable": "clinico",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-AC",
+   "indicacion": "verguenza_autocritica_residual",
+   "procedimiento": "piezas_CFT",
+   "medida": {
+    "id": "interferencia_0_10"
+   },
+   "primera_revision_sesiones": 4,
+   "responsable": "clinico",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-EE",
+   "indicacion": "evitacion_experiencial_residual_o_rechazo_nucleo",
+   "procedimiento": "ACT",
+   "medida": {
+    "id": "acciones_valor"
+   },
+   "primera_revision_sesiones": 4,
+   "responsable": "clinico",
+   "evidencia": "MBSR_weak_for_VA"
+  },
+  {
+   "id": "M-ACT",
+   "indicacion": "depresion_bloquea_asistencia",
+   "procedimiento": "activacion_conductual",
+   "medida": {
+    "id": "registro_actividad"
+   },
+   "primera_revision_sesiones": 4,
+   "responsable": "clinico",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-LAB",
+   "indicacion": "baja_o_trabajo_afectado",
+   "procedimiento": "fase4_burnout",
+   "medida": {
+    "id": [
+     "situacion_laboral",
+     "horas"
+    ]
+   },
+   "primera_revision_sesiones": 4,
+   "responsable": "clinico",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-TEPT",
+   "indicacion": "TLP_conducta_suicida_y_TEPT",
+   "procedimiento": "protocolo_TLP",
+   "responsable": "clinico",
+   "evidencia": "ECA_Bohus2020_DBT-PTSD"
+  }
+ ],
+ "lenguaje_formulacion": {
+  "id": "partes_IFS",
+  "horas_propias": 0,
+  "veto_sobre_nucleo_o_plan_seguridad": false,
+  "permiso_a_partes": false,
+  "busqueda_dirigida_recuerdos": false
+ },
+ "progreso": {
+  "dimensiones": [
+   "aprendizaje",
+   "conducta",
+   "sintomas",
+   "funcionalidad"
+  ],
+  "sintomas_mide": [
+   "PCL-5",
+   "ITQ",
+   "PHQ-9",
+   "noches_pesadilla"
+  ],
+  "funcionalidad_mide": [
+   "objetivos_funcionales",
+   "situacion_laboral",
+   "WSAS_papel"
+  ]
+ },
+ "criterios": {
+  "tipo": "convencion_local_descriptiva",
+  "PCL5_cambio_relevante": 10,
+  "PCL5_fuente": "PCL_DSM-IV_extrapolado_indices_PCL5_por_fijar",
+  "PCL5_cambio_fiable": "pendiente_DE_clinica",
+  "respuesta": "PCL5_baja_10_y_mejora_funcional",
+  "resultado_mixto": true,
+  "remision_sintomatica": "PCL5_<31-33_y_baja_10",
+  "remision_diagnostica": {
+   "metodo": "entrevista",
+   "solo_si_completo_al_inicio": true
+  }
+ },
+ "revision_sin_cambio": {
+  "si": "<10_puntos_tras_~8_sesiones_nucleo",
+  "orden": [
+   "seguridad_amenaza",
+   "adherencia_evitacion_oculta",
+   "dianas_recuerdo_ancla",
+   "disociacion",
+   "consumo",
+   "proceso_judicial",
+   "cambiar_nucleo",
+   "psiquiatria"
+  ]
+ },
+ "reentrada": {
+  "si": [
+   "PCL5_sube_10_desde_alta",
+   "PCL5_>=31-33",
+   "senal_aviso"
+  ],
+  "accion": "proponer_sesion_refuerzo"
+ },
+ "checkpoints": [
+  {
+   "id": "C0",
+   "instrumentos": [
+    "estado_diagnostico",
+    "PCL-5",
+    "ITQ",
+    "PHQ-9",
+    "DES-II",
+    "objetivos_funcionales",
+    "noches_pesadilla"
+   ]
+  },
+  {
+   "id": "cada_sesion",
+   "instrumentos": [
+    "PCL-5",
+    "pregunta_ideacion",
+    "SUD_VOC_si_EMDR"
+   ]
+  },
+  {
+   "id": "cada_2_sesiones",
+   "instrumentos": [
+    "PHQ-9"
+   ]
+  },
+  {
+   "id": "C1",
+   "sesiones": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "C2",
+   "evento": "fin_nucleo",
+   "instrumentos": [
+    "PCL-5",
+    "ITQ",
+    "PHQ-9"
+   ]
+  },
+  {
+   "id": "C3",
+   "evento": "modulo"
+  },
+  {
+   "id": "C4",
+   "evento": "alta"
+  },
+  {
+   "id": "C5_C8",
+   "meses": [
+    1,
+    3,
+    6,
+    12
+   ],
+   "instrumentos": [
+    "PCL-5",
+    "PHQ-9",
+    "senales_aviso"
+   ]
+  }
+ ],
+ "grafico_paciente": [
+  "PCL-5"
+ ],
+ "publicacion_paciente": "tras_revision_clinico",
+ "alertas": [
+  {
+   "si": "PHQ-9.item9 > 0",
+   "accion": "valoracion_misma_sesion",
+   "circuito": "comun_TLP_v3.1",
+   "estado": "desactivada_hasta_simulaciones"
+  },
+  {
+   "si": "empeoramiento_PCL5_10_3_semanas",
+   "accion": "proponer_revision",
+   "estado": "desactivada_hasta_simulaciones"
+  },
+  {
+   "si": "C1_sin_cambio",
+   "accion": "revision_estructurada"
+  },
+  {
+   "si": "tres_sesiones_sin_nucleo",
+   "accion": "revisar_plan"
+  }
+ ],
+ "derivaciones": [
+  {
+   "id": "psiquiatria",
+   "si": [
+    "preferencia_medicacion",
+    "depresion_grave",
+    "sin_respuesta",
+    "psicosis",
+    "pesadillas_resistentes",
+    "riesgo_suicida_persistente"
+   ]
+  },
+  {
+   "id": "red_CAVI",
+   "si": "violencia_genero"
+  },
+  {
+   "id": "centro_crisis_violencia_sexual",
+   "si": "violencia_sexual"
+  },
+  {
+   "id": "oficina_victimas",
+   "si": "victima_delito"
+  },
+  {
+   "id": "perito_independiente",
+   "si": "informe_pericial"
+  }
+ ],
+ "fuera_del_protocolo": [
+  "IFS_como_tratamiento",
+  "Somatic_Experiencing",
+  "sensoriomotor",
+  "polivagal_como_tratamiento",
+  "TFP",
+  "estabilizacion_obligatoria",
+  "TCC-T_grupal_como_nucleo",
+  "MDMA",
+  "rol_perito"
+ ]
+}

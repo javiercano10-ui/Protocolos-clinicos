@@ -30,6 +30,7 @@ La versión de trabajo de cada protocolo vive en Claude Docs. Este repositorio e
 | Anorexia nerviosa | v1 | Investigación avanzada; requiere médico responsable |
 | Trastorno depresivo mayor | v1 | Investigación avanzada; pendiente de auditoría |
 | Síndrome de burnout (QD85, factor) | v1 | Investigación avanzada; pendiente de auditoría |
+| Trastorno de estrés postraumático | v1 | Investigación avanzada; EMDR como núcleo por defecto; pendiente de auditoría |
 
 ## Principios comunes
 
