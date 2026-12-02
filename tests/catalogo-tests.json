@@ -1,67 +1,597 @@
 {
-  "descripcion": "Tests para Trazo según su licencia. ambito: global = biblioteca común de todos los usuarios (libre del todo); privado = solo la cuenta de Javier (uso clínico propio permitido por el titular); pendiente = no se carga hasta confirmar la licencia; fuera = con licencia comercial, no se carga. El texto de los ítems NO se incluye: se copia de la fuente oficial indicada, en la versión española que se use, sin modificarlo. Todos los datos de puntuación llevan verificar_con_manual hasta cotejarlos con la fuente.",
-  "regla_items": "El total solo se calcula con todos los ítems respondidos; lo desconocido no cuenta como cero. El portal de Trazo ya obliga a responder todos los ítems.",
-  "tests": [
-    {"id": "phq-9", "nombre": "PHQ-9", "ambito": "global", "estado": "ya_en_trazo", "licencia": "Libre total (sin permiso para reproducir, traducir ni distribuir)", "items": 9, "escala": "0-3", "puntuacion": "suma 0-27", "alerta_items": [9], "protocolos": ["depresion_mayor", "distimia", "tlp", "tnp", "anorexia"]},
-    {"id": "gad-7", "nombre": "GAD-7", "ambito": "global", "estado": "ya_en_trazo", "licencia": "Libre total", "items": 7, "escala": "0-3", "puntuacion": "suma 0-21", "protocolos": ["depresion_mayor", "panico", "toc", "tlp", "anorexia"]},
-    {"id": "phq-15", "nombre": "PHQ-15", "ambito": "global", "estado": "ya_en_trazo", "licencia": "Libre total"},
-    {"id": "dass-21", "nombre": "DASS-21", "ambito": "global", "estado": "ya_en_trazo", "licencia": "Dominio público según sus autores (verificar la traducción española usada)"},
-    {"id": "who-5", "nombre": "WHO-5", "ambito": "revisar", "estado": "ya_en_trazo", "licencia": "© OMS, CC BY-NC-SA 3.0 IGO: el uso comercial requiere permiso de la OMS", "accion": "Pedir permiso a la OMS o pasarlo a ámbito privado (requisito R6)"},
-    {"id": "pcl-5", "nombre": "PCL-5 (TEPT)", "ambito": "global", "estado": "por_cargar", "licencia": "Dominio público (National Center for PTSD). Cada traducción española tiene sus propios derechos; la del VA advierte que no está validada", "fuente_texto": "https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp", "items": 20, "escala": "0-4", "puntuacion": "suma 0-80", "orienta": "31-33 o más sugiere TEPT probable; bajar 10 puntos sugiere respuesta", "verificar_con_manual": true, "protocolos": ["tlp", "tnp", "depresion_mayor", "anorexia"]},
-    {"id": "des-b", "nombre": "DES-B (gravedad de síntomas disociativos, APA)", "ambito": "global", "estado": "por_cargar", "licencia": "Dominio público; usar con su atribución. No se extiende a la DES-II ni a otras traducciones", "fuente_texto": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityOfDissociativeSymptomsAdult.pdf", "items": 8, "escala": "0-4", "periodo": "últimos 7 días", "verificar_con_manual": true, "protocolos": ["tlp"]},
-    {"id": "asrs-6", "nombre": "ASRS v1.1 (cribado de 6 preguntas)", "ambito": "global", "estado": "por_cargar", "licencia": "Gratuita con condiciones: citar fuente y copyright, sin cambiar texto, opciones ni puntuación", "fuente_texto": "https://www.hcp.med.harvard.edu/ncs/asrs.php", "items": 6, "escala": "0-4 (nunca a muy a menudo)", "puntuacion": "positivo con 4 o más ítems en la zona sombreada", "verificar_con_manual": true, "protocolos": ["tlp"]},
-    {"id": "apa-nivel1", "nombre": "Medida transversal de nivel 1 del DSM-5-TR (adultos)", "ambito": "privado", "estado": "por_cargar", "licencia": "APA: uso clínico con tus pacientes, también en tu sistema electrónico; apps comerciales y traducciones con permiso", "fuente_texto": "https://psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-Level1MeasureAdult.pdf", "items": 23, "escala": "0-4", "alerta_items": "ítems de ideación suicida (revisar numeración en la fuente)", "verificar_con_manual": true, "protocolos": ["todos_cribado"]},
-    {"id": "apa-panico", "nombre": "Gravedad del trastorno de pánico (APA)", "ambito": "privado", "estado": "por_cargar", "licencia": "APA: uso clínico con tus pacientes; apps comerciales con permiso", "fuente_texto": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityMeasureForPanicDisorderAdult.pdf", "items": 10, "escala": "0-4", "puntuacion": "suma 0-40 y media", "periodo": "últimos 7 días", "verificar_con_manual": true, "protocolos": ["panico"]},
-    {"id": "apa-agorafobia", "nombre": "Gravedad de la agorafobia (APA)", "ambito": "privado", "estado": "por_cargar", "licencia": "APA: uso clínico con tus pacientes", "items": 10, "escala": "0-4", "verificar_con_manual": true, "protocolos": ["panico"]},
-    {"id": "pdss-sr", "nombre": "PDSS (versión autoaplicada)", "ambito": "privado", "estado": "por_cargar", "licencia": "Permiso de uso clínico de Shear; confirmar que cubre la versión autoaplicada en formato electrónico propio", "items": 7, "escala": "0-4", "puntuacion": "suma 0-28; alta con 5 o menos según el protocolo", "verificar_con_manual": true, "protocolos": ["panico"]},
-    {"id": "docs", "nombre": "DOCS (Dimensional Obsessive-Compulsive Scale)", "ambito": "privado", "estado": "por_cargar", "licencia": "Libre para uso clínico; producto de pago requiere licencia", "fuente_licencia": "https://docs.web.unc.edu/?p=59", "items": 20, "escala": "0-4", "puntuacion": "suma 0-80 en 4 dimensiones de 5 ítems", "verificar_con_manual": true, "protocolos": ["toc"]},
-    {"id": "des-ii", "nombre": "DES-II", "ambito": "privado", "estado": "por_cargar", "licencia": "Permiso de los autores para uso clínico", "items": 28, "escala": "0-100 % en pasos de 10", "puntuacion": "media", "verificar_con_manual": true, "protocolos": ["panico"]},
-    {"id": "qids-sr16", "nombre": "QIDS-SR16", "ambito": "privado", "estado": "por_cargar", "licencia": "Protegido; descarga gratuita para uso clínico propio; a usuarios comerciales se les pueden cobrar tasas. Confirmar que alojarlo en tu cuenta de Trazo cuenta como uso clínico propio", "fuente_licencia": "https://ids-qids.org/download.html", "items": 16, "puntuacion": "9 dominios, 0-27; en sueño, apetito/peso y psicomotricidad solo cuenta el ítem más alto", "verificar_con_manual": true, "protocolos": ["distimia", "depresion_mayor"]},
-    {"id": "ede-q", "nombre": "EDE-Q 6.0", "ambito": "privado", "estado": "por_cargar", "licencia": "Libre para uso clínico no comercial sin pedir permiso (CBTe/CREDO); dentro de software, pendiente de CREDO", "items": 28, "puntuacion": "global = media de 4 subescalas (22 ítems, 0-6) + 6 ítems de frecuencia", "verificar_con_manual": true, "protocolos": ["anorexia"]},
-    {"id": "cia", "nombre": "CIA 3.0", "ambito": "privado", "estado": "por_cargar", "licencia": "Igual que la EDE-Q", "items": 16, "escala": "0-3", "puntuacion": "suma 0-48", "verificar_con_manual": true, "protocolos": ["anorexia"]},
-    {"id": "pid-5-bf", "nombre": "PID-5-BF", "ambito": "privado", "estado": "por_cargar", "licencia": "APA: libre para uso clínico con tus pacientes; apps con permiso", "items": 25, "escala": "0-3", "puntuacion": "5 dominios", "verificar_con_manual": true, "protocolos": ["tnp", "tlp"]},
-    {"id": "bat-12", "nombre": "BAT-12 (Burnout Assessment Tool, versión corta)", "ambito": "privado", "estado": "por_cargar", "licencia": "Uso gratuito sin pedir permiso, sin modificar y citando la fuente; el uso dentro de software comercial no se menciona: confirmar por escrito con los autores antes de pasarlo a global", "items": 12, "puntuacion": "media o suma según el manual; total solo con todos los ítems", "fuente_texto": "Versión española publicada en Current Psychology (2025); copiar los ítems de la fuente oficial", "verificar_con_manual": true, "protocolos": ["burnout"]},
-    {"id": "itq", "nombre": "ITQ (International Trauma Questionnaire, TEPT y TEPT complejo CIE-11)", "ambito": "privado", "estado": "por_cargar", "licencia": "Libre en dominio público sin modificaciones según sus autores; confirmar el uso en software antes de pasarlo a global", "fuente_texto": "Versión española validada (n = 141); copiar los ítems de la fuente oficial", "verificar_con_manual": true, "protocolos": ["tept"]},
-    {"id": "pswq", "nombre": "PSWQ (Penn State Worry Questionnaire; versión española PSWQ-11 de Sandín y colaboradores, 2009)", "ambito": "privado", "estado": "por_cargar", "licencia": "Original de dominio público según su autor (fuente secundaria); derechos de la traducción española sin verificar", "fuente_texto": "Copiar los ítems de la fuente oficial", "verificar_con_manual": true, "protocolos": ["tag"]},
-    {"id": "pg-13-r", "nombre": "PG-13-R", "ambito": "pendiente", "licencia": "Gratis tras solicitarlo a los autores", "accion": "Solicitar en https://endoflife.weill.cornell.edu/pg-13"},
-    {"id": "c-ssrs", "nombre": "C-SSRS", "ambito": "pendiente", "licencia": "Gratis en atención clínica, también en la historia del proveedor; en un producto comercial, aclarar con Columbia y Clario", "uso_mientras": "papel o historia propia; solo orienta la entrevista, nunca estratifica"},
-    {"id": "wsas", "nombre": "WSAS", "ambito": "pendiente", "licencia": "Sin verificar", "uso_mientras": "papel"},
-    {"id": "rrs", "nombre": "RRS", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "shaps", "nombre": "SHAPS", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "bads-sf", "nombre": "BADS-SF", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "hcl-32", "nombre": "HCL-32", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "asi-3", "nombre": "ASI-3", "ambito": "pendiente", "licencia": "Sin licencia publicada; el repositorio remite al autor"},
-    {"id": "aaq-ii", "nombre": "AAQ-II", "ambito": "pendiente", "licencia": "Uso habitual libre; verificar uso comercial"},
-    {"id": "ius-12", "nombre": "IUS-12", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "fscrs", "nombre": "FSCRS", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "ders-16", "nombre": "DERS-16", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "bsl-23", "nombre": "BSL-23", "ambito": "pendiente", "licencia": "ZI de Mannheim: solo uso no comercial; preguntar si la consulta privada cuenta"},
-    {"id": "b-pni", "nombre": "PNI / B-PNI", "ambito": "pendiente", "licencia": "Verificar con Pincus"},
-    {"id": "msi-bpd", "nombre": "MSI-BPD", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "ctq", "nombre": "CTQ", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "audit", "nombre": "AUDIT", "ambito": "pendiente", "licencia": "OMS; verificar"},
-    {"id": "lpfs-bf", "nombre": "LPFS-BF 2.0", "ambito": "pendiente", "licencia": "De Viersprong: papel gratis solo si no se cobra al paciente; electrónica con permiso"},
-    {"id": "keds", "nombre": "KEDS (Karolinska Exhaustion Disorder Scale)", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "cbi", "nombre": "CBI (Copenhagen Burnout Inventory)", "ambito": "pendiente", "licencia": "Contradictoria: dominio público frente a uso no comercial"},
-    {"id": "pswq-a", "nombre": "PSWQ-A (preocupación en mayores)", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "ius-12", "nombre": "IUS-12 (intolerancia a la incertidumbre)", "ambito": "pendiente", "licencia": "Sin verificar; sin validación española revisada por pares localizada"},
-    {"id": "ptci", "nombre": "PTCI (cogniciones postraumáticas)", "ambito": "pendiente", "licencia": "Sin verificar; usar con permiso de los autores"},
-    {"id": "trgi", "nombre": "TRGI (culpa relacionada con el trauma)", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "egs-r", "nombre": "EGS-R (Escala de Gravedad de Síntomas del TEPT revisada, entrevista)", "ambito": "pendiente", "licencia": "Sin verificar; entrevista, uso en sesión"},
-    {"id": "olbi", "nombre": "OLBI", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "smbm", "nombre": "SMBM", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "pss-10", "nombre": "PSS-10", "ambito": "pendiente", "licencia": "Sin verificar"},
-    {"id": "eri", "nombre": "ERI (desequilibrio esfuerzo-recompensa)", "ambito": "pendiente", "licencia": "Registro con el autor (Siegrist); sin verificar"},
-    {"id": "y-bocs", "nombre": "Y-BOCS", "ambito": "fuera", "licencia": "Licencia para uso digital"},
-    {"id": "isi", "nombre": "ISI", "ambito": "fuera", "licencia": "Mapi Research Trust"},
-    {"id": "bdi-ii", "nombre": "BDI-II", "ambito": "fuera", "licencia": "Pearson"},
-    {"id": "hads", "nombre": "HADS", "ambito": "fuera", "licencia": "GL Assessment / Mapi"},
-    {"id": "sds", "nombre": "Sheehan Disability Scale", "ambito": "fuera", "licencia": "DASH Neuroscience, de pago"},
-    {"id": "mdq", "nombre": "MDQ", "ambito": "fuera", "licencia": "Jones & Bartlett; la copia académica prohíbe el uso comercial"},
-    {"id": "lsas", "nombre": "LSAS", "ambito": "fuera", "licencia": "Sin licencia clara para uso comercial"},
-    {"id": "mbi", "nombre": "MBI", "ambito": "fuera", "licencia": "Mind Garden, de pago"},
-    {"id": "cesqt", "nombre": "CESQT", "ambito": "fuera", "licencia": "TEA Ediciones, de pago"},
-    {"id": "caps-5", "nombre": "CAPS-5", "ambito": "fuera", "licencia": "Gratuita solo por solicitud al National Center for PTSD; entrevista; no en software"},
-    {"id": "mcq-30", "nombre": "MCQ-30", "ambito": "fuera", "licencia": "Solo investigación y educación; otros usos con permiso escrito"}
-  ]
+ "descripcion": "Tests para Trazo según su licencia. ambito: global = biblioteca común de todos los usuarios (libre del todo); privado = solo la cuenta de Javier (uso clínico propio permitido por el titular); pendiente = no se carga hasta confirmar la licencia; fuera = con licencia comercial, no se carga. El texto de los ítems NO se incluye: se copia de la fuente oficial indicada, en la versión española que se use, sin modificarlo. Todos los datos de puntuación llevan verificar_con_manual hasta cotejarlos con la fuente.",
+ "regla_items": "El total solo se calcula con todos los ítems respondidos; lo desconocido no cuenta como cero. El portal de Trazo ya obliga a responder todos los ítems.",
+ "tests": [
+  {
+   "id": "phq-9",
+   "nombre": "PHQ-9",
+   "ambito": "global",
+   "estado": "ya_en_trazo",
+   "licencia": "Libre total (sin permiso para reproducir, traducir ni distribuir)",
+   "items": 9,
+   "escala": "0-3",
+   "puntuacion": "suma 0-27",
+   "alerta_items": [
+    9
+   ],
+   "protocolos": [
+    "depresion_mayor",
+    "distimia",
+    "tlp",
+    "tnp",
+    "anorexia"
+   ]
+  },
+  {
+   "id": "gad-7",
+   "nombre": "GAD-7",
+   "ambito": "global",
+   "estado": "ya_en_trazo",
+   "licencia": "Libre total",
+   "items": 7,
+   "escala": "0-3",
+   "puntuacion": "suma 0-21",
+   "protocolos": [
+    "depresion_mayor",
+    "panico",
+    "toc",
+    "tlp",
+    "anorexia"
+   ]
+  },
+  {
+   "id": "phq-15",
+   "nombre": "PHQ-15",
+   "ambito": "global",
+   "estado": "ya_en_trazo",
+   "licencia": "Libre total"
+  },
+  {
+   "id": "dass-21",
+   "nombre": "DASS-21",
+   "ambito": "global",
+   "estado": "ya_en_trazo",
+   "licencia": "Dominio público según sus autores (verificar la traducción española usada)"
+  },
+  {
+   "id": "who-5",
+   "nombre": "WHO-5",
+   "ambito": "revisar",
+   "estado": "ya_en_trazo",
+   "licencia": "© OMS, CC BY-NC-SA 3.0 IGO: el uso comercial requiere permiso de la OMS",
+   "accion": "Pedir permiso a la OMS o pasarlo a ámbito privado (requisito R6)"
+  },
+  {
+   "id": "pcl-5",
+   "nombre": "PCL-5 (TEPT)",
+   "ambito": "global",
+   "estado": "por_cargar",
+   "licencia": "Dominio público (National Center for PTSD). Cada traducción española tiene sus propios derechos; la del VA advierte que no está validada",
+   "fuente_texto": "https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp",
+   "items": 20,
+   "escala": "0-4",
+   "puntuacion": "suma 0-80",
+   "orienta": "31-33 o más sugiere TEPT probable; bajar 10 puntos sugiere respuesta",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "tlp",
+    "tnp",
+    "depresion_mayor",
+    "anorexia"
+   ]
+  },
+  {
+   "id": "des-b",
+   "nombre": "DES-B (gravedad de síntomas disociativos, APA)",
+   "ambito": "global",
+   "estado": "por_cargar",
+   "licencia": "Dominio público; usar con su atribución. No se extiende a la DES-II ni a otras traducciones",
+   "fuente_texto": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityOfDissociativeSymptomsAdult.pdf",
+   "items": 8,
+   "escala": "0-4",
+   "periodo": "últimos 7 días",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "tlp"
+   ]
+  },
+  {
+   "id": "asrs-6",
+   "nombre": "ASRS v1.1 (cribado de 6 preguntas)",
+   "ambito": "global",
+   "estado": "por_cargar",
+   "licencia": "Gratuita con condiciones: citar fuente y copyright, sin cambiar texto, opciones ni puntuación",
+   "fuente_texto": "https://www.hcp.med.harvard.edu/ncs/asrs.php",
+   "items": 6,
+   "escala": "0-4 (nunca a muy a menudo)",
+   "puntuacion": "positivo con 4 o más ítems en la zona sombreada",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "tlp"
+   ]
+  },
+  {
+   "id": "apa-nivel1",
+   "nombre": "Medida transversal de nivel 1 del DSM-5-TR (adultos)",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "APA: uso clínico con tus pacientes, también en tu sistema electrónico; apps comerciales y traducciones con permiso",
+   "fuente_texto": "https://psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-Level1MeasureAdult.pdf",
+   "items": 23,
+   "escala": "0-4",
+   "alerta_items": "ítems de ideación suicida (revisar numeración en la fuente)",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "todos_cribado"
+   ]
+  },
+  {
+   "id": "apa-panico",
+   "nombre": "Gravedad del trastorno de pánico (APA)",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "APA: uso clínico con tus pacientes; apps comerciales con permiso",
+   "fuente_texto": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityMeasureForPanicDisorderAdult.pdf",
+   "items": 10,
+   "escala": "0-4",
+   "puntuacion": "suma 0-40 y media",
+   "periodo": "últimos 7 días",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "panico"
+   ]
+  },
+  {
+   "id": "apa-agorafobia",
+   "nombre": "Gravedad de la agorafobia (APA)",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "APA: uso clínico con tus pacientes",
+   "items": 10,
+   "escala": "0-4",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "panico"
+   ]
+  },
+  {
+   "id": "pdss-sr",
+   "nombre": "PDSS (versión autoaplicada)",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Permiso de uso clínico de Shear; confirmar que cubre la versión autoaplicada en formato electrónico propio",
+   "items": 7,
+   "escala": "0-4",
+   "puntuacion": "suma 0-28; alta con 5 o menos según el protocolo",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "panico"
+   ]
+  },
+  {
+   "id": "docs",
+   "nombre": "DOCS (Dimensional Obsessive-Compulsive Scale)",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Libre para uso clínico; producto de pago requiere licencia",
+   "fuente_licencia": "https://docs.web.unc.edu/?p=59",
+   "items": 20,
+   "escala": "0-4",
+   "puntuacion": "suma 0-80 en 4 dimensiones de 5 ítems",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "toc"
+   ]
+  },
+  {
+   "id": "des-ii",
+   "nombre": "DES-II",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Permiso de los autores para uso clínico",
+   "items": 28,
+   "escala": "0-100 % en pasos de 10",
+   "puntuacion": "media",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "panico"
+   ]
+  },
+  {
+   "id": "qids-sr16",
+   "nombre": "QIDS-SR16",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Protegido; descarga gratuita para uso clínico propio; a usuarios comerciales se les pueden cobrar tasas. Confirmar que alojarlo en tu cuenta de Trazo cuenta como uso clínico propio",
+   "fuente_licencia": "https://ids-qids.org/download.html",
+   "items": 16,
+   "puntuacion": "9 dominios, 0-27; en sueño, apetito/peso y psicomotricidad solo cuenta el ítem más alto",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "distimia",
+    "depresion_mayor"
+   ]
+  },
+  {
+   "id": "ede-q",
+   "nombre": "EDE-Q 6.0",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Libre para uso clínico no comercial sin pedir permiso (CBTe/CREDO); dentro de software, pendiente de CREDO",
+   "items": 28,
+   "puntuacion": "global = media de 4 subescalas (22 ítems, 0-6) + 6 ítems de frecuencia",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "anorexia"
+   ]
+  },
+  {
+   "id": "cia",
+   "nombre": "CIA 3.0",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Igual que la EDE-Q",
+   "items": 16,
+   "escala": "0-3",
+   "puntuacion": "suma 0-48",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "anorexia"
+   ]
+  },
+  {
+   "id": "pid-5-bf",
+   "nombre": "PID-5-BF",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "APA: libre para uso clínico con tus pacientes; apps con permiso",
+   "items": 25,
+   "escala": "0-3",
+   "puntuacion": "5 dominios",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "tnp",
+    "tlp"
+   ]
+  },
+  {
+   "id": "bat-12",
+   "nombre": "BAT-12 (Burnout Assessment Tool, versión corta)",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Uso gratuito sin pedir permiso, sin modificar y citando la fuente; el uso dentro de software comercial no se menciona: confirmar por escrito con los autores antes de pasarlo a global",
+   "items": 12,
+   "puntuacion": "media o suma según el manual; total solo con todos los ítems",
+   "fuente_texto": "Versión española publicada en Current Psychology (2025); copiar los ítems de la fuente oficial",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "burnout"
+   ]
+  },
+  {
+   "id": "itq",
+   "nombre": "ITQ (International Trauma Questionnaire, TEPT y TEPT complejo CIE-11)",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Libre en dominio público sin modificaciones según sus autores; confirmar el uso en software antes de pasarlo a global",
+   "fuente_texto": "Versión española validada (n = 141); copiar los ítems de la fuente oficial",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "tept"
+   ]
+  },
+  {
+   "id": "pswq",
+   "nombre": "PSWQ (Penn State Worry Questionnaire; versión española PSWQ-11 de Sandín y colaboradores, 2009)",
+   "ambito": "privado",
+   "estado": "por_cargar",
+   "licencia": "Original de dominio público según su autor (fuente secundaria); derechos de la traducción española sin verificar",
+   "fuente_texto": "Copiar los ítems de la fuente oficial",
+   "verificar_con_manual": true,
+   "protocolos": [
+    "tag"
+   ]
+  },
+  {
+   "id": "pg-13-r",
+   "nombre": "PG-13-R",
+   "ambito": "pendiente",
+   "licencia": "Gratis tras solicitarlo a los autores",
+   "accion": "Solicitar en https://endoflife.weill.cornell.edu/pg-13"
+  },
+  {
+   "id": "c-ssrs",
+   "nombre": "C-SSRS",
+   "ambito": "pendiente",
+   "licencia": "Gratis en atención clínica, también en la historia del proveedor; en un producto comercial, aclarar con Columbia y Clario",
+   "uso_mientras": "papel o historia propia; solo orienta la entrevista, nunca estratifica"
+  },
+  {
+   "id": "wsas",
+   "nombre": "WSAS",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar",
+   "uso_mientras": "papel",
+   "protocolos": [
+    "11-ansiedad-social"
+   ]
+  },
+  {
+   "id": "rrs",
+   "nombre": "RRS",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "shaps",
+   "nombre": "SHAPS",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "bads-sf",
+   "nombre": "BADS-SF",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "hcl-32",
+   "nombre": "HCL-32",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "asi-3",
+   "nombre": "ASI-3",
+   "ambito": "pendiente",
+   "licencia": "Sin licencia publicada; el repositorio remite al autor"
+  },
+  {
+   "id": "aaq-ii",
+   "nombre": "AAQ-II",
+   "ambito": "pendiente",
+   "licencia": "Uso habitual libre; verificar uso comercial"
+  },
+  {
+   "id": "ius-12",
+   "nombre": "IUS-12",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "fscrs",
+   "nombre": "FSCRS",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "ders-16",
+   "nombre": "DERS-16",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "bsl-23",
+   "nombre": "BSL-23",
+   "ambito": "pendiente",
+   "licencia": "ZI de Mannheim: solo uso no comercial; preguntar si la consulta privada cuenta"
+  },
+  {
+   "id": "b-pni",
+   "nombre": "PNI / B-PNI",
+   "ambito": "pendiente",
+   "licencia": "Verificar con Pincus"
+  },
+  {
+   "id": "msi-bpd",
+   "nombre": "MSI-BPD",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "ctq",
+   "nombre": "CTQ",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "audit",
+   "nombre": "AUDIT",
+   "ambito": "pendiente",
+   "licencia": "OMS; verificar"
+  },
+  {
+   "id": "lpfs-bf",
+   "nombre": "LPFS-BF 2.0",
+   "ambito": "pendiente",
+   "licencia": "De Viersprong: papel gratis solo si no se cobra al paciente; electrónica con permiso"
+  },
+  {
+   "id": "keds",
+   "nombre": "KEDS (Karolinska Exhaustion Disorder Scale)",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "cbi",
+   "nombre": "CBI (Copenhagen Burnout Inventory)",
+   "ambito": "pendiente",
+   "licencia": "Contradictoria: dominio público frente a uso no comercial"
+  },
+  {
+   "id": "pswq-a",
+   "nombre": "PSWQ-A (preocupación en mayores)",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "ius-12",
+   "nombre": "IUS-12 (intolerancia a la incertidumbre)",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar; sin validación española revisada por pares localizada"
+  },
+  {
+   "id": "ptci",
+   "nombre": "PTCI (cogniciones postraumáticas)",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar; usar con permiso de los autores"
+  },
+  {
+   "id": "trgi",
+   "nombre": "TRGI (culpa relacionada con el trauma)",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "egs-r",
+   "nombre": "EGS-R (Escala de Gravedad de Síntomas del TEPT revisada, entrevista)",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar; entrevista, uso en sesión"
+  },
+  {
+   "id": "olbi",
+   "nombre": "OLBI",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "smbm",
+   "nombre": "SMBM",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "pss-10",
+   "nombre": "PSS-10",
+   "ambito": "pendiente",
+   "licencia": "Sin verificar"
+  },
+  {
+   "id": "eri",
+   "nombre": "ERI (desequilibrio esfuerzo-recompensa)",
+   "ambito": "pendiente",
+   "licencia": "Registro con el autor (Siegrist); sin verificar"
+  },
+  {
+   "id": "y-bocs",
+   "nombre": "Y-BOCS",
+   "ambito": "fuera",
+   "licencia": "Licencia para uso digital"
+  },
+  {
+   "id": "isi",
+   "nombre": "ISI",
+   "ambito": "fuera",
+   "licencia": "Mapi Research Trust"
+  },
+  {
+   "id": "bdi-ii",
+   "nombre": "BDI-II",
+   "ambito": "fuera",
+   "licencia": "Pearson"
+  },
+  {
+   "id": "hads",
+   "nombre": "HADS",
+   "ambito": "fuera",
+   "licencia": "GL Assessment / Mapi"
+  },
+  {
+   "id": "sds",
+   "nombre": "Sheehan Disability Scale",
+   "ambito": "fuera",
+   "licencia": "DASH Neuroscience, de pago"
+  },
+  {
+   "id": "mdq",
+   "nombre": "MDQ",
+   "ambito": "fuera",
+   "licencia": "Jones & Bartlett; la copia académica prohíbe el uso comercial"
+  },
+  {
+   "id": "lsas",
+   "nombre": "LSAS",
+   "ambito": "fuera",
+   "licencia": "Sin licencia clara para uso comercial",
+   "protocolos": [
+    "11-ansiedad-social"
+   ],
+   "nota_ansiedad_social": "Papel solo con permiso de Liebowitz; validación española por entrevista (Bobes 1999)"
+  },
+  {
+   "id": "mbi",
+   "nombre": "MBI",
+   "ambito": "fuera",
+   "licencia": "Mind Garden, de pago"
+  },
+  {
+   "id": "cesqt",
+   "nombre": "CESQT",
+   "ambito": "fuera",
+   "licencia": "TEA Ediciones, de pago"
+  },
+  {
+   "id": "caps-5",
+   "nombre": "CAPS-5",
+   "ambito": "fuera",
+   "licencia": "Gratuita solo por solicitud al National Center for PTSD; entrevista; no en software"
+  },
+  {
+   "id": "mcq-30",
+   "nombre": "MCQ-30",
+   "ambito": "fuera",
+   "licencia": "Solo investigación y educación; otros usos con permiso escrito"
+  },
+  {
+   "id": "spin",
+   "nombre": "SPIN (Social Phobia Inventory)",
+   "ambito": "fuera",
+   "licencia": "Copyright de J. Davidson; el uso requiere permiso del titular",
+   "uso": "Papel solo con permiso",
+   "puntuacion": "0-68; caso >=19 y cambio 10 según NHS Talking Therapies (verificar en la versión que se use)",
+   "protocolos": [
+    "11-ansiedad-social"
+   ]
+  },
+  {
+   "id": "mini-spin",
+   "nombre": "Mini-SPIN (3 ítems)",
+   "ambito": "fuera",
+   "licencia": "Probablemente igual que la SPIN (pendiente)",
+   "uso": "No se usa",
+   "protocolos": [
+    "11-ansiedad-social"
+   ]
+  },
+  {
+   "id": "spwss",
+   "nombre": "SPWSS (escala semanal de fobia social, Oxford)",
+   "ambito": "pendiente",
+   "licencia": "Condiciones pendientes de verificar",
+   "uso": "Papel opcional",
+   "protocolos": [
+    "11-ansiedad-social"
+   ]
+  },
+  {
+   "id": "sbq-sad",
+   "nombre": "SBQ (conductas de seguridad en ansiedad social, Oxford)",
+   "ambito": "pendiente",
+   "licencia": "Condiciones pendientes de verificar",
+   "uso": "Papel opcional",
+   "protocolos": [
+    "11-ansiedad-social"
+   ]
+  },
+  {
+   "id": "scq-sad",
+   "nombre": "SCQ (cogniciones sociales, Oxford)",
+   "ambito": "pendiente",
+   "licencia": "Condiciones pendientes de verificar",
+   "uso": "Papel opcional",
+   "protocolos": [
+    "11-ansiedad-social"
+   ]
+  }
+ ]
 }

@@ -1,0 +1,520 @@
+{
+ "protocolo": "11-ansiedad-social",
+ "version": "1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno de ansiedad social",
+ "protocolo_ref": "protocolos/11-ansiedad-social.md",
+ "notas": "Menos es más: una tarea nueva por semana más el registro semanal. Experimentos y práctica de atención se repiten (dosis). La SPIN y la LSAS-SR tienen copyright y quedan fuera de Trazo: en papel solo con permiso. El vídeo-feedback se hace en sesión y no pasa por Trazo. M-HHSS y M-SUST se trabajan en sesión con A-SOC-EXP.",
+ "workflows_trazo": [
+  {
+   "nombre": "SOC · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9 e historia breve. La SPIN o la LSAS-SR se pasan en papel en sesión, solo con permiso del autor.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-01",
+     "titulo": "Cómo funcionan las tareas entre sesiones"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-07",
+     "titulo": "Antes de empezar: tu historia en breve"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · Mi semana social (16 semanas)",
+   "descripcion": "Registro semanal propio en paralelo: credibilidad del temor, atención hacia dentro, conductas de seguridad, evitación y repaso. No es un test validado.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · 1 · Entender la ansiedad social",
+   "descripcion": "Fase 1: psicoeducación con el modelo de Clark y Wells, tras la formulación compartida.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOC-01",
+     "titulo": "Qué es la ansiedad social y cómo vamos a trabajarla"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · 2-3 · Atención fuera y conductas de seguridad",
+   "descripcion": "Fases 2-3: tras el experimento de atención (con vídeo-feedback si hay consentimiento). Práctica diaria de atención externa.",
+   "cuando_asignar": "tras_experimento_atencion",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOC-02",
+     "titulo": "Poner la atención fuera y soltar las conductas de seguridad"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOC-ATT",
+     "titulo": "Práctica de atención hacia fuera"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-ATT",
+     "titulo": "Práctica de atención hacia fuera"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-ATT",
+     "titulo": "Práctica de atención hacia fuera"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · 4 · Experimentos sociales",
+   "descripcion": "Fase 4: experimentos fuera de la consulta. Se repiten (dosis) aunque no aporten nada nuevo.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOC-03",
+     "titulo": "Experimentos sociales: comprobar en vez de suponer"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOC-EXP",
+     "titulo": "Experimento social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-EXP",
+     "titulo": "Experimento social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-EXP",
+     "titulo": "Experimento social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-EXP",
+     "titulo": "Experimento social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOC-EXP",
+     "titulo": "Experimento social"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · 5 · Imágenes y recuerdos",
+   "descripcion": "Fase 5: solo si la autoimagen se liga a un recuerdo concreto y se va a hacer reescritura en sesión. Sin práctica entre sesiones con el recuerdo.",
+   "cuando_asignar": "al_iniciar_reescritura",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOC-04",
+     "titulo": "Las imágenes de ti mismo y los recuerdos de donde vienen"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · 6 · Prevención",
+   "descripcion": "Fase 6: plan escrito que se termina en sesión. Hasta 3 refuerzos en 3 meses.",
+   "cuando_asignar": "inicio_fase6",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOC-PREV",
+     "titulo": "Mi plan para seguir avanzando"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · Seguimiento 12 meses",
+   "descripcion": "Tras el alta: PHQ-9, semana social y señales de aviso a 1, 3, 6 y 12 meses. La SPIN o la LSAS-SR, en papel en la sesión de seguimiento si hay permiso.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-04",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 30,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 60,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 90,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 180,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOC-SEM",
+     "titulo": "Mi semana social"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · ACT · Núcleo alternativo",
+   "descripcion": "Solo si se elige ACT como núcleo (rechazo informado de CT-SAD, depresión comórbida o no respuesta con dosis y fidelidad). Sustituye a las fases 2-5; no se suma a ellas.",
+   "cuando_asignar": "al_elegir_ACT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EE",
+     "titulo": "Hacer lo que importa aunque haya malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · M-AC · Autocrítica",
+   "descripcion": "Autocrítica que bloquea el vídeo-feedback o alimenta el repaso posterior. Al servicio de los experimentos.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-AC",
+     "titulo": "La voz crítica y la voz que cuida"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-AC",
+     "titulo": "Responder como a un amigo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-AC",
+     "titulo": "Responder como a un amigo"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · M-EMDR · Recuerdo humillante",
+   "descripcion": "Recuerdo social humillante cuando la reescritura no basta, hay rasgos postraumáticos o el paciente lo prefiere. Si cumple TEPT, protocolo de TEPT.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EMDR",
+     "titulo": "Entre sesiones de EMDR"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · M-DEP · Depresión",
+   "descripcion": "PHQ-9 de 10 o más que no baja, o anhedonia que impide los experimentos. Activación conductual del módulo compartido.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-ACT",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    }
+   ]
+  },
+  {
+   "nombre": "SOC · M-LAB · Trabajo",
+   "descripcion": "Módulo M-LAB (fase 4 del protocolo de burnout). No autoriza trabajo parcial durante una baja (IT): antes de ejecutar escalones se confirma el alta o la habilitación con el recurso competente.",
+   "cuando_asignar": "al_activar_M-LAB",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-BRN-04",
+     "titulo": "Volver al trabajo (o cambiarlo) paso a paso"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-BRN-RTW",
+     "titulo": "Mi plan de vuelta al trabajo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-PROB",
+     "titulo": "Resolver un problema paso a paso"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 cada 2 sesiones; cada sesión si hay depresión comórbida."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "experimento_suelto",
+   "tipo": "app",
+   "pieza": "A-SOC-EXP",
+   "descripcion": "Experimento suelto para M-HHSS, M-SUST o refuerzos."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "SPIN",
+   "motivo": "Copyright de J. Davidson; uso con permiso",
+   "uso": "Papel en C0, C1, C2 y seguimientos, solo con permiso"
+  },
+  {
+   "id": "LSAS-SR",
+   "motivo": "Copyright de M. R. Liebowitz; uso con permiso",
+   "uso": "Papel, alternativa a la SPIN, solo con permiso"
+  },
+  {
+   "id": "WSAS",
+   "motivo": "Permiso pendiente de confirmar",
+   "uso": "Papel"
+  },
+  {
+   "id": "SPWSS, SBQ, SCQ",
+   "motivo": "Condiciones de uso sin verificar",
+   "uso": "Papel, opcional"
+  },
+  {
+   "id": "Vídeo-feedback",
+   "motivo": "Grabación en la consulta, sin nube, borrada al terminar la sesión",
+   "uso": "Solo en sesión"
+  }
+ ]
+}

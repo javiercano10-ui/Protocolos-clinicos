@@ -1,0 +1,84 @@
+{
+ "A-SOC-SEM": {
+  "titulo": "Mi semana social",
+  "subtitulo": "Dos o tres minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Piensa en la situación social que más te costó esta semana. No es un examen: nos sirve para ver juntos cómo cambia tu miedo con el tiempo.\n- Puntúa de 0 (nada) a 10 (muchísimo), o de 0 a 100 cuánto te lo crees.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Semana del", "tipo": "fecha"},
+   {"id": "situacion", "etiqueta": "La situación social que más me costó", "corta": "Situación", "tipo": "texto", "requerido": true},
+   {"id": "temor", "etiqueta": "Lo que temía que pasara o que pensaran de mí", "corta": "Temor", "tipo": "texto"},
+   {"id": "credibilidad", "etiqueta": "¿Cuánto me creo ahora ese temor? (0-100)", "corta": "Me lo creo", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
+   {"id": "ansiedad", "etiqueta": "Ansiedad en el peor momento", "corta": "Ansiedad", "tipo": "escala", "min": 0, "max": 10},
+   {"id": "atencion_dentro", "etiqueta": "¿Cuánto estuve pendiente de mí mismo (cómo me veía, cómo sonaba)?", "corta": "Pendiente de mí", "tipo": "escala", "min": 0, "max": 10},
+   {"id": "conductas_seguridad", "etiqueta": "Lo que hice para que no se notara", "corta": "Conductas de seguridad", "tipo": "multiple", "opciones": ["Ensayar lo que iba a decir", "Evitar mirar a los ojos", "Hablar poco o muy rápido", "Esconder las manos o la cara", "Agarrarme a algo (móvil, vaso)", "Beber o tomar algo antes", "Ninguna"]},
+   {"id": "evitadas", "etiqueta": "Situaciones que evité esta semana", "corta": "Evitadas", "tipo": "numero", "min": 0},
+   {"id": "repaso", "etiqueta": "¿Cuánto le di vueltas antes o después?", "corta": "Repaso", "tipo": "escala", "min": 0, "max": 10}
+  ],
+  "mostrar": [
+   {"metrica": "entradas", "etiqueta": "Semanas registradas"},
+   {"metrica": "credibilidad_ultimo", "etiqueta": "Cuánto me creo el temor (última)"},
+   {"metrica": "evitadas_media", "etiqueta": "Situaciones evitadas por semana"}
+  ]
+ },
+ "A-SOC-ATT": {
+  "titulo": "Práctica de atención hacia fuera",
+  "subtitulo": "Un registro por práctica.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Practica llevar la atención fuera de ti: primero en situaciones tranquilas (sonidos, detalles de una calle), después en conversaciones (lo que dice la otra persona, su cara, lo que hay alrededor). No se trata de dejar de sentir nervios, sino de que no manden en dónde miras.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+   {"id": "donde", "etiqueta": "Dónde practiqué", "corta": "Dónde", "tipo": "opcion", "opciones": ["Situación tranquila, sin gente", "Con gente, sin hablar", "En una conversación", "En una situación que me da miedo"]},
+   {"id": "minutos", "etiqueta": "Minutos", "tipo": "numero", "min": 0},
+   {"id": "fuera_pct", "etiqueta": "¿Qué parte de mi atención estuvo fuera de mí? (0-100)", "corta": "Atención fuera", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
+   {"id": "ansiedad", "etiqueta": "Ansiedad", "tipo": "escala", "min": 0, "max": 10},
+   {"id": "note", "etiqueta": "Algo que noté fuera y que antes se me habría escapado", "corta": "Lo que noté", "tipo": "texto"}
+  ],
+  "mostrar": [
+   {"metrica": "dias_registrados", "etiqueta": "Días de práctica"},
+   {"metrica": "fuera_pct_media", "etiqueta": "Atención fuera de mí (media)", "sufijo": " %"}
+  ]
+ },
+ "A-SOC-EXP": {
+  "titulo": "Experimento social",
+  "subtitulo": "Poner a prueba lo que temes, sin tus conductas de seguridad.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Antes: escribe lo que crees que va a pasar y cuánto te lo crees. Durante: deja las conductas de seguridad que acordamos y pon la atención fuera. Después: apunta lo que pasó de verdad. No hace falta creerse el experimento: basta con hacerlo y mirar el resultado.\n- Si algo sale mal de verdad, apúntalo: lo vemos en la próxima sesión.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+   {"id": "situacion", "etiqueta": "Qué voy a hacer, cuándo y con quién", "corta": "Experimento", "tipo": "texto_largo", "requerido": true},
+   {"id": "prediccion", "etiqueta": "Qué creo que va a pasar (qué notarán, qué pensarán, qué harán)", "corta": "Predicción", "tipo": "texto_largo", "requerido": true},
+   {"id": "credibilidad", "etiqueta": "¿Cuánto me lo creo? (0-100)", "corta": "Antes", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
+   {"id": "dejo", "etiqueta": "Conductas de seguridad que voy a dejar", "corta": "Dejo", "tipo": "texto"},
+   {"id": "lo_hice", "etiqueta": "¿Lo hice?", "tipo": "si_no"},
+   {"id": "las_deje", "etiqueta": "¿Dejé de verdad esas conductas?", "corta": "Las dejé", "tipo": "opcion", "opciones": ["Sí, todas", "En parte", "No"]},
+   {"id": "que_paso", "etiqueta": "Qué pasó de verdad (lo que vi y oí, no lo que sentí)", "corta": "Qué pasó", "tipo": "texto_largo"},
+   {"id": "credibilidad_tras", "etiqueta": "¿Cuánto me creo ahora la predicción? (0-100)", "corta": "Después", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
+   {"id": "aprendo", "etiqueta": "Qué aprendo", "tipo": "texto"}
+  ],
+  "metricas_extra": [{"id": "pct_hechos", "tipo": "proporcion_si", "campo": "lo_hice"}],
+  "mostrar": [
+   {"metrica": "entradas", "etiqueta": "Experimentos registrados"},
+   {"metrica": "credibilidad_media", "etiqueta": "Me lo creía antes (media)"},
+   {"metrica": "credibilidad_tras_media", "etiqueta": "Me lo creo después (media)"}
+  ]
+ },
+ "A-SOC-PREV": {
+  "titulo": "Mi plan para seguir avanzando",
+  "subtitulo": "Lo terminamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Volver a sentir nervios en situaciones nuevas no es una recaída: es esperable. Este plan te ayuda a seguir haciendo lo que funciona y a notar a tiempo si vuelves a protegerte de más.",
+  "campos": [
+   {"id": "creia", "etiqueta": "Lo que creía antes sobre mí y los demás", "tipo": "texto_largo"},
+   {"id": "aprendi", "etiqueta": "Lo que he aprendido con los experimentos", "tipo": "texto_largo"},
+   {"id": "vigilar", "etiqueta": "Conductas de seguridad que tiendo a recuperar", "tipo": "texto_largo"},
+   {"id": "seguir", "etiqueta": "Experimentos que quiero seguir haciendo", "tipo": "texto_largo"},
+   {"id": "senales", "etiqueta": "Mis señales de aviso (vuelvo a evitar, a ensayar, a repasar)", "tipo": "texto_largo"},
+   {"id": "plan", "etiqueta": "Qué haré si aparecen", "tipo": "texto_largo"},
+   {"id": "como_volver", "etiqueta": "Cuándo pediré una sesión de refuerzo", "tipo": "texto_largo"}
+  ]
+ }
+}

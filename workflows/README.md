@@ -29,8 +29,9 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `08-burnout` | Síndrome de burnout | 15 | 69 |
 | `09-tept` | TEPT (EMDR como núcleo por defecto) | 14 | 60 |
 | `10-tag` | Ansiedad generalizada (TCC como núcleo) | 15 | 68 |
+| `11-ansiedad-social` | Ansiedad social (CT-SAD como núcleo) | 13 | 62 |
 
-Piezas: 63 apps y 44 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
+Piezas: 67 apps y 48 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 
 ## Cómo está organizado cada protocolo
 
