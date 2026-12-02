@@ -21,6 +21,7 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 | TAG | 1.1 | — | #13 (SHA `6d077c0`) | #17 (SHA `422dd15`, solo H7) | **Cerrado.** Las correcciones de H1–H6 están en `a0030dffb724d4b1cde07592fcc845ccb2b2354f`, sin verificación externa. No se pide tercera ronda |
 | Ansiedad social | 1.1 | — | #18 (SHA `9bfdcc1`, 7,3/10) | #19 (SHA `4e52cca`, 8,0/10) | **Cerrado** tras dos rondas. El residuo H03 (descripción del workflow de ACT) se corrigió después, sin pedir otra ronda |
 | Agorafobia | 1.1 | `b6e42020fef1aaa0990d11823eba543d515291aa` | #20 (SHA `1f59337`, 7,6/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #20, sobre el SHA indicado |
+| Fobia específica | 1 | `2d7ee1551222e9635dfbb48ffc8a24fad59f4304` | — | — | **Listo para auditoría inicial.** Ciclo completo subido de una vez: protocolo, Kit, workflow con piezas y manual |
 | Pánico, TOC, distimia, TLP, narcisista y anorexia | — | — | #1–#9 | — | Sin revisión pendiente. No auditar salvo que esta tabla lo pida |
 
 Nota: la auditoría inicial de ansiedad social (#18) se hizo sobre `9bfdcc1`, cuando este archivo lo marcaba «En construcción». Sus hallazgos se han aplicado igualmente. **Recordatorio: comprobar este archivo antes de abrir cualquier revisión.** La auditoría inicial de agorafobia (#20) también se hizo sobre un corte «En construcción» (`1f59337`).
