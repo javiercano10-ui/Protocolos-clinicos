@@ -2,6 +2,24 @@
 
 Copia del documento de Claude Docs: https://claude.ai/artifact/MKphzDtKURQsNgjaW8Lkqm
 
+## Cambios v1.1 tras la auditoría de Manus (issue #13)
+
+Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del 02/12/2026: favorable con modificaciones importantes, 7,4/10, sin críticos.
+
+**Importantes (antes de usar las reglas de cambio o informar resultados)**
+
+- **H1 · La revisión de las semanas 4-6 no obliga a cambiar.** C1 revisa seguridad, tendencia de síntomas, función, aprendizaje, tareas y dosis realmente recibida. Con progreso parcial (habilidades adquiridas, mejor función) se mantiene o ajusta la TCC aunque el GAD-7 aún no haya bajado 4 puntos. Se ofrece cambio a ACT o coordinación farmacológica ante estancamiento relevante, empeoramiento o preferencia informada, con el motivo registrado, nunca por una puntuación aislada. Si la línea base es baja, se anota que el umbral no informa (efecto suelo). ACT está disponible desde el inicio por preferencia, sin exigir que la TCC fracase.
+- **H2 · Recuperación local, no recuperación NHS.** «Recuperación» pasa a llamarse **salida del umbral GAD-7 (convención local)**: pasar de 8 o más a menos de 8. No es la recuperación conjunta de NHS Talking Therapies, que exige salir del caso en GAD-7 (< 8) y PHQ-9 (< 10). Si algún día se informa esa medida, se calculan ambas con sus denominadores y se identifica la versión del manual. Respuesta funcional y remisión por entrevista se registran aparte. **Se retira la recalibración con 30 pacientes:** basta el seguimiento asistencial; cualquier análisis propio sería exploratorio y opcional.
+- **H5 · Restricción del tiempo en cama.** Antes: cribado dirigido de apnea (derivación médica si se sospecha, sin esperar al calendario), riesgo ocupacional y conducción, trastorno bipolar y convulsiones. La entrevista psicológica no descarta apnea. Se adapta o demora la restricción cuando proceda y se revisan cada semana diario, somnolencia y seguridad. Se registran los componentes de TCC-I realmente aplicados; el tiempo disponible no equivale a una dosis validada.
+- **H7 · Trabajo durante la baja.** Durante una incapacidad temporal se trabajan planificación, habilidades y coordinación, no un trabajo efectivo graduado, hasta aclarar el alta o un marco válido con el responsable competente. Después, adaptaciones con prevención o la empresa si procede. No se promete un derecho a retorno parcial ni se atribuye toda la decisión al médico de familia.
+
+**Moderados**
+
+- **H3 · Medición y tiempo.** GAD-7 con marco de las últimas dos semanas, versión española y fuente registradas. Un cuestionario incompleto se registra como faltante, sin total ni ceros imputados. PHQ-9 cada sesión o cada dos, igual en prosa y Kit. Los criterios de este protocolo mandan sobre los cortes genéricos del catálogo. Medidas, núcleo y tarea ocupan 45-55 minutos: dos módulos activos no se hacen los dos en cada sesión; se alternan o se reserva una sesión, protegiendo el tiempo del núcleo.
+- **H4 · Programas completos frente a módulos breves.** La relajación aplicada es apoyo selectivo (se declara la adaptación y la práctica fuera de sesión); si se elige como alternativa nuclear, se declara el programa completo. Se identifica si se usa ACT o ABBT y con qué objetivos. Relajarse o eliminar pensamientos nunca es condición para exponerse a la incertidumbre. Dar información realista y empatía no es por sí mismo reaseguro ritual. Si ACT ya es el núcleo, no se suma M-EE.
+- **H6 · Fármaco y edad.** Se pide al prescriptor, para menores de 30 que empiezan un ISRS o IRSN, contacto a la semana y vigilancia semanal del riesgo durante el primer mes, según el plan individual. El psicólogo no prescribe. La duración de 6-12 meses es la recomendación española; NICE indica al menos un año si el fármaco es eficaz.
+- **Alta y reentrada.** El alta considera síntomas, función y decisión del paciente. El umbral de reentrada es una convención de apoyo, no una definición validada de recaída ni una obligación de volver. En M-EMDR, el SUD de una diana no es remisión del TAG.
+
 ## Cómo usar este protocolo
 
 Versión 1, hecha con la investigación avanzada del 2 de diciembre de 2026 y con las reglas de TLP v3.1, depresión mayor v1 y TEPT v1. Es un diseño operativo basado en guías (NICE CG113; Guía de Práctica Clínica del TAG en Atención Primaria del SNS, 2024) y ensayos, no un manual validado. Adultos, consulta privada, un terapeuta.
@@ -96,7 +114,7 @@ Reglas de puntuación: el total solo con todos los ítems; lo que falta no cuent
 | 1. Evaluación, formulación y psicoeducación | 1-2 | Diagnóstico, seguridad, línea base, formulación, elección del núcleo | — | Formulación compartida y línea base completa |
 | 2. Monitorización y tipos de preocupación | 1-2 | Registro diario; distinguir preocupación por problemas actuales (tipo 1) e hipotéticos (tipo 2) | M-RELAX o M-POS si impiden el trabajo | Clasifica sus preocupaciones en el registro |
 | 3. Incertidumbre y conductas de seguridad | 3-4 | Exposición a la incertidumbre en la vida diaria; experimentos con reafirmación, comprobación y sobrepreparación | — | 3 o más experimentos completados con la predicción contrastada |
-| Revisión semanas 4-6 | — | Respuesta: GAD-7 −4 o más | — | Sin respuesta: cambio a ACT o coordinación farmacológica |
+| Revisión semanas 4-6 | — | Respuesta: GAD-7 −4 o más | — | Progreso parcial: mantener o ajustar. Estancamiento, empeoramiento o preferencia: ofrecer ACT o coordinación farmacológica, con motivo registrado |
 | 4. Creencias sobre la preocupación | 1-2 | Creencias positivas («me protege») y negativas («es incontrolable») | M-POS, M-AC | Experimento de preocuparse menos sin las consecuencias temidas |
 | 5. Resolución de problemas y exposición a la preocupación | 2-4 | Tipo 1: resolución de problemas; tipo 2: exposición en imaginación al peor escenario | M-INS | Aplica los pasos de forma autónoma; exposición con aprendizaje registrado |
 | 6. Prevención de recaídas | 1-2 + seguimiento | Plan escrito; final espaciado | — | Plan acordado |
@@ -128,10 +146,10 @@ Frecuencia semanal al principio; quincenal y mensual al final. Ningún punto es 
 **Criterios de cambio** (criterios de NHS Talking Therapies, usados como convención local)
 
 - **Mejoría fiable:** GAD-7 baja 4 puntos o más sin empeoramiento fiable del PHQ-9 (6 puntos).
-- **Recuperación:** pasar de GAD-7 ≥ 8 a < 8. **Recuperación fiable:** recuperación más mejoría fiable.
+- **Salida del umbral GAD-7 (convención local, no recuperación NHS):** pasar de GAD-7 ≥ 8 a < 8. **Salida fiable:** salida del umbral más mejoría fiable.
 - **Empeoramiento fiable:** GAD-7 sube 4 o más.
 - **Respuesta en el protocolo:** mejoría fiable **y** mejora en algún objetivo funcional; si una mejora y otra empeora, **resultado mixto**.
-- El índice de cambio fiable propio queda pendiente de una DE clínica publicada; se recalculará con la DE de la consulta cuando haya 30 o más pacientes.
+- El índice de cambio fiable propio queda pendiente de una DE clínica publicada; no se recalibra con la casuística de la consulta.
 - **Remisión diagnóstica:** en entrevista, solo si cumplía el diagnóstico al empezar.
 
 **Revisión estructurada sin cambio** (C1 o C2). En este orden: seguridad; adherencia a registros y experimentos; conductas de seguridad no detectadas (reafirmación encubierta, búsquedas en internet); diseño del núcleo (tipo de preocupación bien clasificado); depresión o consumo; cambio a ACT; coordinación farmacológica.

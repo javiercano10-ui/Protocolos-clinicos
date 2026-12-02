@@ -1,6 +1,6 @@
 {
  "trastorno": "tag",
- "version": 1,
+ "version": "1.1",
  "nombre": "Trastorno de ansiedad generalizada",
  "codigo": [
   "F41.1 (CIE-10)",
@@ -133,7 +133,7 @@
    "emergencia": "112",
    "apoyo": "024"
   },
-  "antidepresivo_menor_25_o_riesgo": "pedir_revision_prescriptor_a_la_semana",
+  "antidepresivo_menor_30_o_riesgo": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1",
   "no_excluir_ni_derivar_por_etiqueta": true,
   "circuito_alertas": "comun_TLP_v3.1",
   "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
@@ -228,18 +228,20 @@
   ],
   "segunda": "pregabalina",
   "benzodiacepinas": "solo_crisis_corto_plazo",
-  "mantener_meses": [
-   6,
-   12
-  ],
-  "menores_30": "vigilancia_primer_mes",
+  "mantener_meses": "6_12_guia_espanola_NICE_al_menos_12_si_eficaz",
+  "menores_30": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1",
   "decide": "prescriptor_y_paciente"
  },
  "instrumentos": {
   "principal": {
    "id": "GAD-7",
    "ambito": "global",
-   "frecuencia": "cada_sesion"
+   "frecuencia": "cada_sesion",
+   "periodo": "ultimas_2_semanas",
+   "registrar": [
+    "version_espanola",
+    "fuente"
+   ]
   },
   "depresion": {
    "id": "PHQ-9",
@@ -459,7 +461,8 @@
     "relajacion_por_senal_en_real"
    ],
    "responsable": "clinico",
-   "evidencia": "NICE_equiparable_pierde_superioridad_sin_alto_sesgo"
+   "evidencia": "NICE_equiparable_pierde_superioridad_sin_alto_sesgo",
+   "nota": "apoyo_selectivo_no_condicion_para_exponerse"
   },
   {
    "id": "M-POS",
@@ -487,7 +490,14 @@
     "eficiencia_recuperada"
    ],
    "responsable": "clinico",
-   "evidencia": "extrapolacion"
+   "evidencia": "extrapolacion",
+   "precauciones": [
+    "apnea_derivacion_sin_esperar",
+    "conduccion_ocupacion_riesgo",
+    "bipolaridad",
+    "convulsiones"
+   ],
+   "revision": "semanal_diario_somnolencia_seguridad"
   },
   {
    "id": "M-EE",
@@ -501,7 +511,8 @@
     "acciones_hechas"
    ],
    "responsable": "clinico",
-   "evidencia": "tercera_ola_sin_mantenimiento_demostrado"
+   "evidencia": "tercera_ola_sin_mantenimiento_demostrado",
+   "no_si": "ACT_es_nucleo"
   },
   {
    "id": "M-AC",
@@ -583,16 +594,19 @@
   "tipo": "convencion_local_NHS_Talking_Therapies",
   "mejoria_fiable_GAD7": 4,
   "mejoria_fiable_PHQ9": 6,
-  "recuperacion": "GAD7_>=8_a_<8",
-  "recuperacion_fiable": "recuperacion_y_mejoria_fiable",
   "empeoramiento_fiable_GAD7": 4,
   "respuesta": "mejoria_fiable_y_mejora_funcional",
   "resultado_mixto": true,
-  "RCI_propio": "pendiente_DE_clinica_recalcular_con_30_pacientes",
+  "RCI_propio": "pendiente_DE_clinica_sin_recalibracion_local",
   "remision_diagnostica": {
    "metodo": "entrevista",
    "solo_si_completo_al_inicio": true
-  }
+  },
+  "salida_umbral_GAD7_local": "GAD7_>=8_a_<8",
+  "salida_umbral_fiable": "salida_y_mejoria_fiable",
+  "recuperacion_NHS_conjunta": "no_implementada_requiere_GAD7_<8_y_PHQ9_<10",
+  "faltantes": "sin_total_ni_ceros_imputados",
+  "precedencia": "criterios_TAG_sobre_cortes_genericos_catalogo"
  },
  "revision_sin_cambio": {
   "orden": [
@@ -610,7 +624,8 @@
    "GAD7_>=8_dos_semanas",
    "GAD7_+4_desde_alta"
   ],
-  "accion": "sesion_refuerzo"
+  "accion": "sesion_refuerzo",
+  "naturaleza": "convencion_de_apoyo_no_obligacion"
  },
  "checkpoints": [
   {
@@ -688,8 +703,10 @@
    "estado": "desactivada_hasta_simulaciones"
   },
   {
-   "si": "C1_sin_respuesta",
-   "accion": "cambio_ACT_o_farmaco"
+   "si": "C1_estancamiento_empeoramiento_o_preferencia",
+   "accion": "ofrecer_ACT_o_coordinacion_con_motivo_registrado",
+   "progreso_parcial": "mantener_o_ajustar",
+   "linea_base_baja": "registrar_efecto_suelo"
   },
   {
    "si": "tres_sesiones_sin_nucleo",
@@ -730,5 +747,6 @@
   "IFS_como_tratamiento",
   "tranquilizar_reafirmar",
   "benzodiacepinas_prolongadas"
- ]
+ ],
+ "max_modulos_activos_nota": "activos_no_simultaneos_alternar"
 }

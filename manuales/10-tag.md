@@ -2,6 +2,8 @@
 
 Copia del documento de Claude Docs: https://claude.ai/artifact/2gF4cNKKuwCFvVLTDRcdUn
 
+> **Versión 1.1 (auditoría de Manus, issue #13).** La revisión de las semanas 4-6 no obliga a cambiar: con progreso parcial se mantiene o ajusta la TCC, y se ofrece ACT o fármaco ante estancamiento, empeoramiento o preferencia, con motivo registrado. «Recuperación» pasa a «salida del umbral GAD-7 (convención local)», distinta de la recuperación conjunta NHS; se retira la recalibración con 30 pacientes. La restricción de sueño lleva cribado de apnea y precauciones; en baja no se indica trabajo graduado sin aclarar el alta; vigilancia del fármaco en menores de 30. Detalle en la sección «Cambios v1.1» del protocolo.
+
 ## 1. Para qué sirve y cómo leerlo
 
 Este manual explica, técnica por técnica, el protocolo de TAG: de dónde viene cada pieza, por qué se espera que funcione, cómo se hace en sesión y qué tarea del workflow sale de ella. **No sustituye a la formación ni a la supervisión.** Lo pendiente de verificar en el protocolo sigue pendiente aquí.
@@ -164,7 +166,7 @@ En la revisión de la semana 5, el GAD-7 solo ha bajado 2 puntos. La revisión e
 
 ### Cierre · Ana, 29 años, estudiante de oposiciones
 
-Tras 13 sesiones, el GAD-7 pasa de 14 a 6 (recuperación fiable) y estudia con un horario sin repasar en bucle. Plan de prevención con la fecha del examen como situación de riesgo. A los 3 meses, GAD-7 de 9 dos semanas seguidas: sesión de refuerzo.
+Tras 13 sesiones, el GAD-7 pasa de 14 a 6 (salida fiable del umbral, convención local) y estudia con un horario sin repasar en bucle. Plan de prevención con la fecha del examen como situación de riesgo. A los 3 meses, GAD-7 de 9 dos semanas seguidas: sesión de refuerzo.
 
 ## 6. Seguridad y coordinación
 
