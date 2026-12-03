@@ -1,0 +1,407 @@
+{
+ "protocolo": "15-insomnio",
+ "version": "1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Insomnio",
+ "protocolo_ref": "protocolos/15-insomnio.md",
+ "notas": "Reutiliza el diario y las pautas del módulo M-INS (A-MOD-INS, D-MOD-INS), ampliados con somnolencia, aviso de seguridad y fármacos; y los módulos compartidos (experimentos, ACT, rumiación, depresión). Menos es más: una pieza nueva por semana más el diario. Las cifras del horario de sueño se pautan solo en sesión.",
+ "workflows_trazo": [
+  {
+   "nombre": "IN · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9 e historia breve. El ISI va en papel en sesión hasta tener licencia para Trazo.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-01",
+     "titulo": "Cómo funcionan las tareas entre sesiones"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-07",
+     "titulo": "Antes de empezar: tu historia en breve"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · Diario de sueño (10 semanas)",
+   "descripcion": "Diario de sueño en paralelo, una entrada cada mañana. Las dos primeras semanas son la línea base. Incluye somnolencia y la pregunta de seguridad (adormilarse en una tarea de riesgo), que muestra el aviso en el momento.",
+   "cuando_asignar": "en_C0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · línea base"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · línea base, semana 2"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · semana 3"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · semana 4"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · semana 5"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · semana 6"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · semana 7"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · semana 8"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · semana 9"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · semana 10"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · 1 · Entender el insomnio y tu horario de sueño",
+   "descripcion": "Fases 1 y 2: modelo del insomnio, pautas para la cama y el horario de sueño. Las cifras del horario se pautan solo en sesión.",
+   "cuando_asignar": "al_terminar_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-INS-01",
+     "titulo": "Qué mantiene el insomnio y cómo vamos a trabajarlo"
+    },
+    {
+     "tipo": "documento",
+     "delay_dias": 7,
+     "pieza": "D-INS-02",
+     "titulo": "Tu horario de sueño: cómo funciona y cómo cuidarte mientras dura"
+    },
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-INS",
+     "titulo": "Pautas para la cama y el sueño"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · 2 · Pensamientos y esfuerzo por dormir",
+   "descripcion": "Fase 3: creencias sobre el sueño, experimentos y soltar el esfuerzo.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-INS-03",
+     "titulo": "Pensamientos sobre el sueño y el esfuerzo por dormir"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EXP",
+     "titulo": "Experimento conductual"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EXP",
+     "titulo": "Experimento conductual"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · 3 · Prevención de recaídas",
+   "descripcion": "Fase 4: tarjeta de noches malas y plan escrito.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-INS-04",
+     "titulo": "Noches malas: qué hacer al día siguiente"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-INS-PREV",
+     "titulo": "Mi plan para seguir durmiendo bien"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · Seguimiento 6 meses",
+   "descripcion": "Tras el alta: una semana de diario al mes, a los 3 y a los 6 meses, y revisión de señales de aviso a los 6 meses. El ISI, en papel, en las sesiones de refuerzo.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-04",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 30,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · una semana al mes"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 60,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · una semana a los 3 meses"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 90,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño · una semana a los 6 meses"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · Ruta breve · Insomnio reciente",
+   "descripcion": "Insomnio de corta duración: pautas, no compensar y diario. Si sigue más de 4 semanas, pasar a los workflows del núcleo.",
+   "cuando_asignar": "insomnio_corta_duracion",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-INS",
+     "titulo": "Pautas para la cama y el sueño"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    },
+    {
+     "tipo": "documento",
+     "delay_dias": 7,
+     "pieza": "D-INS-04",
+     "titulo": "Noches malas: qué hacer al día siguiente"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · ACT-I · Núcleo alternativo",
+   "descripcion": "Restricción contraindicada o no tolerada, o evitación experiencial marcada. Menos remisión que la TCC-I. Sustituye a «IN · 2»; el diario y las pautas para la cama siguen.",
+   "cuando_asignar": "al_elegir_ACT-I",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EE",
+     "titulo": "Hacer lo que importa aunque haya malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · M-HIP · Pastillas para dormir",
+   "descripcion": "Hipnóticos o benzodiacepinas de uso habitual. La pauta de reducción la decide el médico; las noches con fármaco se anotan en el diario.",
+   "cuando_asignar": "al_activar_M-HIP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-INS-HIP",
+     "titulo": "Dejar las pastillas para dormir con tu médico"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · M-PREOC · Preocupación nocturna",
+   "descripcion": "Preocupación o rumiación nocturna que sigue alta tras 3-4 semanas de núcleo.",
+   "cuando_asignar": "al_activar_M-PREOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-RUM",
+     "titulo": "Del «¿por qué?» al «¿qué hago ahora?»"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-RUM",
+     "titulo": "Registro de rumiación o preocupación"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-RUM",
+     "titulo": "Registro de rumiación o preocupación"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · M-DEP · Depresión",
+   "descripcion": "PHQ-9 de 10 o más: activación conductual junto al núcleo.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-ACT",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-ACT",
+     "titulo": "Registro de actividad y ánimo"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 en C1, alta o si hay comorbilidad."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "diario",
+   "tipo": "app",
+   "pieza": "A-MOD-INS",
+   "descripcion": "Diario de sueño suelto (reentrada o mini-ventana)."
+  },
+  {
+   "id": "noches_malas",
+   "tipo": "documento",
+   "pieza": "D-INS-04",
+   "descripcion": "Tarjeta de noches malas suelta."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "ISI",
+   "motivo": "Licencia de Mapi Research Trust para software comercial; gratis para el clínico individual (verificar)",
+   "uso": "Papel en C0, C1, C2 y refuerzos"
+  },
+  {
+   "id": "Epworth",
+   "motivo": "Mapi, siempre con licencia",
+   "uso": "Papel solo con licencia; mientras tanto, ítems de somnolencia del diario"
+  },
+  {
+   "id": "AIS, PSQI, DBAS-16, PSAS, GSES, FIRST",
+   "motivo": "PSQI con licencia comercial de Pittsburgh; el resto sin titular verificado",
+   "uso": "Papel, opcional, solo con permiso"
+  },
+  {
+   "id": "STOP-Bang",
+   "motivo": "Licencia de University Health Network para software",
+   "uso": "Cribado con preguntas propias en sesión"
+  },
+  {
+   "id": "WSAS",
+   "motivo": "Permiso pendiente",
+   "uso": "Papel solo con permiso"
+  },
+  {
+   "id": "Horario de sueño (ventana)",
+   "motivo": "Se pauta solo en sesión con el diario",
+   "uso": "Kit, en sesión"
+  },
+  {
+   "id": "M-REL, M-CIRC, M-BIP, M-TEPT",
+   "motivo": "Trabajo en sesión o por el protocolo de TEPT",
+   "uso": "Sin piezas nuevas"
+  },
+  {
+   "id": "Carta al médico (M-HIP)",
+   "motivo": "Coordinación del clínico con permiso del paciente",
+   "uso": "Fase 1"
+  }
+ ]
+}

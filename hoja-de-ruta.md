@@ -48,7 +48,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] Ansiedad por enfermedad
   - [x] Investigación avanzada hecha el 2 de diciembre
   - [x] Protocolo v1 (TCC con exposición y prevención de respuesta como núcleo, ACT alternativa, ISRS vía médica paralela), workflow y manual del protocolo
-- [ ] Insomnio
+- [x] Insomnio
+  - [x] Investigación avanzada hecha el 3 de diciembre
+  - [x] Protocolo v1 (TCC-I multicomponente como núcleo, ACT-I alternativa, ruta breve, retirada de hipnóticos coordinada), workflow y manual del protocolo
 - [ ] Duelo prolongado
 - [ ] Adaptativo
 - [x] Síndrome de burnout (CIE-11 QD85: fenómeno ocupacional, no trastorno mental; diferenciar de depresión y adaptativo)
@@ -129,3 +131,5 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Workflow de fobia específica (workflows/13): 9 workflows, 3 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 - [ ] Ansiedad por enfermedad: pedir permiso del SHAI-18 a Salkovskis (original) y al grupo de Belloch (versión española), para papel y para Trazo; verificar licencias de Whiteley, CSS-12, SSD-12, SSS-8 y HAPYS; preparar la carta tipo al médico de referencia; identificar en la Región de Murcia un grupo de MBCT o ACT
 - [ ] Workflow de ansiedad por enfermedad (workflows/14): 12 workflows, 5 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes. Tests en Trazo: solo PHQ-9 y PHQ-15, que ya están
+- [ ] Insomnio: licencia de Mapi para ISI y Epworth en Trazo (o mantener papel); verificar condiciones de uso clínico individual del ISI; licencias de AIS, PSQI y STOP-Bang; leer la guía práctica de TCC-I de la SES y la Alianza por el Sueño (2026); preparar la carta tipo al médico para la retirada de hipnóticos
+- [ ] Workflow de insomnio (workflows/15): 11 workflows, 5 documentos y 1 app nuevos; el diario de sueño compartido (A-MOD-INS) y sus pautas (D-MOD-INS) se ampliaron con somnolencia y aviso de seguridad, lo que cambia también los workflows 07-10; revisar su texto clínico antes de usarlo con pacientes

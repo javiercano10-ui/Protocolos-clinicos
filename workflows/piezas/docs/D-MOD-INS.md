@@ -15,6 +15,10 @@ El insomnio suele mantenerse por hábitos que tienen sentido a corto plazo (qued
 
 Algunas técnicas, como ajustar el tiempo que pasas en la cama, se pautan **solo en sesión**, a partir de tu diario de sueño, y no son adecuadas para todo el mundo. No las apliques por tu cuenta.
 
+## Si tienes mucho sueño de día
+
+Al principio es normal notar más sueño. Si te cuesta mantenerte despierto, **no conduzcas ni hagas tareas peligrosas**, apúntalo en el diario y coméntalo: ajustaremos la pauta.
+
 ## Paciencia
 
 Las primeras semanas pueden ser algo más duras antes de mejorar. Rellena el diario cada mañana: es lo que nos permite ajustar.

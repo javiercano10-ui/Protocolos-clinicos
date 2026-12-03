@@ -62,7 +62,7 @@ El registro de energía corre en paralelo (workflow propio asignado a la vez que
 | A-BRN-PREV | Mi plan para no volver a quemarme | App (ficha) | lo_aprendido, limites_carga, rutinas, senales, plan_por_senal, situaciones_riesgo, como_volver |
 | D-COM-04 | Tu seguimiento: qué recibirás y cuándo | Documento | — |
 | A-COM-05 | Revisión de mis señales de aviso | App (ficha) | como_estoy, senales_presentes, cuales, plan_usado, pensar_hacerme_dano, quiero_cita |
-| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos |
+| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos, somnolencia, adormilado_riesgo, farmaco_alcohol |
 | D-MOD-INS | Pautas para la cama y el sueño | Documento | — |
 | D-BRN-05 | Poner límites y decir que no | Documento | — |
 | A-BRN-LIM | Registro de límites | App (entradas) | fecha, situacion, que_hice, temia, paso, malestar, lo_puse |

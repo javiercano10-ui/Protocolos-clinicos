@@ -62,7 +62,7 @@ El PHQ-9 de cada sesión va como asignación suelta hasta que Trazo permita test
 | A-MOD-RUM | Registro de rumiación o preocupación | App (entradas) | fecha, minutos, disparador, tema, tipo_pregunta, paso_concreto, lo_corte |
 | D-MOD-ANH | Saborear: entrenar la atención a lo bueno | Documento | — |
 | A-MOD-ANH | Saborear y notar lo bueno | App (entradas) | fecha, momento, como_lo_saboree, placer, gratitud, gesto |
-| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos |
+| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos, somnolencia, adormilado_riesgo, farmaco_alcohol |
 | D-MOD-INS | Pautas para la cama y el sueño | Documento | — |
 | D-MOD-AC | La voz crítica y la voz que cuida | Documento | — |
 | A-MOD-AC | Responder como a un amigo | App (entradas) | situacion, lo_que_me_dije, como_me_senti, lo_que_diria_a_un_amigo, tarea_bloqueada, tarea_hecha, interferencia |

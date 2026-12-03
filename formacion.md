@@ -51,6 +51,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de agorafobia ([enlace](https://claude.ai/artifact/W3vFkimKLMrWjpjHhZaGoz); en el repositorio, `manuales/12-agorafobia.md`)
 - [x] Manual del protocolo de fobia específica ([enlace](https://claude.ai/artifact/LyjaQk6yiP2ZMMQztcwdxZ); en el repositorio, `manuales/13-fobia-especifica.md`)
 - [x] Manual del protocolo de ansiedad por enfermedad ([enlace](https://claude.ai/artifact/Q2BkFa4T9bbpDzbViSeV6W); en el repositorio, `manuales/14-ansiedad-por-enfermedad.md`)
+- [x] Manual del protocolo de insomnio ([enlace](https://claude.ai/artifact/LtvhBkSu9RTzyq7YxKW73a); en el repositorio, `manuales/15-insomnio.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -178,6 +179,17 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Eilenberg y colaboradores (2016), ACT en grupo para ansiedad por la salud grave, *Psychological Medicine* (núcleo alternativo; no se localizó manual publicado)
 - [ ] Willson y Veale, *Overcoming Health Anxiety* (Robinson, 2009; 2.ª ed. 2022) (autoayuda para pacientes, en inglés)
 - Formación acreditada: no se localizó formación específica en España; no es requisito del protocolo. No se encontraron traducciones al castellano de estos libros.
+
+### Insomnio
+
+- [x] Manual del protocolo de insomnio (formación propia)
+- [ ] Edinger y Carney, *Overcoming Insomnia: A Cognitive-Behavioral Therapy Approach, Therapist Guide*, 2.ª ed. (Oxford University Press, 2014) (núcleo)
+- [ ] Manber y Carney, *Treatment Plans and Interventions for Insomnia: A Case Formulation Approach* (Guilford, 2015) (núcleo e insomnio comórbido)
+- [ ] Baglioni, Espie y Riemann (eds.), *Cognitive-Behavioural Therapy for Insomnia (CBT-I) Across the Life Span* (Wiley, 2022) (formatos, comorbilidad, insomnio agudo)
+- [ ] Perlis, Jungquist, Smith y Posner, *Cognitive Behavioral Treatment of Insomnia: A Session-by-Session Guide* (Springer, 2005; editorial y edición por verificar) (núcleo sesión a sesión)
+- [ ] SES y Alianza por el Sueño, *Guía práctica de terapia cognitivo-conductual para el insomnio crónico* (2026) (lectura prioritaria en castellano)
+- [ ] Guía europea de insomnio 2023 (Riemann y colaboradores, *Journal of Sleep Research*) (marco de guías)
+- [ ] Formación acreditada recomendada, no obligatoria: curso de la European Academy for CBT-I (ESRS), nivel básico; comprobar si hay ediciones en España o en línea
 
 ## Formación transversal de los módulos compartidos
 

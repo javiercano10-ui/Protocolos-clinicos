@@ -20,7 +20,8 @@
     "tlp",
     "tnp",
     "anorexia",
-    "ansiedad_por_enfermedad"
+    "ansiedad_por_enfermedad",
+    "insomnio"
    ]
   },
   {
@@ -318,7 +319,8 @@
    "protocolos": [
     "11-ansiedad-social",
     "12-agorafobia",
-    "14-ansiedad-por-enfermedad"
+    "14-ansiedad-por-enfermedad",
+    "15-insomnio"
    ]
   },
   {
@@ -487,7 +489,11 @@
    "id": "isi",
    "nombre": "ISI",
    "ambito": "fuera",
-   "licencia": "Mapi Research Trust"
+   "licencia": "© Charles M. Morin, distribuido por Mapi Research Trust. Gratis para el clínico individual (verificar); licencia y tarifa para software comercial",
+   "protocolos": [
+    "15-insomnio"
+   ],
+   "uso": "Papel en sesión; fuera de Trazo hasta tener licencia"
   },
   {
    "id": "bdi-ii",
@@ -714,6 +720,86 @@
    "uso": "Papel solo con permiso",
    "protocolos": [
     "14-ansiedad-por-enfermedad"
+   ]
+  },
+  {
+   "id": "epworth",
+   "nombre": "Escala de somnolencia de Epworth (ESS; Johns)",
+   "ambito": "pendiente",
+   "licencia": "Mapi Research Trust en nombre de la familia Johns; siempre con licencia",
+   "uso": "Papel solo con licencia",
+   "protocolos": [
+    "15-insomnio"
+   ]
+  },
+  {
+   "id": "ais",
+   "nombre": "Escala de insomnio de Atenas (AIS; Soldatos 2000)",
+   "ambito": "pendiente",
+   "licencia": "Titular de licencia no localizado; validación española de Gómez-Benito, Ruiz y Guilera (2011)",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "15-insomnio"
+   ]
+  },
+  {
+   "id": "psqi",
+   "nombre": "Índice de calidad de sueño de Pittsburgh (PSQI; Buysse 1989)",
+   "ambito": "pendiente",
+   "licencia": "© Universidad de Pittsburgh; gratis no comercial; licencia para uso comercial",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "15-insomnio"
+   ]
+  },
+  {
+   "id": "dbas-16",
+   "nombre": "DBAS-16 (creencias sobre el sueño; Morin 2007)",
+   "ambito": "pendiente",
+   "licencia": "Copyright no aclarado; contactar con Morin; sin validación española",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "15-insomnio"
+   ]
+  },
+  {
+   "id": "psas",
+   "nombre": "Pre-Sleep Arousal Scale (PSAS; Nicassio 1985)",
+   "ambito": "pendiente",
+   "licencia": "Titular no localizado",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "15-insomnio"
+   ]
+  },
+  {
+   "id": "gses",
+   "nombre": "Glasgow Sleep Effort Scale (GSES; Broomfield y Espie 2005)",
+   "ambito": "pendiente",
+   "licencia": "En el catálogo de Mapi; condiciones no verificadas",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "15-insomnio"
+   ]
+  },
+  {
+   "id": "first",
+   "nombre": "Ford Insomnia Response to Stress Test (FIRST; Drake 2004)",
+   "ambito": "pendiente",
+   "licencia": "Titular no localizado",
+   "uso": "Papel solo con permiso",
+   "protocolos": [
+    "15-insomnio"
+   ]
+  },
+  {
+   "id": "stop-bang",
+   "nombre": "STOP-Bang (cribado de apnea; Chung 2008)",
+   "ambito": "pendiente",
+   "licencia": "University Health Network; licencia para uso no académico o integración en software",
+   "uso": "Cribado con preguntas propias; el cuestionario solo con licencia",
+   "protocolos": [
+    "15-insomnio"
    ]
   }
  ]

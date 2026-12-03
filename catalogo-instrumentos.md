@@ -264,6 +264,19 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | M-FAM · Familia y reafirmación | Reafirmación diaria de convivientes | — | Módulo |
 | M-INT · Exposición interoceptiva | Miedo a las sensaciones o pánico comórbido | — | Módulo (del protocolo de pánico) |
 
+**Añadidos desde el protocolo de insomnio**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| ISI (Morin) | Principal: C0, C1, alta y refuerzos | Mapi Research Trust: gratis para el clínico individual (verificar); licencia y tarifa para software comercial | Papel en sesión; fuera de Trazo hasta licencia |
+| Diario de sueño propio (A-MOD-INS), ampliado con somnolencia, aviso de seguridad y fármacos | Conducta y síntomas noche a noche | Propio; no copia el Consensus Sleep Diary (uso comercial con permiso de Carney) | Privado (Trazo) |
+| Epworth | Somnolencia durante la ventana | Mapi; siempre con licencia | Papel con licencia; mientras tanto, ítems del diario |
+| AIS, PSQI, DBAS-16, PSAS, GSES, FIRST | Opcionales | PSQI con licencia comercial de Pittsburgh; resto sin titular verificado | Papel solo con permiso |
+| STOP-Bang | Cribado de apnea | University Health Network; licencia para software | Preguntas propias en sesión |
+| M-HIP · Retirada de hipnóticos | Uso habitual de hipnóticos | — | Módulo (coordinado con el médico) |
+| M-CIRC · Ritmo circadiano; M-BIP · Insomnio en bipolar; M-REL · Relajación aplicada | Fase retrasada o turnos; bipolar; tensión física alta | — | Módulos |
+| M-INS (actualizado) | Versión corta dentro de otros protocolos; mismas reglas de seguridad de la ventana; escalada al protocolo de insomnio con ISI ≥ 15 o si persiste 4 semanas | — | Módulo |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.

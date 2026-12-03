@@ -1,0 +1,45 @@
+{
+ "A-INS-PREV": {
+  "titulo": "Mi plan para seguir durmiendo bien",
+  "subtitulo": "Lo terminamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Las noches malas vuelven de vez en cuando; le pasa a todo el mundo. Este plan te ayuda a que una mala racha no se convierta otra vez en insomnio.",
+  "campos": [
+   {
+    "id": "aprendido",
+    "etiqueta": "Lo que he aprendido sobre mi sueño",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "horario",
+    "etiqueta": "Mi hora de levantarme y mi horario de sueño de ahora",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (por ejemplo, alargar el tiempo en la cama, volver a las siestas o a la pastilla)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "detonantes",
+    "etiqueta": "Momentos en los que puede volver (estrés, viajes, enfermedad, cambios en casa)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "noches_malas",
+    "etiqueta": "Qué haré después de una noche mala",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "racha",
+    "etiqueta": "Qué haré si tengo varias noches malas seguidas",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "como_volver",
+    "etiqueta": "Cuándo pediré una sesión de refuerzo",
+    "tipo": "texto_largo"
+   }
+  ]
+ }
+}

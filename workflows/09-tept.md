@@ -62,7 +62,7 @@ EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manua
 | A-MOD-DBT | Registro de conductas y habilidades | App (entradas) | fecha, emocion, intensidad, impulso, conductas, ideacion, habilidad, me_ayudo |
 | A-TEPT-PES | Registro de pesadillas | App (entradas) | fecha, pesadilla, intensidad, desperte, ensayo, nota |
 | D-TEPT-04 | Pesadillas: cambiar el guion | Documento | — |
-| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos |
+| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos, somnolencia, adormilado_riesgo, farmaco_alcohol |
 | D-MOD-INS | Pautas para la cama y el sueño | Documento | — |
 | D-MOD-AC | La voz crítica y la voz que cuida | Documento | — |
 | A-MOD-AC | Responder como a un amigo | App (entradas) | situacion, lo_que_me_dije, como_me_senti, lo_que_diria_a_un_amigo, tarea_bloqueada, tarea_hecha, interferencia |

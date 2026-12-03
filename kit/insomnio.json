@@ -1,0 +1,824 @@
+{
+ "trastorno": "insomnio",
+ "version": "1",
+ "nombre": "Insomnio",
+ "codigo": [
+  "F51.0 / G47.0 (CIE-10)",
+  "7A00 insomnio crónico y 7A01 insomnio de corta duración (CIE-11)",
+  "F51.01 (DSM-5-TR, trastorno de insomnio; código CIE-10-MC)"
+ ],
+ "codigos_verificar": true,
+ "subtipos": [
+  "episodico",
+  "persistente",
+  "recurrente",
+  "con_comorbilidad_mental",
+  "con_comorbilidad_medica",
+  "con_otro_trastorno_del_sueno"
+ ],
+ "investigacion": "investigacion_avanzada_3_dic_2026",
+ "poblacion": {
+  "edad": "adultos",
+  "ambito": "ambulatorio_privado_presencial_u_online",
+  "terapeutas": 1
+ },
+ "asignacion": {
+  "decide": "clinico",
+  "por": "encaje_clinico",
+  "requiere_diagnostico_completo": false,
+  "estado_diagnostico": [
+   "completo",
+   "subumbral",
+   "pendiente_de_aclarar"
+  ],
+  "registrar": [
+   "estado_diagnostico",
+   "motivo_encaje",
+   "subtipo"
+  ],
+  "kit_propone_salida_por_criterios_no_cumplidos": false,
+  "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+  "remision_diagnostica_solo_si_completo_al_inicio": true,
+  "sistema_diagnostico": {
+   "registrar": "DSM-5-TR_o_CIE-11",
+   "remision_mismo_sistema": true
+  },
+  "encaje": [
+   {
+    "si": "trastorno_de_insomnio_o_insomnio_cronico_solo_o_comorbido",
+    "protocolo": "insomnio"
+   },
+   {
+    "si": "insomnio_corta_duracion",
+    "protocolo": "insomnio",
+    "version": "ruta_breve_1_2_sesiones"
+   },
+   {
+    "si": "insomnio_dentro_de_otro_protocolo_ISI_<15",
+    "accion": "M-INS_del_otro_protocolo"
+   },
+   {
+    "si": "insomnio_dentro_de_otro_protocolo_ISI_>=15_o_persiste_4_semanas_tras_tratar_lo_principal",
+    "protocolo": "insomnio",
+    "version": "escalada_desde_M-INS"
+   }
+  ],
+  "derivaciones_por_encaje": [
+   {
+    "si": "sospecha_apnea_piernas_inquietas_narcolepsia_parasomnia_riesgo_circadiano",
+    "accion": "medico_de_familia_o_unidad_de_sueno_antes_de_restringir"
+   },
+   {
+    "si": "depresion_con_riesgo_mania_psicosis",
+    "accion": "su_protocolo_o_psiquiatria_primero"
+   },
+   {
+    "si": "pesadillas_principal",
+    "protocolo": "pesadillas_pendiente"
+   }
+  ]
+ },
+ "precedencia": {
+  "sobre": "catalogo_instrumentos",
+  "campos": [
+   "principal",
+   "modalidad",
+   "cadencia",
+   "criterios",
+   "alertas"
+  ],
+  "no_importar": [
+   "alerta_inmediata_item9_catalogo",
+   "criterios_genericos_cambio_fiable_catalogo"
+  ]
+ },
+ "decisiones": {
+  "modo": "propuesta_pendiente_aprobacion_clinica",
+  "registrar": [
+   "motivo",
+   "aprobado_por",
+   "fecha_revision"
+  ],
+  "excepcion_seguridad": true
+ },
+ "derecho_a_parar": {
+  "en_cualquier_momento": true,
+  "sesion_cierre_obligatoria": false,
+  "ofrecer": [
+   "sesion_final_opcional",
+   "informe_con_plan_seguridad_y_como_volver"
+  ],
+  "dentro_de_un_ejercicio": true,
+  "somnolencia_amplia_ventana": true
+ },
+ "seguridad": {
+  "estratificacion_por_escalas": false,
+  "formulacion_riesgo_cada_valoracion": true,
+  "preguntar_directo": [
+   "ideacion",
+   "intencion",
+   "planes",
+   "intentos",
+   "autolesion",
+   "acceso_medios_incluida_medicacion",
+   "consumo",
+   "agitacion_inicio_antidepresivo",
+   "psicosis",
+   "hipomania",
+   "riesgo_a_otros",
+   "hijos_a_cargo"
+  ],
+  "item9_PHQ9": {
+   "si": "> 0",
+   "accion": "valoracion_misma_sesion",
+   "es_puntuacion_riesgo": false,
+   "cero_descarta": false
+  },
+  "plan_seguridad": {
+   "modelo": "Stanley_Brown",
+   "cuando": "primera_sesion_si_ideacion_o_autolesion",
+   "incluye_medicacion_en_casa": true
+  },
+  "tras_autolesion": {
+   "si_preocupacion_persistente": {
+    "seguimiento_max_horas": 48,
+    "desde": "evaluacion_psicosocial",
+    "fuente": "NICE_NG225"
+   },
+   "atencion_fisica_urgente": "la_necesaria_112_si_procede",
+   "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
+   "urgencia_no_espera_48h": true
+  },
+  "recursos": {
+   "emergencia": "112",
+   "apoyo": "024"
+  },
+  "no_excluir_ni_derivar_por_etiqueta": true,
+  "circuito_alertas": "comun_TLP_v3.1",
+  "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
+  "consentimiento": [
+   "diagnostico_y_estado",
+   "alternativas_ACT-I_menos_remision_farmacos_via_medica",
+   "mas_somnolencia_primeras_semanas",
+   "regla_de_parada",
+   "que_hace_el_kit",
+   "duracion_estimada",
+   "resultado_no_garantizado",
+   "derecho_a_parar"
+  ],
+  "deterioro_no_espera_umbral": true,
+  "farmacos": "el_psicologo_no_pauta_ni_retira_reduccion_por_carta_al_medico",
+  "registro_efectos_adversos": [
+   "somnolencia_que_interfiere_o_episodio_en_tarea_riesgo",
+   "hipomania",
+   "aumento_ansiedad_o_animo_bajo",
+   "caidas_nocturnas",
+   "abandono_con_motivo"
+  ],
+  "insomnio_factor_de_riesgo_suicida": true,
+  "cribado_antes_de_restringir": [
+   "apnea",
+   "piernas_inquietas",
+   "narcolepsia",
+   "parasomnias_riesgo",
+   "ritmo_circadiano_turnos",
+   "causas_medicas_y_farmacos"
+  ],
+  "stop_bang": "solo_con_licencia_UHN",
+  "contraindicaciones_restriccion_estricta": [
+   "bipolar",
+   "epilepsia_no_controlada",
+   "parasomnias",
+   "apnea_no_tratada_o_somnolencia_excesiva",
+   "conduccion_profesional_maquinaria_trabajo_riesgo"
+  ],
+  "precaucion_compresion_minimo_mas_alto": [
+   "embarazo",
+   "posparto",
+   "mayores_riesgo_caidas",
+   "dolor_con_fatiga"
+  ],
+  "somnolencia": {
+   "control": "semanal_en_diario",
+   "regla_parada": [
+    "adormilarse_conduciendo_o_tarea_riesgo",
+    "somnolencia_en_aumento"
+   ],
+   "accion": "ampliar_ventana_y_revisar",
+   "aconsejar_no_conducir_con_somnolencia": true
+  }
+ },
+ "nucleo": {
+  "por_defecto": "TCC-I_multicomponente",
+  "modelo": "3P_Spielman_presion_y_ritmo",
+  "componentes": [
+   "restriccion_o_compresion",
+   "control_de_estimulos",
+   "reestructuracion_cognitiva",
+   "procesos_aceptacion",
+   "higiene_solo_recordatorio_breve"
+  ],
+  "relajacion": "modulo_opcional",
+  "dominado_por_Javier": true,
+  "formatos": [
+   {
+    "id": "estandar",
+    "sesiones": [
+     4,
+     8
+    ],
+    "semanas": [
+     6,
+     10
+    ]
+   },
+   {
+    "id": "breve",
+    "sesiones": [
+     1,
+     4
+    ],
+    "si": [
+     "leve",
+     "corta_duracion",
+     "poca_disponibilidad"
+    ]
+   },
+   {
+    "id": "ruta_corta_duracion",
+    "sesiones": [
+     1,
+     2
+    ]
+   }
+  ],
+  "intensivo": "fuera",
+  "alternativas": [
+   {
+    "id": "ACT-I",
+    "lugar": "nucleo_alternativo",
+    "si": [
+     "restriccion_contraindicada_o_no_tolerada",
+     "evitacion_experiencial_marcada"
+    ],
+    "respaldo": "metaanalisis_ISI_similar_menos_remision",
+    "equivalente_a_nucleo": false
+   }
+  ],
+  "via_paralela": {
+   "id": "farmacos",
+   "decide": "medico",
+   "nota": "guia_europea_2023_hipnoticos_y_daridorexant_<=4_semanas",
+   "medicado_al_inicio": "TCC-I_sin_exigir_retirada"
+  }
+ },
+ "ventana": {
+  "base": "diario_1_2_semanas",
+  "tts": "tiempo_en_cama-latencia-despierto_noche-despierto_antes_de_levantarse",
+  "eficiencia": "tts/tiempo_en_cama*100",
+  "inicial": "tts_medio",
+  "minimo_horas": 5,
+  "minimo_mayores_riesgo_o_compresion": [
+   5.5,
+   6
+  ],
+  "bipolar": "M-BIP",
+  "hora_levantarse_fija_7_dias": true,
+  "ajuste_semanal": {
+   ">=90 (>=85 mayores)": "+15_30_min",
+   "85_90": "mantener",
+   "<85": "-15_30_min_sin_bajar_del_minimo"
+  },
+  "compresion": "-15_30_min_por_semana_hacia_tts",
+  "siestas": "fuera_salvo_mayores_o_riesgo_corta_antes_15h_registrada",
+  "solo_se_pauta_en_sesion": true,
+  "wearables": "no_necesarios_diario_manda"
+ },
+ "dosis": {
+  "tipo": "horizonte",
+  "sesiones": [
+   4,
+   8
+  ],
+  "semanas": [
+   6,
+   10
+  ],
+  "refuerzos": "1_3_6_meses",
+  "por_objetivos": true
+ },
+ "instrumentos": {
+  "principal": {
+   "id": "isi",
+   "ambito": "papel_en_sesion_fuera_de_Trazo_hasta_licencia",
+   "licencia": "Mapi_Research_Trust_clinico_individual_gratis_verificar_software_comercial_con_tarifa",
+   "frecuencia": [
+    "C0",
+    "C1",
+    "C2",
+    "refuerzos"
+   ],
+   "version_espanola": [
+    "Fernandez-Mendoza_2012",
+    "Sierra_2008_mayores"
+   ],
+   "rci_espanol": "no_disponible"
+  },
+  "diario": {
+   "id": "A-MOD-INS",
+   "ambito": "privado_Trazo",
+   "texto": "propio_variables_estandar_sin_copiar_consensus_sleep_diary",
+   "registra": [
+    "horas",
+    "latencia",
+    "despertares",
+    "tiempo_en_cama",
+    "tiempo_dormido",
+    "eficiencia",
+    "calidad",
+    "siesta",
+    "somnolencia",
+    "adormilarse_tarea_riesgo",
+    "farmacos_alcohol"
+   ]
+  },
+  "depresion": {
+   "id": "phq-9",
+   "ambito": "global",
+   "frecuencia": [
+    "C0",
+    "C1",
+    "C2"
+   ]
+  },
+  "somnolencia": {
+   "id": [
+    "items_diario",
+    "epworth_con_licencia"
+   ]
+  },
+  "secundarios_opcionales": {
+   "id": [
+    "ais",
+    "psqi",
+    "dbas-16",
+    "psas",
+    "gses",
+    "first"
+   ],
+   "uso": "papel_solo_con_permiso",
+   "licencias": "PSQI_Pittsburgh_comercial_con_licencia_resto_sin_verificar"
+  },
+  "cribado_apnea": {
+   "id": [
+    "preguntas_propias",
+    "stop-bang_con_licencia"
+   ]
+  },
+  "funcionalidad": {
+   "id": [
+    "objetivos_funcionales",
+    "items_interferencia_isi",
+    "wsas_con_permiso"
+   ]
+  },
+  "diagnostico": {
+   "id": "lista_propia_criterios_insomnio",
+   "texto": "propio_con_referencia_al_criterio_DSM-5-TR_sin_reproducirlo"
+  },
+  "proceso": {
+   "id": [
+    "A-MOD-INS",
+    "A-MOD-EXP",
+    "A-INS-PREV"
+   ]
+  },
+  "reglas": {
+   "reglas_propias_de_cada_instrumento": true,
+   "faltante_no_es_cero": true,
+   "no_empalmar": true,
+   "registrar": [
+    "version",
+    "idioma",
+    "forma_de_puntuar",
+    "denominador"
+   ]
+  }
+ },
+ "sintomas_probables": [
+  {
+   "prioridad": 0,
+   "sintoma": "riesgo_suicida",
+   "accion": "puerta_seguridad"
+  },
+  {
+   "prioridad": 1,
+   "sintoma": "otro_trastorno_del_sueno_o_causa_medica",
+   "accion": "medico_o_unidad_de_sueno_antes_de_restringir"
+  },
+  {
+   "prioridad": 2,
+   "sintoma": "contraindicacion_restriccion",
+   "accion": "compresion_o_ACT-I_M-BIP_si_bipolar"
+  },
+  {
+   "prioridad": 3,
+   "sintoma": "somnolencia_peligrosa",
+   "accion": "ampliar_ventana_y_revisar"
+  },
+  {
+   "prioridad": 4,
+   "sintoma": "hipnoticos_habituales",
+   "accion": "M-HIP"
+  },
+  {
+   "prioridad": 5,
+   "sintoma": "preocupacion_nocturna_persistente",
+   "accion": "M-PREOC"
+  },
+  {
+   "prioridad": 6,
+   "sintoma": "esfuerzo_por_dormir",
+   "accion": "intencion_paradojica_o_ACT_dentro_del_nucleo"
+  },
+  {
+   "prioridad": 7,
+   "sintoma": "activacion_fisica",
+   "accion": "M-REL"
+  },
+  {
+   "prioridad": 8,
+   "sintoma": "TEPT_comorbido",
+   "accion": "M-TEPT"
+  },
+  {
+   "prioridad": 9,
+   "sintoma": "ritmo_circadiano_o_turnos",
+   "accion": "M-CIRC"
+  },
+  {
+   "prioridad": 10,
+   "sintoma": "depresion_PHQ9_>=10",
+   "accion": "M-DEP"
+  }
+ ],
+ "fases": [
+  {
+   "n": 1,
+   "nombre": "evaluacion_seguridad",
+   "sesiones_estimadas": [
+    1,
+    2
+   ],
+   "insercion": [
+    "M-HIP"
+   ],
+   "criterio": "diario_basal_7_14_noches_y_cribado"
+  },
+  {
+   "n": 2,
+   "nombre": "psicoeducacion_ventana",
+   "sesiones_estimadas": [
+    1,
+    1
+   ],
+   "insercion": [],
+   "criterio": "ventana_5_de_7_noches_levantarse_variacion_<=30min"
+  },
+  {
+   "n": 3,
+   "nombre": "ajuste_ventana_trabajo_cognitivo",
+   "sesiones_estimadas": [
+    2,
+    4
+   ],
+   "insercion": [
+    "M-PREOC",
+    "M-REL",
+    "M-TEPT",
+    "M-CIRC",
+    "M-DEP"
+   ],
+   "criterio": "eficiencia_>=85_90_sostenida_ventana_ampliandose"
+  },
+  {
+   "n": 4,
+   "nombre": "prevencion_recaidas",
+   "sesiones_estimadas": [
+    1,
+    1
+   ],
+   "insercion": [],
+   "criterio": "ISI_<8_o_reduccion_>7_y_plan"
+  }
+ ],
+ "regla_inicio_modulos": {
+  "excepciones_desde_inicio": [
+   "seguridad",
+   "cribado_trastornos_sueno",
+   "M-HIP"
+  ],
+  "resto": "tras_3_4_semanas_de_nucleo_con_adherencia"
+ },
+ "max_modulos_activos": {
+  "n": 2,
+  "nota": "activos_no_simultaneos_alternar"
+ },
+ "complementos": [
+  {
+   "id": "ACT-I",
+   "indicacion": "restriccion_contraindicada_o_no_tolerada",
+   "procedimiento": "aceptacion_defusion_valores_control_estimulos_compresion",
+   "medida": {
+    "id": [
+     "isi",
+     "diario",
+     "A-MOD-EE"
+    ]
+   },
+   "revision": "C1_alta",
+   "evidencia": "metaanalisis_menos_remision"
+  },
+  {
+   "id": "M-HIP",
+   "indicacion": "hipnoticos_habituales",
+   "procedimiento": "carta_medico_reduccion_gradual_que_decide_el_medico_exposicion_noches_sin_farmaco",
+   "medida": {
+    "id": [
+     "noches_con_farmaco"
+    ]
+   },
+   "revision": "2_4_semanas",
+   "evidencia": "metaanalisis_corto_plazo_12_meses_incierto"
+  },
+  {
+   "id": "M-PREOC",
+   "indicacion": "preocupacion_nocturna_tras_3_4_semanas",
+   "procedimiento": "tiempo_preocupacion_tarde_rumiacion_metacognitivo",
+   "medida": {
+    "id": [
+     "A-MOD-RUM"
+    ]
+   },
+   "revision": "3_sesiones",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-REL",
+   "indicacion": "tension_fisica_alta_o_preferencia",
+   "procedimiento": "relajacion_aplicada_fuera_de_la_cama_no_sustituye_ventana",
+   "medida": {
+    "id": [
+     "tension_0_10"
+    ]
+   },
+   "revision": "3_sesiones",
+   "evidencia": "AASM_condicional_Furukawa_posible_perjuicio"
+  },
+  {
+   "id": "M-TEPT",
+   "indicacion": "TEPT_comorbido_miedo_a_dormir",
+   "procedimiento": "TCC-I_primero_o_paralelo_EMDR_por_protocolo_TEPT",
+   "medida": {
+    "id": [
+     "diario",
+     "PCL-5_segun_TEPT"
+    ]
+   },
+   "revision": "segun_TEPT",
+   "evidencia": "foco_en_sueno_mas_efecto_EMDR_sin_ensayos_insomnio"
+  },
+  {
+   "id": "M-CIRC",
+   "indicacion": "fase_retrasada_o_turnos",
+   "procedimiento": "regularidad_luz_manana_derivar_melatonina",
+   "medida": {
+    "id": [
+     "diario"
+    ]
+   },
+   "revision": "3_4_semanas",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-BIP",
+   "indicacion": "bipolar",
+   "procedimiento": "sin_restriccion_regularidad_compresion_muy_suave_minimo_6.5h_no_verificado_psiquiatria",
+   "medida": {
+    "id": [
+     "diario",
+     "signos_hipomania"
+    ]
+   },
+   "revision": "cada_sesion",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-DEP",
+   "indicacion": "PHQ9_>=10",
+   "procedimiento": "activacion_conductual_junto_al_nucleo",
+   "medida": {
+    "id": [
+     "PHQ-9"
+    ]
+   },
+   "revision": "4_sesiones",
+   "evidencia": "Irwin_2022_prevencion"
+  }
+ ],
+ "lenguaje_formulacion": {
+  "id": "partes_IFS",
+  "horas_propias": 0,
+  "veto_sobre_nucleo_o_plan_seguridad": false,
+  "permiso_a_partes": false,
+  "busqueda_dirigida_recuerdos": false
+ },
+ "progreso": {
+  "dimensiones": [
+   "aprendizaje",
+   "conducta",
+   "sintomas",
+   "funcionalidad"
+  ],
+  "aprendizaje_mide": [
+   "explicacion_modelo",
+   "dbas-16_con_permiso",
+   "experimentos"
+  ],
+  "conducta_mide": [
+   "noches_ventana_cumplida",
+   "variacion_hora_levantarse",
+   "salir_de_la_cama",
+   "siestas_farmaco"
+  ],
+  "sintomas_mide": [
+   "isi",
+   "latencia",
+   "despertares",
+   "tts",
+   "eficiencia"
+  ],
+  "funcionalidad_mide": [
+   "objetivos_funcionales",
+   "items_interferencia_isi",
+   "wsas_con_permiso"
+  ]
+ },
+ "criterios": {
+  "tipo": "criterios_de_ensayo_Morin_2011",
+  "respuesta": "reduccion_ISI_>7",
+  "remision_sintomas": "ISI_<8",
+  "diario_referencia": "latencia_y_despierto_<=30_eficiencia_>=85",
+  "resultado_mixto": true,
+  "escala": "sin_RCI_espanol_no_etiquetar_cambio_fiable",
+  "remision_diagnostica": {
+   "metodo": "entrevista",
+   "mismo_sistema": true,
+   "solo_si_completo_al_inicio": true
+  }
+ },
+ "revision_sin_cambio": {
+  "orden": [
+   "seguridad",
+   "adherencia_diario",
+   "dosis_ventana_y_hora_fija",
+   "fidelidad_control_estimulos_siestas_alcohol",
+   "otros_trastornos_sueno_farmacos_sustancias",
+   "comorbilidad_activa",
+   "modulos",
+   "unidad_de_sueno"
+  ]
+ },
+ "reentrada": {
+  "si": [
+   "3_noches_malas_por_semana_2_semanas",
+   "vuelve_tiempo_en_cama_siestas_o_hipnotico",
+   "ISI_>=8_seguimiento"
+  ],
+  "accion": "tarjeta_noches_malas_y_mini_ventana_1_2_semanas_luego_refuerzo",
+  "naturaleza": "convencion_de_apoyo_no_obligacion"
+ },
+ "checkpoints": [
+  {
+   "id": "C0",
+   "instrumentos": [
+    "estado_diagnostico",
+    "isi_papel",
+    "diario_1_2_semanas",
+    "phq-9",
+    "cribado",
+    "objetivos"
+   ]
+  },
+  {
+   "id": "semanal",
+   "instrumentos": [
+    "diario"
+   ]
+  },
+  {
+   "id": "C1",
+   "cuando": "semana_4_5",
+   "instrumentos": [
+    "isi",
+    "diario",
+    "adherencia",
+    "phq-9"
+   ]
+  },
+  {
+   "id": "C2",
+   "instrumentos": [
+    "isi",
+    "diario",
+    "phq-9",
+    "objetivos",
+    "entrevista"
+   ]
+  },
+  {
+   "id": "C3",
+   "cuando": "modulo"
+  },
+  {
+   "id": "C4_C6",
+   "meses": [
+    1,
+    3,
+    6
+   ],
+   "instrumentos": [
+    "diario_1_semana",
+    "isi_en_refuerzos"
+   ]
+  }
+ ],
+ "grafico_paciente": [
+  "eficiencia_de_sueno_por_semana"
+ ],
+ "publicacion_paciente": "tras_revision_clinico",
+ "alertas": [
+  {
+   "si": "PHQ-9.item9 > 0",
+   "accion": "valoracion_misma_sesion",
+   "circuito": "comun_TLP_v3.1",
+   "estado": "desactivada_hasta_simulaciones"
+  },
+  {
+   "si": "A-MOD-INS.adormilado_riesgo",
+   "accion": "revisar_al_empezar_sesion_y_ampliar_ventana",
+   "estado": "desactivada_hasta_simulaciones"
+  }
+ ],
+ "portal_no_vigilado_visible": true,
+ "relacion_M-INS": {
+  "M-INS": "version_corta_dentro_de_otros_protocolos",
+  "escalada": "ISI_>=15_o_persiste_4_semanas",
+  "comparte": [
+   "A-MOD-INS",
+   "D-MOD-INS",
+   "reglas_de_seguridad_de_la_ventana"
+  ]
+ },
+ "derivaciones": [
+  {
+   "id": "medico_de_familia",
+   "si": [
+    "hipnoticos",
+    "sospecha_apnea_piernas_inquietas_causa_medica",
+    "circadiano"
+   ]
+  },
+  {
+   "id": "unidad_de_sueno",
+   "si": [
+    "narcolepsia",
+    "parasomnia_riesgo",
+    "apnea_no_aclarada",
+    "sin_respuesta_a_TCC-I_bien_hecha"
+   ]
+  },
+  {
+   "id": "psiquiatria",
+   "si": [
+    "bipolar",
+    "psicosis",
+    "depresion_grave",
+    "retirada_compleja_benzodiacepinas",
+    "riesgo_suicida"
+   ]
+  }
+ ],
+ "fuera_del_protocolo": [
+  "higiene_del_sueno_como_tratamiento",
+  "EMDR_insomnio_sin_trauma",
+  "IFS_como_tratamiento",
+  "TFP",
+  "somatico_polivagal",
+  "DBT",
+  "biofeedback",
+  "terapia_intensiva_del_sueno",
+  "farmacos_por_psicologo",
+  "wearables_como_guia"
+ ]
+}

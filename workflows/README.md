@@ -33,8 +33,9 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `12-agorafobia` | Agorafobia (TCC con exposición guiada; reutiliza piezas de pánico) | 13 | 86 |
 | `13-fobia-especifica` | Fobia específica (exposición in vivo; sesión única o varias) | 9 | 43 |
 | `14-ansiedad-por-enfermedad` | Ansiedad por enfermedad (TCC con exposición y prevención de respuesta; ACT alternativa) | 12 | 60 |
+| `15-insomnio` | Insomnio (TCC-I multicomponente; ACT-I alternativa; ruta breve) | 11 | 42 |
 
-Piezas: 75 apps y 60 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
+Piezas: 76 apps y 65 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 
 ## Cómo está organizado cada protocolo
 

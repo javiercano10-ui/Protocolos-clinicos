@@ -1,0 +1,20 @@
+# Noches malas: qué hacer al día siguiente
+
+Todo el mundo tiene noches malas de vez en cuando. Lo importante no es evitarlas, sino que no se conviertan otra vez en insomnio. Guarda esta guía a mano.
+
+## Después de una noche mala
+
+- **Levántate a tu hora de siempre.** Quedarte en la cama para recuperar desordena el reloj interno.
+- **No hagas una siesta larga.** Si la necesitas de verdad, que sea corta y antes de media tarde.
+- **No adelantes la hora de acostarte.** Espera a tener sueño.
+- **Si no puedes dormir, levántate** a otra habitación con poca luz y vuelve con sueño.
+- **Acepta el desvelo.** Una noche mala no deshace lo aprendido.
+- Recuerda que **la noche siguiente suele ser mejor**: la presión de sueño juega a tu favor.
+
+## Si tienes varias noches malas seguidas
+
+Si llevas tres o más noches malas seguidas, vuelve a rellenar el **diario de sueño** una o dos semanas y aplica el horario de sueño que acordamos al final del tratamiento. Si no mejora, pide una sesión de refuerzo.
+
+## Si tienes mucho sueño de día
+
+No conduzcas ni hagas tareas peligrosas con sueño. Tu seguridad va primero.

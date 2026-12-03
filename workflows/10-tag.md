@@ -61,7 +61,7 @@ Registro de preocupaciones en paralelo. GAD-7 de cada sesión como workflow de u
 | A-TAG-RELAX | Práctica de relajación | App (entradas) | fecha, paso, minutos, tension_antes, tension_despues |
 | D-TAG-05 | Aplazar la preocupación | Documento | — |
 | A-TAG-POS | Registro de preocupación aplazada | App (entradas) | fecha, aplazadas, no_aplazadas, hice_momento, control |
-| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos |
+| A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos, somnolencia, adormilado_riesgo, farmaco_alcohol |
 | D-MOD-INS | Pautas para la cama y el sueño | Documento | — |
 | D-MOD-EE | Hacer lo que importa aunque haya malestar | Documento | — |
 | A-MOD-EE | Hacer lo que importa, con el malestar | App (entradas) | valor, accion, disposicion, malestar, la_hice, que_aprendi |

@@ -71,6 +71,7 @@ Cada archivo de `carga/` es una transacción: borra los workflows de la cuenta c
 | Agorafobia | apa-agorafobia, phq-9, pdss-sr (si hay pánico) | apa-agorafobia y pdss-sr privados, ya en la lista; Mobility Inventory en papel |
 | Ansiedad social | phq-9 | Ninguno nuevo en Trazo: SPIN y LSAS-SR tienen copyright y van en papel solo con permiso |
 | Ansiedad por enfermedad | phq-9, phq-15 | Ninguno nuevo en Trazo (ambos ya están). El SHAI-18 no tiene licencia pública: papel solo con permiso de los autores y fuera de Trazo hasta tener permiso escrito para software |
+| Insomnio | phq-9 | Ninguno nuevo en Trazo: el ISI y la Epworth requieren licencia de Mapi para software comercial; van en papel. El diario de sueño (A-MOD-INS) es propio y se amplió con somnolencia, aviso de seguridad y fármacos (cambia también en los workflows 07-10) |
 
 Si algún test aún no se puede cargar, carga solo los protocolos cuyos tests ya existen y avisa a Javier.
 
