@@ -1,6 +1,6 @@
 {
  "trastorno": "insomnio",
- "version": "1",
+ "version": "1.1",
  "nombre": "Insomnio",
  "codigo": [
   "F51.0 / G47.0 (CIE-10)",
@@ -199,13 +199,24 @@
    "dolor_con_fatiga"
   ],
   "somnolencia": {
-   "control": "semanal_en_diario",
+   "control": "diario_cada_noche_somnolencia_0_10_y_pregunta_de_riesgo",
+   "aviso_app": [
+    "adormilado_riesgo",
+    "somnolencia>=8"
+   ],
    "regla_parada": [
     "adormilarse_conduciendo_o_tarea_riesgo",
     "somnolencia_en_aumento"
    ],
-   "accion": "ampliar_ventana_y_revisar",
-   "aconsejar_no_conducir_con_somnolencia": true
+   "accion": [
+    "dejar_de_inmediato_conducir_y_tareas_peligrosas",
+    "no_seguir_estrechando",
+    "ampliar_o_pausar_segun_lo_acordado",
+    "valoracion_antes_de_la_siguiente_sesion_si_aparece_o_persiste",
+    "112_emergencia"
+   ],
+   "tambien_en_reentrada": true,
+   "portal_no_vigilado": true
   }
  },
  "nucleo": {
@@ -268,7 +279,7 @@
   "via_paralela": {
    "id": "farmacos",
    "decide": "medico",
-   "nota": "guia_europea_2023_hipnoticos_y_daridorexant_<=4_semanas",
+   "nota": "guia_europea_2023_BZD_y_Z_<=4_semanas_orexina_hasta_3_meses_o_mas_individualizado_NICE_TA922_revision_3_meses",
    "medicado_al_inicio": "TCC-I_sin_exigir_retirada"
   }
  },
@@ -285,14 +296,35 @@
   "bipolar": "M-BIP",
   "hora_levantarse_fija_7_dias": true,
   "ajuste_semanal": {
-   ">=90 (>=85 mayores)": "+15_30_min",
-   "85_90": "mantener",
-   "<85": "-15_30_min_sin_bajar_del_minimo"
+   "adultos": {
+    ">=90": "+15_30_min",
+    "85_a_<90": "mantener",
+    "<85": "-15_30_min_sin_bajar_del_minimo"
+   },
+   "mayores": {
+    ">=85": "+15_30_min",
+    "80_a_<85": "mantener",
+    "<80": "-15_30_min_sin_bajar_del_minimo"
+   },
+   "no_reducir_si": [
+    "somnolencia",
+    "sueno_insuficiente",
+    "deterioro_funcional"
+   ],
+   "objetivo": "sueno_suficiente_y_buen_funcionamiento",
+   "fuente": "Spielman"
   },
   "compresion": "-15_30_min_por_semana_hacia_tts",
   "siestas": "fuera_salvo_mayores_o_riesgo_corta_antes_15h_registrada",
   "solo_se_pauta_en_sesion": true,
-  "wearables": "no_necesarios_diario_manda"
+  "wearables": "no_necesarios_diario_manda",
+  "eficiencia_semanal": {
+   "calculo": "tts_total/tiempo_en_cama_total_ultimas_7_noches_completas",
+   "minimo_noches": 4,
+   "ausentes_no_cuentan_como_cero": true,
+   "una_entrada_por_noche": "la_mas_reciente",
+   "coherencia": "dormido<=en_cama"
+  }
  },
  "dosis": {
   "tipo": "horizonte",
@@ -310,8 +342,8 @@
  "instrumentos": {
   "principal": {
    "id": "isi",
-   "ambito": "papel_en_sesion_fuera_de_Trazo_hasta_licencia",
-   "licencia": "Mapi_Research_Trust_clinico_individual_gratis_verificar_software_comercial_con_tarifa",
+   "ambito": "papel_cuando_permiso_confirmado_fuera_de_Trazo_hasta_licencia",
+   "licencia": "Morin_titular_Mapi_distribuidor_condiciones_sin_verificar_confirmar_papel_y_digital_por_separado",
    "frecuencia": [
     "C0",
     "C1",
@@ -509,14 +541,16 @@
     1
    ],
    "insercion": [],
-   "criterio": "ISI_<8_o_reduccion_>7_y_plan"
+   "criterio": "ISI_<8_o_respuesta_con_sueno_suficiente_tolerancia_y_recuperacion_funcional_y_plan"
   }
  ],
  "regla_inicio_modulos": {
   "excepciones_desde_inicio": [
    "seguridad",
    "cribado_trastornos_sueno",
-   "M-HIP"
+   "M-HIP",
+   "M-BIP",
+   "M-CIRC"
   ],
   "resto": "tras_3_4_semanas_de_nucleo_con_adherencia"
  },
@@ -542,14 +576,14 @@
   {
    "id": "M-HIP",
    "indicacion": "hipnoticos_habituales",
-   "procedimiento": "carta_medico_reduccion_gradual_que_decide_el_medico_exposicion_noches_sin_farmaco",
+   "procedimiento": "carta_medico_retirada_individualizada_que_decide_el_medico_TCC-I_apoya_el_manejo_sin_prometer_dejar_farmaco",
    "medida": {
     "id": [
      "noches_con_farmaco"
     ]
    },
    "revision": "2_4_semanas",
-   "evidencia": "metaanalisis_corto_plazo_12_meses_incierto"
+   "evidencia": "revision_2019_ventaja_temprana_actualizacion_2026_analisis_temprano_6_ECA_incierto"
   },
   {
    "id": "M-PREOC",
@@ -573,7 +607,7 @@
     ]
    },
    "revision": "3_sesiones",
-   "evidencia": "AASM_condicional_Furukawa_posible_perjuicio"
+   "evidencia": "AASM_condicional_Furukawa_asociacion_imprecisa_no_dano_demostrado"
   },
   {
    "id": "M-TEPT",
@@ -603,7 +637,7 @@
   {
    "id": "M-BIP",
    "indicacion": "bipolar",
-   "procedimiento": "sin_restriccion_regularidad_compresion_muy_suave_minimo_6.5h_no_verificado_psiquiatria",
+   "procedimiento": "sin_restriccion_regularidad_compresion_muy_suave_minimo_6.5h_psiquiatria_no_en_mania_aguda",
    "medida": {
     "id": [
      "diario",
@@ -611,7 +645,7 @@
     ]
    },
    "revision": "cada_sesion",
-   "evidencia": "extrapolacion"
+   "evidencia": "piloto_Harvey_2015_n58_bipolar_I_interepisodico_no_garantiza_seguridad_universal"
   },
   {
    "id": "M-DEP",
@@ -623,7 +657,7 @@
     ]
    },
    "revision": "4_sesiones",
-   "evidencia": "Irwin_2022_prevencion"
+   "evidencia": "extrapolacion_Irwin_2022_es_prevencion_no_apoya_por_si_solo"
   }
  ],
  "lenguaje_formulacion": {
@@ -665,17 +699,19 @@
   ]
  },
  "criterios": {
-  "tipo": "criterios_de_ensayo_Morin_2011",
-  "respuesta": "reduccion_ISI_>7",
-  "remision_sintomas": "ISI_<8",
+  "tipo": "criterios_operativos",
+  "respuesta_operativa": "reduccion_ISI_>7_extrapolada_Morin_2011_no_es_remision_ni_cambio_fiable",
+  "remision_sintomatica_escala": "ISI_<8",
+  "cierre_restriccion": "sueno_suficiente_tolerancia_y_recuperacion_funcional_acordada",
   "diario_referencia": "latencia_y_despierto_<=30_eficiencia_>=85",
   "resultado_mixto": true,
-  "escala": "sin_RCI_espanol_no_etiquetar_cambio_fiable",
+  "rci": "no_verificado_aqui_un_RCI_aplicable",
   "remision_diagnostica": {
    "metodo": "entrevista",
    "mismo_sistema": true,
    "solo_si_completo_al_inicio": true
-  }
+  },
+  "sin_ISI_autorizado": "entrevista_y_diario_sin_puntuacion_equivalente"
  },
  "revision_sin_cambio": {
   "orden": [
@@ -690,12 +726,14 @@
   ]
  },
  "reentrada": {
-  "si": [
+  "senal_temprana": "3_noches_malas_seguidas_tarjeta",
+  "recaida_persistente": [
    "3_noches_malas_por_semana_2_semanas",
    "vuelve_tiempo_en_cama_siestas_o_hipnotico",
    "ISI_>=8_seguimiento"
   ],
-  "accion": "tarjeta_noches_malas_y_mini_ventana_1_2_semanas_luego_refuerzo",
+  "accion": "volver_1_2_semanas_al_horario_final_acordado_con_diario_no_restriccion_nueva_luego_refuerzo",
+  "regla_parada_se_mantiene": true,
   "naturaleza": "convencion_de_apoyo_no_obligacion"
  },
  "checkpoints": [
@@ -810,7 +848,7 @@
   }
  ],
  "fuera_del_protocolo": [
-  "higiene_del_sueno_como_tratamiento",
+  "higiene_del_sueno_como_tratamiento_unico",
   "EMDR_insomnio_sin_trauma",
   "IFS_como_tratamiento",
   "TFP",
@@ -820,5 +858,16 @@
   "terapia_intensiva_del_sueno",
   "farmacos_por_psicologo",
   "wearables_como_guia"
- ]
+ ],
+ "intencion_paradojica": {
+  "lugar": "experimento_selectivo_dentro_del_nucleo",
+  "si": "esfuerzo_alto",
+  "acordar": [
+   "finalidad",
+   "duracion_1_2_semanas",
+   "criterio_abandono"
+  ],
+  "si_activacion_o_frustracion": "manda_control_de_estimulos",
+  "no_medir_por_dormirse": true
+ }
 }

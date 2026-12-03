@@ -1,19 +1,19 @@
 # Protocolo de insomnio
 
-**Versión vigente: 1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md). Documento editable: https://claude.ai/artifact/HDRLriV1cVR4AdD7sShC3V
+**Versión vigente: 1.1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md). Documento editable: https://claude.ai/artifact/HDRLriV1cVR4AdD7sShC3V
 
 ## Cómo usar este protocolo
 
-Versión 1, hecha el 3 de diciembre de 2026 con la investigación avanzada y las reglas de las auditorías anteriores. Es un diseño operativo basado en guías y metaanálisis; no es un manual validado ni una combinación ensayada como conjunto. Adultos, consulta privada (presencial u online), un terapeuta. Cubre el trastorno de insomnio del DSM-5-TR (episódico, persistente o recurrente), el insomnio crónico (7A00) y de corta duración (7A01) de la CIE-11, y el insomnio comórbido con depresión, ansiedad, TEPT, dolor u otras enfermedades.
+Versión 1.1 (3 de diciembre de 2026): corrige los hallazgos H01-H06 de la auditoría #24 sobre la v1, hecha con la investigación avanzada y las reglas de las auditorías anteriores. Es un diseño operativo basado en guías y metaanálisis; no es un manual validado ni una combinación ensayada como conjunto. Adultos, consulta privada (presencial u online), un terapeuta. Cubre el trastorno de insomnio del DSM-5-TR (episódico, persistente o recurrente), el insomnio crónico (7A00) y de corta duración (7A01) de la CIE-11, y el insomnio comórbido con depresión, ansiedad, TEPT, dolor u otras enfermedades.
 
 **Núcleo por defecto: TCC para el insomnio (TCC-I) multicomponente.** Restricción del tiempo en cama o compresión del sueño, control de estímulos, trabajo cognitivo y procesos de aceptación integrados. La higiene del sueño queda como psicoeducación breve y la relajación como módulo opcional. Es TCC, que Javier domina.
 
 | Núcleo o vía | Cuándo | Respaldo |
 | --- | --- | --- |
-| **TCC-I multicomponente (por defecto)** | Todos los casos sin contraindicación | Primera línea en la guía europea 2023, la AASM 2021 (recomendación fuerte) y el ACP 2016. Metaanálisis de componentes (Furukawa 2024; 241 estudios): ayudan la restricción, el control de estímulos, lo cognitivo y los componentes de tercera ola; la higiene del sueño resultó inerte y la relajación, potencialmente perjudicial dentro del paquete |
+| **TCC-I multicomponente (por defecto)** | Todos los casos sin contraindicación | Primera línea en la guía europea 2023, la AASM 2021 (recomendación fuerte) y el ACP 2016. Metaanálisis de componentes (Furukawa 2024; 241 estudios): ayudan la restricción, el control de estímulos, lo cognitivo y los componentes de tercera ola; la higiene del sueño no mostró beneficio como componente y la relajación tuvo una asociación imprecisa, no un daño demostrado |
 | TCC-I breve (1-4 sesiones) | Casos leves, insomnio de corta duración, poca disponibilidad | AASM 2021: recomendación condicional |
 | **ACT-I (núcleo alternativo)** | Restricción contraindicada o no tolerada (bipolar, riesgo laboral), evitación experiencial marcada | Metaanálisis: sin diferencia clara en el ISI frente a la TCC-I, pero **menos remisión** al final del tratamiento. Menos estudios. No se presentan como equivalentes |
-| Fármacos (vía médica) | Los decide el médico | Guía europea 2023: hipnóticos y daridorexant solo a corto plazo (≤4 semanas); la TCC-I va antes. Si el paciente llega medicado, la TCC-I empieza sin exigir la retirada |
+| Fármacos (vía médica) | Los decide el médico | Guía europea 2023: benzodiacepinas e hipnóticos Z a corto plazo (≤4 semanas); antagonistas de orexina hasta 3 meses, y más en casos individualizados; NICE TA922 pide revisar el daridorexant a los 3 meses. La TCC-I va antes. Si el paciente llega medicado, la TCC-I empieza sin exigir la retirada |
 
 **Asignación por encaje clínico**
 
@@ -34,7 +34,7 @@ Se registra el estado diagnóstico (completo, subumbral o pendiente). Nadie qued
 - **IFS:** solo lenguaje de formulación («la parte que se esfuerza por dormir»), sin veto sobre la ventana ni el control de estímulos.
 - **EMDR:** no trata el insomnio; módulo solo para TEPT comórbido.
 
-**Reglas de inserción.** Máximo dos módulos activos. La puerta de seguridad, el cribado de otros trastornos del sueño y la coordinación de fármacos van desde el principio. El resto, tras 3-4 semanas de núcleo con adherencia comprobada. El Kit propone y el clínico aprueba.
+**Reglas de inserción.** Máximo dos módulos activos. La puerta de seguridad, el cribado de otros trastornos del sueño y los módulos que condicionan la pauta (M-HIP, M-BIP, M-CIRC) se deciden desde el principio. El resto, tras 3-4 semanas de núcleo con adherencia comprobada. El Kit propone y el clínico aprueba.
 
 **Derecho a parar.** El paciente puede pausar o dejar la terapia y cualquier pauta, sin penalización. Si la somnolencia preocupa, la ventana se amplía: la seguridad va por delante del ritmo del tratamiento.
 
@@ -49,7 +49,7 @@ Se registra el estado diagnóstico (completo, subumbral o pendiente). Nadie qued
   - Ritmo circadiano: solo cuesta dormirse y en horario libre duerme bien (fase retrasada); trabajo a turnos.
   - Causas médicas o fármacos: dolor, nicturia, tiroides, corticoides, estimulantes.
 - **Contraindicaciones o precauciones de la restricción estricta:** trastorno bipolar (riesgo de viraje), epilepsia o crisis no controladas, parasomnias, apnea no tratada u otra somnolencia excesiva, conductores profesionales, maquinaria y trabajos de riesgo. En embarazo, posparto, mayores con riesgo de caídas y dolor con fatiga: compresión del sueño con un mínimo más alto (extrapolación clínica, sin contraindicación formal verificada).
-- **Somnolencia y conducción:** durante la ventana se pregunta cada semana por la somnolencia. Regla de parada: adormilarse conduciendo o en una tarea de riesgo, o somnolencia diurna que va en aumento, obliga a ampliar la ventana y revisar. Se aconseja no conducir con somnolencia.
+- **Somnolencia y conducción:** durante la ventana se pregunta cada semana por la somnolencia. Regla de parada (también en la reentrada): si se adormila conduciendo o en una tarea de riesgo, o la somnolencia aumenta, deja de inmediato de conducir y las tareas peligrosas; no se sigue estrechando la ventana; se amplía o se pausa la restricción según lo acordado; y se pide valoración antes de la siguiente sesión (adelantar la cita o consultar a su médico) si el riesgo aparece o persiste. 112 si hay emergencia. El portal no se vigila.
 - **Fármacos:** el psicólogo no pauta ni retira. La reducción de hipnóticos se propone por carta al médico y la decide él.
 - **112 y 024.** Las alertas del Kit siguen desactivadas hasta las simulaciones. El portal no se vigila entre sesiones, y así se dice.
 
@@ -60,14 +60,14 @@ Se registra el estado diagnóstico (completo, subumbral o pendiente). Nadie qued
 ## Ficha del trastorno (lo que el Kit propone al seleccionarlo)
 
 - **Diagnóstico:** entrevista con el sistema que se registre (DSM-5-TR o CIE-11) y la lista propia de criterios (texto propio con referencia al criterio del DSM-5-TR, sin reproducirlo). Diferencial con apnea, piernas inquietas, narcolepsia, trastornos del ritmo circadiano, parasomnias, causas médicas, fármacos y sustancias.
-- **Gravedad:** ISI en papel (uso clínico individual según Mapi; verificar) y el diario de sueño.
+- **Gravedad:** ISI en papel cuando el permiso esté confirmado; si no, entrevista y diario de sueño.
 - **Funcionamiento:** objetivos funcionales (energía para trabajar, dejar de cancelar planes por haber dormido mal) e ítems de interferencia del ISI.
 
 **Instrumentos**
 
 | Uso | Instrumento | Datos | Licencia | Ámbito |
 | --- | --- | --- | --- | --- |
-| Principal: gravedad | ISI (Morin) | 0-7 sin insomnio clínico; 8-14 subumbral; 15-21 moderado; 22-28 grave. Versión española: Fernández-Mendoza 2012 (α 0,82) y Sierra 2008 (mayores) | © Charles M. Morin, distribuido por Mapi Research Trust. Gratis para el clínico individual (verificar condiciones); **uso en software comercial: licencia y tarifa** | Papel en sesión; fuera de Trazo hasta tener licencia |
+| Principal: gravedad | ISI (Morin) | 0-7 sin insomnio clínico; 8-14 subumbral; 15-21 moderado; 22-28 grave. Versión española: Fernández-Mendoza 2012 (α 0,82) y Sierra 2008 (mayores) | © Charles M. Morin, distribuido por Mapi Research Trust. La ficha de Mapi estaba en mantenimiento: gratuidad, tarifa y versión española autorizada sin verificar; confirmar el permiso para papel y para digital por separado. Sin ISI autorizado, entrevista y diario, sin inventar una puntuación equivalente | Papel en sesión; fuera de Trazo hasta tener licencia |
 | Conducta y síntomas noche a noche | Diario de sueño propio (A-MOD-INS): horas, latencia, despertares, tiempo en cama y dormido, eficiencia, calidad, siesta, somnolencia, fármacos y alcohol | Variables estándar (latencia, despertares, tiempo total, eficiencia); texto propio, sin copiar el Consensus Sleep Diary | Propio | Privado (Trazo) |
 | Depresión y seguridad | PHQ-9 | C0, C1, alta | Libre total | Global |
 | Somnolencia | Ítems propios del diario (somnolencia 0-10; adormilarse en una tarea de riesgo); Epworth solo con licencia | Epworth > 10 anormal | Epworth: Mapi, siempre con licencia | Diario en Trazo; Epworth papel con licencia |
@@ -100,7 +100,7 @@ Reglas de puntuación: las de cada instrumento, con versión, idioma y denominad
 | 1. Evaluación y seguridad | 1-2 | Diagnóstico, cribado de otros trastornos del sueño, contraindicaciones, fármacos, diario de línea base de 1-2 semanas | M-HIP (carta al médico) | Diario basal completo (7-14 noches) y cribado superado |
 | 2. Psicoeducación y ventana | 1 | Modelo de las 3P, presión de sueño y ritmo; ventana inicial; control de estímulos | — | Ventana cumplida al menos 5 de 7 noches con hora de levantarse estable (variación ≤ 30 min) |
 | 3. Ajuste de la ventana y trabajo cognitivo | 2-4 | Ajuste semanal por eficiencia; creencias y preocupación por el sueño; aceptación del desvelo; esfuerzo por dormir | M-PREOC, M-REL, M-TEPT, M-CIRC, M-DEP (máximo dos) | Eficiencia ≥ 85-90 % sostenida con la ventana ampliándose |
-| 4. Prevención de recaídas | 1 | Plan para noches malas, ventana final, detonantes | — | ISI < 8 o reducción > 7 puntos, y plan escrito |
+| 4. Prevención de recaídas | 1 | Plan para noches malas, ventana final, detonantes | — | ISI < 8 o respuesta, con sueño suficiente, buena tolerancia y la recuperación funcional acordada; plan escrito |
 | Refuerzo y seguimiento | 1, 3 y 6 meses | Mantener | — | Regla de reentrada |
 
 Total orientativo: 4-8 sesiones en 6-10 semanas. La ruta breve (insomnio de corta duración) son 1-2 sesiones con pautas, control de estímulos y no compensar. Si se elige ACT-I, la fase 3 se centra en aceptación, defusión y valores, con compresión suave en lugar de restricción.
@@ -127,7 +127,7 @@ Total orientativo: 4-8 sesiones en 6-10 semanas. La ruta breve (insomnio de cort
 
 **Criterios de cambio**
 
-- **Respuesta:** reducción del ISI de más de 7 puntos; **remisión de síntomas:** ISI < 8. Son los criterios de los ensayos (Morin 2011), con la versión española; no hay índice de cambio fiable español, así que no se etiqueta un «cambio fiable».
+- **Respuesta operativa:** reducción del ISI de más de 7 puntos, extrapolada de Morin 2011 (146 pacientes canadienses); no es remisión ni cambio fiable. **Remisión sintomática por escala:** ISI < 8. La versión española valida la medida de gravedad, no estos cortes longitudinales, y no se ha verificado aquí un índice de cambio fiable aplicable.
 - **Diario:** latencia y tiempo despierto por la noche de 30 minutos o menos y eficiencia ≥ 85 % como referencia de ensayos.
 - **Resultado mixto:** mejora una dimensión y otra no; se describe.
 - **Deterioro:** empeoramiento del sueño, del ánimo o somnolencia peligrosa se atienden sin esperar a ningún umbral.
@@ -135,7 +135,7 @@ Total orientativo: 4-8 sesiones en 6-10 semanas. La ruta breve (insomnio de cort
 
 **Revisión estructurada sin cambio (C1).** Seguridad; adherencia y diario; dosis (¿la ventana es lo bastante ajustada?, ¿la hora de levantarse es fija los 7 días?); fidelidad (¿sale de la cama?, ¿siestas o alcohol encubiertos?); otros trastornos del sueño, fármacos o sustancias no detectados; comorbilidad activa; después módulos y, si sigue sin cambio, unidad de sueño.
 
-**Regla de reentrada.** Tres o más noches malas por semana durante dos semanas, vuelta a alargar el tiempo en cama, a las siestas o al hipnótico, o ISI ≥ 8 en seguimiento. Primero la tarjeta de noches malas y una mini-ventana de 1-2 semanas con diario; si no basta, sesión de refuerzo. Es una convención de apoyo, no una obligación.
+**Regla de reentrada.** Señal temprana: tres noches malas seguidas; se usa la tarjeta de noches malas. Recaída persistente: tres o más noches malas por semana durante dos semanas, vuelta a alargar el tiempo en cama, a las siestas o al hipnótico, o ISI ≥ 8 en seguimiento; se vuelve 1-2 semanas al horario final acordado con diario (la mini-ventana no es una restricción nueva calculada por el paciente) y, si no basta, sesión de refuerzo. La regla de parada por somnolencia se mantiene. Es una convención de apoyo, no una obligación.
 
 ## Fases del núcleo
 
@@ -164,7 +164,7 @@ Modelo de trabajo (modelo de las 3P de Spielman, con la presión de sueño y el 
 
 - **Ajuste semanal** por eficiencia (sección de reglas). Se revisa el diario en cada sesión.
 - **Trabajo cognitivo:** creencias sobre el sueño («si no duermo 8 horas mañana será un desastre»), catastrofismo sobre el día, vigilancia del reloj y del cuerpo, conductas de seguridad (cancelar planes, dormir siesta). Experimentos conductuales al estilo de Harvey (por ejemplo, comparar el rendimiento real tras una noche mala con lo predicho) con A-MOD-EXP.
-- **Aceptación y esfuerzo:** aceptar el desvelo sin pelearse con él, defusión de los pensamientos nocturnos, dejar de «intentar» dormir; intención paradójica si el esfuerzo por dormir es alto.
+- **Aceptación y esfuerzo:** aceptar el desvelo sin pelearse con él, defusión de los pensamientos nocturnos, dejar de «intentar» dormir. **Intención paradójica** solo como experimento acordado ante esfuerzo alto: con finalidad, duración (por ejemplo, una o dos semanas) y criterio de abandono; si durante la práctica aparece activación o frustración, manda el control de estímulos (levantarse). No es obligatoria ni se mide por dormirse esa noche.
 - Módulos si la revisión lo pide (máximo dos).
 - Piezas: D-INS-03 y A-MOD-EXP.
 - Frase: «El sueño no se puede forzar; se le deja venir. Tu trabajo es estar en la cama solo cuando tienes sueño».
@@ -195,13 +195,13 @@ Primero adherencia y diario; después dosis (ventana suficientemente ajustada y 
 | Módulo | Indicación observable | Procedimiento | Medida | Revisión | Evidencia |
 | --- | --- | --- | --- | --- | --- |
 | ACT-I · Núcleo alternativo | Restricción contraindicada o no tolerada; evitación experiencial marcada | Aceptación del desvelo, defusión, valores y acción comprometida, con control de estímulos y compresión suave | ISI; diario; A-MOD-EE | C1 y alta | Metaanálisis: ISI similar a la TCC-I pero menos remisión; pocos estudios |
-| M-HIP · Hipnóticos | Uso habitual de hipnóticos o benzodiacepinas para dormir | Carta al médico con propuesta de reducción gradual (la pauta la decide él); exposición a noches sin fármaco; creencias sobre la pastilla; registro en el diario | Noches con fármaco (diario) | Cada 2-4 semanas | Metaanálisis: TCC-I + reducción supera a la reducción sola a corto plazo; a 12 meses, incierto (certeza baja) |
+| M-HIP · Hipnóticos | Uso habitual de hipnóticos o benzodiacepinas para dormir | Carta al médico; la retirada es individualizada y la pauta la decide él. La TCC-I apoya el manejo del insomnio durante la retirada, sin prometer que se deje el fármaco; creencias sobre la pastilla; registro en el diario | Noches con fármaco (diario) | Cada 2-4 semanas | Revisión de 2019: ventaja temprana para dejar benzodiacepinas; actualización de 2026 (Zhang): en el análisis temprano (6 ECA) el resultado es incierto |
 | M-PREOC · Preocupación | Preocupación o rumiación nocturna que sigue alta tras 3-4 semanas de núcleo | Tiempo de preocupación por la tarde; del «¿por qué?» al «¿qué hago?»; metacognitivo si la preocupación sobre la preocupación manda | A-MOD-RUM | 3 sesiones | Extrapolación desde TAG y rumiación |
-| M-REL · Relajación aplicada | Tensión física alta o preferencia | Relajación aplicada fuera de la cama y de los momentos de desvelo; nunca como sustituto de la ventana ni como forma de «forzar» el sueño | Tensión 0-10 | 3 sesiones | AASM: condicional sola; dentro del paquete, posible perjuicio (Furukawa 2024) |
+| M-REL · Relajación aplicada | Tensión física alta o preferencia | Relajación aplicada fuera de la cama y de los momentos de desvelo; nunca como sustituto de la ventana ni como forma de «forzar» el sueño | Tensión 0-10 | 3 sesiones | AASM: condicional sola; en Furukawa 2024, asociación imprecisa, no daño demostrado |
 | M-TEPT · Trauma | TEPT comórbido con miedo a dormir o hiperalerta nocturna | TCC-I primero si el insomnio es grave y autónomo; en paralelo si domina el TEPT. EMDR o terapia centrada en el trauma por el protocolo de TEPT. Pesadillas: protocolo propio | Diario; PCL-5 según su protocolo | Según TEPT | Intervenciones con foco en el sueño mejoran más el sueño que la terapia del trauma sola (revisión RAND); EMDR sin ensayos en insomnio |
 | M-CIRC · Ritmo | Fase retrasada (solo cuesta dormirse, duerme bien en horario libre) o turnos | Regularidad, luz por la mañana, anclar el sueño principal; derivar al médico para valorar melatonina y su horario; proteger la conducción tras el turno | Diario | 3-4 semanas | Extrapolación de práctica clínica |
-| M-BIP · Bipolar | Trastorno bipolar | Sin restricción estándar: regularidad de horarios, compresión muy suave, ventana nunca por debajo de unas 6,5 h (umbral orientativo no verificado), coordinado con psiquiatría y vigilando hipomanía | Diario; signos de hipomanía | Cada sesión | Extrapolación; adaptación de Harvey no verificada |
-| M-DEP · Depresión | PHQ-9 ≥ 10 | Activación conductual junto al núcleo | PHQ-9 | 4 sesiones | TCC-I redujo la depresión incidente en mayores (Irwin 2022) |
+| M-BIP · Bipolar | Trastorno bipolar | Sin restricción estándar: regularidad de horarios, compresión muy suave, ventana nunca por debajo de unas 6,5 h, coordinado con psiquiatría y vigilando hipomanía. No vale en manía aguda | Diario; signos de hipomanía | Cada sesión | Umbral del piloto de Harvey 2015 (n = 58, bipolar I entre episodios, con psiquiatra y medicación estable); no garantiza seguridad universal |
+| M-DEP · Depresión | PHQ-9 ≥ 10 | Activación conductual junto al núcleo | PHQ-9 | 4 sesiones | Extrapolación; Irwin 2022 (prevención en mayores sin depresión) no apoya por sí solo este módulo |
 
 Autocompasión: solo el módulo compartido si hay autocrítica intensa por «no saber dormir» (extrapolación).
 
@@ -210,16 +210,16 @@ Autocompasión: solo el módulo compartido si hay autocrítica intensa por «no 
 - **Base:** el diario de 1-2 semanas. Tiempo total de sueño = tiempo en cama − latencia − tiempo despierto por la noche − tiempo despierto antes de levantarse. Eficiencia = tiempo total de sueño ÷ tiempo en cama × 100.
 - **Ventana inicial:** el tiempo total de sueño medio, con un mínimo de **5 horas** (5,5-6 h en mayores, casos de riesgo o compresión). En bipolar, ver M-BIP.
 - **Hora de levantarse fija los 7 días;** la de acostarse se calcula hacia atrás. Antes de la hora de acostarse, si no hay sueño, se espera.
-- **Ajuste semanal:** eficiencia ≥ 90 % (≥ 85 % en mayores): se amplía 15-30 minutos; 85-90 %: se mantiene; < 85 %: se reduce 15-30 minutos sin bajar del mínimo.
+- **Ajuste semanal** (ramas excluyentes, según Spielman): adultos: eficiencia ≥ 90 %, se amplía 15-30 minutos; de 85 a menos de 90 %, se mantiene; < 85 %, se reduce 15-30 minutos sin bajar del mínimo. Mayores: ≥ 85 %, se amplía; de 80 a menos de 85 %, se mantiene; < 80 %, se reduce. No se reduce si hay somnolencia, sueño insuficiente o deterioro funcional: el objetivo es dormir lo suficiente y funcionar bien de día, no maximizar el porcentaje. La eficiencia semanal es el sueño total de las últimas 7 noches completas dividido por su tiempo total en cama (mínimo 4 noches; las noches incompletas no cuentan como cero).
 - **Compresión** como alternativa suave: se reduce el tiempo en cama 15-30 minutos por semana hacia el tiempo total de sueño.
 - **Siestas:** fuera durante la ventana; en mayores o con riesgo por somnolencia, una siesta corta antes de las 15:00, registrada.
-- **Regla de parada:** adormilarse conduciendo o en una tarea de riesgo, o somnolencia en aumento: se amplía la ventana (por ejemplo, 30 minutos) y se revisa en sesión. Se aconseja no conducir con somnolencia.
+- **Regla de parada:** adormilarse conduciendo o en una tarea de riesgo, o somnolencia en aumento: dejar de inmediato de conducir y las tareas peligrosas, no seguir estrechando, ampliar (por ejemplo, 30 minutos) o pausar la restricción según lo acordado, y pedir valoración antes de la siguiente sesión si el riesgo aparece o persiste.
 - **La ventana solo se pauta en sesión.** Las piezas del workflow la explican, pero no dan cifras.
 - **Wearables:** no hacen falta; el diario manda. Si el dispositivo aumenta la preocupación por los datos, se trabaja como conducta de seguridad.
 
 ## Fuera del protocolo de insomnio
 
-- **Higiene del sueño como tratamiento:** inerte como componente y no recomendada sola (AASM); queda como recordatorio breve.
+- **Higiene del sueño como tratamiento único:** sin beneficio como componente (Furukawa 2024) y no recomendada sola (AASM); queda como recordatorio breve.
 - **EMDR para el insomnio sin trauma:** un solo ECA pequeño en artritis reumatoide; ninguna guía lo incluye.
 - **IFS como tratamiento:** sin evidencia; solo lenguaje de formulación.
 - **TFP, enfoques somáticos o polivagales, habilidades DBT:** sin evidencia en insomnio.

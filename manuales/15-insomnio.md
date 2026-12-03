@@ -18,7 +18,7 @@ El insomnio es la dificultad para iniciar o mantener el sueño, o el despertar p
 
 El tratamiento actúa sobre los perpetuantes: concentra el sueño (restricción o compresión), reasocia la cama con dormir (control de estímulos) y reduce la activación cognitiva (trabajo cognitivo y aceptación).
 
-**Qué dice la evidencia.** La TCC-I es la primera línea en las guías europea, estadounidenses (AASM y ACP) y en la práctica del NICE. En el metaanálisis de componentes de Furukawa (2024), la restricción, el control de estímulos, lo cognitivo y la tercera ola ayudan; la higiene del sueño no aporta y la relajación puede restar. El efecto se mantiene años, aunque algo atenuado, lo que justifica los refuerzos.
+**Qué dice la evidencia.** La TCC-I es la primera línea en las guías europea, estadounidenses (AASM y ACP) y en la práctica del NICE. En el metaanálisis de componentes de Furukawa (2024), la restricción, el control de estímulos, lo cognitivo y la tercera ola ayudan; la higiene del sueño no mostró beneficio como componente y la relajación tuvo una asociación imprecisa, no un daño demostrado. El efecto se mantiene años, aunque algo atenuado, lo que justifica los refuerzos.
 
 ## 3. Mapa del tratamiento
 
@@ -40,7 +40,7 @@ El tratamiento actúa sobre los perpetuantes: concentra el sueño (restricción 
     1. Diario de 1-2 semanas; tiempo total de sueño medio.
     2. Ventana inicial igual a ese tiempo, con mínimo de 5 horas (5,5-6 en mayores o riesgo).
     3. Hora de levantarse fija los 7 días; la de acostarse, hacia atrás.
-    4. Ajuste semanal: eficiencia ≥ 90 % (≥ 85 % en mayores), +15-30 min; 85-90 %, igual; < 85 %, −15-30 min sin bajar del mínimo.
+    4. Ajuste semanal con ramas excluyentes: adultos ≥ 90 %, +15-30 min; de 85 a menos de 90 %, igual; < 85 %, −15-30 min sin bajar del mínimo. Mayores ≥ 85 %, +15-30 min; de 80 a menos de 85 %, igual; < 80 %, −15-30 min. No se reduce con somnolencia, sueño insuficiente o deterioro funcional. La eficiencia semanal usa las últimas 7 noches completas (mínimo 4).
 - **Frases:** «Vamos a comprimir el sueño para que sea más profundo. No es para siempre: lo iremos alargando». «Si te adormilas conduciendo, paramos y ampliamos; tu seguridad va antes que el plan».
 - **Pieza:** D-INS-02 y el diario (A-MOD-INS).
 - **Errores frecuentes:** ventana demasiado generosa; permitir recuperar el fin de semana; no recalcular cada semana; restringir sin cribado.
@@ -69,7 +69,7 @@ El tratamiento actúa sobre los perpetuantes: concentra el sueño (restricción 
 
 - **De dónde viene:** procesos ACT (Hayes) aplicados al insomnio; intención paradójica (Espie).
 - **Por qué funciona:** el esfuerzo por dormir es activación. Soltarlo reduce la alerta. Nivel: tercera ola activa en Furukawa 2024; intención paradójica sin recomendación de la AASM por pocos estudios (manual clínico).
-- **Cómo se hace:** aceptar el desvelo, dejar pasar los pensamientos, y en casos de esfuerzo alto, proponer quedarse despierto tranquilamente en la cama.
+- **Cómo se hace:** aceptar el desvelo y dejar pasar los pensamientos. La intención paradójica es un experimento selectivo ante esfuerzo alto, con finalidad, duración (una o dos semanas) y criterio de abandono acordados; si aparece activación o frustración, manda el control de estímulos y se levanta.
 - **Frase:** «Esta noche tu tarea no es dormir. Es estar tumbado, con los ojos cerrados, sin hacer nada por dormirte».
 - **Pieza:** D-INS-03.
 - **Errores:** usar la aceptación como otra técnica para «conseguir» dormir.
@@ -83,7 +83,7 @@ El tratamiento actúa sobre los perpetuantes: concentra el sueño (restricción 
 
 ### 4.6 Retirada de hipnóticos (M-HIP)
 
-- **Evidencia:** TCC-I más reducción gradual supera a la reducción sola a corto plazo; a 12 meses, incierto (certeza baja). En Morin 2009, el mejor resultado fue empezar combinado y seguir con TCC sola.
+- **Evidencia:** la revisión de 2019 encontró una ventaja temprana de añadir TCC-I a la reducción gradual de benzodiacepinas; en la actualización de 2026 (Zhang), el análisis temprano (6 ECA) da un resultado incierto. La TCC-I apoya el manejo del insomnio durante la retirada, sin prometer dejar el fármaco. En Morin 2009, el mejor resultado fue empezar combinado y seguir con TCC sola.
 - **Cómo:** carta al médico con permiso; la pauta la decide él (en un ensayo se usó un 25 % cada dos semanas, solo como ejemplo); diario de consumo; trabajo con las creencias sobre la pastilla.
 - **Pieza:** D-INS-HIP.
 - **Alarma:** síntomas de abstinencia, al médico.
@@ -102,7 +102,7 @@ Preocupación nocturna (M-PREOC) remite al módulo de rumiación; depresión (M-
 
 ## 6. Seguridad y coordinación, con ejemplos
 
-- **Adormilarse al volante.** Un paciente marca en el diario que se adormiló conduciendo. El aviso le indica no conducir con sueño y ampliar media hora; en la sesión se amplía la ventana y se revisa. Si se repite, se valora pasar a compresión o ACT-I.
+- **Adormilarse al volante.** Un paciente marca en el diario que se adormiló conduciendo. El aviso le indica dejar de conducir, no acortar más su horario, ampliar media hora o pausar según lo acordado, y pedir valoración antes de la siguiente sesión si se repite. En la sesión se revisa; si persiste, se pasa a compresión o ACT-I.
 - **Viraje en bipolar.** Un paciente con trastorno bipolar no hace restricción estándar: regularidad, compresión muy suave y coordinación con psiquiatría. Si duerme menos sin cansancio, habla más rápido o tiene muchos planes, se avisa a psiquiatría.
 - **Hipnóticos.** No se retiran desde la consulta. Carta al médico (modelo breve): «Atiendo a [paciente] con TCC para el insomnio, con su permiso para escribirle. Cuando el horario de sueño esté estable, nos ayudaría que valorase una reducción gradual de [fármaco], con la pauta que considere. Seguiremos registrando las noches en su diario».
 - **Otro trastorno del sueño.** Ronquido con pausas, piernas inquietas, somnolencia con cataplejía o conductas durante el sueño: médico de familia o unidad de sueño antes de restringir.

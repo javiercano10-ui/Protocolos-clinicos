@@ -13,8 +13,8 @@ Todo el mundo tiene noches malas de vez en cuando. Lo importante no es evitarlas
 
 ## Si tienes varias noches malas seguidas
 
-Si llevas tres o más noches malas seguidas, vuelve a rellenar el **diario de sueño** una o dos semanas y aplica el horario de sueño que acordamos al final del tratamiento. Si no mejora, pide una sesión de refuerzo.
+Si llevas tres o más noches malas seguidas, sigue esta guía con más cuidado. Si las noches malas se repiten tres o más veces por semana durante dos semanas, vuelve a rellenar el **diario de sueño** una o dos semanas y aplica el horario final que acordamos al terminar el tratamiento (no calcules tú un horario nuevo más corto). Si no mejora, pide una sesión de refuerzo.
 
 ## Si tienes mucho sueño de día
 
-No conduzcas ni hagas tareas peligrosas con sueño. Tu seguridad va primero.
+No conduzcas ni hagas tareas peligrosas con sueño y no acortes tu horario. Si se repite o sigue, pide adelantar la cita o consulta a tu médico. Tu seguridad va primero.

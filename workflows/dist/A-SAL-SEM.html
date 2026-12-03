@@ -172,12 +172,26 @@ function metricas(){
     if(c.tipo==="si_no"&&ENTRADAS){ m[c.id+"_si"]=vals.filter(v=>v===true).length; }
     if(c.riesgo){ m.riesgo_marcado=(m.riesgo_marcado||false)||filas.some(r=>enRiesgo(c,r[c.id])); }
   });
-  (SPEC.metricas_extra||[]).forEach(x=>{ try{ m[x.id]=calc(x,filas); }catch(e){} });
+  (SPEC.metricas_extra||[]).forEach(x=>{ try{ m[x.id]=calc(x,filas,m); }catch(e){} });
   return m;
 }
-function calc(x,filas){ // tipos: proporcion_si, eficiencia_sueno
+function calc(x,filas,m){ // tipos: proporcion_si, eficiencia_sueno
   if(x.tipo==="proporcion_si"){ const v=filas.map(r=>r[x.campo]).filter(v=>v===true||v===false); return v.length?Math.round(v.filter(Boolean).length/v.length*100):null; }
-  if(x.tipo==="eficiencia_sueno"){ const v=filas.filter(r=>r.minutos_en_cama>0&&r.minutos_dormido>=0).map(r=>r.minutos_dormido/r.minutos_en_cama); return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length*100):null; }
+  if(x.tipo==="eficiencia_sueno"){
+    // Solo noches completas y coherentes (los campos vacíos no cuentan como cero), una entrada por noche
+    // (la más reciente), las últimas 7 noches; eficiencia = sueño total / tiempo total en cama. Mínimo 4 noches.
+    const num=v=>(v===""||v==null)?NaN:Number(v);
+    const fecha=r=>(SPEC.campo_fecha&&r[SPEC.campo_fecha])||String(r._creada||"").slice(0,10);
+    const validas=filas.map(r=>({f:fecha(r),c:num(r.minutos_en_cama),d:num(r.minutos_dormido)}))
+      .filter(o=>isFinite(o.c)&&isFinite(o.d)&&o.c>0&&o.c<=1440&&o.d>=0&&o.d<=o.c);
+    const porNoche={}; validas.forEach(o=>{ if(!(o.f in porNoche)) porNoche[o.f]=o; });
+    const noches=Object.values(porNoche).sort((a,b)=>a.f<b.f?1:a.f>b.f?-1:0).slice(0,7);
+    if(m){ m.eficiencia_noches_validas=noches.length; m.eficiencia_noches_descartadas=filas.length-validas.length;
+      if(noches.length){ m.eficiencia_periodo=noches[noches.length-1].f+" a "+noches[0].f; } }
+    if(noches.length<4){ if(m) m.eficiencia_estado="datos insuficientes (menos de 4 noches completas)"; return null; }
+    const d=noches.reduce((a,o)=>a+o.d,0), c=noches.reduce((a,o)=>a+o.c,0);
+    return Math.round(d/c*100);
+  }
   return null;
 }
 function etiquetaValor(c,v){ if(v===true) return "sí"; if(v===false) return "no"; if(Array.isArray(v)) return v.join(", "); return v; }

@@ -441,7 +441,7 @@
     "subtitulo": "Rellénalo por la mañana, en dos minutos.",
     "modo": "entradas",
     "campo_fecha": "fecha",
-    "intro": "Cada mañana, apunta cómo fue la noche. Las cifras son aproximadas: no mires el reloj por la noche para rellenarlo.\n- **Minutos en la cama:** desde que te acostaste hasta que te levantaste.\n- **Minutos dormido:** tu estimación del sueño real.\n- Si de día tienes tanto sueño que te cuesta mantenerte despierto, **no conduzcas** y coméntalo en la próxima sesión: ajustaremos lo pautado.",
+    "intro": "Cada mañana, apunta cómo fue la noche. Las cifras son aproximadas: no mires el reloj por la noche para rellenarlo.\n- **Minutos en la cama:** desde que te acostaste hasta que te levantaste.\n- **Minutos dormido:** tu estimación del sueño real (no puede ser mayor que los minutos en la cama).\n- Una entrada por noche. La eficiencia se calcula con las últimas 7 noches completas; con menos de 4, no se calcula.\n- Si de día tienes tanto sueño que te cuesta mantenerte despierto, **no conduzcas** y coméntalo en la próxima sesión: ajustaremos lo pautado.",
     "campos": [
       {
         "id": "fecha",
@@ -515,7 +515,10 @@
         "extremos": [
           "Nada",
           "Me costaba mantenerme despierto"
-        ]
+        ],
+        "riesgo": {
+          "desde": 8
+        }
       },
       {
         "id": "adormilado_riesgo",
@@ -554,10 +557,14 @@
       {
         "metrica": "somnolencia_media",
         "etiqueta": "Somnolencia de día (media)"
+      },
+      {
+        "metrica": "eficiencia_noches_validas",
+        "etiqueta": "Noches completas en el cálculo"
       }
     ],
     "aviso_riesgo_titulo": "Tu seguridad va primero",
-    "aviso_riesgo": "- **No conduzcas ni hagas tareas peligrosas** mientras tengas ese sueño.\n- Hasta la próxima sesión, **amplía tu tiempo en la cama media hora**, aunque sea a costa de la pauta.\n- Coméntalo en la próxima sesión para ajustar el plan.\n- Si te pasa algo grave o tienes un accidente: **112**. Si piensas en hacerte daño: **024**.\nEste registro no lo revisa nadie entre sesiones."
+    "aviso_riesgo": "- **Deja de conducir y de hacer tareas peligrosas** desde ya.\n- **No acortes más tu horario de sueño.** Amplía tu tiempo en la cama media hora, o deja el horario en pausa, como hayamos acordado.\n- **No esperes a la próxima sesión** si se repite o sigue: pide adelantar la cita o consulta a tu médico.\n- Si hay un accidente o una emergencia: **112**. Si piensas en hacerte daño: **024**.\nEste registro no lo revisa nadie entre sesiones."
   },
   "A-MOD-AC": {
     "titulo": "Responder como a un amigo",
