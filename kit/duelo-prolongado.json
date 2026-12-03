@@ -1,0 +1,741 @@
+{
+ "trastorno": "duelo_prolongado",
+ "version": "1",
+ "nombre": "Duelo prolongado",
+ "codigo": [
+  "6B42 (CIE-11)",
+  "F43.81 (DSM-5-TR)"
+ ],
+ "investigacion": "investigacion_avanzada_2026-12-03",
+ "poblacion": {
+  "edad": "adultos",
+  "ambito": "ambulatorio_privado",
+  "terapeutas": 1
+ },
+ "asignacion": {
+  "decide": "clinico",
+  "por": "encaje_clinico",
+  "requiere_diagnostico_completo": false,
+  "estado_diagnostico": [
+   "completo",
+   "subumbral",
+   "pendiente_de_aclarar",
+   "menos_de_6_meses"
+  ],
+  "sistemas": {
+   "CIE-11": {
+    "meses_minimos": 6
+   },
+   "DSM-5-TR": {
+    "meses_minimos": 12,
+    "sintomas_acompanantes_minimos": "3_de_8"
+   }
+  },
+  "registrar": [
+   "estado_diagnostico",
+   "sistema",
+   "meses_desde_la_muerte",
+   "tipo_de_perdida",
+   "motivo_encaje"
+  ],
+  "menos_de_6_meses": {
+   "nucleo": false,
+   "hacer": [
+    "acompanamiento",
+    "informacion",
+    "seguimiento_de_la_evolucion"
+   ],
+   "riesgo_TEPT_depresion": "por_su_protocolo"
+  },
+  "norma_cultural_parte_del_criterio": true,
+  "kit_propone_salida_por_criterios_no_cumplidos": false,
+  "orden_con_otros_protocolos": {
+   "TEPT_dominante": "TEPT_primero_o_integrado_criterio_clinico_no_dato_de_ensayo",
+   "depresion_grave_melancolica_psicotica_o_riesgo_alto": "depresion_y_psiquiatria_primero",
+   "duelo_primario_con_depresion": "nucleo_duelo_y_coordinacion_prescriptor"
+  },
+  "no_cubierto_por_los_ensayos": [
+   "trastorno_por_consumo_activo",
+   "litigio_abierto_por_la_muerte"
+  ]
+ },
+ "precedencia": {
+  "sobre": "catalogo_instrumentos",
+  "campos": [
+   "principal",
+   "modalidad",
+   "cadencia",
+   "criterios",
+   "alertas"
+  ],
+  "no_importar": [
+   "alerta_inmediata_item9_catalogo",
+   "criterios_genericos_cambio_fiable_catalogo"
+  ]
+ },
+ "decisiones": {
+  "modo": "propuesta_pendiente_aprobacion_clinica",
+  "registrar": [
+   "motivo",
+   "aprobado_por",
+   "fecha_revision"
+  ],
+  "excepcion_seguridad": true
+ },
+ "derecho_a_parar": {
+  "en_cualquier_momento": true,
+  "sesion_cierre_obligatoria": false,
+  "ofrecer": [
+   "sesion_final_opcional",
+   "informe_con_plan_seguridad_y_como_volver"
+  ],
+  "dentro_de_un_ejercicio": true,
+  "pactar_antes_de_cada_revisitar": true
+ },
+ "seguridad": {
+  "estratificacion_por_escalas": false,
+  "formulacion_riesgo_cada_valoracion": true,
+  "preguntar_directo": [
+   "deseo_de_reunirse_o_de_no_seguir_viviendo",
+   "ideacion_activa",
+   "intencion",
+   "planes",
+   "intentos",
+   "autolesion",
+   "acceso_medios_incluida_medicacion",
+   "consumo"
+  ],
+  "deseo_pasivo_no_descarta_ideacion_activa": true,
+  "cuando_preguntar": [
+   "evaluacion",
+   "antes_de_empezar_a_revisitar",
+   "antes_de_fechas_senaladas",
+   "cambio_de_estado"
+  ],
+  "item9_PHQ9": {
+   "mayor_que_0": "valoracion_misma_sesion",
+   "cero_no_descarta": true
+  },
+  "tras_autolesion": {
+   "evaluacion_psicosocial": "sin_demora",
+   "siguiente_atencion_horas_desde_ella": 48
+  },
+  "duelo_por_suicidio": "mismas_reglas_atencion_culpa_verguenza_aislamiento_coordinar_AP",
+  "consumo": "preguntar_inicio_y_revisiones_derivar_y_coordinar",
+  "salud_fisica": "animar_revisiones_AP_sin_cifra_verificada",
+  "revisitar": {
+   "pactar_como_parar": true,
+   "vigilar_activacion": true,
+   "graduar": [
+    "ojos_abiertos",
+    "tiempo_pasado",
+    "tramo_mas_corto"
+   ],
+   "cierre_con_foco_de_vida": true,
+   "sin_adversos_graves_en_Shear_2016_no_garantiza": true
+  },
+  "fechas_senaladas": {
+   "anotar_desde_fase_1": true,
+   "tipos": [
+    "aniversario",
+    "cumpleanos",
+    "fiestas",
+    "fechas_judiciales"
+   ]
+  },
+  "fuera_de_consulta": {
+   "consentimiento_especifico": true,
+   "seguro_y_colegio": "pendiente",
+   "terapeuta_no_conduce_coche_paciente": true
+  },
+  "telefonos": [
+   "112",
+   "024"
+  ]
+ },
+ "nucleo": {
+  "por_defecto": "TCC_centrada_en_el_duelo_con_exposicion",
+  "estructura": "CGT_PGT_Shear",
+  "orden": "exposicion_antes_de_reestructuracion_Boelen",
+  "nucleo_alternativo": null,
+  "focos_por_sesion": [
+   "perdida",
+   "vida_que_sigue"
+  ],
+  "componentes": [
+   {
+    "id": "revisitar_relato",
+    "respaldo": "Bryant_2014_n80_y_Boelen_2007_n54; metaanalisis_discordante_citado_en_Lancet_2025_cuestion_abierta"
+   },
+   {
+    "id": "acercarse_a_lo_evitado",
+    "respaldo": "componente_CGT_y_Boelen"
+   },
+   {
+    "id": "recuerdos_y_fotografias",
+    "respaldo": "componente_CGT_sin_ensayo_que_lo_aisle"
+   },
+   {
+    "id": "conversacion_imaginaria",
+    "respaldo": "componente_CGT_sin_ensayo_que_lo_aisle"
+   },
+   {
+    "id": "reestructuracion_culpa_y_creencias",
+    "respaldo": "Boelen_2007"
+   },
+   {
+    "id": "objetivos_de_vida_restauracion",
+    "desde": "sesion_1",
+    "respaldo": "componente_CGT_modelo_dual_no_validado_en_duelo_prolongado"
+   },
+   {
+    "id": "sesion_con_allegado",
+    "opcional": true,
+    "respaldo": "componente_CGT_sin_ensayo_que_lo_aisle"
+   }
+  ],
+  "pauta_exacta_revisitar_y_practica_en_casa": "pendiente_de_comprobar_en_el_manual_CGT",
+  "respaldo": {
+   "Shear_2005": "51_vs_28_pct_frente_TIP_95_analizados",
+   "Shear_2014": "70.5_vs_32_pct_frente_TIP_151_aleatorizados_50_o_mas",
+   "Shear_2016": "82.5_vs_54.8_pct_frente_placebo_con_manejo_clinico_395_aleatorizados_4_brazos",
+   "Komischke-Konnerup_2024": "g_0.65_22_estudios_14_control_pasivo_efecto_por_control_sin_verificar"
+  },
+  "guias_especificas_localizadas": false,
+  "video": "extrapolacion_de_ensayos_online_guiados"
+ },
+ "dosis": {
+  "tipo": "horizonte",
+  "sesiones": 16,
+  "semanas_max": 20,
+  "revision_intermedia_sesion": [
+   8,
+   10
+  ],
+  "completaron_16_en_Shear_2016_pct": 74,
+  "progresion": "por_objetivos"
+ },
+ "farmaco": {
+  "decide": "prescriptor",
+  "citalopram": {
+   "mejora_respuesta_del_duelo": false,
+   "anadido_a_CGT_reduce_mas_depresion": true,
+   "solo_vs_placebo": "sin_diferencia_significativa"
+  },
+  "naltrexona": "sin_resultados_ensayos_interrumpidos",
+  "benzodiacepinas": "sin_datos_verificados"
+ },
+ "instrumentos": {
+  "principal": {
+   "id": [
+    "A-DUE-DIA_registro_diario",
+    "lista_evitaciones",
+    "objetivos_de_vida"
+   ],
+   "tipo": "propio",
+   "ambito": "privado_Trazo"
+  },
+  "sintomas": {
+   "id": "tgi-sr-plus",
+   "items": 22,
+   "rango": [
+    22,
+    110
+   ],
+   "validacion_espanola": "Fernandez-Alcantara_2025_n229_no_clinica_conveniencia",
+   "cortes_espanoles": "calculados_valores_sin_verificar",
+   "test_retest": "sin_verificar",
+   "licencia": "descarga_gratuita_OSF_tipo_y_uso_en_software_sin_verificar",
+   "ambito": "papel_con_formulario_espanol_de_los_autores_tras_comprobar_condiciones_fuera_de_Trazo",
+   "frecuencia": [
+    "C0",
+    "cada_4_sesiones",
+    "C2",
+    "seguimientos"
+   ]
+  },
+  "sintomas_alternativa": {
+   "id": "pg-13-r",
+   "items_sintomas": 10,
+   "rango": [
+    10,
+    50
+   ],
+   "ventana": "ultimo_mes",
+   "corte_original": ">=30_con_deterioro_muestras_no_clinicas",
+   "validacion_espana": "no_la_version_de_Cornell_es_mexicana",
+   "licencia": "gratis_uso_clinico_copyright_no_reproducir_sin_permiso_software_no_especificado",
+   "ambito": "solo_con_permiso_Cornell_y_formulario_espanol_identificado_fuera_de_Trazo"
+  },
+  "depresion": {
+   "id": "PHQ-9",
+   "ambito": "global",
+   "frecuencia": [
+    "C0",
+    "cada_4_sesiones",
+    "cambio_de_estado"
+   ]
+  },
+  "tept": {
+   "id": "pcl-5",
+   "si": "muerte_traumatica",
+   "ambito": "privado_cuando_este_el_texto_oficial"
+  },
+  "funcionalidad": {
+   "id": "objetivos_funcionales",
+   "wsas": "solo_con_permiso"
+  },
+  "fuera": [
+   "ICG_IDC_licencia_sin_verificar",
+   "IPGDS",
+   "TRIG",
+   "GCQ",
+   "GRAQ"
+  ],
+  "reglas": {
+   "faltante_no_es_cero": true,
+   "no_empalmar": true,
+   "registrar": [
+    "version",
+    "idioma",
+    "ventana",
+    "denominador"
+   ],
+   "cortes_no_clinicos_son_dato_no_diagnostico_ni_respuesta": true,
+   "si_ninguna_escala_habilitada": "entrevista_registro_evitaciones_objetivos_sin_paralizar",
+   "documentar": [
+    "titular",
+    "formulario_espanol",
+    "permiso",
+    "modalidad"
+   ]
+  }
+ },
+ "sintomas_probables": [
+  {
+   "prioridad": 0,
+   "sintoma": "riesgo_suicida",
+   "accion": "puerta_seguridad"
+  },
+  {
+   "prioridad": 1,
+   "sintoma": "consumo_alcohol_hipnoticos",
+   "accion": "coordinacion_derivacion_M-MED"
+  },
+  {
+   "prioridad": 2,
+   "sintoma": "TEPT_por_circunstancias",
+   "accion": "protocolo_TEPT_si_domina_M-EMDR_si_resto"
+  },
+  {
+   "prioridad": 3,
+   "sintoma": "depresion_mayor",
+   "accion": "coordinacion_prescriptor_M-AC_protocolo_depresion_si_grave"
+  },
+  {
+   "prioridad": 4,
+   "sintoma": "evitacion_recordatorios_y_relato",
+   "accion": "nucleo"
+  },
+  {
+   "prioridad": 5,
+   "sintoma": "culpa_autorreproche",
+   "accion": "nucleo_M-AUTOC_si_persiste"
+  },
+  {
+   "prioridad": 6,
+   "sintoma": "rumiacion_porque_y_si",
+   "accion": "nucleo_M-RUM_si_persiste"
+  },
+  {
+   "prioridad": 7,
+   "sintoma": "retirada_actividades_personas",
+   "accion": "nucleo_restauracion_M-AC"
+  },
+  {
+   "prioridad": 8,
+   "sintoma": "insomnio",
+   "accion": "M-SUENO"
+  },
+  {
+   "prioridad": 9,
+   "sintoma": "desregulacion_que_impide_revisitar",
+   "accion": "graduar_M-DBT"
+  },
+  {
+   "prioridad": 10,
+   "sintoma": "litigio_fechas_judiciales",
+   "accion": "avisar_limites_evidencia_plan_fechas"
+  }
+ ],
+ "fases": [
+  {
+   "n": 1,
+   "nombre": "evaluacion_modelo_objetivos",
+   "sesiones_estimadas": [
+    1,
+    3
+   ],
+   "insercion": [
+    "M-MED"
+   ],
+   "progresion": "explica_modelo_lleva_registro_tiene_objetivo_de_vida"
+  },
+  {
+   "n": 2,
+   "nombre": "revisitar_y_acercarse",
+   "sesiones_estimadas": [
+    4,
+    9
+   ],
+   "insercion": [
+    "M-EMDR",
+    "M-ACT",
+    "M-DBT"
+   ],
+   "progresion": "cuenta_la_muerte_sin_desbordarse_ni_desconectarse_y_bajan_evitaciones"
+  },
+  {
+   "n": "C1",
+   "nombre": "revision_intermedia",
+   "sesion": [
+    8,
+    10
+   ]
+  },
+  {
+   "n": 3,
+   "nombre": "vinculo_culpa_vida_que_sigue",
+   "sesiones_estimadas": [
+    10,
+    16
+   ],
+   "insercion": [
+    "M-AUTOC",
+    "M-RUM",
+    "M-AC"
+   ],
+   "progresion": "recuerda_sin_que_domine_la_escena_culpa_proporcionada_actividad_con_sentido"
+  },
+  {
+   "n": 4,
+   "nombre": "cierre_y_plan",
+   "sesiones_estimadas": [
+    1,
+    2
+   ],
+   "progresion": "plan_escrito"
+  },
+  {
+   "n": "seguimiento",
+   "meses": [
+    1,
+    3,
+    6
+   ],
+   "extra": "antes_del_primer_aniversario_tras_el_alta"
+  }
+ ],
+ "rutas_por_perdida": {
+  "violenta_accidente_homicidio": [
+   "valorar_TEPT_primero",
+   "M-EMDR_si_imagenes_no_ceden"
+  ],
+  "suicidio": [
+   "seguridad_reforzada",
+   "sin_adaptaciones_con_ensayo"
+  ],
+  "hijo_o_pareja": [
+   "mas_riesgo_mismo_nucleo"
+  ],
+  "mayores": [
+   "Shear_2014",
+   "salud_fisica_y_soledad"
+  ],
+  "sin_despedida": [
+   "conversacion_imaginaria_y_ritos_aplazados_sin_datos_propios"
+  ],
+  "perinatal_desaparecidos_multiples_cuidadores": [
+   "sin_datos_verificados_nucleo_con_prudencia"
+  ]
+ },
+ "regla_inicio_modulos": {
+  "excepciones_desde_inicio": [
+   "M-MED",
+   "plan_fechas_senaladas"
+  ],
+  "resto": "tras_revisar_dosis_fidelidad_diseno"
+ },
+ "max_modulos_activos": {
+  "n": 2,
+  "nota": "activos_no_simultaneos_alternar"
+ },
+ "complementos": [
+  {
+   "id": "M-EMDR",
+   "indicacion": "imagenes_intrusivas_activas_tras_3_4_sesiones_reales_de_revisitar_o_rechazo_informado",
+   "procedimiento": "protocolo_estandar_sobre_las_imagenes_despues_volver_al_nucleo",
+   "no_sustituye_nucleo": true,
+   "sesiones": "2_4_horizonte_local_no_dosis_demostrada",
+   "medida": [
+    "malestar_imagen_0_10",
+    "intrusiones_semana"
+   ],
+   "revision": "3_sesiones",
+   "evidencia": "extrapolacion_TEPT; Meysner_2016_n19_sin_potencia; Lenferink_2020_combinado_frente_lista_espera; sin_eficacia_demostrada_en_duelo_prolongado",
+   "si_TEPT_domina": "protocolo_TEPT"
+  },
+  {
+   "id": "M-AC",
+   "indicacion": "retirada_marcada_o_depresion_comorbida",
+   "compartido": true,
+   "medida": [
+    "actividades_con_sentido_semana",
+    "PHQ-9"
+   ],
+   "evidencia": "Papa_2013_abierto_pequeno"
+  },
+  {
+   "id": "M-ACT",
+   "indicacion": "lucha_contra_el_dolor_impide_revisitar",
+   "compartido": true,
+   "no_sustituye_nucleo": true,
+   "evidencia": "viabilidad"
+  },
+  {
+   "id": "M-AUTOC",
+   "indicacion": "culpa_que_no_cede_tras_reestructuracion_y_conversacion",
+   "compartido": true,
+   "medida": [
+    "culpa_0_10"
+   ],
+   "evidencia": "ECA_CFT_grupal_n82_sin_efecto_en_duelo_extrapolacion_debil"
+  },
+  {
+   "id": "M-RUM",
+   "indicacion": "rumiacion_que_ocupa_el_lugar_de_la_exposicion",
+   "compartido": true,
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-SUENO",
+   "indicacion": "insomnio_persistente",
+   "compartido": true,
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-DBT",
+   "indicacion": "desbordamiento_o_disociacion_repetidos_aun_graduando",
+   "compartido": true,
+   "objetivo": "volver_a_la_exposicion",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-MED",
+   "indicacion": [
+    "depresion_moderada_grave",
+    "consumo",
+    "hipnoticos",
+    "salud_fisica",
+    "ideacion_con_plan"
+   ],
+   "procedimiento": "coordinar_con_consentimiento"
+  }
+ ],
+ "lenguaje_formulacion": {
+  "id": "partes_IFS",
+  "horas_propias": 0,
+  "veto_sobre_nucleo_o_plan_seguridad": false,
+  "permiso_a_partes": false,
+  "busqueda_dirigida_recuerdos": false
+ },
+ "progreso": {
+  "dimensiones": [
+   "aprendizaje",
+   "conducta",
+   "sintomas",
+   "funcionalidad"
+  ],
+  "aprendizaje_mide": [
+   "malestar_antes_despues_revisitar",
+   "aprendizaje_referido"
+  ],
+  "conducta_mide": [
+   "lista_evitaciones",
+   "objetivos_de_vida_cumplidos"
+  ],
+  "sintomas_mide": [
+   "registro_diario",
+   "tgi-sr-plus_si_habilitado",
+   "entrevista"
+  ],
+  "funcionalidad_mide": [
+   "objetivos_funcionales",
+   "wsas_solo_con_permiso"
+  ]
+ },
+ "criterios": {
+  "tipo": "convenciones_locales",
+  "respuesta": "mejoria_clara_valoracion_clinica_anclada_en_duelo_con_descenso_evitaciones_y_objetivo_en_marcha",
+  "evaluador_ciego": false,
+  "resultado_mixto": true,
+  "escala": "descriptiva_en_bruto_sin_RCI_ni_etiquetas",
+  "deterioro": "atender_sin_esperar_umbral",
+  "remision_diagnostica": {
+   "metodo": "entrevista",
+   "mismo_sistema": true,
+   "solo_si_cumplia_al_inicio": true
+  }
+ },
+ "revision_sin_cambio": {
+  "orden": [
+   "seguridad_consumo_causa_medica",
+   "dosis",
+   "fidelidad",
+   "diseno",
+   "modulos_coordinacion_o_derivacion"
+  ]
+ },
+ "reentrada": {
+  "si": [
+   "evitacion_que_limita_la_vida",
+   "dolor_y_deterioro_varias_semanas_fuera_de_fecha_senalada"
+  ],
+  "accion": "sesion_refuerzo",
+  "ideacion_activa": "puerta_seguridad_sin_esperar",
+  "repunte_en_aniversario_esperable": true,
+  "naturaleza": "convencion_de_apoyo_no_obligacion"
+ },
+ "checkpoints": [
+  {
+   "id": "C0",
+   "instrumentos": [
+    "estado_diagnostico_y_sistema",
+    "meses_desde_la_muerte",
+    "tipo_de_perdida",
+    "PHQ-9",
+    "tgi-sr-plus_papel_si_habilitado",
+    "pcl-5_si_procede_y_habilitado",
+    "lista_evitaciones",
+    "objetivos",
+    "consumo",
+    "fechas_senaladas"
+   ]
+  },
+  {
+   "id": "cada_sesion",
+   "instrumentos": [
+    "registro_diario",
+    "malestar_revisitar",
+    "evitaciones_trabajadas"
+   ]
+  },
+  {
+   "id": "C1",
+   "cuando": "sesion_8_10",
+   "instrumentos": [
+    "como_C0",
+    "dosis_real"
+   ]
+  },
+  {
+   "id": "C2",
+   "instrumentos": [
+    "estado_diagnostico_entrevista",
+    "escala_si_habilitada",
+    "PHQ-9",
+    "evitaciones",
+    "objetivos"
+   ]
+  },
+  {
+   "id": "C3",
+   "cuando": "modulo"
+  },
+  {
+   "id": "C4-C6",
+   "cuando": [
+    "+1m",
+    "+3m",
+    "+6m",
+    "antes_del_aniversario"
+   ],
+   "instrumentos": [
+    "entrevista_breve",
+    "escala_si_habilitada",
+    "evitaciones",
+    "objetivos"
+   ]
+  }
+ ],
+ "grafico_paciente": [
+  "registro_diario_intensidad"
+ ],
+ "publicacion_paciente": "tras_revision_clinico",
+ "alertas": [
+  {
+   "si": "PHQ-9.item9 > 0",
+   "accion": "valoracion_misma_sesion",
+   "circuito": "comun_TLP_v3.1",
+   "estado": "desactivada_hasta_simulaciones"
+  }
+ ],
+ "portal_no_vigilado_visible": true,
+ "derivaciones": [
+  {
+   "id": "psiquiatria",
+   "si": [
+    "depresion_moderada_grave",
+    "psicosis_o_melancolia",
+    "ideacion_con_plan",
+    "sin_respuesta_tras_nucleo"
+   ]
+  },
+  {
+   "id": "atencion_primaria",
+   "si": [
+    "hipnoticos",
+    "salud_fisica",
+    "mayores",
+    "cuidadores"
+   ]
+  },
+  {
+   "id": "adicciones",
+   "si": [
+    "trastorno_por_consumo"
+   ]
+  },
+  {
+   "id": "protocolo_TEPT",
+   "si": [
+    "amenaza_y_reexperimentacion_dominantes"
+   ]
+  },
+  {
+   "id": "protocolo_depresion",
+   "si": [
+    "depresion_grave_o_dominante"
+   ]
+  },
+  {
+   "id": "grupos_de_duelo_posvencion",
+   "si": [
+    "soledad",
+    "duelo_por_suicidio"
+   ],
+   "papel": "complemento"
+  }
+ ],
+ "fuera_del_protocolo": [
+  "nucleo_antes_de_6_meses_o_en_duelo_esperable",
+  "TIP_como_tratamiento_del_duelo",
+  "acompanamiento_generico_como_tratamiento",
+  "EMDR_ACT_compasion_mindfulness_como_nucleo",
+  "somatico_polivagal",
+  "TFP",
+  "IFS_como_tratamiento",
+  "reconstruccion_significado_narrativa_familiar_sin_verificar",
+  "farmacos_para_el_duelo_en_si"
+ ]
+}

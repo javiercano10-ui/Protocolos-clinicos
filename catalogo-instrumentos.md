@@ -58,7 +58,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Fobia específica | Medida APA de gravedad de la fobia específica | Libre clínico | Comprobado | Sí | Con permiso de la APA |
 | Estrés agudo | Medida APA de gravedad del estrés agudo | Libre clínico | Comprobado | Sí | Con permiso de la APA |
 | TOC | DOCS (Y-BOCS solo con licencia) | Libre clínico | Comprobado | Sí | Licencia de pago (DOCS en producto de pago) |
-| Duelo prolongado | PG-13-R | Libre clínico (gratis, con solicitud a los autores) | Comprobado | Sí, tras solicitarlo | Con permiso |
+| Duelo prolongado | Medidas propias (registro diario, evitaciones, objetivos); TGI-SR+ en español o PG-13-R solo en papel con condiciones de uso documentadas | TGI-SR+: descarga gratuita en OSF, licencia sin verificar. PG-13-R: gratis para uso clínico con permiso de Cornell; sin versión validada en español de España | Parcial | No, hasta documentar el permiso | Con permiso |
 | Atracones | EDE-Q | Libre clínico (no comercial) | Comprobado | Sí | Licencia de CREDO (Oxford) |
 | TLP | BSL-23 (seguimiento) + lista propia de criterios (resultado); PID-5 como apoyo | BSL-23: solo uso no comercial; lista propia: libre | BSL-23 comprobado en el ZI de Mannheim: excluye uso comercial | Lista propia sí; BSL-23 tras permiso del ZI | Lista propia sí; BSL-23 no |
 | Narcisista | PNI o PNI-B | Libre para investigación probable | Verificar con Pincus | Verificar | Verificar |

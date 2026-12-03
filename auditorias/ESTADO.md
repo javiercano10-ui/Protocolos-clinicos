@@ -6,8 +6,8 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 
 1. **Solo se audita un protocolo cuyo estado lo pida:** «Listo para auditoría inicial» o «Listo para reevaluación focal». Los estados «En construcción» y «Cerrado» no se auditan.
 2. **Se audita el SHA indicado en la tabla**, no el último commit de `main`. Si llega un commit nuevo durante la revisión, no se cambia de SHA: se termina con el indicado.
-3. **Un protocolo se sube en dos tandas:** primero el protocolo y el Kit, y después el workflow, las piezas y el manual. Mientras falte la segunda tanda, el estado es «En construcción». La auditoría inicial empieza solo cuando el ciclo está completo, para no gastar una ronda en una versión sin manual ni workflow.
-4. **Máximo dos rondas por versión:** la auditoría inicial y una reevaluación focal que solo comprueba los hallazgos de la primera. Después, el protocolo queda «Cerrado».
+3. **Un protocolo se sube en dos tandas.** Desde duelo prolongado (decisión de Javier, 3 de diciembre de 2026): la primera tanda es el protocolo y el Kit, terminados, y es la que se audita («Listo para auditoría inicial»). El workflow, las piezas y el manual se escriben después, sobre el protocolo ya corregido, y no se auditan. Los protocolos anteriores siguen con la regla con la que se subieron.
+4. **Una sola revisión para los protocolos nuevos** (desde duelo prolongado): tras aplicar la auditoría inicial, el protocolo queda «Cerrado tras una revisión», sin reevaluación focal. Para los anteriores, máximo dos rondas por versión: la auditoría inicial y una reevaluación focal que solo comprueba los hallazgos de la primera. Después, el protocolo queda «Cerrado».
 5. **Un commit que no toca `protocolos/NN-*.md` ni `kit/*.json` no abre auditoría.** Eso incluye workflows, manuales, hoja de ruta, catálogo y formación, aunque sean del mismo protocolo.
 6. **Solo se reabre un protocolo cerrado si Javier lo pide en esta tabla**, con una versión mayor (por ejemplo, v2) por un cambio sustancial de población, núcleo o alcance.
 
