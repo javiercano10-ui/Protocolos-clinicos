@@ -6,19 +6,21 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Reutiliza D-PAN-EXP y A-PAN-EXP. La sesión única prolongada se hace en consulta y no tiene pieza propia; lo importante va después (D-FOB-03). Menos es más: una tarea nueva por semana más el registro; la tensión aplicada es de seguridad y no cuenta en el límite. M-MED es coordinación en sesión, sin pieza.
 
-## Qué se asigna y cuándo
+## Workflow único: «Protocolo · Fobia específica»
 
-| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |
+Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
+
+| Bloque | Dónde va | Pasos (demora en días) |
 | --- | --- | --- |
-| FOB · 0 · Inicio | al_dar_la_primera_cita | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9; Antes de empezar: tu historia en breve (A-COM-07) |
-| FOB · Mi semana con el miedo (12 semanas) | tras_C0 | Mi semana con el miedo (A-FOB-SEM); Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7 |
-| FOB · 1 · Entender la fobia | tras_C0 | Qué es una fobia y cómo se trata (D-FOB-01) |
-| FOB · 2 · Exposición por sesiones | inicio_fase2b | Exposición: aprender que lo temido no pasa (D-PAN-EXP); Registro de exposición (A-PAN-EXP); Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7 |
-| FOB · 3 · Después de la sesión larga | tras_sesion_unica_o_fase3 | Después de la sesión de exposición: cómo no perder lo ganado (D-FOB-03); Registro de exposición (A-PAN-EXP); Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Mi plan para no perder lo ganado (A-FOB-PREV) +7 |
-| FOB · Seguimiento 6 meses | al_alta | Tu seguimiento: qué recibirás y cuándo (D-COM-04); Mi semana con el miedo (A-FOB-SEM) +30; Revisión de mis señales de aviso (A-COM-05); Mi semana con el miedo (A-FOB-SEM) +150; Revisión de mis señales de aviso (A-COM-05) |
-| FOB · M-TA · Tensión aplicada | al_activar_M-TA | Tensión aplicada: para no desmayarte con la sangre o las agujas (D-FOB-02); Práctica de tensión aplicada (A-FOB-TA); Práctica de tensión aplicada (A-FOB-TA) +7; Práctica de tensión aplicada (A-FOB-TA) +7 |
-| FOB · M-EMDR · Recuerdo de origen | al_activar_M-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR (A-MOD-EMDR); Entre sesiones de EMDR (A-MOD-EMDR) +7 |
-| FOB · M-DEP · Depresión | al_activar_M-DEP | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT) +7 |
+| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9; Antes de empezar: tu historia en breve (A-COM-07) |
+| Fase 1 · Entender la fobia | Secuencia principal (al completar el anterior) | Qué es una fobia y cómo se trata (D-FOB-01) |
+| Fase 2 · Exposición por sesiones | Secuencia principal (al completar el anterior) | Exposición: aprender que lo temido no pasa (D-PAN-EXP); Registro de exposición (A-PAN-EXP); Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7 |
+| Fase 3 · Después de la sesión larga | Secuencia principal (al completar el anterior) | Después de la sesión de exposición: cómo no perder lo ganado (D-FOB-03); Registro de exposición (A-PAN-EXP); Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Mi plan para no perder lo ganado (A-FOB-PREV) +7 |
+| Seguimiento 6 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); Mi semana con el miedo (A-FOB-SEM) +30; Revisión de mis señales de aviso (A-COM-05); Mi semana con el miedo (A-FOB-SEM) +150; Revisión de mis señales de aviso (A-COM-05) |
+| Mi semana con el miedo (12 semanas) | En paralelo, por tiempo (empieza con la primera fase) | Mi semana con el miedo (A-FOB-SEM); Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7 |
+| M-TA · Tensión aplicada | Módulo: llega apagado; se activa por paciente | Tensión aplicada: para no desmayarte con la sangre o las agujas (D-FOB-02); Práctica de tensión aplicada (A-FOB-TA); Práctica de tensión aplicada (A-FOB-TA) +7; Práctica de tensión aplicada (A-FOB-TA) +7 |
+| M-EMDR · Recuerdo de origen | Módulo: llega apagado; se activa por paciente | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR (A-MOD-EMDR); Entre sesiones de EMDR (A-MOD-EMDR) +7 |
+| M-DEP · Depresión | Módulo: llega apagado; se activa por paciente | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT) +7 |
 
 ## Asignaciones sueltas
 

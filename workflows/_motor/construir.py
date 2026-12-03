@@ -99,6 +99,88 @@ def sql_literal(texto, etiqueta="wf"):
     return f"{marca}{texto}{marca}"
 
 
+FASE_NUM = re.compile(r"^(\d+)(?:-\d+)?\s·\s")
+
+
+def rol_de(w):
+    """Papel de cada bloque dentro del workflow único del protocolo.
+
+    inicio · fase · seguimiento → carril principal, en ese orden (cada paso se abre
+        al completar el anterior más su demora).
+    paralelo → registro que corre a la vez que las fases, por tiempo, sin bloquear.
+    modulo → carril que llega apagado; el clínico lo activa para cada paciente.
+    sesion → test de cada sesión: se queda como workflow suelto de un paso.
+    Se puede fijar a mano con "rol" en el JSON del protocolo.
+    """
+    if w.get("rol"):
+        return w["rol"]
+    c, resto = w["cuando_asignar"], w["nombre"].split(" · ", 1)[-1]
+    if c == "al_dar_la_primera_cita":
+        return "inicio"
+    if c == "cada_sesion":
+        return "sesion"
+    if c in ("al_alta", "inicio_mantenimiento") or resto.startswith(("Seguimiento", "Mantenimiento")):
+        return "seguimiento"
+    if c.startswith(("al_activar_", "al_elegir_", "si_")) or c == "insomnio_corta_duracion":
+        return "modulo"
+    if FASE_NUM.match(resto):
+        return "fase"
+    return "paralelo"
+
+
+def unificar(p, pasos_de):
+    """Un solo workflow por protocolo: carril principal + paralelos + módulos.
+
+    Devuelve (workflow_unico, sueltos). `pasos_de(w)` da los pasos ya construidos
+    de un bloque. Los campos de carril los entiende Trazo desde la migración 0066.
+    """
+    bloques = {"inicio": [], "fase": [], "seguimiento": [], "paralelo": [], "modulo": [], "sesion": []}
+    for w in p["workflows_trazo"]:
+        bloques[rol_de(w)].append(w)
+    if len(bloques["inicio"]) != 1:
+        sys.exit(f"{p['protocolo']}: debe haber exactamente un bloque de inicio")
+    bloques["fase"].sort(key=lambda w: int(FASE_NUM.match(w["nombre"].split(" · ", 1)[-1]).group(1)))
+
+    def etiqueta(w, rol):
+        resto = w["nombre"].split(" · ", 1)[-1]
+        if rol == "inicio":
+            return "Inicio"
+        if rol == "fase":
+            return "Fase " + resto
+        return resto
+
+    pasos, resumen = [], []
+    for rol in ("inicio", "fase", "seguimiento"):
+        for w in bloques[rol]:
+            fase = etiqueta(w, rol)
+            resumen.append(("principal", fase, w))
+            for s in pasos_de(w):
+                pasos.append({**s, "fase": fase, "disparo": "completar"})
+    primera_fase = etiqueta(bloques["fase"][0], "fase") if bloques["fase"] else None
+    for w in bloques["paralelo"]:
+        carril = etiqueta(w, "paralelo")
+        resumen.append(("paralelo", carril, w))
+        for i, s in enumerate(pasos_de(w)):
+            paso = {**s, "carril": carril, "disparo": "tiempo"}
+            if i == 0 and primera_fase:
+                paso["empieza_con_fase"] = primera_fase
+            pasos.append(paso)
+    for w in bloques["modulo"]:
+        carril = etiqueta(w, "modulo")
+        resumen.append(("modulo", carril, w))
+        for s in pasos_de(w):
+            pasos.append({**s, "carril": carril, "modulo": True, "disparo": "completar"})
+
+    n_par, n_mod = len(bloques["paralelo"]), len(bloques["modulo"])
+    descripcion = (f"Protocolo completo: inicio, {len(bloques['fase'])} fases y seguimiento en secuencia "
+                   f"(cada paso se abre al completar el anterior)"
+                   + (f"; {n_par} registro{'s' if n_par != 1 else ''} en paralelo por semanas" if n_par else "")
+                   + (f"; {n_mod} módulo{'s' if n_mod != 1 else ''} que llegan apagados y se activan por paciente" if n_mod else "")
+                   + ".")
+    unico = {"nombre": f"Protocolo · {p['nombre']}", "descripcion": descripcion, "pasos": pasos}
+    return unico, bloques["sesion"], resumen
+
+
 def main():
     apps, docs = cargar_apps(), cargar_docs()
     solapados = set(apps) & set(docs)
@@ -126,8 +208,7 @@ def main():
                "-- Sustituir __EMAIL_CLINICO__ por el correo de la cuenta de Trazo del clínico.",
                "-- Los workflows quedan privados (publicado = false). Se pueden volver a cargar: borra antes los del mismo nombre.",
                "begin;"]
-        lineas_md = []
-        for w in p["workflows_trazo"]:
+        def pasos_de(w):
             pasos = []
             for s in w["pasos"]:
                 paso = {"tipo": s["tipo"], "titulo": s["titulo"], "delay_dias": s.get("delay_dias", 0)}
@@ -146,36 +227,69 @@ def main():
                     paso["pieza"] = pid
                     usadas.add(pid)
                 pasos.append(paso)
-            nombre = w["nombre"]
+            return pasos
+
+        # Los comunes son workflows sueltos de un paso. Cada protocolo se carga como
+        # UN workflow (más los tests «de la sesión», que se asignan sesión a sesión).
+        # Antes se borran también los nombres de la versión por bloques, para que
+        # no queden duplicados en la cuenta.
+        if f.stem.startswith("00-"):
+            a_cargar, resumen = p["workflows_trazo"], None
+            a_cargar = [{**w, "pasos": pasos_de(w)} for w in a_cargar]
+        else:
+            unico, sesion, resumen = unificar(p, pasos_de)
+            a_cargar = [unico] + [{**w, "pasos": pasos_de(w)} for w in sesion]
+        nombres_viejos = [w["nombre"] for w in p["workflows_trazo"]]
+        for nombre in dict.fromkeys(nombres_viejos + [w["nombre"] for w in a_cargar]):
             sql.append(f"delete from public.workflows w using auth.users u where u.email = '__EMAIL_CLINICO__' and w.clinico_id = u.id and w.nombre = {sql_literal(nombre, 'n')};")
+        for w in a_cargar:
             sql.append("insert into public.workflows (clinico_id, nombre, descripcion, pasos, publicado)\n"
-                       f"select u.id, {sql_literal(nombre, 'n')}, {sql_literal(w['descripcion'], 'd')}, "
-                       f"{sql_literal(json.dumps(pasos, ensure_ascii=False))}::jsonb, false\n"
+                       f"select u.id, {sql_literal(w['nombre'], 'n')}, {sql_literal(w['descripcion'], 'd')}, "
+                       f"{sql_literal(json.dumps(w['pasos'], ensure_ascii=False))}::jsonb, false\n"
                        "from auth.users u where u.email = '__EMAIL_CLINICO__';")
         sql.append("commit;")
         (carga / f"{f.stem}.sql").write_text("\n".join(sql) + "\n", encoding="utf-8")
-        escribir_md(f, p, apps, docs)
-        print(f"{f.stem}: {len(p['workflows_trazo'])} workflows, {sum(len(w['pasos']) for w in p['workflows_trazo'])} pasos")
+        escribir_md(f, p, apps, docs, resumen)
+        print(f"{f.stem}: {len(a_cargar)} workflow(s), {sum(len(w['pasos']) for w in a_cargar)} pasos")
     sin_uso = set(paginas) - usadas
     if sin_uso:
         print("Piezas sin usar en ningún workflow:", ", ".join(sorted(sin_uso)))
     print(f"{len(apps)} apps y {len(docs)} documentos construidos en workflows/dist/")
 
 
-def escribir_md(f, p, apps, docs):
+def escribir_md(f, p, apps, docs, resumen=None):
     def titulo(pid):
         return apps[pid]["titulo"] if pid in apps else docs[pid]["titulo"]
-    out = [f"# Workflow del paciente · {p['nombre']}", "",
-           f"Versión {p['version']} · Protocolo: `{p['protocolo_ref']}` · Archivo generado desde `{f.name}` por `_motor/construir.py`. No editar a mano.", "",
-           "Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.", "",
-           p.get("notas", ""), "", "## Qué se asigna y cuándo", "",
-           "| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |", "| --- | --- | --- |"]
-    for w in p["workflows_trazo"]:
+
+    def lista_pasos(w):
         pasos = []
         for s in w["pasos"]:
             nom = s["titulo"] if s["tipo"] == "test" else f"{s['titulo']} ({s['pieza']})"
             pasos.append(f"{nom}{' +' + str(s.get('delay_dias', 0)) if s.get('delay_dias') else ''}")
-        out.append(f"| {w['nombre']} | {w['cuando_asignar']} | {'; '.join(pasos)} |")
+        return "; ".join(pasos)
+
+    out = [f"# Workflow del paciente · {p['nombre']}", "",
+           f"Versión {p['version']} · Protocolo: `{p['protocolo_ref']}` · Archivo generado desde `{f.name}` por `_motor/construir.py`. No editar a mano.", "",
+           "Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.", "",
+           p.get("notas", "")]
+    if resumen:
+        donde = {"principal": "Secuencia principal (al completar el anterior)",
+                 "paralelo": "En paralelo, por tiempo (empieza con la primera fase)",
+                 "modulo": "Módulo: llega apagado; se activa por paciente"}
+        out += ["", f"## Workflow único: «Protocolo · {p['nombre']}»", "",
+                "Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:", "",
+                "| Bloque | Dónde va | Pasos (demora en días) |", "| --- | --- | --- |"]
+        for tipo, etiqueta, w in resumen:
+            out.append(f"| {etiqueta} | {donde[tipo]} | {lista_pasos(w)} |")
+        sesion = [w for w in p["workflows_trazo"] if rol_de(w) == "sesion"]
+        if sesion:
+            out += ["", "Se quedan como workflows sueltos, para asignar en cada sesión: "
+                    + ", ".join(f"«{w['nombre']}»" for w in sesion) + "."]
+    else:
+        out += ["", "## Qué se asigna y cuándo", "",
+                "| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |", "| --- | --- | --- |"]
+        for w in p["workflows_trazo"]:
+            out.append(f"| {w['nombre']} | {w['cuando_asignar']} | {lista_pasos(w)} |")
     if p.get("asignaciones_sueltas"):
         out += ["", "## Asignaciones sueltas", ""]
         out += [f"- **{a['id']}:** {a['descripcion']}" for a in p["asignaciones_sueltas"]]

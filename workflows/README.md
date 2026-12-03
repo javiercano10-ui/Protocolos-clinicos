@@ -16,7 +16,7 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 
 ## Estado
 
-| Archivo | Protocolo | Workflows | Pasos |
+| Archivo | Protocolo | Bloques en la fuente | Pasos |
 | --- | --- | --- | --- |
 | `00-comunes` | Plan de seguridad, PHQ-9 de la sesión, paso de la semana | 3 | 3 |
 | `01-trastorno-de-panico` | Pánico | 12 | 51 |
@@ -35,19 +35,24 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `14-ansiedad-por-enfermedad` | Ansiedad por enfermedad (TCC con exposición y prevención de respuesta; ACT alternativa) | 12 | 60 |
 | `15-insomnio` | Insomnio (TCC-I multicomponente; ACT-I alternativa; ruta breve) | 11 | 42 |
 
+Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 15 workflows de protocolo, 3 comunes y 3 tests de sesión.
+
 Piezas: 76 apps y 65 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 
 ## Cómo está organizado cada protocolo
 
-- **Inicio:** se asigna al dar la primera cita (consentimiento de tareas, tests de línea base, historia breve).
-- **Un workflow por fase del núcleo**, que se asigna al empezar cada fase.
-- **Registros semanales en paralelo** (ataques, rituales, tarjeta diaria, comidas, conductas objetivo, energía y recuperación, semana con la salud), porque en Trazo los pasos de un workflow van uno detrás de otro y estos registros conviven con las tareas de la fase.
-- **Seguimiento** tras el alta.
-- **Un workflow por módulo**, que se asigna al activarlo y se retira al cerrarlo.
+En la fuente (`NN-*.json`) cada protocolo sigue escrito por bloques. `construir.py` los une en **un único workflow por protocolo**, que se asigna una vez, al dar la primera cita. Cada bloque va en su carril (decisión de Javier, 3 dic 2026):
+
+- **Secuencia principal:** Inicio → fases del núcleo en orden → seguimiento. Cada paso se abre `delay_dias` días después de que el paciente **complete** el anterior; al terminar una fase empieza sola la siguiente.
+- **Registros en paralelo** (diario de sueño, ataques, rituales, tarjeta diaria, comidas, conductas objetivo, energía, semana con la salud…): empiezan con la primera fase y llegan **por tiempo** (cada paso, `delay_dias` después de abrirse el anterior, lo haya hecho o no). No bloquean ni quedan bloqueados.
+- **Módulos y núcleos alternativos** (M-…, ACT, ruta breve): van dentro del workflow pero **llegan apagados**. El clínico los marca al asignar o los activa después en la ficha del paciente; hasta entonces el paciente no los ve.
+- **Tests «de la sesión»** (BAT-12, PCL-5, GAD-7): se quedan como workflows sueltos de un paso, porque van atados a cada cita.
+
+El papel de cada bloque se deduce de `cuando_asignar` y del nombre (`rol_de()` en `construir.py`); se puede fijar a mano con `"rol": "inicio" | "fase" | "seguimiento" | "paralelo" | "modulo" | "sesion"` en el bloque.
 
 ## Cómo funciona un workflow en Trazo hoy
 
-- Al asignarlo se crea una actividad por paso. El primero se abre en el acto; cada uno de los siguientes se abre `delay_dias` días después de completar el anterior. Las fechas cuentan desde que el paciente completa, no desde la cita, y un paso sin hacer bloquea los siguientes.
+- Al asignarlo se crea una actividad por paso, con su carril (`carril`, `disparo`, `fase`, `empieza_con_fase`, `modulo`; migración 0066 de Trazo). Se abren el primer paso de la secuencia principal y los registros que empiezan al asignar; el resto, según su disparo. En la secuencia principal, un paso sin hacer bloquea los siguientes.
 - Las apps corren en un marco aislado. Guardan lo escrito en el dispositivo y, al pulsar «Enviar a mi psicólogo», mandan su estado (`pieza`, `entradas` o `ficha`, `metricas`) y un resumen de texto.
 - Los documentos son HTML estático: se leen y se marcan como leídos.
 

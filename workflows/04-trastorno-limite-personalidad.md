@@ -6,21 +6,23 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 La tarjeta diaria va en un workflow paralelo de 12 semanas que se vuelve a asignar mientras dure el tratamiento. La medida principal (lista propia de criterios y CGI) la puntúa el clínico en el Kit, no va por workflow. Al marcar un dato de riesgo, la tarjeta muestra al paciente el 112 y el 024; las alertas al clínico siguen desactivadas.
 
-## Qué se asigna y cuándo
+## Workflow único: «Protocolo · Trastorno límite de la personalidad»
 
-| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |
+Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
+
+| Bloque | Dónde va | Pasos (demora en días) |
 | --- | --- | --- |
-| TLP · 0 · Inicio | al_dar_la_primera_cita | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9 (depresión); GAD-7 (ansiedad); PCL-5 (estrés postraumático); DES-B (experiencias disociativas); Antes de empezar: tu historia en breve (A-COM-07) |
-| TLP · Tarjeta diaria (12 semanas) | tras_S1 | Tarjeta diaria · semana 1 (A-TLP-TARJ); Tarjeta diaria · semana 2 (A-TLP-TARJ) +7; Tarjeta diaria · semana 3 (A-TLP-TARJ) +7; Tarjeta diaria · semana 4 (A-TLP-TARJ) +7; Tarjeta diaria · semana 5 (A-TLP-TARJ) +7; Tarjeta diaria · semana 6 (A-TLP-TARJ) +7; Tarjeta diaria · semana 7 (A-TLP-TARJ) +7; Tarjeta diaria · semana 8 (A-TLP-TARJ) +7; Tarjeta diaria · semana 9 (A-TLP-TARJ) +7; Tarjeta diaria · semana 10 (A-TLP-TARJ) +7; Tarjeta diaria · semana 11 (A-TLP-TARJ) +7; Tarjeta diaria · semana 12 (A-TLP-TARJ) +7 |
-| TLP · 1 · Psicoeducación y contrato | inicio_fase2 | El trastorno límite: qué es y qué sabemos de su tratamiento (D-TLP-PSI); Cómo usar la tarjeta diaria (D-TLP-TARJ) +1; El análisis en cadena (D-TLP-CAD) +3; Análisis en cadena (A-TLP-CAD) |
-| TLP · 2 · Habilidades | inicio_fase3 | Atención plena: observar sin juzgar (D-TLP-MP); Tolerancia al malestar: habilidades para las crisis (D-MOD-DBT) +7; Análisis en cadena · práctica (A-TLP-CAD) +14; Regulación emocional (D-TLP-REG) +21; Efectividad interpersonal (D-TLP-INT) +42 |
-| TLP · 3 · Vida y relaciones | inicio_fase4 | Mi paso de la semana · 1 (A-COM-08); Mi paso de la semana · 2 (A-COM-08) +7; Mi paso de la semana · 3 (A-COM-08) +7; Mi paso de la semana · 4 (A-COM-08) +7; Mi paso de la semana · 5 (A-COM-08) +7; Mi paso de la semana · 6 (A-COM-08) +7 |
-| TLP · 4 · Cierre | inicio_fase5 | Mi plan de recaídas (A-TLP-PREV) |
-| TLP · Seguimiento 12 meses | al_alta | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PHQ-9 (depresión) · 3 meses +90; Revisión de mis señales de aviso · 3 meses (A-COM-05); PHQ-9 (depresión) · 6 meses +90; Revisión de mis señales de aviso · 6 meses (A-COM-05); PHQ-9 (depresión) · 12 meses +180; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
-| TLP · M-AC · Autocrítica | al_activar_M-AC | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
-| TLP · M-EE · Aceptación y valores | al_activar_M-EE | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar · semana 2 (A-MOD-EE) +7 |
-| TLP · M-EMDR · Entre sesiones | al_activar_M-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 3 (A-MOD-EMDR) +7 |
-| TLP · M-TEPT · PCL-5 | al_activar_M-TEPT | PCL-5 · inicio del módulo; PCL-5 · 1 mes +30; PCL-5 · 2 meses +30 |
+| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9 (depresión); GAD-7 (ansiedad); PCL-5 (estrés postraumático); DES-B (experiencias disociativas); Antes de empezar: tu historia en breve (A-COM-07) |
+| Fase 1 · Psicoeducación y contrato | Secuencia principal (al completar el anterior) | El trastorno límite: qué es y qué sabemos de su tratamiento (D-TLP-PSI); Cómo usar la tarjeta diaria (D-TLP-TARJ) +1; El análisis en cadena (D-TLP-CAD) +3; Análisis en cadena (A-TLP-CAD) |
+| Fase 2 · Habilidades | Secuencia principal (al completar el anterior) | Atención plena: observar sin juzgar (D-TLP-MP); Tolerancia al malestar: habilidades para las crisis (D-MOD-DBT) +7; Análisis en cadena · práctica (A-TLP-CAD) +14; Regulación emocional (D-TLP-REG) +21; Efectividad interpersonal (D-TLP-INT) +42 |
+| Fase 3 · Vida y relaciones | Secuencia principal (al completar el anterior) | Mi paso de la semana · 1 (A-COM-08); Mi paso de la semana · 2 (A-COM-08) +7; Mi paso de la semana · 3 (A-COM-08) +7; Mi paso de la semana · 4 (A-COM-08) +7; Mi paso de la semana · 5 (A-COM-08) +7; Mi paso de la semana · 6 (A-COM-08) +7 |
+| Fase 4 · Cierre | Secuencia principal (al completar el anterior) | Mi plan de recaídas (A-TLP-PREV) |
+| Seguimiento 12 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PHQ-9 (depresión) · 3 meses +90; Revisión de mis señales de aviso · 3 meses (A-COM-05); PHQ-9 (depresión) · 6 meses +90; Revisión de mis señales de aviso · 6 meses (A-COM-05); PHQ-9 (depresión) · 12 meses +180; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
+| Tarjeta diaria (12 semanas) | En paralelo, por tiempo (empieza con la primera fase) | Tarjeta diaria · semana 1 (A-TLP-TARJ); Tarjeta diaria · semana 2 (A-TLP-TARJ) +7; Tarjeta diaria · semana 3 (A-TLP-TARJ) +7; Tarjeta diaria · semana 4 (A-TLP-TARJ) +7; Tarjeta diaria · semana 5 (A-TLP-TARJ) +7; Tarjeta diaria · semana 6 (A-TLP-TARJ) +7; Tarjeta diaria · semana 7 (A-TLP-TARJ) +7; Tarjeta diaria · semana 8 (A-TLP-TARJ) +7; Tarjeta diaria · semana 9 (A-TLP-TARJ) +7; Tarjeta diaria · semana 10 (A-TLP-TARJ) +7; Tarjeta diaria · semana 11 (A-TLP-TARJ) +7; Tarjeta diaria · semana 12 (A-TLP-TARJ) +7 |
+| M-AC · Autocrítica | Módulo: llega apagado; se activa por paciente | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
+| M-EE · Aceptación y valores | Módulo: llega apagado; se activa por paciente | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar · semana 2 (A-MOD-EE) +7 |
+| M-EMDR · Entre sesiones | Módulo: llega apagado; se activa por paciente | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 3 (A-MOD-EMDR) +7 |
+| M-TEPT · PCL-5 | Módulo: llega apagado; se activa por paciente | PCL-5 · inicio del módulo; PCL-5 · 1 mes +30; PCL-5 · 2 meses +30 |
 
 ## Asignaciones sueltas
 

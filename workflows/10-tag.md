@@ -6,25 +6,28 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Registro de preocupaciones en paralelo. GAD-7 de cada sesión como workflow de un paso hasta R1. Mientras el PSWQ no esté cargado, se pasa en papel. Experimentos y exposición se repiten (dosis).
 
-## Qué se asigna y cuándo
+## Workflow único: «Protocolo · Trastorno de ansiedad generalizada»
 
-| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |
+Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
+
+| Bloque | Dónde va | Pasos (demora en días) |
 | --- | --- | --- |
-| TAG · 0 · Inicio | al_dar_la_primera_cita | Cómo funcionan las tareas entre sesiones (D-COM-01); GAD-7 (ansiedad); PHQ-9 (ánimo); PSWQ (preocupación); Antes de empezar: tu historia en breve (A-COM-07) |
-| TAG · GAD-7 de la sesión | cada_sesion | GAD-7 (ansiedad) |
-| TAG · Registro de preocupaciones (8 semanas) | inicio_fase2 | Registro de preocupaciones · semana 1 (A-TAG-PREOC); Registro de preocupaciones · semana 2 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 3 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 4 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 5 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 6 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 7 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 8 (A-TAG-PREOC) +7 |
-| TAG · 1-2 · Entender la preocupación | tras_C0 | La ansiedad generalizada: por qué te preocupas tanto (D-TAG-01) |
-| TAG · 3 · Incertidumbre y conductas de seguridad | inicio_fase3 | Convivir con la incertidumbre (D-TAG-02); Experimento con la incertidumbre · semana 1 (A-MOD-EXP); Experimento con la incertidumbre · semana 2 (A-MOD-EXP) +7; Experimento con la incertidumbre · semana 3 (A-MOD-EXP) +7 |
-| TAG · 5 · Problemas reales y «¿y si…?» | inicio_fase5 | Problemas reales y «¿y si…?»: qué hacer con cada uno (D-TAG-03); Resolver un problema paso a paso (A-MOD-PROB); Exposición al «¿y si…?» · semana 1 (A-TAG-EXPI) +7; Exposición al «¿y si…?» · semana 2 (A-TAG-EXPI) +7; Exposición al «¿y si…?» · semana 3 (A-TAG-EXPI) +7 |
-| TAG · 6 · Prevención | inicio_fase6 | Mi plan para mantener lo logrado (A-TAG-PREV) |
-| TAG · Seguimiento 12 meses | al_alta | Tu seguimiento: qué recibirás y cuándo (D-COM-04); GAD-7 (ansiedad) · 1 mes +30; PHQ-9 (ánimo) · 1 mes; PSWQ (preocupación) · 1 mes; Revisión de mis señales de aviso · 1 mes (A-COM-05); GAD-7 (ansiedad) · 3 meses +60; PHQ-9 (ánimo) · 3 meses; PSWQ (preocupación) · 3 meses; Revisión de mis señales de aviso · 3 meses (A-COM-05); GAD-7 (ansiedad) · 6 meses +90; PHQ-9 (ánimo) · 6 meses; PSWQ (preocupación) · 6 meses; Revisión de mis señales de aviso · 6 meses (A-COM-05); GAD-7 (ansiedad) · 12 meses +180; PHQ-9 (ánimo) · 12 meses; PSWQ (preocupación) · 12 meses; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
-| TAG · M-RELAX · Relajación aplicada | al_activar_M-RELAX | Relajación aplicada (D-TAG-04); Práctica de relajación · semana 1 (A-TAG-RELAX); Práctica de relajación · semana 2 (A-TAG-RELAX) +7; Práctica de relajación · semana 3 (A-TAG-RELAX) +7; Práctica de relajación · semana 4 (A-TAG-RELAX) +7 |
-| TAG · M-POS · Preocupación pospuesta | al_activar_M-POS | Aplazar la preocupación (D-TAG-05); Registro de preocupación aplazada · semana 1 (A-TAG-POS); Registro de preocupación aplazada · semana 2 (A-TAG-POS) +7; Registro de preocupación aplazada · semana 3 (A-TAG-POS) +7 |
-| TAG · M-INS · Insomnio | al_activar_M-INS | Diario de sueño · línea base (A-MOD-INS); Pautas para la cama y el sueño (D-MOD-INS) +7; Diario de sueño · semana 2 (A-MOD-INS); Diario de sueño · semana 3 (A-MOD-INS) +7 |
-| TAG · M-EE · Aceptación y valores | al_activar_M-EE | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar · semana 2 (A-MOD-EE) +7; Hacer lo que importa, con el malestar · semana 3 (A-MOD-EE) +7 |
-| TAG · M-AC · Autocrítica | al_activar_M-AC | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
-| TAG · M-EMDR · Entre sesiones | al_activar_M-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7 |
-| TAG · M-LAB · Trabajo | al_activar_M-LAB | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
+| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); GAD-7 (ansiedad); PHQ-9 (ánimo); PSWQ (preocupación); Antes de empezar: tu historia en breve (A-COM-07) |
+| Fase 1-2 · Entender la preocupación | Secuencia principal (al completar el anterior) | La ansiedad generalizada: por qué te preocupas tanto (D-TAG-01) |
+| Fase 3 · Incertidumbre y conductas de seguridad | Secuencia principal (al completar el anterior) | Convivir con la incertidumbre (D-TAG-02); Experimento con la incertidumbre · semana 1 (A-MOD-EXP); Experimento con la incertidumbre · semana 2 (A-MOD-EXP) +7; Experimento con la incertidumbre · semana 3 (A-MOD-EXP) +7 |
+| Fase 5 · Problemas reales y «¿y si…?» | Secuencia principal (al completar el anterior) | Problemas reales y «¿y si…?»: qué hacer con cada uno (D-TAG-03); Resolver un problema paso a paso (A-MOD-PROB); Exposición al «¿y si…?» · semana 1 (A-TAG-EXPI) +7; Exposición al «¿y si…?» · semana 2 (A-TAG-EXPI) +7; Exposición al «¿y si…?» · semana 3 (A-TAG-EXPI) +7 |
+| Fase 6 · Prevención | Secuencia principal (al completar el anterior) | Mi plan para mantener lo logrado (A-TAG-PREV) |
+| Seguimiento 12 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); GAD-7 (ansiedad) · 1 mes +30; PHQ-9 (ánimo) · 1 mes; PSWQ (preocupación) · 1 mes; Revisión de mis señales de aviso · 1 mes (A-COM-05); GAD-7 (ansiedad) · 3 meses +60; PHQ-9 (ánimo) · 3 meses; PSWQ (preocupación) · 3 meses; Revisión de mis señales de aviso · 3 meses (A-COM-05); GAD-7 (ansiedad) · 6 meses +90; PHQ-9 (ánimo) · 6 meses; PSWQ (preocupación) · 6 meses; Revisión de mis señales de aviso · 6 meses (A-COM-05); GAD-7 (ansiedad) · 12 meses +180; PHQ-9 (ánimo) · 12 meses; PSWQ (preocupación) · 12 meses; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
+| Registro de preocupaciones (8 semanas) | En paralelo, por tiempo (empieza con la primera fase) | Registro de preocupaciones · semana 1 (A-TAG-PREOC); Registro de preocupaciones · semana 2 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 3 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 4 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 5 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 6 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 7 (A-TAG-PREOC) +7; Registro de preocupaciones · semana 8 (A-TAG-PREOC) +7 |
+| M-RELAX · Relajación aplicada | Módulo: llega apagado; se activa por paciente | Relajación aplicada (D-TAG-04); Práctica de relajación · semana 1 (A-TAG-RELAX); Práctica de relajación · semana 2 (A-TAG-RELAX) +7; Práctica de relajación · semana 3 (A-TAG-RELAX) +7; Práctica de relajación · semana 4 (A-TAG-RELAX) +7 |
+| M-POS · Preocupación pospuesta | Módulo: llega apagado; se activa por paciente | Aplazar la preocupación (D-TAG-05); Registro de preocupación aplazada · semana 1 (A-TAG-POS); Registro de preocupación aplazada · semana 2 (A-TAG-POS) +7; Registro de preocupación aplazada · semana 3 (A-TAG-POS) +7 |
+| M-INS · Insomnio | Módulo: llega apagado; se activa por paciente | Diario de sueño · línea base (A-MOD-INS); Pautas para la cama y el sueño (D-MOD-INS) +7; Diario de sueño · semana 2 (A-MOD-INS); Diario de sueño · semana 3 (A-MOD-INS) +7 |
+| M-EE · Aceptación y valores | Módulo: llega apagado; se activa por paciente | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar · semana 2 (A-MOD-EE) +7; Hacer lo que importa, con el malestar · semana 3 (A-MOD-EE) +7 |
+| M-AC · Autocrítica | Módulo: llega apagado; se activa por paciente | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
+| M-EMDR · Entre sesiones | Módulo: llega apagado; se activa por paciente | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7 |
+| M-LAB · Trabajo | Módulo: llega apagado; se activa por paciente | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
+
+Se quedan como workflows sueltos, para asignar en cada sesión: «TAG · GAD-7 de la sesión».
 
 ## Asignaciones sueltas
 

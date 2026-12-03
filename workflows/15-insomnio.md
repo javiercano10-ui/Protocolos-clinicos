@@ -6,21 +6,23 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Reutiliza el diario y las pautas del módulo M-INS (A-MOD-INS, D-MOD-INS), ampliados con somnolencia, aviso de seguridad y fármacos; y los módulos compartidos (experimentos, ACT, rumiación, depresión). Menos es más: una pieza nueva por semana más el diario. Las cifras del horario de sueño se pautan solo en sesión.
 
-## Qué se asigna y cuándo
+## Workflow único: «Protocolo · Insomnio»
 
-| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |
+Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
+
+| Bloque | Dónde va | Pasos (demora en días) |
 | --- | --- | --- |
-| IN · 0 · Inicio | al_dar_la_primera_cita | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9; Antes de empezar: tu historia en breve (A-COM-07) |
-| IN · Diario de sueño (10 semanas) | en_C0 | Diario de sueño · línea base (A-MOD-INS); Diario de sueño · línea base, semana 2 (A-MOD-INS) +7; Diario de sueño · semana 3 (A-MOD-INS) +7; Diario de sueño · semana 4 (A-MOD-INS) +7; Diario de sueño · semana 5 (A-MOD-INS) +7; Diario de sueño · semana 6 (A-MOD-INS) +7; Diario de sueño · semana 7 (A-MOD-INS) +7; Diario de sueño · semana 8 (A-MOD-INS) +7; Diario de sueño · semana 9 (A-MOD-INS) +7; Diario de sueño · semana 10 (A-MOD-INS) +7 |
-| IN · 1 · Entender el insomnio y tu horario de sueño | al_terminar_C0 | Qué mantiene el insomnio y cómo vamos a trabajarlo (D-INS-01); Tu horario de sueño: cómo funciona y cómo cuidarte mientras dura (D-INS-02) +7; Pautas para la cama y el sueño (D-MOD-INS) |
-| IN · 2 · Pensamientos y esfuerzo por dormir | inicio_fase3 | Pensamientos sobre el sueño y el esfuerzo por dormir (D-INS-03); Experimento conductual (A-MOD-EXP); Experimento conductual (A-MOD-EXP) +7 |
-| IN · 3 · Prevención de recaídas | inicio_fase4 | Noches malas: qué hacer al día siguiente (D-INS-04); Mi plan para seguir durmiendo bien (A-INS-PREV) |
-| IN · Seguimiento 6 meses | al_alta | Tu seguimiento: qué recibirás y cuándo (D-COM-04); Diario de sueño · una semana al mes (A-MOD-INS) +30; Diario de sueño · una semana a los 3 meses (A-MOD-INS) +60; Diario de sueño · una semana a los 6 meses (A-MOD-INS) +90; Revisión de mis señales de aviso (A-COM-05) |
-| IN · Ruta breve · Insomnio reciente | insomnio_corta_duracion | Pautas para la cama y el sueño (D-MOD-INS); Diario de sueño (A-MOD-INS); Noches malas: qué hacer al día siguiente (D-INS-04) +7; Diario de sueño (A-MOD-INS) |
-| IN · ACT-I · Núcleo alternativo | al_elegir_ACT-I | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE) +7; Hacer lo que importa, con el malestar (A-MOD-EE) +7; Hacer lo que importa, con el malestar (A-MOD-EE) +7 |
-| IN · M-HIP · Pastillas para dormir | al_activar_M-HIP | Dejar las pastillas para dormir con tu médico (D-INS-HIP) |
-| IN · M-PREOC · Preocupación nocturna | al_activar_M-PREOC | Del «¿por qué?» al «¿qué hago ahora?» (D-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM) +7 |
-| IN · M-DEP · Depresión | al_activar_M-DEP | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT) +7 |
+| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9; Antes de empezar: tu historia en breve (A-COM-07) |
+| Fase 1 · Entender el insomnio y tu horario de sueño | Secuencia principal (al completar el anterior) | Qué mantiene el insomnio y cómo vamos a trabajarlo (D-INS-01); Tu horario de sueño: cómo funciona y cómo cuidarte mientras dura (D-INS-02) +7; Pautas para la cama y el sueño (D-MOD-INS) |
+| Fase 2 · Pensamientos y esfuerzo por dormir | Secuencia principal (al completar el anterior) | Pensamientos sobre el sueño y el esfuerzo por dormir (D-INS-03); Experimento conductual (A-MOD-EXP); Experimento conductual (A-MOD-EXP) +7 |
+| Fase 3 · Prevención de recaídas | Secuencia principal (al completar el anterior) | Noches malas: qué hacer al día siguiente (D-INS-04); Mi plan para seguir durmiendo bien (A-INS-PREV) |
+| Seguimiento 6 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); Diario de sueño · una semana al mes (A-MOD-INS) +30; Diario de sueño · una semana a los 3 meses (A-MOD-INS) +60; Diario de sueño · una semana a los 6 meses (A-MOD-INS) +90; Revisión de mis señales de aviso (A-COM-05) |
+| Diario de sueño (10 semanas) | En paralelo, por tiempo (empieza con la primera fase) | Diario de sueño · línea base (A-MOD-INS); Diario de sueño · línea base, semana 2 (A-MOD-INS) +7; Diario de sueño · semana 3 (A-MOD-INS) +7; Diario de sueño · semana 4 (A-MOD-INS) +7; Diario de sueño · semana 5 (A-MOD-INS) +7; Diario de sueño · semana 6 (A-MOD-INS) +7; Diario de sueño · semana 7 (A-MOD-INS) +7; Diario de sueño · semana 8 (A-MOD-INS) +7; Diario de sueño · semana 9 (A-MOD-INS) +7; Diario de sueño · semana 10 (A-MOD-INS) +7 |
+| Ruta breve · Insomnio reciente | Módulo: llega apagado; se activa por paciente | Pautas para la cama y el sueño (D-MOD-INS); Diario de sueño (A-MOD-INS); Noches malas: qué hacer al día siguiente (D-INS-04) +7; Diario de sueño (A-MOD-INS) |
+| ACT-I · Núcleo alternativo | Módulo: llega apagado; se activa por paciente | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE) +7; Hacer lo que importa, con el malestar (A-MOD-EE) +7; Hacer lo que importa, con el malestar (A-MOD-EE) +7 |
+| M-HIP · Pastillas para dormir | Módulo: llega apagado; se activa por paciente | Dejar las pastillas para dormir con tu médico (D-INS-HIP) |
+| M-PREOC · Preocupación nocturna | Módulo: llega apagado; se activa por paciente | Del «¿por qué?» al «¿qué hago ahora?» (D-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM) +7 |
+| M-DEP · Depresión | Módulo: llega apagado; se activa por paciente | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT) +7 |
 
 ## Asignaciones sueltas
 

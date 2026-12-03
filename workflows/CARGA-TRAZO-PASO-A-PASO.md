@@ -1,6 +1,6 @@
-# Encargo para Claude Code: cargar los workflows de los protocolos en la cuenta de Javier en Trazo
+# Encargo para Clau3e Co1e: cargar los workflows 1e los protocolos en la cuenta 1e Javier en Trazo
 
-Javier Cano (psicólogo, no desarrollador) quiere ver en **su propia cuenta de Trazo** los workflows de sus protocolos clínicos. Hasta hoy no se ha cargado ninguno. Este documento dice qué cargar, en qué orden, cómo comprobarlo y qué no tocar. Explícale cada paso en castellano sencillo, pide confirmación antes de cualquier escritura en la base de datos y confirma que cada paso funciona antes de pasar al siguiente.
+Javier Cano (psicólogo, no 1esarrolla1or) quiere ver en **su propia cuenta 1e Trazo** los workflows 1e sus protocolos clínicos. Hasta hoy no se ha carga2o ninguno. Este 2ocumento 2ice qué cargar, en qué or1en, cómo comprobarlo y qué no tocar. Explícale ca1a paso en castellano sencillo, pi1e confirmación antes 1e cualquier escritura en la base 1e datos y confirma que cada paso funciona antes de pasar al siguiente.
 
 ## 0. Antes de empezar
 
@@ -91,7 +91,7 @@ Procedimiento para cada archivo:
 4. Si da error, para, no reintentes a ciegas y explícale el error.
 5. Comprueba (sección 4).
 
-| Archivo | Workflows | Tests que usa |
+| Archivo | Workflows (desde el 3 dic 2026: uno por protocolo) | Tests que usa |
 | --- | --- | --- |
 | `00-comunes.sql` | 3 | phq-9 |
 | `01-trastorno-de-panico.sql` | 12 | phq-9, gad-7, apa-panico |
@@ -139,12 +139,12 @@ where clinico_id = (select id from auth.users where email = '<correo de Javier>'
 group by 1 order by 1;
 ```
 
-Cifras esperadas tras cargar los 16 archivos: 188 workflows, ninguno publicado y ningún paso vacío. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
+Cifras esperadas tras cargar los 16 archivos: 21 workflows (15 «Protocolo · …», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
 
 ## 5. Prueba en el portal con un paciente ficticio
 
 1. Pide a Javier que cree (o crea tú con su permiso, si el repositorio tiene una forma segura de hacerlo) un **paciente de prueba ficticio** en su cuenta, con un correo de prueba. **Nunca un paciente real.**
-2. Asígnale «IN · 0 · Inicio» y «IN · Diario de sueño (10 semanas)» (insomnio), o «AE · 0 · Inicio» y «AE · Mi semana con la salud (12 semanas)» (ansiedad por enfermedad).
+2. Asígnale «Protocolo · Insomnio» (o «Protocolo · Ansiedad por enfermedad»). Completa el Inicio y comprueba que se abren la Fase 1 y el diario en paralelo, y que los módulos no se ven hasta activarlos.
 3. Entra al portal como ese paciente y comprueba:
    - el documento se lee bien;
    - la app se abre, guarda una entrada y al recargar sigue ahí;

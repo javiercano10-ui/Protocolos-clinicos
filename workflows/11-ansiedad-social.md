@@ -6,23 +6,25 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Menos es más: una tarea nueva por semana más el registro semanal. Experimentos y práctica de atención se repiten (dosis). La SPIN y la LSAS-SR tienen copyright y quedan fuera de Trazo: en papel solo con permiso. El vídeo-feedback se hace en sesión y no pasa por Trazo. M-HHSS y M-SUST se trabajan en sesión con A-SOC-EXP.
 
-## Qué se asigna y cuándo
+## Workflow único: «Protocolo · Trastorno de ansiedad social»
 
-| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |
+Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
+
+| Bloque | Dónde va | Pasos (demora en días) |
 | --- | --- | --- |
-| SOC · 0 · Inicio | al_dar_la_primera_cita | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9; Antes de empezar: tu historia en breve (A-COM-07) |
-| SOC · Mi semana social (16 semanas) | tras_C0 | Mi semana social (A-SOC-SEM); Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7 |
-| SOC · 1 · Entender la ansiedad social | tras_C0 | Qué es la ansiedad social y cómo vamos a trabajarla (D-SOC-01) |
-| SOC · 2-3 · Atención fuera y conductas de seguridad | tras_experimento_atencion | Poner la atención fuera y soltar las conductas de seguridad (D-SOC-02); Práctica de atención hacia fuera (A-SOC-ATT); Práctica de atención hacia fuera (A-SOC-ATT) +7; Práctica de atención hacia fuera (A-SOC-ATT) +7 |
-| SOC · 4 · Experimentos sociales | inicio_fase4 | Experimentos sociales: comprobar en vez de suponer (D-SOC-03); Experimento social (A-SOC-EXP); Experimento social (A-SOC-EXP) +7; Experimento social (A-SOC-EXP) +7; Experimento social (A-SOC-EXP) +7; Experimento social (A-SOC-EXP) +7 |
-| SOC · 5 · Imágenes y recuerdos | al_iniciar_reescritura | Las imágenes de ti mismo y los recuerdos de donde vienen (D-SOC-04) |
-| SOC · 6 · Prevención | inicio_fase6 | Mi plan para seguir avanzando (A-SOC-PREV) |
-| SOC · Seguimiento 12 meses | al_alta | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PHQ-9 +30; Mi semana social (A-SOC-SEM); Revisión de mis señales de aviso (A-COM-05); PHQ-9 +60; Mi semana social (A-SOC-SEM); Revisión de mis señales de aviso (A-COM-05); PHQ-9 +90; Mi semana social (A-SOC-SEM); Revisión de mis señales de aviso (A-COM-05); PHQ-9 +180; Mi semana social (A-SOC-SEM); Revisión de mis señales de aviso (A-COM-05) |
-| SOC · ACT · Núcleo alternativo | al_elegir_ACT | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE) +7; Hacer lo que importa, con el malestar (A-MOD-EE) +7; Hacer lo que importa, con el malestar (A-MOD-EE) +7 |
-| SOC · M-AC · Autocrítica | al_activar_M-AC | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo (A-MOD-AC) +7 |
-| SOC · M-EMDR · Recuerdo humillante | al_activar_M-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR (A-MOD-EMDR); Entre sesiones de EMDR (A-MOD-EMDR) +7 |
-| SOC · M-DEP · Depresión | al_activar_M-DEP | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT) +7 |
-| SOC · M-LAB · Trabajo | al_activar_M-LAB | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
+| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9; Antes de empezar: tu historia en breve (A-COM-07) |
+| Fase 1 · Entender la ansiedad social | Secuencia principal (al completar el anterior) | Qué es la ansiedad social y cómo vamos a trabajarla (D-SOC-01) |
+| Fase 2-3 · Atención fuera y conductas de seguridad | Secuencia principal (al completar el anterior) | Poner la atención fuera y soltar las conductas de seguridad (D-SOC-02); Práctica de atención hacia fuera (A-SOC-ATT); Práctica de atención hacia fuera (A-SOC-ATT) +7; Práctica de atención hacia fuera (A-SOC-ATT) +7 |
+| Fase 4 · Experimentos sociales | Secuencia principal (al completar el anterior) | Experimentos sociales: comprobar en vez de suponer (D-SOC-03); Experimento social (A-SOC-EXP); Experimento social (A-SOC-EXP) +7; Experimento social (A-SOC-EXP) +7; Experimento social (A-SOC-EXP) +7; Experimento social (A-SOC-EXP) +7 |
+| Fase 5 · Imágenes y recuerdos | Secuencia principal (al completar el anterior) | Las imágenes de ti mismo y los recuerdos de donde vienen (D-SOC-04) |
+| Fase 6 · Prevención | Secuencia principal (al completar el anterior) | Mi plan para seguir avanzando (A-SOC-PREV) |
+| Seguimiento 12 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PHQ-9 +30; Mi semana social (A-SOC-SEM); Revisión de mis señales de aviso (A-COM-05); PHQ-9 +60; Mi semana social (A-SOC-SEM); Revisión de mis señales de aviso (A-COM-05); PHQ-9 +90; Mi semana social (A-SOC-SEM); Revisión de mis señales de aviso (A-COM-05); PHQ-9 +180; Mi semana social (A-SOC-SEM); Revisión de mis señales de aviso (A-COM-05) |
+| Mi semana social (16 semanas) | En paralelo, por tiempo (empieza con la primera fase) | Mi semana social (A-SOC-SEM); Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7; Mi semana social (A-SOC-SEM) +7 |
+| ACT · Núcleo alternativo | Módulo: llega apagado; se activa por paciente | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE) +7; Hacer lo que importa, con el malestar (A-MOD-EE) +7; Hacer lo que importa, con el malestar (A-MOD-EE) +7 |
+| M-AC · Autocrítica | Módulo: llega apagado; se activa por paciente | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo (A-MOD-AC) +7 |
+| M-EMDR · Recuerdo humillante | Módulo: llega apagado; se activa por paciente | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR (A-MOD-EMDR); Entre sesiones de EMDR (A-MOD-EMDR) +7 |
+| M-DEP · Depresión | Módulo: llega apagado; se activa por paciente | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT) +7 |
+| M-LAB · Trabajo | Módulo: llega apagado; se activa por paciente | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
 
 ## Asignaciones sueltas
 

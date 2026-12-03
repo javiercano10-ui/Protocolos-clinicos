@@ -6,24 +6,27 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manual oficial y van en papel. El PCL-5 de cada sesión va como workflow de un paso hasta R1. Los recursos de anclaje y M-REG son estabilización y quedan fuera del límite de una tarea nueva por semana. El plan de seguridad es el workflow común A-COM-02.
 
-## Qué se asigna y cuándo
+## Workflow único: «Protocolo · Trastorno de estrés postraumático»
 
-| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |
+Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
+
+| Bloque | Dónde va | Pasos (demora en días) |
 | --- | --- | --- |
-| TEPT · 0 · Inicio | al_dar_la_primera_cita | Cómo funcionan las tareas entre sesiones (D-COM-01); PCL-5 (estrés postraumático); PHQ-9 (ánimo); Antes de empezar: tu historia en breve (A-COM-07) |
-| TEPT · PCL-5 de la sesión | cada_sesion | PCL-5 (estrés postraumático) |
-| TEPT · 1 · Entender y prepararse | tras_C0 | Qué es el estrés postraumático y cómo se trata (D-TEPT-01); Volver al presente: recursos de anclaje (D-TEPT-02) +2 |
-| TEPT · 2 · Procesamiento con EMDR | inicio_procesamiento_EMDR | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 3 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 4 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 5 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 6 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 7 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 8 (A-MOD-EMDR) +7 |
-| TEPT · 4 · Volver a lo que evitas | inicio_fase4 | Volver a lo que evitas (D-TEPT-03); Registro de lo que vuelvo a hacer · semana 1 (A-TEPT-EVIT); Registro de lo que vuelvo a hacer · semana 2 (A-TEPT-EVIT) +7; Registro de lo que vuelvo a hacer · semana 3 (A-TEPT-EVIT) +7 |
-| TEPT · 5 · Prevención | inicio_fase5 | Mi plan para después de la terapia (A-TEPT-PREV) |
-| TEPT · Seguimiento 12 meses | al_alta | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PCL-5 (estrés postraumático) · 1 mes +30; PHQ-9 (ánimo) · 1 mes; Revisión de mis señales de aviso · 1 mes (A-COM-05); PCL-5 (estrés postraumático) · 3 meses +60; PHQ-9 (ánimo) · 3 meses; Revisión de mis señales de aviso · 3 meses (A-COM-05); PCL-5 (estrés postraumático) · 6 meses +90; PHQ-9 (ánimo) · 6 meses; Revisión de mis señales de aviso · 6 meses (A-COM-05); PCL-5 (estrés postraumático) · 12 meses +180; PHQ-9 (ánimo) · 12 meses; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
-| TEPT · M-REG · Regulación breve | al_activar_M-REG | Habilidades para los momentos de crisis (D-MOD-DBT); Registro de conductas y habilidades · semana 1 (A-MOD-DBT); Registro de conductas y habilidades · semana 2 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 3 (A-MOD-DBT) +7 |
-| TEPT · M-PES · Pesadillas | al_activar_M-PES | Registro de pesadillas · línea base (A-TEPT-PES); Pesadillas: cambiar el guion (D-TEPT-04) +7; Registro de pesadillas · semana 2 (A-TEPT-PES); Registro de pesadillas · semana 3 (A-TEPT-PES) +7; Registro de pesadillas · semana 4 (A-TEPT-PES) +7 |
-| TEPT · M-INS · Insomnio | al_activar_M-INS | Diario de sueño · línea base (A-MOD-INS); Pautas para la cama y el sueño (D-MOD-INS) +7; Diario de sueño · semana 2 (A-MOD-INS); Diario de sueño · semana 3 (A-MOD-INS) +7; Diario de sueño · semana 4 (A-MOD-INS) +7 |
-| TEPT · M-AC · Autocrítica y vergüenza | al_activar_M-AC | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
-| TEPT · M-EE · Aceptación y valores | al_activar_M-EE | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar · semana 2 (A-MOD-EE) +7 |
-| TEPT · M-ACT · Activación | al_activar_M-ACT | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Plan y registro de la semana (A-MOD-PLAN) +7 |
-| TEPT · M-LAB · Trabajo | al_activar_M-LAB | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
+| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PCL-5 (estrés postraumático); PHQ-9 (ánimo); Antes de empezar: tu historia en breve (A-COM-07) |
+| Fase 1 · Entender y prepararse | Secuencia principal (al completar el anterior) | Qué es el estrés postraumático y cómo se trata (D-TEPT-01); Volver al presente: recursos de anclaje (D-TEPT-02) +2 |
+| Fase 2 · Procesamiento con EMDR | Secuencia principal (al completar el anterior) | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 3 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 4 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 5 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 6 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 7 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 8 (A-MOD-EMDR) +7 |
+| Fase 4 · Volver a lo que evitas | Secuencia principal (al completar el anterior) | Volver a lo que evitas (D-TEPT-03); Registro de lo que vuelvo a hacer · semana 1 (A-TEPT-EVIT); Registro de lo que vuelvo a hacer · semana 2 (A-TEPT-EVIT) +7; Registro de lo que vuelvo a hacer · semana 3 (A-TEPT-EVIT) +7 |
+| Fase 5 · Prevención | Secuencia principal (al completar el anterior) | Mi plan para después de la terapia (A-TEPT-PREV) |
+| Seguimiento 12 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PCL-5 (estrés postraumático) · 1 mes +30; PHQ-9 (ánimo) · 1 mes; Revisión de mis señales de aviso · 1 mes (A-COM-05); PCL-5 (estrés postraumático) · 3 meses +60; PHQ-9 (ánimo) · 3 meses; Revisión de mis señales de aviso · 3 meses (A-COM-05); PCL-5 (estrés postraumático) · 6 meses +90; PHQ-9 (ánimo) · 6 meses; Revisión de mis señales de aviso · 6 meses (A-COM-05); PCL-5 (estrés postraumático) · 12 meses +180; PHQ-9 (ánimo) · 12 meses; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
+| M-REG · Regulación breve | Módulo: llega apagado; se activa por paciente | Habilidades para los momentos de crisis (D-MOD-DBT); Registro de conductas y habilidades · semana 1 (A-MOD-DBT); Registro de conductas y habilidades · semana 2 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 3 (A-MOD-DBT) +7 |
+| M-PES · Pesadillas | Módulo: llega apagado; se activa por paciente | Registro de pesadillas · línea base (A-TEPT-PES); Pesadillas: cambiar el guion (D-TEPT-04) +7; Registro de pesadillas · semana 2 (A-TEPT-PES); Registro de pesadillas · semana 3 (A-TEPT-PES) +7; Registro de pesadillas · semana 4 (A-TEPT-PES) +7 |
+| M-INS · Insomnio | Módulo: llega apagado; se activa por paciente | Diario de sueño · línea base (A-MOD-INS); Pautas para la cama y el sueño (D-MOD-INS) +7; Diario de sueño · semana 2 (A-MOD-INS); Diario de sueño · semana 3 (A-MOD-INS) +7; Diario de sueño · semana 4 (A-MOD-INS) +7 |
+| M-AC · Autocrítica y vergüenza | Módulo: llega apagado; se activa por paciente | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
+| M-EE · Aceptación y valores | Módulo: llega apagado; se activa por paciente | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar · semana 2 (A-MOD-EE) +7 |
+| M-ACT · Activación | Módulo: llega apagado; se activa por paciente | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Plan y registro de la semana (A-MOD-PLAN) +7 |
+| M-LAB · Trabajo | Módulo: llega apagado; se activa por paciente | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
+
+Se quedan como workflows sueltos, para asignar en cada sesión: «TEPT · PCL-5 de la sesión».
 
 ## Asignaciones sueltas
 

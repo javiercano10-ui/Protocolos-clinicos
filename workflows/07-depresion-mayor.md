@@ -6,23 +6,25 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 El PHQ-9 de cada sesión va como asignación suelta hasta que Trazo permita tests anclados a las citas (requisito R1). M-EJ no tiene workflow propio: el ejercicio se apunta en el plan semanal y en el registro de actividad.
 
-## Qué se asigna y cuándo
+## Workflow único: «Protocolo · Trastorno depresivo mayor»
 
-| Workflow de Trazo | Cuándo se asigna | Pasos (demora en días desde el paso anterior) |
+Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
+
+| Bloque | Dónde va | Pasos (demora en días) |
 | --- | --- | --- |
-| TDM · 0 · Inicio | al_dar_la_primera_cita | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9 (depresión); GAD-7 (ansiedad); Antes de empezar: tu historia en breve (A-COM-07) |
-| TDM · 1 · Activación conductual | tras_C0_inicio_fase1 | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Lo que te importa: valores y actividades (A-DEP-VAL) +1; Plan y registro de la semana · semana 1 (A-MOD-PLAN) +1; Análisis de la evitación (A-MOD-EVIT) +3; Plan y registro de la semana · semana 2 (A-MOD-PLAN) +3; Plan y registro de la semana · semana 3 (A-MOD-PLAN) +7 |
-| TDM · 2 · Trabajo cognitivo | inicio_fase2 | Pensamientos, ánimo y experimentos (D-MOD-PENS); Registro de pensamientos (A-MOD-PENS); Plan y registro de la semana (A-MOD-PLAN) +1; Experimento conductual (A-MOD-EXP) +4; Registro de pensamientos · semana 2 (A-MOD-PENS) +2; Experimento conductual · semana 2 (A-MOD-EXP) +5 |
-| TDM · 3 · Prevención de recaídas | inicio_fase3 | Mi plan de prevención de recaídas (A-DEP-PREV) |
-| TDM · Seguimiento 12 meses | al_alta | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PHQ-9 (depresión) · 1 mes +30; Revisión de mis señales de aviso · 1 mes (A-COM-05); PHQ-9 (depresión) · 3 meses +60; Revisión de mis señales de aviso · 3 meses (A-COM-05); PHQ-9 (depresión) · 6 meses +90; Revisión de mis señales de aviso · 6 meses (A-COM-05); PHQ-9 (depresión) · 12 meses +180; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
-| TDM · M-RUM · Rumiación | al_activar_M-RUM | Del «¿por qué?» al «¿qué hago ahora?» (D-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM); Registro de rumiación o preocupación · semana 2 (A-MOD-RUM) +7; Registro de rumiación o preocupación · semana 3 (A-MOD-RUM) +7 |
-| TDM · M-ANH · Anhedonia | al_activar_M-ANH | Saborear: entrenar la atención a lo bueno (D-MOD-ANH); Saborear y notar lo bueno (A-MOD-ANH); Saborear y notar lo bueno · semana 2 (A-MOD-ANH) +7; Saborear y notar lo bueno · semana 3 (A-MOD-ANH) +7 |
-| TDM · M-INS · Insomnio | al_activar_M-INS | Diario de sueño · línea base (A-MOD-INS); Pautas para la cama y el sueño (D-MOD-INS) +7; Diario de sueño · semana 2 (A-MOD-INS); Diario de sueño · semana 3 (A-MOD-INS) +7; Diario de sueño · semana 4 (A-MOD-INS) +7 |
-| TDM · M-AC · Autocrítica | al_activar_M-AC | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
-| TDM · M-INT · Interpersonal | al_activar_M-INT | Mi objetivo con los demás (A-COM-08); Resolver un problema paso a paso (A-MOD-PROB) +3; Mi objetivo con los demás · seguimiento (A-COM-08) +7 |
-| TDM · M-DBT · Regulación emocional | al_activar_M-DBT | Habilidades para los momentos de crisis (D-MOD-DBT); Registro de conductas y habilidades · semana 1 (A-MOD-DBT); Registro de conductas y habilidades · semana 2 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 3 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 4 (A-MOD-DBT) +7 |
-| TDM · M-EMDR · Entre sesiones | al_activar_M-EMDR | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 3 (A-MOD-EMDR) +7 |
-| TDM · M-LAB · Trabajo | al_activar_M-LAB | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
+| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9 (depresión); GAD-7 (ansiedad); Antes de empezar: tu historia en breve (A-COM-07) |
+| Fase 1 · Activación conductual | Secuencia principal (al completar el anterior) | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Lo que te importa: valores y actividades (A-DEP-VAL) +1; Plan y registro de la semana · semana 1 (A-MOD-PLAN) +1; Análisis de la evitación (A-MOD-EVIT) +3; Plan y registro de la semana · semana 2 (A-MOD-PLAN) +3; Plan y registro de la semana · semana 3 (A-MOD-PLAN) +7 |
+| Fase 2 · Trabajo cognitivo | Secuencia principal (al completar el anterior) | Pensamientos, ánimo y experimentos (D-MOD-PENS); Registro de pensamientos (A-MOD-PENS); Plan y registro de la semana (A-MOD-PLAN) +1; Experimento conductual (A-MOD-EXP) +4; Registro de pensamientos · semana 2 (A-MOD-PENS) +2; Experimento conductual · semana 2 (A-MOD-EXP) +5 |
+| Fase 3 · Prevención de recaídas | Secuencia principal (al completar el anterior) | Mi plan de prevención de recaídas (A-DEP-PREV) |
+| Seguimiento 12 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PHQ-9 (depresión) · 1 mes +30; Revisión de mis señales de aviso · 1 mes (A-COM-05); PHQ-9 (depresión) · 3 meses +60; Revisión de mis señales de aviso · 3 meses (A-COM-05); PHQ-9 (depresión) · 6 meses +90; Revisión de mis señales de aviso · 6 meses (A-COM-05); PHQ-9 (depresión) · 12 meses +180; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
+| M-RUM · Rumiación | Módulo: llega apagado; se activa por paciente | Del «¿por qué?» al «¿qué hago ahora?» (D-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM); Registro de rumiación o preocupación · semana 2 (A-MOD-RUM) +7; Registro de rumiación o preocupación · semana 3 (A-MOD-RUM) +7 |
+| M-ANH · Anhedonia | Módulo: llega apagado; se activa por paciente | Saborear: entrenar la atención a lo bueno (D-MOD-ANH); Saborear y notar lo bueno (A-MOD-ANH); Saborear y notar lo bueno · semana 2 (A-MOD-ANH) +7; Saborear y notar lo bueno · semana 3 (A-MOD-ANH) +7 |
+| M-INS · Insomnio | Módulo: llega apagado; se activa por paciente | Diario de sueño · línea base (A-MOD-INS); Pautas para la cama y el sueño (D-MOD-INS) +7; Diario de sueño · semana 2 (A-MOD-INS); Diario de sueño · semana 3 (A-MOD-INS) +7; Diario de sueño · semana 4 (A-MOD-INS) +7 |
+| M-AC · Autocrítica | Módulo: llega apagado; se activa por paciente | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
+| M-INT · Interpersonal | Módulo: llega apagado; se activa por paciente | Mi objetivo con los demás (A-COM-08); Resolver un problema paso a paso (A-MOD-PROB) +3; Mi objetivo con los demás · seguimiento (A-COM-08) +7 |
+| M-DBT · Regulación emocional | Módulo: llega apagado; se activa por paciente | Habilidades para los momentos de crisis (D-MOD-DBT); Registro de conductas y habilidades · semana 1 (A-MOD-DBT); Registro de conductas y habilidades · semana 2 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 3 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 4 (A-MOD-DBT) +7 |
+| M-EMDR · Entre sesiones | Módulo: llega apagado; se activa por paciente | Entre sesiones de EMDR: qué es normal y qué hacer (D-MOD-EMDR); Entre sesiones de EMDR · semana 1 (A-MOD-EMDR); Entre sesiones de EMDR · semana 2 (A-MOD-EMDR) +7; Entre sesiones de EMDR · semana 3 (A-MOD-EMDR) +7 |
+| M-LAB · Trabajo | Módulo: llega apagado; se activa por paciente | Volver al trabajo (o cambiarlo) paso a paso (D-BRN-04); Mi plan de vuelta al trabajo (A-BRN-RTW); Resolver un problema paso a paso (A-MOD-PROB) +7 |
 
 ## Asignaciones sueltas
 
