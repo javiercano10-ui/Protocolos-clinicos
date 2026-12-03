@@ -61,6 +61,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
   - [x] Investigación avanzada hecha el 2 de diciembre
   - [x] Protocolo v1, workflow y manual del protocolo
 - [ ] Estrés agudo
+  - [x] Investigación avanzada hecha el 3 de diciembre
+  - [x] Protocolo v1 y Kit (vigilancia activa para síntomas leves; TCC breve centrada en el trauma con exposición como núcleo; EMDR de eventos recientes como alternativa condicionada), pendiente de la revisión de Manus
+  - [ ] Aplicar la revisión, workflow y manual del protocolo
 
 ## Tanda 3 · Menos frecuentes
 

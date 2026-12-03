@@ -1,0 +1,807 @@
+{
+ "trastorno": "estres_agudo",
+ "version": "1",
+ "nombre": "Estrés agudo (primer mes tras un suceso traumático)",
+ "codigo": [
+  "Trastorno de estrés agudo (DSM-5-TR)",
+  "QE84 reacción aguda al estrés (CIE-11, no es trastorno mental)",
+  "F43.0 (CIE-10-ES, pendiente de verificar)"
+ ],
+ "investigacion": "investigacion_avanzada_2026-12-03",
+ "poblacion": {
+  "edad": "adultos",
+  "ambito": "ambulatorio_privado",
+  "terapeutas": 1,
+  "momento": "dias_o_semanas_tras_el_suceso_no_urgencias_ni_catastrofes"
+ },
+ "evidencia_global": "modesta; Cochrane_2010_TCC_breve_mejor_que_espera_y_counselling; Cochrane_2019_certeza_baja_3_6_meses_y_muy_baja_despues; efectos_pueden_diluirse_a_largo_plazo; decirlo_al_paciente",
+ "asignacion": {
+  "decide": "clinico",
+  "por": "encaje_clinico",
+  "requiere_diagnostico_completo": false,
+  "estado_diagnostico": [
+   "peligro_actual",
+   "atencion_sanitaria_pendiente",
+   "reaccion_esperable_o_leve",
+   "completo_o_clinicamente_importante",
+   "pendiente_de_aclarar",
+   "mas_de_un_mes"
+  ],
+  "registrar": [
+   "estado_diagnostico",
+   "sistema",
+   "suceso",
+   "fecha_suceso",
+   "amenaza_activa",
+   "motivo_encaje",
+   "opcion_elegida_y_motivo"
+  ],
+  "puerta_al_nucleo": "sintomas_clinicamente_importantes_con_deterioro_no_el_diagnostico_de_TEA",
+  "TEA_predice_mal_TEPT": "Bryant_2011_22_estudios_la_mayoria_de_quienes_acaban_con_TEPT_no_cumplian_TEA",
+  "plazos": {
+   "TEA": "3_dias_a_1_mes",
+   "son_puerta_de_exclusion": false,
+   "si_cumple_el_mes_en_tratamiento": "se_sigue"
+  },
+  "reaccion_esperable_o_leve": {
+   "criterio": "sintomas_sin_deterioro_relevante_con_tendencia_a_mejorar_por_valoracion_clinica_no_por_corte",
+   "hacer": "vigilancia_activa",
+   "revision": "1_2_semanas_siempre_dentro_del_mes",
+   "es": "vigilancia_activa_no_negativa_a_atender",
+   "respaldo": "NICE_NG116_consenso; contenido_concreto_propuesta_local"
+  },
+  "peligro_actual": {
+   "ejemplos": [
+    "violencia_de_pareja",
+    "acoso_con_amenaza",
+    "agresor_con_acceso"
+   ],
+   "primero": "proteccion_y_recursos",
+   "no_trabajar": [
+    "exposicion_al_recuerdo"
+   ]
+  },
+  "atencion_sanitaria_pendiente": {
+   "ejemplos": [
+    "agresion_sexual_reciente",
+    "lesion_sin_atender"
+   ],
+   "hacer": "orientar_sin_demora_a_atencion_sanitaria_y_forense_si_quiere",
+   "psicologo_no_hace": [
+    "entrevista_de_investigacion",
+    "pedir_relato_detallado_antes"
+   ]
+  },
+  "cambio_de_protocolo": {
+   "TEPT_al_mes": "protocolo_TEPT_sin_reiniciar",
+   "suceso_sin_amenaza_vital_o_sintomas_no_postraumaticos": "protocolo_trastorno_adaptativo",
+   "muerte_de_allegado": "lo_traumatico_aqui_duelo_prolongado_no_se_valora_hasta_pasados_los_meses",
+   "trauma_previo_extenso_o_TEPT_anterior": "formular_con_protocolo_TEPT"
+  },
+  "kit_propone_salida_por_criterios_no_cumplidos": false,
+  "subumbral_no_convierte_criterios_en_cumplidos": true
+ },
+ "precedencia": {
+  "sobre": "catalogo_instrumentos",
+  "campos": [
+   "principal",
+   "modalidad",
+   "cadencia",
+   "criterios",
+   "alertas"
+  ],
+  "no_importar": [
+   "alerta_inmediata_item9_catalogo",
+   "criterios_genericos_cambio_fiable_catalogo"
+  ]
+ },
+ "decisiones": {
+  "modo": "propuesta_pendiente_aprobacion_clinica",
+  "registrar": [
+   "motivo",
+   "aprobado_por",
+   "fecha_revision"
+  ],
+  "excepcion_seguridad": true
+ },
+ "derecho_a_parar": {
+  "en_cualquier_momento": true,
+  "sesion_cierre_obligatoria": false,
+  "ofrecer": [
+   "sesion_final_opcional",
+   "informe_con_plan_seguridad_y_como_volver"
+  ],
+  "parar_cualquier_ejercicio": true,
+  "pactar_antes_de_exponer": [
+   "como_parar",
+   "como_cerrar_la_sesion"
+  ]
+ },
+ "seguridad": {
+  "estratificacion_por_escalas": false,
+  "formulacion_riesgo_cada_valoracion": true,
+  "preguntar_directo": [
+   "ideacion",
+   "intencion",
+   "planes",
+   "intentos",
+   "autolesion",
+   "acceso_medios",
+   "consumo"
+  ],
+  "cuando_preguntar": [
+   "primera_sesion",
+   "antes_de_empezar_exposicion",
+   "cambio_de_estado"
+  ],
+  "item9_PHQ9": {
+   "mayor_que_0": "valoracion_misma_sesion",
+   "cero_no_descarta": true
+  },
+  "tras_autolesion": {
+   "evaluacion_psicosocial": "sin_demora",
+   "siguiente_atencion_horas": 48,
+   "nota": "decision_propia_mas_amplia_que_NICE"
+  },
+  "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+  "alcohol_y_sedantes": {
+   "preguntar": "siempre_consumo_desde_el_suceso",
+   "benzodiacepinas": "desaconsejadas_primer_mes_OMS_2013_fuerte_Guina_2015",
+   "si_las_toma": "informar_al_prescriptor_con_consentimiento",
+   "psicologo_pauta_retira_o_propone": false
+  },
+  "lesion_TCE_dolor": "coordinar_con_medico_antes_de_atribuir_al_trauma",
+  "disociacion_en_sesion": "anclaje_y_graduar_no_forzar_relato",
+  "proceso_judicial": {
+   "retrasar_tratamiento": false,
+   "registro_cuidadoso": true,
+   "no_sugerir_ni_introducir_detalles": true,
+   "avisar_notas_pueden_ser_requeridas": true,
+   "guia_espanola_verificada": false
+  },
+  "secreto_y_denuncia": "consultar_asesoria_del_Colegio_y_documentar; marco_legal_pendiente_de_verificar",
+  "baja_laboral": {
+   "gestiona": "facultativo_o_entidad_competente_segun_contingencia_y_fase_SPS_mutua_o_empresa_colaboradora_RD_625_2014",
+   "psicologo_decide_baja_o_alta": false,
+   "psicologo_autoriza_trabajar_durante_IT": false,
+   "preparacion_terapeutica_no_es_actividad_laboral": true,
+   "hablar_con_un_medico_no_equivale_a_autorizacion_para_trabajar": true,
+   "parte_de_lesiones": "acto_medico"
+  },
+  "telefonos": [
+   "112",
+   "024",
+   "016"
+  ],
+  "telefonos_uso": {
+   "112": "emergencias",
+   "024": "conducta_suicida_no_sustituye_atencion_sanitaria",
+   "016": "violencia_contra_las_mujeres_no_todo_conflicto_o_acoso_laboral"
+  },
+  "seguridad_y_proteccion_fuera_del_limite_de_modulos": true
+ },
+ "nucleo": {
+  "por_defecto": "TCC_breve_centrada_en_el_trauma_con_exposicion_y_trabajo_cognitivo",
+  "nucleo_alternativo": {
+   "id": "terapia_cognitiva_centrada_en_el_trauma",
+   "si": "exposicion_no_aceptable_tras_explicarla",
+   "exige_sesiones_previas_de_exposicion": false,
+   "respaldo": "ISTSS_2018_estandar_0_3_meses; Shalev_2012_similar_a_exposicion",
+   "limite": "Bryant_2008_reestructuracion_sola_rindio_menos_no_presentar_como_equivalente"
+  },
+  "alternativa_condicionada": {
+   "id": "M-EMDR_eventos_recientes",
+   "si_una_de": [
+    "preferencia_expresa",
+    "rechazo_informado_de_exposicion_y_terapia_cognitiva",
+    "falta_de_respuesta_tras_revisar_dosis_fidelidad_diseno"
+   ],
+   "no_si": "peligro_actual",
+   "sesion_unica": false,
+   "presentar_como_equivalente": false
+  },
+  "componentes": [
+   {
+    "id": "informacion_y_plan",
+    "fase": 1,
+    "respaldo": "componente_de_los_ensayos_no_tratamiento_por_si_solo"
+   },
+   {
+    "id": "exposicion_en_imaginacion_grabada",
+    "fase": 2,
+    "respaldo": "Bryant_2008_90_aleatorizados_30_por_brazo_TEPT_a_6_meses_11_de_30_exposicion_vs_19_de_30_reestructuracion"
+   },
+   {
+    "id": "trabajo_cognitivo_culpa_y_valoraciones",
+    "fase": "2_3",
+    "respaldo": "componente; terapia_cognitiva_ISTSS_estandar"
+   },
+   {
+    "id": "exposicion_en_vivo_graduada",
+    "fase": 3,
+    "respaldo": "componente_de_Bryant_2008"
+   }
+  ],
+  "respaldo": {
+   "NICE_NG116": "ofrecer_TCC_individual_centrada_en_el_trauma_en_el_primer_mes_si_TEA_o_sintomas_importantes",
+   "OMS_2013": "considerar_si_deterioro_significativo",
+   "Roberts_2010_Cochrane": "vs_espera_6_estudios_471_DME_-0.64; vs_counselling_4_estudios_198_DME_-0.67",
+   "Roberts_2019_Cochrane": "certeza_baja_3_6_meses_muy_baja_despues",
+   "Shalev_2012": "63_exposicion_40_terapia_cognitiva_46_escitalopram_o_placebo_93_espera; a_3_anos_sintomas_similares_entre_grupos"
+  },
+  "inicio": "cuando_hay_sintomas_importantes_con_deterioro; empezar_en_las_primeras_horas_no_ha_demostrado_ser_mejor",
+  "es": "diseno_operativo_no_manual_validado"
+ },
+ "dosis": {
+  "tipo": "horizonte_orientativo",
+  "sesiones": [
+   5,
+   7
+  ],
+  "incluye_cierre": true,
+  "duracion_exposicion_min": 90,
+  "nota": "Bryant_2008_5_sesiones_semanales_de_90_min; hacerlas_de_60_es_adaptacion_local",
+  "fases_orientativas_no_cuotas": {
+   "vigilancia_activa": [
+    1,
+    2
+   ],
+   "acogida": [
+    1,
+    1
+   ],
+   "relato": [
+    2,
+    3
+   ],
+   "evitado": [
+    1,
+    2
+   ],
+   "cierre": [
+    1,
+    1
+   ]
+  },
+  "revision": "al_cumplirse_un_mes_del_suceso",
+  "revision_antes_si_empeora": true,
+  "progresion": "por_objetivos_con_fases_solapadas"
+ },
+ "farmaco": {
+  "decide": "prescriptor",
+  "benzodiacepinas": "OMS_2013_recomendacion_fuerte_en_contra_primer_mes",
+  "antidepresivos": "OMS_2013_en_contra_para_estres_agudo; escitalopram_no_supero_a_placebo_Shalev_2012",
+  "hidrocortisona_propranolol": "hospitalario_o_investigacion",
+  "psicologo_propone_pautas": false
+ },
+ "instrumentos": {
+  "principal": {
+   "id": "A-EST-SEM",
+   "contenido": [
+    "intrusiones_0_10",
+    "evitacion_0_10",
+    "sueno_0_10",
+    "actividad_a_recuperar",
+    "evitaciones"
+   ],
+   "tipo": "propio",
+   "sin_suma_corte_ni_indice": true,
+   "ambito": "privado_Trazo"
+  },
+  "sintomas_postraumaticos": {
+   "id": "pcl-5",
+   "items": 20,
+   "rango": [
+    0,
+    80
+   ],
+   "ventana": "ultimo_mes",
+   "cuando": [
+    "C1_al_mes",
+    "seguimientos"
+   ],
+   "validacion_espanola": "traduccion_NCPTSD_no_validada_en_investigacion_publicada; Haghish_2024_TCE_a_6_meses_sin_corte_frente_a_entrevista",
+   "version_ultima_semana": "solo_ingles_no_modificar_por_defecto",
+   "licencia": "dominio_publico_NCPTSD_libre_total_en_catalogo",
+   "modalidad": "global_biblioteca_comun",
+   "corte_31_33_y_cambio_10_puntos": "dato_no_diagnostico_ni_cambio_fiable"
+  },
+  "sintomas_generales": {
+   "id": [
+    "PHQ-9",
+    "gad-7"
+   ],
+   "frecuencia": [
+    "C0",
+    "C1"
+   ]
+  },
+  "consumo": "entrevista; AUDIT-C_solo_si_esta_en_catalogo_con_texto_oficial",
+  "diagnostico": "entrevista_clinica_TEA_DSM-5-TR_y_TEPT_al_mes",
+  "no_usar": {
+   "NSESSS_APA": "sin_traduccion_espanola_autorizada",
+   "ASDS": "sin_version_espanola_ni_licencia_verificada",
+   "TSQ": "sin_validacion_espanola",
+   "IES-R": "version_espanola_en_jovenes_sin_trauma_licencia_sin_verificar"
+  },
+  "reglas": [
+   "registrar_version_idioma_ventana_denominador",
+   "ausente_no_es_cero",
+   "no_empalmar_instrumentos",
+   "ninguna_escala_sustituye_al_seguimiento"
+  ]
+ },
+ "sintomas_probables": [
+  {
+   "prioridad": 0,
+   "sintoma": "peligro_actual",
+   "accion": "proteccion_antes_que_tratamiento"
+  },
+  {
+   "prioridad": 0,
+   "sintoma": "riesgo_suicida",
+   "accion": "puerta_seguridad"
+  },
+  {
+   "prioridad": 1,
+   "sintoma": "atencion_sanitaria_pendiente",
+   "accion": "circuito_sanitario",
+   "modulo": "M-MED"
+  },
+  {
+   "prioridad": 2,
+   "sintoma": "alcohol_y_sedantes",
+   "modulo": "M-MED"
+  },
+  {
+   "prioridad": 3,
+   "sintoma": "intrusiones_pesadillas_evitacion_con_deterioro",
+   "accion": "nucleo"
+  },
+  {
+   "prioridad": 4,
+   "sintoma": "disociacion_que_impide_trabajar",
+   "modulo": "M-ANC"
+  },
+  {
+   "prioridad": 5,
+   "sintoma": "culpa_verguenza_valoraciones",
+   "accion": "nucleo_trabajo_cognitivo",
+   "modulo": "M-AUTOC_si_persiste"
+  },
+  {
+   "prioridad": 6,
+   "sintoma": "insomnio",
+   "modulo": "M-SUENO"
+  },
+  {
+   "prioridad": 7,
+   "sintoma": "retirada_de_actividades",
+   "modulo": "M-AC"
+  },
+  {
+   "prioridad": 8,
+   "sintoma": "problemas_practicos",
+   "modulo": [
+    "M-PROB",
+    "M-LAB"
+   ]
+  },
+  {
+   "prioridad": 9,
+   "sintoma": "lesion_TCE_dolor",
+   "accion": "coordinacion_medica"
+  },
+  {
+   "prioridad": 10,
+   "sintoma": "perdida_de_allegado",
+   "accion": "lo_traumatico_aqui_duelo_a_su_tiempo"
+  }
+ ],
+ "fases": [
+  {
+   "n": 0,
+   "nombre": "vigilancia_activa",
+   "solo_si": "sintomas_leves",
+   "sesiones_estimadas": [
+    1,
+    2
+   ],
+   "insercion": [
+    "M-SUENO",
+    "M-PROB",
+    "M-MED"
+   ],
+   "progresion": "mejora_cierre_con_seguimiento; no_mejora_empeora_deterioro_riesgo_o_lo_pide_nucleo",
+   "no_incluye": "relato_detallado_ni_sesion_para_contarlo_todo"
+  },
+  {
+   "n": 1,
+   "nombre": "acogida_seguridad_y_plan",
+   "sesiones_estimadas": [
+    1,
+    1
+   ],
+   "insercion": [
+    "M-MED",
+    "M-ANC",
+    "M-SUENO",
+    "M-PROB",
+    "M-LAB"
+   ],
+   "progresion": "protegido_entiende_la_logica_y_acepta_una_opcion"
+  },
+  {
+   "n": 2,
+   "nombre": "relato_del_suceso",
+   "sesiones_estimadas": [
+    2,
+    3
+   ],
+   "minutos": 90,
+   "insercion": [
+    "M-ANC"
+   ],
+   "progresion": "cuenta_el_suceso_entero_y_el_malestar_baja_entre_repeticiones_o_sesiones",
+   "habituacion_dentro_de_sesion_obligatoria": false
+  },
+  {
+   "n": 3,
+   "nombre": "volver_a_lo_evitado",
+   "sesiones_estimadas": [
+    1,
+    2
+   ],
+   "solapada_con": 2,
+   "insercion": [
+    "M-AC",
+    "M-LAB"
+   ],
+   "progresion": "evitaciones_principales_resueltas_o_encaminadas",
+   "excluir": "situaciones_realmente_peligrosas"
+  },
+  {
+   "n": "C1",
+   "nombre": "revision_del_mes",
+   "cuando": "al_cumplirse_un_mes_del_suceso",
+   "decide": [
+    "cierre",
+    "seguir",
+    "protocolo_TEPT_sin_repetir_lo_hecho"
+   ]
+  },
+  {
+   "n": "cierre",
+   "sesiones_estimadas": [
+    1,
+    1
+   ],
+   "progresion": "plan_escrito"
+  },
+  {
+   "n": "seguimiento",
+   "cuando": [
+    "3_meses_del_suceso",
+    "6_meses_del_suceso"
+   ],
+   "motivo": "TEPT_de_inicio_tardio"
+  }
+ ],
+ "rutas_por_suceso": {
+  "evidencia": "sin_ensayos_comparativos_criterio_clinico",
+  "accidente_trafico_o_laboral": "descartar_lesion_y_TCE; conducir_o_puesto_en_fase_3; mutua_si_accidente_de_trabajo",
+  "agresion_o_robo": "valorar_amenaza; denuncia_decision_del_paciente",
+  "agresion_sexual": "circuito_sanitario_primero; ritmo_pactado; culpa_y_verguenza; sin_contacto_fisico_ni_ejercicios_corporales_sin_acuerdo",
+  "violencia_de_pareja_en_curso": "proteccion_el_nucleo_espera",
+  "suceso_medico": "coordinacion_sin_evidencia_especifica_investigada",
+  "muerte_de_allegado": "lo_traumatico_aqui",
+  "emergencias_y_sanitarios": "no_investigado_esquema_general_con_cautela"
+ },
+ "regla_inicio_modulos": {
+  "desde_inicio_sin_revision_de_dosis": [
+   "M-MED",
+   "M-SUENO_si_impide_funcionar",
+   "M-ANC_si_disociacion_impide_trabajar",
+   "M-PROB",
+   "M-LAB_si_baja",
+   "M-DBT_si_autolesion_o_impulsividad"
+  ],
+  "cambio_a_terapia_cognitiva_o_EMDR_por_rechazo_informado": "sin_sesiones_previas_de_exposicion",
+  "resto": "cuando_aparece_su_indicacion",
+  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal"
+ },
+ "max_modulos_activos": {
+  "n": 2,
+  "nota": "activos_no_simultaneos_alternar"
+ },
+ "complementos": [
+  {
+   "id": "M-ANC",
+   "indicacion": "desconexion_al_hablar_del_suceso_que_impide_trabajar",
+   "procedimiento": "orientacion_al_presente_ojos_abiertos_tramos_cortos",
+   "evidencia": "sin_ensayos_OMS_sin_recomendacion_apoyo_al_nucleo"
+  },
+  {
+   "id": "M-SUENO",
+   "indicacion": "insomnio_que_impide_funcionar",
+   "procedimiento": "pautas_de_sueno_y_relajacion",
+   "si_sigue_tras_el_mes": "protocolo_insomnio",
+   "evidencia": "OMS_2013"
+  },
+  {
+   "id": "M-PROB",
+   "indicacion": "gestiones_legales_laborales_vivienda_economicas_que_desbordan",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-AC",
+   "indicacion": "deja_rutinas_se_aisla_animo_cae",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-LAB",
+   "indicacion": "baja_accidente_laboral_o_miedo_a_volver",
+   "pieza": "A-EST-LAB_propia",
+   "autoriza_trabajar_durante_IT": false,
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-AUTOC",
+   "indicacion": "culpa_o_verguenza_que_siguen_tras_el_trabajo_cognitivo",
+   "compartido": true,
+   "evidencia": "sin_ensayos_primer_mes"
+  },
+  {
+   "id": "M-DBT",
+   "indicacion": "impulsividad_riesgo_autolesion",
+   "es": "apoyo_no_tratamiento_completo",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-EMDR",
+   "indicacion": "ver_nucleo.alternativa_condicionada",
+   "requiere": "competencia_en_protocolo_de_eventos_recientes",
+   "sesiones": [
+    2,
+    4
+   ],
+   "sesiones_tipo": "horizonte_local",
+   "evidencia": "ISTSS_estandar_varias_sesiones_0_3_meses_sesion_unica_emergente; NICE_no_en_primer_mes; Gil-Jardine_2018_n130_favorable; replica_medRxiv_2023_n313_negativa_mas_TEPT_en_EMDR_sin_revision_por_pares"
+  },
+  {
+   "id": "M-MED",
+   "indicacion": [
+    "agresion_sexual_o_lesion_sin_atender",
+    "benzodiacepinas_o_alcohol",
+    "ideacion_con_plan",
+    "depresion_grave",
+    "sintomas_psicoticos",
+    "TCE"
+   ],
+   "condicion": "consentimiento"
+  }
+ ],
+ "pesadillas": "ensayo_en_imaginacion_fuera_en_el_primer_mes_si_persisten_protocolo_TEPT_o_insomnio",
+ "lenguaje_formulacion": {
+  "id": "partes_IFS",
+  "horas_propias": 0,
+  "veto_sobre_nucleo_o_plan_seguridad": false,
+  "permiso_a_partes": false,
+  "busqueda_dirigida_recuerdos": false
+ },
+ "progreso": {
+  "dimensiones": [
+   "aprendizaje",
+   "conducta",
+   "sintomas",
+   "funcionalidad"
+  ],
+  "aprendizaje_mide": [
+   "explica_la_logica_con_sus_palabras"
+  ],
+  "conducta_mide": [
+   "tareas_hechas",
+   "lista_de_evitaciones"
+  ],
+  "sintomas_mide": [
+   "A-EST-SEM",
+   "pcl-5_al_mes",
+   "entrevista"
+  ],
+  "funcionalidad_mide": [
+   "actividad_elegida",
+   "funcionamiento"
+  ]
+ },
+ "criterios": {
+  "tipo": "convenciones_locales",
+  "respuesta": "mejoria_clara_valoracion_clinica_con_relato_tolerado_evitaciones_resueltas_y_actividad_recuperada_o_encaminada",
+  "resultado_mixto": true,
+  "escala": "descriptiva_en_bruto_sin_RCI",
+  "bajo_corte_no_es_remision": true,
+  "deterioro": "atender_sin_esperar_umbral",
+  "resultado_diagnostico": "ausencia_de_TEPT_en_entrevista_al_mes_y_en_seguimientos"
+ },
+ "revision_sin_cambio": {
+  "orden": [
+   "seguridad_peligro_consumo",
+   "diagnostico",
+   "dosis_sesiones_largas_y_escucha_diaria",
+   "fidelidad_exposicion_real",
+   "diseno",
+   "terapia_cognitiva_o_EMDR",
+   "coordinacion_o_derivacion"
+  ]
+ },
+ "reentrada": {
+  "si": [
+   "vuelta_de_intrusiones_o_evitacion_con_deterioro",
+   "desencadenante_nuevo_juicio_aniversario_otro_suceso"
+  ],
+  "accion": "sesion_de_valoracion",
+  "si_cumple_TEPT": "protocolo_TEPT",
+  "pcl5_sube_10": "senal_para_valorar_no_criterio_validado",
+  "ideacion_activa": "puerta_seguridad_sin_esperar",
+  "naturaleza": "convencion_de_apoyo_no_obligacion"
+ },
+ "checkpoints": [
+  {
+   "id": "C0",
+   "instrumentos": [
+    "entrevista_estado_suceso_fecha_peligro",
+    "A-EST-SEM",
+    "PHQ-9",
+    "gad-7",
+    "consumo",
+    "funcionamiento"
+   ]
+  },
+  {
+   "id": "revision_vigilancia",
+   "cuando": "1_2_semanas_dentro_del_mes",
+   "instrumentos": [
+    "A-EST-SEM",
+    "entrevista"
+   ]
+  },
+  {
+   "id": "cada_sesion",
+   "instrumentos": [
+    "A-EST-SEM",
+    "malestar_relato_0_10",
+    "tareas_hechas"
+   ]
+  },
+  {
+   "id": "C1",
+   "cuando": "un_mes_del_suceso",
+   "instrumentos": [
+    "entrevista_TEPT",
+    "pcl-5",
+    "PHQ-9",
+    "gad-7",
+    "cuatro_dimensiones"
+   ]
+  },
+  {
+   "id": "C2",
+   "instrumentos": [
+    "entrevista",
+    "A-EST-SEM",
+    "funcionamiento"
+   ]
+  },
+  {
+   "id": "C3",
+   "instrumentos": [
+    "medida_de_la_ficha"
+   ]
+  },
+  {
+   "id": "C4_C5",
+   "cuando": [
+    "3_meses_del_suceso",
+    "6_meses_del_suceso"
+   ],
+   "instrumentos": [
+    "entrevista_breve",
+    "pcl-5",
+    "funcionamiento"
+   ]
+  }
+ ],
+ "grafico_paciente": [
+  "intrusiones",
+  "evitacion",
+  "sueno",
+  "actividad"
+ ],
+ "publicacion_paciente": "tras_revision_clinico",
+ "alertas": [
+  {
+   "si": "PHQ-9.item9 > 0",
+   "accion": "valoracion_misma_sesion",
+   "circuito": "comun_TLP_v3.1",
+   "estado": "desactivada_hasta_simulaciones"
+  }
+ ],
+ "portal_no_vigilado_visible": true,
+ "derivaciones": [
+  {
+   "id": "urgencias_y_circuito_violencia_sexual",
+   "si": [
+    "agresion_sexual_reciente",
+    "lesion_sin_atender"
+   ],
+   "nota": "centro_de_crisis_24h_Region_de_Murcia_mujeres_mayores_de_16_sin_denuncia_vigencia_sin_confirmar"
+  },
+  {
+   "id": "atencion_primaria_o_mutua",
+   "si": [
+    "lesion",
+    "TCE",
+    "dolor",
+    "sedantes",
+    "baja"
+   ]
+  },
+  {
+   "id": "psiquiatria",
+   "si": [
+    "ideacion_con_plan",
+    "depresion_grave",
+    "psicosis",
+    "consumo_grave"
+   ]
+  },
+  {
+   "id": "asistencia_a_victimas_asesoria_legal_016_servicios_sociales",
+   "si": [
+    "delito",
+    "violencia",
+    "juicio",
+    "necesidades_practicas"
+   ],
+   "condicion": "iniciativa_del_paciente"
+  },
+  {
+   "id": "asesoria_del_Colegio",
+   "si": [
+    "secreto",
+    "denuncia",
+    "requerimiento_de_notas"
+   ]
+  },
+  {
+   "id": "otros_protocolos",
+   "si": [
+    "TEPT_al_mes",
+    "trastorno_adaptativo",
+    "duelo",
+    "depresion"
+   ]
+  }
+ ],
+ "fuera_del_protocolo": [
+  "debriefing_sesion_unica_tambien_a_peticion_de_empresa_o_mutua",
+  "intervencion_universal_a_todo_expuesto",
+  "psicoeducacion_como_unico_tratamiento_con_sintomas_importantes",
+  "exposicion_con_peligro_actual",
+  "entrevistas_de_investigacion",
+  "EMDR_sesion_unica_o_presentado_como_equivalente",
+  "somaticos_polivagales_TFP_IFS_como_tratamiento",
+  "ACT_mindfulness_DBT_como_nucleo",
+  "farmacos_decision_del_psicologo",
+  "decidir_baja_partes_o_autorizar_trabajar"
+ ],
+ "piezas": {
+  "informacion": "D-EST-01",
+  "explicacion_del_tratamiento": "D-EST-02",
+  "registro_semanal": "A-EST-SEM",
+  "escucha_del_relato": "A-EST-REL",
+  "evitaciones": "A-EST-EVI",
+  "plan_final": "A-EST-PLAN",
+  "laboral": "A-EST-LAB",
+  "estado": "por_crear_en_la_segunda_tanda"
+ }
+}

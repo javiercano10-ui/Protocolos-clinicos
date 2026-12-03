@@ -298,6 +298,18 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | IADQ, PSS, WSAS, DASS-21 | — | Sin verificar o con advertencia de uso | No se usan |
 | M-LAB · Trabajo y baja (D-ADA-LAB) | Baja, riesgo de baja o evitación del trabajo; no autoriza trabajar durante la baja | — | Módulo |
 
+**Añadidos desde el protocolo de estrés agudo**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Mi semana tras el suceso (A-EST-SEM: intrusiones, evitación, sueño y una actividad) | Medida propia; principal | Propia | Privado (Trazo) |
+| PCL-5 (último mes) | Al cumplirse el mes y en los seguimientos de 3 y 6 meses; corte y cambio de 10 puntos como dato, no como diagnóstico | Dominio público; traducción española no validada en investigación publicada | Global |
+| PHQ-9 y GAD-7 | C0 y revisión del mes | Libres | Global |
+| Medida de la APA de síntomas de estrés agudo, ASDS, TSQ, IES-R | — | Sin traducción autorizada, sin versión española o sin licencia verificada | No se usan |
+| M-ANC · Anclaje | Desconexión que impide trabajar el relato | — | Módulo |
+| M-PROB · Problemas prácticos | Gestiones que desbordan tras el suceso | — | Módulo |
+| M-EMDR · EMDR de eventos recientes | Preferencia expresa, rechazo informado o falta de respuesta; varias sesiones, no sesión única | — | Módulo |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.
