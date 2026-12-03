@@ -22,7 +22,7 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 | Ansiedad social | 1.1 | — | #18 (SHA `9bfdcc1`, 7,3/10) | #19 (SHA `4e52cca`, 8,0/10) | **Cerrado** tras dos rondas. El residuo H03 (descripción del workflow de ACT) se corrigió después, sin pedir otra ronda |
 | Agorafobia | 1.1 | `b6e42020fef1aaa0990d11823eba543d515291aa` | #20 (SHA `1f59337`, 7,6/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #20, sobre el SHA indicado |
 | Fobia específica | 1 | `2d7ee1551222e9635dfbb48ffc8a24fad59f4304` | — | — | **Listo para auditoría inicial.** Ciclo completo subido de una vez: protocolo, Kit, workflow con piezas y manual |
-| Ansiedad por enfermedad | 1 | `7c394050ee194b2ec667cff8d028ad59cbc41b7d` | — | — | **Listo para auditoría inicial.** Ciclo completo subido de una vez: protocolo, Kit, workflow con piezas y manual |
+| Ansiedad por enfermedad | 1.1 | `86d5ef41d36d97a6444416d64d569b52cb17d45c` | #23 (SHA `7c39405`, 7,9/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #23, sobre el SHA indicado |
 | Insomnio | 1.1 | `b83cde800d26a93452a32bb21a330bb987cc2c0a` | #24 (SHA `08f553a`, 7,9/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #24, sobre el SHA indicado. H01 corrige el cálculo de eficiencia del motor común (cambia la carga de todos los workflows) |
 | Pánico, TOC, distimia, TLP, narcisista y anorexia | — | — | #1–#9 | — | Sin revisión pendiente. No auditar salvo que esta tabla lo pida |
 
