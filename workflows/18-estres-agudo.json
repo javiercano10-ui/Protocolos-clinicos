@@ -1,0 +1,466 @@
+{
+ "protocolo": "18-estres-agudo",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Estrés agudo",
+ "protocolo_ref": "protocolos/18-estres-agudo.md",
+ "notas": "Un solo workflow en Trazo. Tratamiento muy breve: inicio, acogida, trabajo del recuerdo, vuelta a lo evitado, revisión del mes y seguimiento; el registro semanal va en paralelo y es la medida principal. Con síntomas leves (vigilancia activa) el paciente se queda en el bloque 1 con el registro semanal; no se avanza al bloque 2 sin reevaluar. El bloque 2 solo entrega la explicación: el registro de casa (M-REL) es un módulo que se activa únicamente con el acuerdo de grabación y escucha anotado. La ruta de terapia cognitiva usa M-COG y la de EMDR, M-EMDR; ninguna exige M-REL. El inicio no pide el relato por escrito. Limitación de Trazo: las fases avanzan al completar, así que el solapamiento de las fases 2 y 3 lo lleva el terapeuta; la revisión del mes va por la fecha del suceso y hay que abrirla a mano si el paciente va por otra fase; el seguimiento cuenta desde el alta y espera a que el paciente complete cada control. M-MED es coordinación en sesión, sin pieza.",
+ "workflows_trazo": [
+  {
+   "nombre": "EST · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9 y GAD-7. No se pide el relato del suceso por escrito.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · 1 · Acogida: qué es esperable y plan",
+   "descripcion": "Fase 0 o 1: información y primer registro. Con síntomas leves el paciente se queda aquí (vigilancia activa) hasta la revisión de 1-2 semanas; solo se avanza tras reevaluar.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Después de un suceso grave",
+     "pieza": "D-EST-01",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · 2 · Trabajar lo que pasó",
+   "descripcion": "Fase 2, solo si se indica el núcleo. Explica el tratamiento, las alternativas y el acuerdo de grabación. El registro de casa se asigna aparte y solo si se pacta.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar lo que pasó",
+     "pieza": "D-EST-02",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · 3 · Volver a lo evitado",
+   "descripcion": "Fase 3, solapada con la 2: lista y pasos graduados, solo lo que sea seguro (la repetición es la dosis).",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver a lo que evitas",
+     "pieza": "D-EST-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-EST-EVI",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-EST-EVI",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-EST-EVI",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-EST-EVI",
+     "delay_dias": 3
+    }
+   ]
+  },
+  {
+   "nombre": "EST · 4 · Revisión del mes y cierre",
+   "descripcion": "Al cumplirse un mes del suceso: PCL-5 (último mes), PHQ-9 y GAD-7 para la entrevista de TEPT; plan final. Si cumple TEPT, se continúa en el protocolo de TEPT.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PCL-5",
+     "test_id": "pcl-5",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan después del suceso",
+     "pieza": "A-EST-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · Seguimiento a los 3 y 6 meses",
+   "descripcion": "Controles pensados para los 3 y 6 meses del suceso (se cuentan desde el alta: ajustar si el cierre se retrasa). Detectan un TEPT de inicio tardío.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5",
+     "test_id": "pcl-5",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PCL-5",
+     "test_id": "pcl-5",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · Mi semana tras el suceso (6 semanas)",
+   "descripcion": "Registro semanal en paralelo: recuerdos, evitación, sueño, actividad y consumo. Es la medida principal, también en vigilancia activa.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana tras el suceso",
+     "pieza": "A-EST-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana tras el suceso",
+     "pieza": "A-EST-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana tras el suceso",
+     "pieza": "A-EST-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana tras el suceso",
+     "pieza": "A-EST-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana tras el suceso",
+     "pieza": "A-EST-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana tras el suceso",
+     "pieza": "A-EST-SEM",
+     "delay_dias": 7
+    }
+   ],
+   "rol": "paralelo"
+  },
+  {
+   "nombre": "EST · M-REL · Relato en casa",
+   "descripcion": "Activar solo en la ruta con exposición y con el acuerdo de grabación y escucha anotado. Si no es viable, no se asigna.",
+   "cuando_asignar": "al_activar_M-REL",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Trabajar el relato en casa",
+     "pieza": "A-EST-REL",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Trabajar el relato en casa",
+     "pieza": "A-EST-REL",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Trabajar el relato en casa",
+     "pieza": "A-EST-REL",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Trabajar el relato en casa",
+     "pieza": "A-EST-REL",
+     "delay_dias": 3
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-COG · Lo que me digo sobre lo que pasó",
+   "descripcion": "Trabajo cognitivo del núcleo o ruta de terapia cognitiva: culpa y valoraciones.",
+   "cuando_asignar": "al_activar_M-COG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Lo que me digo sobre lo que pasó",
+     "pieza": "D-EST-COG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Lo que me digo sobre lo que pasó",
+     "pieza": "A-EST-COG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Lo que me digo sobre lo que pasó",
+     "pieza": "A-EST-COG",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-ANC · Volver al presente",
+   "descripcion": "Desconexión que impide trabajar el relato. Se ensaya antes en sesión.",
+   "cuando_asignar": "al_activar_M-ANC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver al presente: recursos de anclaje",
+     "pieza": "D-TEPT-02",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-SUEÑO · Sueño",
+   "descripcion": "Insomnio que impide funcionar. Si sigue tras el mes, protocolo de insomnio.",
+   "cuando_asignar": "al_activar_M-SUENO",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-PROB · Problemas prácticos",
+   "descripcion": "Gestiones legales, laborales, de vivienda o del seguro que desbordan.",
+   "cuando_asignar": "al_activar_M-PROB",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "pieza": "A-MOD-PROB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-AC · Vuelta a la actividad",
+   "descripcion": "Ha dejado rutinas, se aísla o el ánimo cae.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-LAB · Trabajo y baja",
+   "descripcion": "Baja, accidente laboral o miedo a volver. No autoriza trabajar durante la baja.",
+   "cuando_asignar": "al_activar_M-LAB",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "El trabajo después del suceso",
+     "pieza": "A-EST-LAB",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-AUTOC · Culpa y vergüenza",
+   "descripcion": "Culpa o vergüenza que siguen tras el trabajo cognitivo.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-DBT · Regulación",
+   "descripcion": "Impulsividad, conducta de riesgo o autolesión. Es apoyo, no el tratamiento completo.",
+   "cuando_asignar": "al_activar_M-DBT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EST · M-EMDR · Entre sesiones",
+   "descripcion": "Solo con preferencia expresa, rechazo informado o falta de respuesta; varias sesiones, no sesión única; no con peligro actual.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "pcl5_suelto",
+   "tipo": "test",
+   "test_id": "pcl-5",
+   "descripcion": "PCL-5 (último mes) si la revisión del mes no coincide con el bloque 4."
+  },
+  {
+   "id": "semana",
+   "tipo": "app",
+   "pieza": "A-EST-SEM",
+   "descripcion": "Mi semana tras el suceso, suelta, si hacen falta más semanas."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "PCL-5 de la última semana",
+   "motivo": "Solo hay formulario oficial en inglés; cambiar la ventana en español sería una versión modificada",
+   "uso": "No se usa"
+  },
+  {
+   "id": "Medida de la APA de síntomas de estrés agudo",
+   "motivo": "Sin traducción española autorizada",
+   "uso": "No se usa"
+  },
+  {
+   "id": "ASDS, TSQ, IES-R",
+   "motivo": "Versión española o licencia sin verificar",
+   "uso": "No se usan"
+  },
+  {
+   "id": "Grabación del relato",
+   "motivo": "Se queda en el dispositivo del paciente; Trazo no la almacena",
+   "uso": "Solo con acuerdo anotado"
+  }
+ ]
+}

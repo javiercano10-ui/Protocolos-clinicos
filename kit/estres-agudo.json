@@ -1,20 +1,20 @@
 {
  "trastorno": "estres_agudo",
- "version": "1",
+ "version": "1.1",
  "nombre": "Estrés agudo (primer mes tras un suceso traumático)",
  "codigo": [
   "Trastorno de estrés agudo (DSM-5-TR)",
   "QE84 reacción aguda al estrés (CIE-11, no es trastorno mental)",
   "F43.0 (CIE-10-ES, pendiente de verificar)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-03",
+ "investigacion": "investigacion_avanzada_2026-12-03; v1.1_aplica_H01-H06_auditoria_30",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
   "terapeutas": 1,
   "momento": "dias_o_semanas_tras_el_suceso_no_urgencias_ni_catastrofes"
  },
- "evidencia_global": "modesta; Cochrane_2010_TCC_breve_mejor_que_espera_y_counselling; Cochrane_2019_certeza_baja_3_6_meses_y_muy_baja_despues; efectos_pueden_diluirse_a_largo_plazo; decirlo_al_paciente",
+ "evidencia_global": "modesta; Roberts_2010_TCC_breve_inicio_menor_3_meses_mejor_que_espera_y_counselling; Roberts_2019_EJPT_61_estudios_34_en_sintomaticos_apoya_TCC-T_con_certeza_baja_o_muy_baja_en_muchos_contrastes; Cochrane_2019_prevencion_es_poblacion_no_seleccionada_por_sintomas_no_trasladar_sin_mas; decirlo_al_paciente",
  "asignacion": {
   "decide": "clinico",
   "por": "encaje_clinico",
@@ -48,7 +48,8 @@
    "hacer": "vigilancia_activa",
    "revision": "1_2_semanas_siempre_dentro_del_mes",
    "es": "vigilancia_activa_no_negativa_a_atender",
-   "respaldo": "NICE_NG116_consenso; contenido_concreto_propuesta_local"
+   "respaldo": "NICE_NG116_consenso; contenido_concreto_propuesta_local",
+   "si_no_mejora_empeora_riesgo_consumo_o_lo_pide": "reevaluacion_clinica_y_decision_compartida_no_nucleo_automatico"
   },
   "peligro_actual": {
    "ejemplos": [
@@ -79,7 +80,14 @@
    "trauma_previo_extenso_o_TEPT_anterior": "formular_con_protocolo_TEPT"
   },
   "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "subumbral_no_convierte_criterios_en_cumplidos": true
+  "subumbral_no_convierte_criterios_en_cumplidos": true,
+  "diagnostico_completo": {
+   "referencia": "DSM-5-TR_edicion_usada_anotada",
+   "verificado_NCPTSD": "9_de_14_sintomas_3_dias_a_1_mes_malestar_o_deterioro",
+   "antes_de_registrar_completo": "cotejar_con_el_manual_exclusiones_incluidas",
+   "mientras_tanto": "registrar_clinicamente_importante",
+   "codigo_automatico": false
+  }
  },
  "precedencia": {
   "sobre": "catalogo_instrumentos",
@@ -207,9 +215,12 @@
     "respaldo": "componente_de_los_ensayos_no_tratamiento_por_si_solo"
    },
    {
-    "id": "exposicion_en_imaginacion_grabada",
+    "id": "exposicion_en_imaginacion",
     "fase": 2,
-    "respaldo": "Bryant_2008_90_aleatorizados_30_por_brazo_TEPT_a_6_meses_11_de_30_exposicion_vs_19_de_30_reestructuracion"
+    "graduable": true,
+    "exige_recordar_todo": false,
+    "grabacion_y_escucha_en_casa": "solo_con_acuerdo_expreso_ver_grabacion",
+    "respaldo": "Bryant_2008_90_aleatorizados_TEPT_a_6_meses_11_de_30_exposicion_vs_19_de_30_reestructuracion_ITT_LOCF_42_de_60_evaluados; no_prueba_superioridad_sobre_toda_terapia_cognitiva"
    },
    {
     "id": "trabajo_cognitivo_culpa_y_valoraciones",
@@ -225,12 +236,23 @@
   "respaldo": {
    "NICE_NG116": "ofrecer_TCC_individual_centrada_en_el_trauma_en_el_primer_mes_si_TEA_o_sintomas_importantes",
    "OMS_2013": "considerar_si_deterioro_significativo",
-   "Roberts_2010_Cochrane": "vs_espera_6_estudios_471_DME_-0.64; vs_counselling_4_estudios_198_DME_-0.67",
-   "Roberts_2019_Cochrane": "certeza_baja_3_6_meses_muy_baja_despues",
-   "Shalev_2012": "63_exposicion_40_terapia_cognitiva_46_escitalopram_o_placebo_93_espera; a_3_anos_sintomas_similares_entre_grupos"
+   "Roberts_2010_Cochrane": "inicio_dentro_de_3_meses; vs_espera_6_estudios_471_DME_-0.64; vs_counselling_4_estudios_198_DME_-0.67",
+   "Roberts_2019_Cochrane": "prevencion_27_estudios_3963_poblacion_no_seleccionada_por_sintomas_no_aplicable_sin_mas_al_nucleo",
+   "Shalev_2012": "cohorte_242_63_exposicion_40_terapia_cognitiva_46_escitalopram_o_placebo_93_espera_con_exposicion_diferida; inicio_hacia_30_dias_12_sesiones_de_90_min; sin_diferencia_detectada_PE_CT; no_valida_dosis_local",
+   "Roberts_2019_EJPT": "61_estudios_34_sintomaticos_ventana_0_3_meses_apoya_TCC-T",
+   "Shalev_2016": "otra_publicacion_solo_resumen_sin_ventaja_detectada_a_3_anos_no_niega_beneficio_temprano"
   },
   "inicio": "cuando_hay_sintomas_importantes_con_deterioro; empezar_en_las_primeras_horas_no_ha_demostrado_ser_mejor",
-  "es": "diseno_operativo_no_manual_validado"
+  "es": "diseno_operativo_no_manual_validado",
+  "ruta_elegida": {
+   "registrar": [
+    "ruta",
+    "motivo",
+    "procedimiento_concreto",
+    "dosis"
+   ],
+   "fidelidad_y_progreso_segun_ruta": true
+  }
  },
  "dosis": {
   "tipo": "horizonte_orientativo",
@@ -412,7 +434,7 @@
     "M-PROB",
     "M-MED"
    ],
-   "progresion": "mejora_cierre_con_seguimiento; no_mejora_empeora_deterioro_riesgo_o_lo_pide_nucleo",
+   "progresion": "mejora_cierre_con_seguimiento; no_mejora_empeora_deterioro_riesgo_o_lo_pide_reevaluacion_y_decision_compartida",
    "no_incluye": "relato_detallado_ni_sesion_para_contarlo_todo"
   },
   {
@@ -442,7 +464,12 @@
    "insercion": [
     "M-ANC"
    ],
-   "progresion": "cuenta_el_suceso_entero_y_el_malestar_baja_entre_repeticiones_o_sesiones",
+   "progresion": {
+    "exposicion": "hace_relato_y_tareas_y_cuesta_menos_entre_sesiones",
+    "terapia_cognitiva": "cambian_valoraciones_y_conductas_que_las_mantienen",
+    "EMDR": "baja_la_perturbacion_de_las_dianas",
+    "exigir_recordar_lo_no_recordado": false
+   },
    "habituacion_dentro_de_sesion_obligatoria": false
   },
   {
@@ -600,7 +627,7 @@
    "explica_la_logica_con_sus_palabras"
   ],
   "conducta_mide": [
-   "tareas_hechas",
+   "tareas_de_la_ruta_elegida",
    "lista_de_evitaciones"
   ],
   "sintomas_mide": [
@@ -615,23 +642,32 @@
  },
  "criterios": {
   "tipo": "convenciones_locales",
-  "respuesta": "mejoria_clara_valoracion_clinica_con_relato_tolerado_evitaciones_resueltas_y_actividad_recuperada_o_encaminada",
+  "respuesta": "mejoria_clara_valoracion_clinica_con_menos_sintomas_evitaciones_resueltas_y_actividad_recuperada_o_encaminada",
   "resultado_mixto": true,
   "escala": "descriptiva_en_bruto_sin_RCI",
   "bajo_corte_no_es_remision": true,
   "deterioro": "atender_sin_esperar_umbral",
-  "resultado_diagnostico": "ausencia_de_TEPT_en_entrevista_al_mes_y_en_seguimientos"
+  "resultado_diagnostico": "ausencia_de_TEPT_en_entrevista_al_mes_y_en_seguimientos",
+  "comunes_a_todas_las_rutas": [
+   "sintomas",
+   "evitacion_relevante",
+   "funcionamiento"
+  ]
  },
  "revision_sin_cambio": {
   "orden": [
    "seguridad_peligro_consumo",
    "diagnostico",
-   "dosis_sesiones_largas_y_escucha_diaria",
-   "fidelidad_exposicion_real",
+   "dosis_y_fidelidad_de_la_ruta_elegida",
    "diseno",
-   "terapia_cognitiva_o_EMDR",
+   "cambio_de_ruta",
    "coordinacion_o_derivacion"
-  ]
+  ],
+  "fidelidad": {
+   "exposicion": "sesiones_largas_tareas_pactadas_exposicion_real_sin_conductas_de_seguridad",
+   "terapia_cognitiva": "valoraciones_concretas_y_conductas_que_las_mantienen",
+   "EMDR": "procedimiento_elegido_sobre_dianas_acordadas"
+  }
  },
  "reentrada": {
   "si": [
@@ -733,7 +769,7 @@
     "agresion_sexual_reciente",
     "lesion_sin_atender"
    ],
-   "nota": "centro_de_crisis_24h_Region_de_Murcia_mujeres_mayores_de_16_sin_denuncia_vigencia_sin_confirmar"
+   "nota": "CAIVAX_Region_de_Murcia_24h_violencia_sexual_fuera_de_pareja_o_expareja_722515148_ficha_oficial_leida_2026-12-03_confirmar_acceso_al_coordinar_no_prometer_plaza; otros_casos_112_016; atencion_sanitaria_urgente_sin_exigir_denuncia"
   },
   {
    "id": "atencion_primaria_o_mutua",
@@ -796,12 +832,34 @@
  ],
  "piezas": {
   "informacion": "D-EST-01",
-  "explicacion_del_tratamiento": "D-EST-02",
+  "explicacion_y_acuerdo_de_grabacion": "D-EST-02",
+  "evitacion": "D-EST-03_y_A-EST-EVI",
   "registro_semanal": "A-EST-SEM",
-  "escucha_del_relato": "A-EST-REL",
-  "evitaciones": "A-EST-EVI",
+  "relato_en_casa": "A-EST-REL_bloque_M-REL_solo_con_acuerdo",
+  "trabajo_cognitivo": "D-EST-COG_y_A-EST-COG_bloque_M-COG",
   "plan_final": "A-EST-PLAN",
   "laboral": "A-EST-LAB",
-  "estado": "por_crear_en_la_segunda_tanda"
+  "anclaje": "D-TEPT-02",
+  "bloques_del_nucleo_no_cuentan_como_modulos": [
+   "M-REL",
+   "M-COG"
+  ]
+ },
+ "grabacion": {
+  "sin_acuerdo_expreso_y_anotado": "no_se_graba",
+  "pactar": [
+   "dispositivo_preferente_del_paciente_unica_copia",
+   "quien_accede",
+   "conservacion_y_borrado",
+   "copia_del_clinico_custodiada_como_historia_clinica"
+  ],
+  "escucha": [
+   "lugar_privado_con_auriculares",
+   "nunca_conduciendo_ni_en_tareas_peligrosas",
+   "cierre_con_actividad_pactada",
+   "si_malestar_no_baja_o_desconexion_parar_anclaje_contarlo_o_pedir_cita"
+  ],
+  "si_no_es_viable": "adaptar_tarea_o_ruta_no_es_falta_de_colaboracion",
+  "base_juridica": "RGPD_arts_5_9_32_se_revisa_aparte"
  }
 }

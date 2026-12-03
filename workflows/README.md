@@ -36,8 +36,9 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `15-insomnio` | Insomnio (TCC-I multicomponente; ACT-I alternativa; ruta breve) | 11 | 42 |
 | `16-duelo-prolongado` | Duelo prolongado (TCC centrada en el duelo con exposición; diario en paralelo) | 16 | 69 |
 | `17-trastorno-adaptativo` | Trastorno adaptativo (TCC breve centrada en el estresor, tres fases solapadas) | 15 | 55 |
+| `18-estres-agudo` | Estrés agudo (vigilancia activa o TCC breve centrada en el trauma; relato en casa solo como módulo pactado) | 17 | 49 |
 
-Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 17 workflows de protocolo, 3 comunes y 3 tests de sesión.
+Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 18 workflows de protocolo, 3 comunes y 3 tests de sesión.
 
 Piezas: 76 apps y 65 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 

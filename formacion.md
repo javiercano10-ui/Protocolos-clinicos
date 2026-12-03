@@ -54,6 +54,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de insomnio ([enlace](https://claude.ai/artifact/LtvhBkSu9RTzyq7YxKW73a); en el repositorio, `manuales/15-insomnio.md`)
 - [x] Manual del protocolo de duelo prolongado ([enlace](https://claude.ai/artifact/2Yg4ZWtHaepAG3hPneRp4H); en el repositorio, `manuales/16-duelo-prolongado.md`)
 - [x] Manual del protocolo de trastorno adaptativo ([enlace](https://claude.ai/artifact/8RUBbLHhnTdhsbzG7bXy4D); en el repositorio, `manuales/17-trastorno-adaptativo.md`)
+- [x] Manual del protocolo de estrés agudo ([enlace](https://claude.ai/artifact/D6CJwqSPNWosTYiPddDMaZ); en el repositorio, `manuales/18-estres-agudo.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -211,6 +212,15 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Quero, Fernández-Buendía, Baños y Botella, 2023, «Cognitive behavioral therapy and adjustment disorder», en *Handbook of Cognitive Behavioral Therapy by Disorder* (Elsevier) (editores por verificar)
 - [ ] Manual de terapia de resolución de problemas de Nezu y colaboradores (título, edición y traducción por verificar)
 - [ ] Formación acreditada: no se exige
+
+### Estrés agudo
+
+- [x] Manual del protocolo de estrés agudo (formación propia)
+- [ ] Manual de TCC para el trastorno de estrés agudo de Bryant, alojado por la ISTSS (exposición graduable y tareas)
+- [ ] Bryant y Harvey, *Acute Stress Disorder: A Handbook of Theory, Assessment, and Treatment* (APA, 2000) (edición y traducción por verificar)
+- [ ] Foa, Hembree y Rothbaum, *Prolonged Exposure Therapy for PTSD: Therapist Guide* (Oxford) (edición por verificar)
+- [ ] Ehlers y Clark, materiales de terapia cognitiva para el TEPT (verificar), para la ruta alternativa
+- [ ] Si se quiere usar M-EMDR: formación específica en el protocolo de eventos recientes (manual por verificar)
 
 ## Formación transversal de los módulos compartidos
 

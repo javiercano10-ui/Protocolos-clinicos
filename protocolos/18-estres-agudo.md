@@ -1,18 +1,18 @@
 # Protocolo de estrés agudo
 
-**Versión vigente: 1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md). Documento editable: https://claude.ai/artifact/WP2LuGB1G96izxwdAAA5bV
+**Versión vigente: 1.1.** Estado de auditoría en [`auditorias/ESTADO.md`](../auditorias/ESTADO.md). Documento editable: https://claude.ai/artifact/WP2LuGB1G96izxwdAAA5bV
 
 ## Cómo usar este protocolo
 
-Versión 1, hecha el 3 de diciembre de 2026 con la investigación avanzada de ese día y con las reglas de las auditorías anteriores (hasta trastorno adaptativo v1.1). Cubre el primer mes tras un suceso traumático en adultos que piden cita días o semanas después: no es un protocolo de urgencias ni de catástrofes. Es un diseño operativo basado en ensayos, revisiones y guías; no es un manual validado ni una combinación ensayada como conjunto. La evidencia del tratamiento temprano es real pero modesta, y sus efectos pueden diluirse a largo plazo.
+Versión 1.1, del 3 de diciembre de 2026: investigación avanzada de ese día, revisión #30 de Manus aplicada (H01-H06) y reglas de las auditorías anteriores (hasta trastorno adaptativo v1.1). Cubre el primer mes tras un suceso traumático en adultos que piden cita días o semanas después: no es un protocolo de urgencias ni de catástrofes. Es un diseño operativo basado en ensayos, revisiones y guías; no es un manual validado ni una combinación ensayada como conjunto. La evidencia del tratamiento temprano es real pero modesta, y sus efectos pueden diluirse a largo plazo.
 
 **Núcleo por defecto: TCC breve centrada en el trauma, con exposición y trabajo cognitivo**, para quien cumple trastorno de estrés agudo o tiene síntomas postraumáticos clínicamente importantes con deterioro. Es TCC, que Javier domina. **Para síntomas leves, vigilancia activa**: no todo el que ha vivido un suceso necesita tratamiento, y la mayoría mejora.
 
 | Opción | Cuándo | Respaldo |
 | --- | --- | --- |
 | **Vigilancia activa** | Síntomas leves o subumbral, sin deterioro relevante | NICE NG116: considerarla y concertar un contacto de seguimiento dentro del mes (recomendación por consenso). Su contenido concreto aquí es una propuesta local |
-| **TCC breve centrada en el trauma con exposición (núcleo por defecto)** | Trastorno de estrés agudo o síntomas clínicamente importantes con deterioro | NICE NG116: ofrecerla en el primer mes. OMS 2013: considerarla si hay deterioro significativo. Cochrane de Roberts 2010: mejor que lista de espera (6 estudios, 471 participantes; DME −0,64) y que el counselling de apoyo (4 estudios, 198; DME −0,67). Bryant 2008 (90 aleatorizados, 30 por brazo; 5 sesiones de 90 minutos): a los 6 meses tenían TEPT 11 de 30 con exposición y 19 de 30 con reestructuración sin exposición. Cochrane de prevención de 2019: certeza baja a los 3-6 meses y muy baja después |
-| Terapia cognitiva centrada en el trauma, **núcleo alternativo** | La exposición prolongada no es aceptable para el paciente, tras explicarla | ISTSS 2018: recomendación estándar en los tres primeros meses. En Shalev 2012 (63 con exposición, 40 con terapia cognitiva, 46 con escitalopram o placebo, 93 en espera) ambas terapias previnieron el TEPT crónico de forma similar. En Bryant 2008 la reestructuración sola rindió menos que la exposición: no se presentan como equivalentes |
+| **TCC breve centrada en el trauma con exposición (núcleo por defecto)** | Trastorno de estrés agudo o síntomas clínicamente importantes con deterioro | NICE NG116: ofrecerla en el primer mes. OMS 2013: considerarla si hay deterioro significativo. Cochrane de Roberts 2010: con inicio dentro de los tres primeros meses, mejor que lista de espera (6 estudios, 471 participantes; DME −0,64) y que el counselling de apoyo (4 estudios, 198; DME −0,67). Bryant 2008 (90 aleatorizados, 30 por brazo; 5 sesiones de 90 minutos): a los 6 meses tenían TEPT 11 de 30 con exposición y 19 de 30 con reestructuración sin exposición (intención de tratar, arrastrando la última observación; 42 de 60 evaluados); no prueba que la exposición supere a toda terapia cognitiva. La revisión de Roberts de 2019 sobre intervención temprana (61 estudios, 34 en personas con síntomas) apoya la TCC centrada en el trauma en quien tiene síntomas, con muchas comparaciones de certeza baja o muy baja. La Cochrane de prevención de 2019 estudia a personas expuestas no seleccionadas por síntomas y no se traslada sin más a este núcleo |
+| Terapia cognitiva centrada en el trauma, **núcleo alternativo** | La exposición prolongada no es aceptable para el paciente, tras explicarla | ISTSS 2018: recomendación estándar en los tres primeros meses. En Shalev 2012 (63 con exposición, 40 con terapia cognitiva, 46 con escitalopram o placebo, 93 en espera) ambas terapias, iniciadas hacia los 30 días y con 12 sesiones de 90 minutos, aceleraron la mejoría sin diferencia detectada entre ellas; no valida la dosis local de 5 a 7 sesiones. En Bryant 2008 la reestructuración sola rindió menos que la exposición: no se presentan como equivalentes |
 | EMDR de eventos recientes, **alternativa condicionada con menos respaldo** | Preferencia expresa o rechazo informado de las dos opciones anteriores; o falta de respuesta | Ensayos pequeños, varios de los propios autores y con comparadores débiles. Un piloto de una sesión en urgencias fue favorable (130 pacientes) y su réplica multicéntrica (313 aleatorizados, aún sin publicar en revista) no redujo los síntomas y tuvo más TEPT en el brazo de EMDR; es otro contexto y otra dosis. NICE no lo incluye en el primer mes; ISTSS lo recomienda en varias sesiones dentro de los tres meses |
 
 **Asignación por encaje clínico**
@@ -41,7 +41,7 @@ Se registran por separado el sistema usado (DSM-5-TR para el trastorno de estré
 ## Puerta transversal de seguridad
 
 - **Peligro actual primero.** Violencia de pareja, acoso, amenazas o un agresor con acceso a la persona: protección y recursos (112; 016 si es violencia contra una mujer; servicios sociales; asesoría legal). No se trabaja el recuerdo mientras la amenaza siga.
-- **Agresión sexual reciente.** Se orienta sin demora a la atención sanitaria urgente, que es la que valora profilaxis y exploración forense; los plazos no se verificaron aquí y por eso no se retrasa. En la Región de Murcia hay un centro de crisis 24 horas para mujeres mayores de 16 años, sin necesidad de denuncia. El psicólogo acompaña y coordina; no hace entrevistas de investigación ni pide el relato detallado antes de esa atención.
+- **Agresión sexual reciente.** Se orienta sin demora a la atención sanitaria urgente, que es la que valora profilaxis y exploración forense; los plazos no se verificaron aquí y por eso no se retrasa. En la Región de Murcia, el CAIVAX atiende 24 horas a víctimas de violencia sexual fuera de la pareja o expareja (teléfono 722 515 148 según su ficha oficial, leída el 3 de diciembre de 2026); el acceso y la población se confirman al coordinar y no se promete plaza. Para otros casos, 112, 016 y el circuito que corresponda. La atención sanitaria urgente no exige denuncia. El psicólogo acompaña y coordina; no hace entrevistas de investigación ni pide el relato detallado antes de esa atención.
 - **Pregunta directa** por ideación suicida y autolesión en la primera sesión, antes de empezar la exposición y siempre que cambie el estado. Ítem 9 del PHQ-9 por encima de 0: valoración en la misma sesión; un cero no descarta riesgo. **Sin estratificar con escalas** (NICE NG225). Tras una autolesión: urgencia física la necesaria, evaluación psicosocial sin demora y siguiente atención dentro de las 48 horas (decisión propia, más amplia que NICE). El plan de seguridad escrito, el acceso a medios y qué hacer si no se logra contactar siguen el circuito común del protocolo de TLP v3.1.
 - **Alcohol y sedantes.** Se pregunta siempre por el consumo desde el suceso. Las guías desaconsejan las benzodiacepinas en el primer mes (OMS 2013, recomendación fuerte; metaanálisis de Guina 2015). Si las toma, con su consentimiento se informa al médico que las pauta. El psicólogo no pauta, no retira ni propone fármacos.
 - **Lesiones, golpe en la cabeza y dolor.** Problemas de concentración, irritabilidad o sueño pueden venir de la lesión. Coordinación con el médico antes de atribuirlos al trauma.
@@ -51,7 +51,9 @@ Se registran por separado el sistema usado (DSM-5-TR para el trastorno de estré
 - **Baja laboral y partes.** La incapacidad temporal la gestiona el facultativo o la entidad competente según la contingencia (servicio público de salud o mutua); el parte de lesiones es un acto médico. El psicólogo hace informes clínicos con consentimiento y no autoriza trabajar durante la baja.
 - **112, 024 y 016.** Las alertas del Kit siguen desactivadas hasta las simulaciones. El portal no se vigila entre sesiones, y así se dice de forma visible.
 
-**Consentimiento informado.** Qué es una reacción esperable y qué no; que la mayoría mejora y por eso a veces solo se vigila; que el núcleo incluye contar el suceso y acercarse a lo evitado, y que el malestar puede subir al principio; las alternativas (terapia cognitiva, EMDR) y su menor respaldo; que la evidencia es modesta; qué pasa si hay juicio; qué no decide el psicólogo (fármacos, baja, partes); qué hace el Kit; derecho a parar.
+**Consentimiento informado.** Qué es una reacción esperable y qué no; que la mayoría mejora y por eso a veces solo se vigila; que el núcleo incluye contar el suceso y acercarse a lo evitado, y que el malestar puede subir al principio; las alternativas (terapia cognitiva, EMDR) y su menor respaldo; que la evidencia es modesta; qué pasa si hay juicio; qué no decide el psicólogo (fármacos, baja, partes); qué hace el Kit; el acuerdo de grabación y escucha, si se va a usar; derecho a parar.
+
+**Grabación y escucha en casa.** No se graba nada sin acuerdo expreso y anotado. Se pacta en qué dispositivo se graba (de preferencia el del paciente, que se queda la única copia), quién puede acceder, cuánto se conserva y cómo se borra; si el clínico guardara una copia, se custodia como la historia clínica. Para escuchar se acuerda un sitio privado y con auriculares, nunca conduciendo ni haciendo algo peligroso, un cierre después (una actividad pactada) y qué hacer si el malestar no baja o aparece desconexión: parar, anclaje, contarlo en sesión o pedir cita antes. Si no hay intimidad o no es viable, se adapta la tarea (relato solo en sesión, o por escrito) o se cambia de ruta; no hacerla no se anota como falta de colaboración. Este acuerdo clínico no sustituye a la base jurídica del tratamiento de datos (RGPD, artículos 5, 9 y 32), que se revisa aparte.
 
 **Registro de efectos adversos.** Empeoramiento sostenido tras la exposición; disociación repetida; ideación nueva o más intensa; aumento del consumo; abandono tras una sesión de exposición.
 
@@ -59,7 +61,7 @@ Se registran por separado el sistema usado (DSM-5-TR para el trastorno de estré
 
 Tres cosas se miden siempre:
 
-- **Diagnóstico:** entrevista clínica. Trastorno de estrés agudo (DSM-5-TR): entre 3 días y 1 mes tras el suceso, con síntomas de intrusión, ánimo negativo, disociación, evitación y activación, y deterioro; la redacción literal y el número de síntomas se comprueban en el manual. Al cumplirse el mes, entrevista para TEPT.
+- **Diagnóstico:** entrevista clínica. Trastorno de estrés agudo (DSM-5-TR): entre 3 días y 1 mes tras el suceso, con al menos 9 de 14 síntomas de intrusión, ánimo negativo, disociación, evitación y activación, y malestar o deterioro (dato del National Center for PTSD). Antes de registrar un diagnóstico «completo» se coteja con el DSM-5-TR en la edición que se use, exclusiones incluidas, y se anota cuál es; mientras tanto se registra «clínicamente importante». No se asigna código de forma automática. Al cumplirse el mes, entrevista para TEPT.
 - **Proceso:** las mismas tres preguntas propias en cada control, de 0 a 10: cuánto se le viene el suceso a la cabeza, cuánto evita lo que se lo recuerda y cómo duerme, más una actividad concreta que quiere recuperar. No se suman y no tienen corte ni índice de cambio: son seguimiento asistencial.
 - **Funcionamiento:** trabajo, casa, relaciones y conducción o desplazamientos, según el suceso.
 
@@ -96,9 +98,9 @@ Reglas de puntuación: las de cada instrumento, con versión, idioma, ventana y 
 
 | Fase | Sesiones estimadas | Objetivo | Módulos posibles | Criterio de progresión |
 | --- | --- | --- | --- | --- |
-| 0. Vigilancia activa (solo síntomas leves) | 1 + revisión en 1-2 semanas | Evaluar, informar, pautas de rutina, sueño y no evitación; medir; volver a valorar dentro del mes | M-SUEÑO, M-PROB, M-MED | Mejora: cierre con seguimiento. No mejora, empeora, hay deterioro o lo pide: núcleo |
+| 0. Vigilancia activa (solo síntomas leves) | 1 + revisión en 1-2 semanas | Evaluar, informar, pautas de rutina, sueño y no evitación; medir; volver a valorar dentro del mes | M-SUEÑO, M-PROB, M-MED | Mejora: cierre con seguimiento. No mejora, empeora, hay deterioro, riesgo o lo pide: reevaluación y decisión compartida |
 | 1. Acogida, seguridad y plan | 1 | Seguridad y protección; qué pasó, en breve y sin forzar el detalle; información; explicar el tratamiento y elegir opción; rutinas y sueño; primer registro | M-MED, M-ANC, M-SUEÑO, M-PROB, M-LAB | Está protegido, entiende la lógica del tratamiento y acepta una opción |
-| 2. Relato del suceso | 2-3 (de 90 minutos si es posible) | Exposición en imaginación al recuerdo, repetida y grabada; escucha diaria; trabajo sobre culpa y valoraciones | M-ANC | Puede contar el suceso entero y el malestar baja entre repeticiones o entre sesiones |
+| 2. Relato del suceso | 2-3 (de 90 minutos si es posible) | Exposición en imaginación al recuerdo, repetida; grabación y escucha en casa solo si se pactan; trabajo sobre culpa y valoraciones. O el procedimiento de la ruta alternativa elegida | M-ANC | Según la ruta. Con exposición: hace el relato y las tareas, y cuesta menos entre sesiones. Con terapia cognitiva: cambian las valoraciones y las conductas que las mantienen. Con EMDR: baja la perturbación de las dianas. No se exige recordar lo que no recuerda |
 | 3. Volver a lo evitado | 1-2, solapada con la 2 | Lista de situaciones evitadas y pasos graduados en la vida real; retomar actividades | M-AC, M-LAB | Evitaciones principales resueltas o encaminadas |
 | Revisión del mes (C1) | Al cumplirse un mes del suceso | Entrevista para TEPT; PCL-5; cuatro dimensiones | — | Sin TEPT y mejorando: cierre. Con TEPT: continuar en el protocolo de TEPT |
 | Cierre | 1 | Qué ha servido; señales de aviso; plan ante juicio, aniversarios y recordatorios | — | Plan escrito |
@@ -111,7 +113,7 @@ El esquema de sesiones sigue los ensayos de Bryant (5 sesiones con psicoeducaci�
 | Checkpoint | Cuándo | Qué se mide | Qué se decide |
 | --- | --- | --- | --- |
 | C0 · Línea base | Fase 0 o 1 | Entrevista (estado, suceso, fecha, peligro actual); A-EST-SEM; PHQ-9; GAD-7; consumo; funcionamiento | Encaje, protección, vigilancia o núcleo, módulos de inicio |
-| Revisión de la vigilancia | 1-2 semanas después de C0 y siempre dentro del mes | A-EST-SEM; entrevista | Cierre con seguimiento o paso al núcleo |
+| Revisión de la vigilancia | 1-2 semanas después de C0 y siempre dentro del mes | A-EST-SEM; entrevista | Tras reevaluar: cierre con seguimiento, seguir vigilando, atender lo prioritario o núcleo |
 | Cada sesión | Fases 2-3 | A-EST-SEM; malestar durante el relato (0-10); tareas hechas | Siguiente paso; ajustar la exposición |
 | C1 · Revisión del mes | Al cumplirse un mes del suceso, vaya por donde vaya el tratamiento | Entrevista para TEPT; PCL-5 (último mes); PHQ-9; GAD-7; cuatro dimensiones | Cierre, seguir o protocolo de TEPT |
 | C2 · Alta | Fin | Entrevista; A-EST-SEM; funcionamiento | Alta o ampliación |
@@ -123,18 +125,18 @@ El esquema de sesiones sigue los ensayos de Bryant (5 sesiones con psicoeducaci�
 | Dimensión | Pregunta | Cómo se mide |
 | --- | --- | --- |
 | Aprendizaje | ¿Entiende por qué acercarse al recuerdo y a lo evitado ayuda, y por qué evitar lo mantiene? | Lo que explica con sus palabras |
-| Conducta | ¿Hace las tareas (escucha, pasos) y evita menos? | Tareas hechas; lista de evitaciones |
+| Conducta | ¿Hace las tareas de su ruta y evita menos? | Tareas hechas; lista de evitaciones |
 | Síntomas | ¿Bajan las intrusiones, la evitación y la activación? | A-EST-SEM; PCL-5 al mes; entrevista |
 | Funcionalidad | ¿Ha vuelto al trabajo, a dormir, a conducir, a sus relaciones? | Actividad elegida; funcionamiento |
 
 **Criterios de cambio** (convenciones locales; no hay índices españoles)
 
-- **Respuesta:** mejoría clara según la valoración clínica, con el relato tolerado, las evitaciones principales resueltas y la actividad recuperada o encaminada.
+- **Respuesta:** mejoría clara según la valoración clínica, con menos síntomas, las evitaciones principales resueltas y la actividad recuperada o encaminada.
 - **Resultado mixto:** mejora una dimensión y otra no; se describe.
 - Los cambios del PCL-5 se describen en bruto. No se habla de «cambio fiable» ni de remisión por quedar bajo un corte. Un empeoramiento relevante se atiende sin esperar a ningún umbral.
 - **Resultado diagnóstico:** ausencia de TEPT en la entrevista del mes y en los seguimientos, que es lo que midieron los ensayos.
 
-**Revisión estructurada sin cambio.** Seguridad, peligro actual y consumo; diagnóstico (¿lesión, depresión, duelo, trauma previo?); dosis (¿sesiones largas?, ¿escucha diaria?); fidelidad (¿hubo exposición real o se habló sobre el suceso?, ¿hay conductas de seguridad o desconexión durante el relato?); diseño (¿la jerarquía toca lo que de verdad evita?, ¿hay un juicio o un conflicto abierto?); solo después, terapia cognitiva o EMDR; al final, coordinación o derivación.
+**Revisión estructurada sin cambio.** Seguridad, peligro actual y consumo; diagnóstico (¿lesión, depresión, duelo, trauma previo?); dosis y fidelidad de la ruta elegida (con exposición: ¿sesiones largas?, ¿tareas pactadas?, ¿hubo exposición real o se habló sobre el suceso?, ¿conductas de seguridad o desconexión?; con terapia cognitiva: ¿se trabajaron valoraciones concretas y las conductas que las mantienen?; con EMDR: ¿se siguió el procedimiento elegido sobre las dianas acordadas?); diseño (¿la jerarquía toca lo que de verdad evita?, ¿hay un juicio o un conflicto abierto?); solo después, cambio de ruta; al final, coordinación o derivación.
 
 **Regla de reentrada.** Vuelta de intrusiones o evitación con deterioro, o un desencadenante nuevo (juicio, aniversario, otro suceso): sesión de valoración. Si cumple TEPT: protocolo de TEPT. Ideación activa: puerta de seguridad, sin esperar. La subida de 10 puntos del PCL-5 se toma como señal para valorar, no como criterio validado.
 
@@ -148,7 +150,7 @@ Modelo de trabajo: tras un suceso que amenaza la vida o la integridad, el recuer
 - Información breve, oral y escrita: qué es esperable, que suele mejorar, qué ayuda (rutinas, sueño, contacto con su gente, no evitar, no usar alcohol ni sedantes para aguantar) y cuándo pedir cita antes.
 - No se pide el relato detallado ni se hace una «sesión para contarlo todo»: esa intervención de sesión única no previene el TEPT y en dos ensayos fue a peor.
 - Medida: A-EST-SEM. Cita de revisión en 1-2 semanas, siempre dentro del mes.
-- Deja de bastar si en la revisión hay síntomas importantes con deterioro, si no mejora o empeora, si aparece riesgo o consumo, o si la persona pide tratamiento. Entonces, núcleo.
+- Deja de bastar si en la revisión hay síntomas importantes con deterioro, si no mejora o empeora, si aparece riesgo o consumo, o si la persona pide tratamiento. Entonces, reevaluación clínica y decisión compartida: núcleo si aparece su indicación; el riesgo o el consumo, primero, si son lo prioritario; apoyo y vigilancia si los síntomas siguen leves. La petición de ayuda se atiende siempre, sin convertirla en exposición automática.
 - Pieza: D-EST-01 y A-EST-SEM.
 - Frase: «Lo que te pasa es lo que suele pasar después de algo así. No vamos a tratarlo como una enfermedad, pero tampoco te voy a dejar solo: nos vemos en diez días y lo miramos».
 - Alarma: deterioro que crece, ideación, consumo, amenaza que sigue.
@@ -157,7 +159,7 @@ Modelo de trabajo: tras un suceso que amenaza la vida o la integridad, el recuer
 
 - Lo mismo que en la fase 0 y, además: qué pasó en líneas generales, sin forzar el detalle; qué evita desde entonces; qué piensa de lo que pasó y de su papel.
 - Explicar el tratamiento: contar el suceso varias veces, con ayuda y a su ritmo, hasta que pueda recordarlo sin que le desborde; volver poco a poco a lo que evita; revisar la culpa. Decir que el malestar puede subir al principio.
-- Elegir opción: núcleo con exposición; si no lo acepta tras explicarlo, terapia cognitiva; EMDR como alternativa con menos respaldo. La elección se anota con su motivo.
+- Elegir opción: núcleo con exposición; si no lo acepta tras explicarlo, terapia cognitiva; EMDR como alternativa con menos respaldo. La elección se anota con su motivo, el procedimiento concreto y su dosis.
 - Acordar cómo parar un ejercicio y cómo se cierra cada sesión. Si se desconecta al hablar del suceso, M-ANC antes de seguir.
 - Rutinas, sueño y una actividad que quiere recuperar.
 - Pieza: D-EST-01, D-EST-02 y A-EST-SEM.
@@ -166,12 +168,12 @@ Modelo de trabajo: tras un suceso que amenaza la vida o la integridad, el recuer
 
 ### Fase 2 · Relato del suceso (2-3 sesiones, de 90 minutos si es posible)
 
-- Exposición en imaginación: cuenta el suceso de principio a fin, en presente y con detalle, y lo repite dentro de la sesión. Se graba para que lo escuche a diario si puede.
+- Exposición en imaginación: cuenta el suceso de principio a fin, en presente y con detalle, y lo repite dentro de la sesión. Se gradúa y no se exige recordar lo que no recuerda. La grabación y la escucha en casa solo se hacen con el acuerdo de «Grabación y escucha en casa».
 - Se anota el malestar de 0 a 10 antes, en el peor momento y al final. No hace falta que baje dentro de la sesión; importa que el relato se complete y que entre sesiones cueste menos.
 - Después del relato: qué ha notado, qué momentos son los peores y qué significan para él. Ahí se trabaja la culpa y las conclusiones, con preguntas y con los hechos del propio relato.
 - Si la exposición no es aceptable: terapia cognitiva centrada en el trauma (actualizar los peores momentos y las valoraciones, sin relato prolongado), sabiendo que la reestructuración sola rindió menos en Bryant 2008.
 - Ajustes: si se desconecta, ojos abiertos, relato en pasado, tramos cortos y anclaje; si lo cuenta sin emoción, más detalle sensorial y presente.
-- Pieza: A-EST-REL (registro de la escucha) y D-EST-02.
+- Pieza: D-EST-02; A-EST-REL solo con el acuerdo de grabación y escucha (bloque M-REL del workflow); D-EST-COG y A-EST-COG para el trabajo cognitivo (bloque M-COG). Son bloques del núcleo que se encienden aparte, no módulos: no cuentan en el límite de dos.
 - Frase: «No es contarlo por contarlo. Es contarlo las veces que haga falta para que deje de ser algo que te asalta y pase a ser algo que te pasó».
 - Alarma: malestar que sigue muy alto varios días tras la sesión, disociación repetida, ideación, consumo para aguantar, abandono.
 
@@ -180,7 +182,7 @@ Modelo de trabajo: tras un suceso que amenaza la vida o la integridad, el recuer
 - Lista de lo que evita desde el suceso (lugares, conducir, salir de noche, personas, noticias) con su dificultad de 0 a 10. Se excluye lo que sea realmente peligroso.
 - Pasos graduados en la vida real, repetidos y sin conductas de seguridad innecesarias, quedándose el tiempo suficiente para comprobar qué pasa.
 - Retomar trabajo, ocio y relaciones; si hay baja, M-LAB.
-- Pieza: A-EST-EVI.
+- Pieza: D-EST-03 y A-EST-EVI.
 - Frase: «Evitar te protege hoy y te encoge la vida mañana. Vamos a recuperar terreno de menos a más».
 - Alarma: situaciones con riesgo real, juicio o careo próximos, lesión que limita.
 
@@ -209,7 +211,7 @@ No se localizaron ensayos que comparen la eficacia según el suceso, salvo indic
 
 ### Jerarquía ante un atasco
 
-Primero seguridad, peligro actual y diagnóstico; después dosis (sesiones largas, escucha diaria), fidelidad (exposición real y no conversación sobre el suceso) y diseño. Solo entonces terapia cognitiva o EMDR, y después coordinación o derivación. Esto vale para la falta de respuesta; los módulos de inicio y el cambio por rechazo informado no esperan.
+Primero seguridad, peligro actual y diagnóstico; después dosis, fidelidad y diseño de la ruta que se eligió, no de la exposición si no fue la elegida. Solo entonces cambio de ruta, y después coordinación o derivación. Esto vale para la falta de respuesta; los módulos de inicio y el cambio por rechazo informado no esperan.
 
 ## Módulos por indicación
 
@@ -265,9 +267,9 @@ El JSON completo está en `kit/estres-agudo.json`. Lo esencial: vigilancia activ
 | TCC si hay deterioro; no benzodiacepinas ni antidepresivos; sueño | [OMS 2013](https://www.ncbi.nlm.nih.gov/books/NBK159718/) y [Tol y colaboradores, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4267806/) | Fragmentos | — |
 | TCC, terapia cognitiva y EMDR en varias sesiones dentro de tres meses; nada universal | [ISTSS 2018](https://istss.org/wp-content/uploads/2024/08/Posttraumatic-Stress-Disorder-Prevention-and-Treatment-Guidelines-Methodology-and-Recommendations.pdf) | Fragmentos | Recomendación estándar |
 | Eficacia de la TCC breve frente a espera y a counselling | [Roberts y colaboradores, 2010, Cochrane](https://www.cochrane.org/evidence/CD007944_early-psychological-interventions-treat-acute-traumatic-stress-symptoms) | Resumen | 6 estudios y 471 participantes; 4 estudios y 198 |
-| Certeza baja a 3-6 meses y muy baja después | [Roberts y colaboradores, 2019, Cochrane](https://www.cochrane.org/evidence/CD006869_multiple-session-early-psychological-interventions-prevention-post-traumatic-stress-disorder) | Resumen | Imprecisión, no equivalencia demostrada |
-| Exposición frente a reestructuración | [Bryant y colaboradores, 2008](https://pubmed.ncbi.nlm.nih.gov/18519824/) | Resumen y nota de prensa | 90 aleatorizados; 11 de 30 frente a 19 de 30 con TEPT a 6 meses; que sea por intención de tratar es una inferencia |
-| Exposición, terapia cognitiva y escitalopram | [Shalev y colaboradores, 2012](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/1107447) | Resumen y página | Porcentajes por brazo sin verificar; a 3 años los grupos tenían síntomas similares |
+| Certeza baja a 3-6 meses y muy baja después | [Roberts y colaboradores, 2019, Cochrane](https://www.cochrane.org/evidence/CD006869_multiple-session-early-psychological-interventions-prevention-post-traumatic-stress-disorder) | Resumen | Prevención en personas expuestas no seleccionadas por síntomas (27 estudios, 3.963 participantes); no se traslada sin más al tratamiento de quien tiene síntomas |
+| Exposición frente a reestructuración | [Bryant y colaboradores, 2008](https://pubmed.ncbi.nlm.nih.gov/18519824/) | Resumen y nota de prensa | 90 aleatorizados; 11 de 30 frente a 19 de 30 con TEPT a 6 meses; intención de tratar con la última observación arrastrada; 42 de 60 evaluados a 6 meses en los brazos activos (dato de la auditoría #30, que leyó el texto completo) |
+| Exposición, terapia cognitiva y escitalopram | [Shalev y colaboradores, 2012](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/1107447) | Resumen y página | Cohorte principal de 242; inicio hacia los 30 días; 12 sesiones de 90 minutos; a la lista de espera se le ofreció exposición diferida. No valida la dosis local |
 | El diagnóstico de estrés agudo predice mal el TEPT | [Bryant, 2011](https://psychiatrist.com/JCP/article/Pages/2011/v72n02/v72n0213.aspx) | Resumen | 22 estudios |
 | Trayectorias tras el trauma | [Galatzer-Levy y colaboradores, 2018](https://www.sciencedirect.com/science/article/pii/S0272735821000477) | Fuente secundaria | Enlace sin comprobar; no se usan sus porcentajes en el protocolo |
 | Debriefing | [Rose y colaboradores, 2002, Cochrane](https://www.ncbi.nlm.nih.gov/books/NBK78478/); [Mayou y colaboradores, 2000](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/psychological-debriefing-does-it-never-work/472844E9114576289AED7CF6B017BDA5) | Resúmenes | 15 ensayos; Bisson 1997 citado desde la revisión |
@@ -276,6 +278,8 @@ El JSON completo está en `kit/estres-agudo.json`. Lo esencial: vigilancia activ
 | EMDR temprano, revisión | [Maxfield, 2019](https://connect.springerpub.com/content/sgremdr/13/4/291) | Resumen | 7 ensayos pequeños |
 | PCL-5 | [National Center for PTSD](https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp); [Haghish y colaboradores, 2024](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11192184/) | Página oficial; artículo (parcial) | Dominio público; traducción española no validada |
 | Medida de la APA de síntomas de estrés agudo | [Formulario de la APA](https://www.psychiatry.org/getmedia/364c20fa-25a5-43cb-b6ad-a4b230ef5b70/APA-DSM5TR-SeverityOfAcuteStressSymptomsAdult.pdf) | Formulario | Traducir requiere permiso |
-| Centro de crisis de la Región de Murcia | [CARM](https://murciasocial.carm.es/en/-/atencion-a-mujeres-victimas-de-violencia-sexual) | Página | Datos de 2023; vigencia sin confirmar |
+| Centro de crisis de la Región de Murcia | [CARM](https://murciasocial.carm.es/en/-/atencion-a-mujeres-victimas-de-violencia-sexual) | Página | Enlace antiguo; la ficha vigente del CAIVAX está en el párrafo añadido tras la auditoría |
 
-**Pendiente de verificar:** redacción literal y número de síntomas del trastorno de estrés agudo en el DSM-5-TR, de la reacción aguda al estrés en la CIE-11 y código de la CIE-10-ES; prevalencia por tipo de suceso; porcentajes por brazo de los ensayos de Bryant anteriores a 2008, de Bisson 2004 y de Shalev 2012; ensayo de Ehlers 2003 y manual de terapia cognitiva; lo que dice NICE sobre EMDR y fármacos; guías VA/DoD, APA y australianas (fuerza exacta); guías españolas; publicación en revista de la réplica de EMDR en urgencias; predictores (Brewin 2000, Ozer 2003) y herramientas de predicción; evidencia en parto, UCI, mayores y personal de emergencias; plazos de profilaxis y exploración forense tras una agresión sexual; vigencia del 016, del 024 y del centro de crisis; artículos 262 y 263 de la Ley de Enjuiciamiento Criminal, 199 del Código Penal y Código Deontológico; Estatuto de la víctima y oficinas de asistencia; norma del parte de lesiones; terapia previa al juicio; texto español oficial del PCL-5 y uso en software; licencias y versiones españolas de ASDS, TSQ e IES-R; AUDIT-C en el catálogo; libros y traducciones. La mayoría de las cifras procede de resúmenes. La ausencia de ensayos de ACT, DBT, IFS, TFP y enfoques somáticos en fase aguda procede de una búsqueda limitada.
+**Añadido tras la auditoría #30.** Tratamiento temprano en personas con síntomas: [Roberts y colaboradores, 2019, *Eur J Psychotraumatol*](https://pmc.ncbi.nlm.nih.gov/articles/PMC6913678/) (61 estudios, 34 en personas con síntomas; ventana de 0 a 3 meses). Evolución a tres años del ensayo de Jerusalén, que es otra publicación: [Shalev y colaboradores, 2016](https://pubmed.ncbi.nlm.nih.gov/27135249/) (solo resumen; sin ventaja detectada a tres años, lo que no niega el beneficio temprano). Procedimiento de exposición graduable, sin exigir recuerdo perfecto ni habituación en la primera sesión: [manual de Bryant alojado por la ISTSS](https://istss.org/wp-content/uploads/2025/05/CBT-for-AFD-Manual.pdf). Número de síntomas y duración del trastorno de estrés agudo: [National Center for PTSD](https://www.ptsd.va.gov/professional/treat/essentials/acute_stress_disorder.asp). Grabaciones: [RGPD](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0679), artículos 5, 9 y 32. Recurso de violencia sexual: [ficha del CAIVAX](https://igualdadyviolenciadegenero.carm.es/necesito-ayuda-violencia-sexual). Los datos corregidos de Bryant 2008 y Shalev 2012 proceden de la auditoría, que leyó los textos completos. La auditoría no verificó las cifras de Bryant 2011, Rose 2002, Bisson 1997, Mayou 2000, Guina 2015 ni Maxfield 2019; la exclusión del debriefing y la cautela con los fármacos se apoyan en NICE y la OMS.
+
+**Pendiente de verificar:** redacción literal y exclusiones del trastorno de estrés agudo en el DSM-5-TR, de la reacción aguda al estrés en la CIE-11 y código de la CIE-10-ES; prevalencia por tipo de suceso; porcentajes por brazo de los ensayos de Bryant anteriores a 2008, de Bisson 2004 y de Shalev 2012; ensayo de Ehlers 2003 y manual de terapia cognitiva; lo que dice NICE sobre EMDR y fármacos; guías VA/DoD, APA y australianas (fuerza exacta); guías españolas; publicación en revista de la réplica de EMDR en urgencias; predictores (Brewin 2000, Ozer 2003) y herramientas de predicción; evidencia en parto, UCI, mayores y personal de emergencias; plazos de profilaxis y exploración forense tras una agresión sexual; vigencia del 016 y del 024; base jurídica y custodia de las grabaciones; artículos 262 y 263 de la Ley de Enjuiciamiento Criminal, 199 del Código Penal y Código Deontológico; Estatuto de la víctima y oficinas de asistencia; norma del parte de lesiones; terapia previa al juicio; texto español oficial del PCL-5 y uso en software; licencias y versiones españolas de ASDS, TSQ e IES-R; AUDIT-C en el catálogo; libros y traducciones. La mayoría de las cifras procede de resúmenes. La ausencia de ensayos de ACT, DBT, IFS, TFP y enfoques somáticos en fase aguda procede de una búsqueda limitada.

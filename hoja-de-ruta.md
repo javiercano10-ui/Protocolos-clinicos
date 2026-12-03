@@ -60,10 +60,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] Síndrome de burnout (CIE-11 QD85: fenómeno ocupacional, no trastorno mental; diferenciar de depresión y adaptativo)
   - [x] Investigación avanzada hecha el 2 de diciembre
   - [x] Protocolo v1, workflow y manual del protocolo
-- [ ] Estrés agudo
+- [x] Estrés agudo
   - [x] Investigación avanzada hecha el 3 de diciembre
-  - [x] Protocolo v1 y Kit (vigilancia activa para síntomas leves; TCC breve centrada en el trauma con exposición como núcleo; EMDR de eventos recientes como alternativa condicionada), pendiente de la revisión de Manus
-  - [ ] Aplicar la revisión, workflow y manual del protocolo
+  - [x] Protocolo v1.1 (vigilancia activa para síntomas leves; TCC breve centrada en el trauma con exposición como núcleo; terapia cognitiva y EMDR de eventos recientes como rutas alternativas), con la revisión #30 de Manus aplicada, workflow y manual del protocolo
 
 ## Tanda 3 · Menos frecuentes
 
@@ -134,6 +133,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Workflow de agorafobia (workflows/12): 13 workflows, 4 documentos y 2 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 
 - [ ] Medidas APA (agorafobia, pánico, nivel 1): la APA permite su uso clínico en papel o en el sistema propio, pero pide permiso para una aplicación comercial como Trazo; pedirlo antes de cargarlas
+- [ ] Estrés agudo: cotejar los criterios con el DSM-5-TR antes de registrar un diagnóstico «completo»; decidir la base jurídica y la custodia de las grabaciones del relato; confirmar el acceso y la población del CAIVAX al coordinar; revisar el texto de las piezas nuevas (A-EST-*, D-EST-*); cargar el workflow en Trazo (`18-estres-agudo.sql`)
 - [ ] Trastorno adaptativo: pedir permiso a los autores del ADNM-20 en español (Quero y colaboradores) para usar el formulario y aclarar su ventana temporal; confirmar con el Colegio el alcance de los informes para bajas; revisar el texto de las piezas nuevas (A-ADA-*, D-ADA-*); cargar el workflow en Trazo (`17-trastorno-adaptativo.sql`)
 - [ ] Duelo prolongado: comprobar en OSF las condiciones de uso del TGI-SR+ en español; pedir permiso a Cornell para el PG-13-R e identificar un formulario en español de España; conseguir el manual de la CGT de Shear para comprobar los minutos y la frecuencia de revisitar y de escucha en casa; revisar el texto de las piezas nuevas (A-DUE-*, D-DUE-*) antes de usarlas; cargar el workflow en Trazo (`16-duelo-prolongado.sql`); decidir si el seguimiento debe ir por calendario
 - [ ] Fobia específica: identificar el formulario español autorizado de la medida APA y documentar su encaje de uso (propio o integración comercial) antes de usarla o cargarla en Trazo; verificar cifras de los ensayos de tensión aplicada; licencias y versiones españolas de los cuestionarios por tipo

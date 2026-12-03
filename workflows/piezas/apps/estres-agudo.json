@@ -1,0 +1,440 @@
+{
+ "A-EST-SEM": {
+  "titulo": "Mi semana tras el suceso",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No te quedes a solas con esto",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si alguien te amenaza o te hace daño: **112**; si eres mujer y sufres violencia, también el **016**.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa en estos últimos siete días. En las tres primeras preguntas, 0 es «nada» y 10 es «muchísimo». Nos sirve para ver juntos cómo va cambiando; no es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana del",
+    "tipo": "fecha"
+   },
+   {
+    "id": "intrusiones",
+    "etiqueta": "Cuánto se me ha venido a la cabeza lo que pasó, sin querer (de día o en sueños)",
+    "corta": "Recuerdos",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Casi todo el tiempo"
+    ]
+   },
+   {
+    "id": "evitacion",
+    "etiqueta": "Cuánto he evitado lo que me lo recuerda (sitios, personas, hablar o pensar en ello)",
+    "corta": "Evitación",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Todo lo que he podido"
+    ]
+   },
+   {
+    "id": "sueno",
+    "etiqueta": "Cuánto me ha costado dormir",
+    "corta": "Problemas de sueño",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Casi no he dormido"
+    ]
+   },
+   {
+    "id": "actividad",
+    "etiqueta": "La actividad que quiero recuperar: ¿la he hecho esta semana?",
+    "corta": "Mi actividad",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Alguna vez",
+     "La mayoría de las veces",
+     "Siempre"
+    ]
+   },
+   {
+    "id": "consumo",
+    "etiqueta": "¿He bebido o tomado algo para aguantar o para dormir?",
+    "corta": "Alcohol o pastillas",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Alguna vez",
+     "Casi a diario"
+    ]
+   },
+   {
+    "id": "semana",
+    "etiqueta": "Algo que quiera contar de esta semana",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "corta": "Pensamientos",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas registradas"
+   },
+   {
+    "metrica": "intrusiones_media",
+    "etiqueta": "Recuerdos (media)"
+   },
+   {
+    "metrica": "evitacion_media",
+    "etiqueta": "Evitación (media)"
+   },
+   {
+    "metrica": "sueno_media",
+    "etiqueta": "Problemas de sueño (media)"
+   }
+  ]
+ },
+ "A-EST-REL": {
+  "titulo": "Trabajar el relato en casa",
+  "subtitulo": "Solo si lo hemos acordado, y como lo hemos acordado.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No te quedes a solas con esto",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si alguien te amenaza o te hace daño: **112**; si eres mujer y sufres violencia, también el **016**.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Escucha la grabación (o lee lo que escribiste) solo en los días, el sitio y el momento que acordamos: en privado, con auriculares, nunca conduciendo ni haciendo algo que pida atención, y no justo antes de dormir. Ten pensado qué harás después. Puedes parar cuando quieras, y decidir no hacerlo: me lo cuentas y lo ajustamos. No hacerlo no es hacerlo mal.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Malestar antes",
+    "corta": "Antes",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "maximo",
+    "etiqueta": "Malestar en el peor momento",
+    "corta": "Máximo",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Malestar un rato después",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "entero",
+    "etiqueta": "¿Lo hice entero?",
+    "corta": "Entero",
+    "tipo": "si_no"
+   },
+   {
+    "id": "note",
+    "etiqueta": "Qué noté esta vez (qué parte costó más, qué cambió)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "despues_hice",
+    "etiqueta": "Qué hice después para volver al día",
+    "tipo": "texto"
+   },
+   {
+    "id": "como_quede",
+    "etiqueta": "Cómo me quedé",
+    "corta": "Cómo quedé",
+    "tipo": "opcion",
+    "opciones": [
+     "Removido, pero bien",
+     "Muy removido o desconectado durante horas",
+     "Con pensamientos de hacerme daño o de no seguir viviendo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Con pensamientos de hacerme daño o de no seguir viviendo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Veces"
+   },
+   {
+    "metrica": "maximo_media",
+    "etiqueta": "Malestar máximo (media)"
+   }
+  ]
+ },
+ "A-EST-EVI": {
+  "titulo": "Volver a lo que evito",
+  "subtitulo": "Un registro por cada vez.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Haz solo el paso que acordamos en sesión, y solo si es seguro. No se trata de exponerte a un peligro real ni de acercarte a quien te hizo daño. Quédate el tiempo suficiente para ver qué pasa. Puedes parar cuando quieras: parar también da información y lo vemos juntos.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Qué hice (sitio, trayecto, persona, actividad)",
+    "corta": "Paso",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "temia",
+    "etiqueta": "Qué temía que pasara",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Malestar antes",
+    "corta": "Antes",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Malestar al terminar",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "pare",
+    "etiqueta": "¿Paré antes de lo previsto?",
+    "corta": "Paré",
+    "tipo": "si_no"
+   },
+   {
+    "id": "aprendi",
+    "etiqueta": "Qué pasó de verdad y qué me llevo",
+    "corta": "Me llevo",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Pasos hechos"
+   },
+   {
+    "metrica": "antes_media",
+    "etiqueta": "Malestar antes (media)"
+   },
+   {
+    "metrica": "despues_media",
+    "etiqueta": "Malestar después (media)"
+   }
+  ]
+ },
+ "A-EST-PLAN": {
+  "titulo": "Mi plan después del suceso",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Este es tu resumen de lo que te ha servido y de qué hacer si el recuerdo vuelve con fuerza. A veces los síntomas aparecen o regresan meses después; por eso nos veremos a los 3 y a los 6 meses del suceso.",
+  "campos": [
+   {
+    "id": "me_ha_servido",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (vuelvo a evitar, duermo peor, el recuerdo me asalta)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "momentos",
+    "etiqueta": "Momentos que pueden removerme (juicio, aniversario, noticias parecidas, volver al sitio)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "hare",
+    "etiqueta": "Qué haré si pasa",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "seguire",
+    "etiqueta": "Lo que voy a seguir haciendo aunque cueste",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "personas",
+    "etiqueta": "A quién pediré ayuda",
+    "tipo": "texto"
+   },
+   {
+    "id": "cuando_pedir_sesion",
+    "etiqueta": "Cuándo pediré una sesión antes del seguimiento",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-EST-LAB": {
+  "titulo": "El trabajo después del suceso",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "La baja y el alta las gestiona tu médico o tu mutua, según el caso; yo no las decido. Si fue un accidente de trabajo, lo normal es que la lleve la mutua. Puedo hacerte un informe si lo necesitas. Mientras estés de baja no trabajes ni hagas tareas del trabajo: preparar la vuelta en terapia no es trabajar.",
+  "campos": [
+   {
+    "id": "situacion",
+    "etiqueta": "Mi situación ahora",
+    "tipo": "opcion",
+    "opciones": [
+     "Trabajando",
+     "De baja",
+     "Sin trabajo",
+     "Otra"
+    ]
+   },
+   {
+    "id": "quien",
+    "etiqueta": "Quién lleva mi baja y cuándo es la próxima revisión",
+    "tipo": "texto"
+   },
+   {
+    "id": "relacion",
+    "etiqueta": "Qué tiene que ver el trabajo con lo que pasó (el sitio, el trayecto, una tarea, personas)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "preocupa",
+    "etiqueta": "Lo que más me preocupa de volver",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pasos",
+    "etiqueta": "Pasos de preparación que acordamos (sin trabajar)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pedir",
+    "etiqueta": "Qué necesitaría pedir (cambio de turno, de trayecto, de tarea) y a quién",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "fechas",
+    "etiqueta": "Fechas importantes (revisiones, citas con la empresa, juicio)",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-EST-COG": {
+  "titulo": "Lo que me digo sobre lo que pasó",
+  "subtitulo": "Una entrada cada vez que te pille una conclusión dura.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Apunta la conclusión tal como te viene («fue culpa mía», «ningún sitio es seguro»). No hace falta contar el suceso aquí. Si no encuentras otra forma de verlo, déjalo en blanco y lo miramos en sesión.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "cuando",
+    "etiqueta": "Qué estaba haciendo cuando me vino",
+    "tipo": "texto"
+   },
+   {
+    "id": "conclusion",
+    "etiqueta": "Lo que me dije",
+    "corta": "Me dije",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "creo_antes",
+    "etiqueta": "Cuánto me lo creo",
+    "corta": "Me lo creo",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Del todo"
+    ]
+   },
+   {
+    "id": "hice",
+    "etiqueta": "Qué hice después (evitar, comprobar, repasar, contarlo, seguir con lo mío)",
+    "tipo": "texto"
+   },
+   {
+    "id": "sabia",
+    "etiqueta": "Qué sabía y qué podía hacer yo en aquel momento",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "mas_justo",
+    "etiqueta": "Una forma más justa de decirlo",
+    "corta": "Más justo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "creo_despues",
+    "etiqueta": "Cuánto me creo ahora lo primero",
+    "corta": "Ahora",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Del todo"
+    ]
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Entradas"
+   },
+   {
+    "metrica": "creo_antes_media",
+    "etiqueta": "Me lo creo (media)"
+   },
+   {
+    "metrica": "creo_despues_media",
+    "etiqueta": "Después de mirarlo (media)"
+   }
+  ]
+ }
+}
