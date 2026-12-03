@@ -1,0 +1,211 @@
+{
+ "A-ADA-SEM": {
+  "titulo": "Mi semana",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No te quedes a solas con esto",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si alguien te amenaza o te hace daño: **112**; si eres mujer y sufres violencia, también el **016**.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa en estos últimos siete días y en el problema que te trajo aquí. Nos sirve para ver juntos cómo va cambiando; no es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana del",
+    "tipo": "fecha"
+   },
+   {
+    "id": "preocupacion",
+    "etiqueta": "Cuánto tiempo ha ocupado el problema en tu cabeza",
+    "corta": "Preocupación",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Casi nada",
+     "Casi todo el día"
+    ]
+   },
+   {
+    "id": "interferencia",
+    "etiqueta": "Cuánto te ha impedido hacer tu vida (trabajo, casa, gente)",
+    "corta": "Interferencia",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Del todo"
+    ]
+   },
+   {
+    "id": "rol",
+    "etiqueta": "La actividad que acordamos seguir de cerca: ¿la he hecho esta semana?",
+    "corta": "Mi actividad",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Alguna vez",
+     "La mayoría de las veces",
+     "Siempre"
+    ]
+   },
+   {
+    "id": "paso",
+    "etiqueta": "¿He dado el paso que acordamos?",
+    "corta": "Paso",
+    "tipo": "si_no"
+   },
+   {
+    "id": "que_paso",
+    "etiqueta": "Qué hice y qué pasó (o qué lo impidió)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "sueno",
+    "etiqueta": "Cómo he dormido",
+    "corta": "Sueño",
+    "tipo": "opcion",
+    "opciones": [
+     "Bien",
+     "Regular",
+     "Mal casi todas las noches"
+    ]
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "corta": "Pensamientos",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_pasos",
+    "tipo": "proporcion_si",
+    "campo": "paso"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas registradas"
+   },
+   {
+    "metrica": "preocupacion_media",
+    "etiqueta": "Preocupación (media)"
+   },
+   {
+    "metrica": "interferencia_media",
+    "etiqueta": "Interferencia (media)"
+   },
+   {
+    "metrica": "pct_pasos",
+    "etiqueta": "Semanas con el paso hecho"
+   }
+  ]
+ },
+ "A-ADA-PROB": {
+  "titulo": "Mi lista de problemas",
+  "subtitulo": "Una entrada por cada cosa que pesa.",
+  "modo": "entradas",
+  "intro": "Escribe cada problema por separado, en una frase concreta. Luego marca cuánto depende de ti. Lo que depende de ti lo convertiremos en pasos; lo que no, lo trataremos de otra manera. No hace falta resolver nada todavía.",
+  "campos": [
+   {
+    "id": "problema",
+    "etiqueta": "El problema, en una frase",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "depende",
+    "etiqueta": "¿Cuánto depende de mí?",
+    "corta": "Depende de mí",
+    "tipo": "opcion",
+    "opciones": [
+     "Sí",
+     "En parte",
+     "No"
+    ]
+   },
+   {
+    "id": "peso",
+    "etiqueta": "Cuánto me pesa ahora",
+    "corta": "Peso",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "quiero",
+    "etiqueta": "Qué me gustaría conseguir",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "primer_paso",
+    "etiqueta": "Un primer paso posible, si lo hay",
+    "tipo": "texto"
+   },
+   {
+    "id": "ayuda",
+    "etiqueta": "Quién o qué podría ayudarme con esto",
+    "tipo": "texto"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Problemas apuntados"
+   }
+  ]
+ },
+ "A-ADA-PLAN": {
+  "titulo": "Mi plan para la próxima vez",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "La vida traerá otros cambios difíciles. Este es tu resumen de lo que te ha servido, para tenerlo a mano.",
+  "campos": [
+   {
+    "id": "me_ha_servido",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de que algo me está desbordando",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "estructura",
+    "etiqueta": "Lo básico que quiero mantener (sueño, comidas, movimiento, gente)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "primer_paso",
+    "etiqueta": "Lo primero que haré: ordenar el problema y elegir un paso",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "personas",
+    "etiqueta": "A quién pediré ayuda",
+    "tipo": "texto"
+   },
+   {
+    "id": "cuando_pedir_sesion",
+    "etiqueta": "Cuándo pediré una sesión",
+    "tipo": "texto_largo"
+   }
+  ]
+ }
+}

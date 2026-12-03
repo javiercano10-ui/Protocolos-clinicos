@@ -53,6 +53,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de ansiedad por enfermedad ([enlace](https://claude.ai/artifact/Q2BkFa4T9bbpDzbViSeV6W); en el repositorio, `manuales/14-ansiedad-por-enfermedad.md`)
 - [x] Manual del protocolo de insomnio ([enlace](https://claude.ai/artifact/LtvhBkSu9RTzyq7YxKW73a); en el repositorio, `manuales/15-insomnio.md`)
 - [x] Manual del protocolo de duelo prolongado ([enlace](https://claude.ai/artifact/2Yg4ZWtHaepAG3hPneRp4H); en el repositorio, `manuales/16-duelo-prolongado.md`)
+- [x] Manual del protocolo de trastorno adaptativo ([enlace](https://claude.ai/artifact/8RUBbLHhnTdhsbzG7bXy4D); en el repositorio, `manuales/17-trastorno-adaptativo.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -201,6 +202,15 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Killikelly y colaboradores, «Prolonged grief disorder», *The Lancet* 2025;405:1621-1632 (revisión de diagnóstico y tratamientos)
 - [ ] Pearlman, Wortman, Feuer, Farber y Rando, *Treating Traumatic Bereavement* (Guilford, 2014) (duelo traumático; verificar)
 - [ ] Formación acreditada: no obligatoria; el centro de Columbia ofrece formación en PGT (comprobar formato y disponibilidad)
+
+### Trastorno adaptativo
+
+- [x] Manual del protocolo de trastorno adaptativo (formación propia)
+- [ ] Van der Klink y colaboradores, 2003, *Occupational and Environmental Medicine* 60:429-437, y van der Klink y van Dijk, 2003, *Scand J Work Environ Health* 29:478-487 (intervención activadora en tres fases)
+- [ ] Rachyla y colaboradores, 2018, protocolo del programa TAO, *BMC Psychiatry* 18:161 (contenidos de una TCC específica en español)
+- [ ] Quero, Fernández-Buendía, Baños y Botella, 2023, «Cognitive behavioral therapy and adjustment disorder», en *Handbook of Cognitive Behavioral Therapy by Disorder* (Elsevier) (editores por verificar)
+- [ ] Manual de terapia de resolución de problemas de Nezu y colaboradores (título, edición y traducción por verificar)
+- [ ] Formación acreditada: no se exige
 
 ## Formación transversal de los módulos compartidos
 

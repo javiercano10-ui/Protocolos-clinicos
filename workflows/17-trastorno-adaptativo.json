@@ -1,0 +1,489 @@
+{
+ "protocolo": "17-trastorno-adaptativo",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno adaptativo",
+ "protocolo_ref": "protocolos/17-trastorno-adaptativo.md",
+ "notas": "Un solo workflow en Trazo. Tratamiento breve: secuencia principal con inicio, tres fases que se solapan, cierre y seguimiento; el registro semanal va en paralelo e incluye las dos preguntas propias (preocupación e interferencia), la actividad de rol y el paso de la semana. El primer paso se pide ya en la fase 1. Menos es más: una tarea nueva por semana. M-LAB prepara la vuelta en terapia; no autoriza trabajar durante la baja, que gestiona quien sea competente. No se usa como adaptación ante un peligro actual. Limitación de Trazo: las fases avanzan al completar, así que el solapamiento clínico lo lleva el terapeuta en sesión; el seguimiento espera a que el paciente complete cada control. M-MED es coordinación en sesión, sin pieza.",
+ "workflows_trazo": [
+  {
+   "nombre": "ADA · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, GAD-7 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · 1 · Entender y recuperar estructura",
+   "descripcion": "Fase 1: qué está pasando, estructura del día y un primer paso pequeño y seguro.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cuando algo te desborda",
+     "pieza": "D-ADA-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi primer paso",
+     "pieza": "A-COM-08",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · 2 · Ordenar problemas y elegir",
+   "descripcion": "Fase 2: lista de problemas, qué depende de él y plan para lo modificable.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Ordenar los problemas",
+     "pieza": "D-ADA-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi lista de problemas",
+     "pieza": "A-ADA-PROB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "pieza": "A-MOD-PROB",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · 3 · Hacer y volver a lo mío",
+   "descripcion": "Fase 3: ejecutar los planes y recuperar actividades y roles (la repetición es la dosis).",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Pasar a la acción",
+     "pieza": "D-ADA-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · 4 · Cierre",
+   "descripcion": "Plan escrito ante nuevos cambios difíciles.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para la próxima vez",
+     "pieza": "A-ADA-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · Seguimiento 3 meses",
+   "descripcion": "Tras el alta: PHQ-9, GAD-7 y señales de aviso a 1 y 3 meses.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Después del alta",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · 1 mes",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 · 1 mes",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de señales · 1 mes",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · 3 meses",
+     "test_id": "phq-9",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 · 3 meses",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de señales · 3 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · Mi semana (10 semanas)",
+   "descripcion": "Registro semanal en paralelo: preocupación, interferencia, actividad de rol y paso. El campo de pensamientos muestra el aviso (112, 024, 016) en el momento.",
+   "cuando_asignar": "inicio_fase1",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 1",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 2",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 3",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 4",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 5",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 6",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 7",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 8",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 9",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 10",
+     "pieza": "A-ADA-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · M-LAB · Trabajo y baja",
+   "descripcion": "Activar si hay baja, riesgo de baja o evitación del trabajo. Prepara la vuelta; no autoriza trabajar durante la baja.",
+   "cuando_asignar": "al_activar_M-LAB",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El trabajo y la baja",
+     "pieza": "D-ADA-LAB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de vuelta al trabajo",
+     "pieza": "A-BRN-RTW",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · M-ACT · Lo que no se puede cambiar",
+   "descripcion": "Activar si el estresor no es modificable o la lucha contra él ocupa el centro. No activar ante un peligro actual.",
+   "cuando_asignar": "al_activar_M-ACT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · M-RUM · Rumiación y preocupación",
+   "descripcion": "Activar si la preocupación por el problema no baja pese a los planes.",
+   "cuando_asignar": "al_activar_M-RUM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Rumiación",
+     "pieza": "D-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · M-SUEÑO · Insomnio",
+   "descripcion": "Activar si el insomnio impide funcionar o persiste tras la primera fase.",
+   "cuando_asignar": "al_activar_M-SUENO",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Dormir mejor",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · M-AUTOC · Autocompasión",
+   "descripcion": "Activar si la autocrítica o la vergüenza bloquean la acción.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Autocrítica y autocompasión",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · M-EXP · Evitación",
+   "descripcion": "Activar si evita gestiones, lugares, personas o recordatorios del problema.",
+   "cuando_asignar": "al_activar_M-EXP",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Análisis de la evitación",
+     "pieza": "A-MOD-EVIT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento conductual",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento conductual",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · M-DBT · Regulación",
+   "descripcion": "Activar si hay impulsividad, conducta de riesgo o autolesión. Apoyo de habilidades, junto al plan de seguridad.",
+   "cuando_asignar": "al_activar_M-DBT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ADA · M-EMDR · Entre sesiones",
+   "descripcion": "Activar solo con los tres criterios de M-EMDR: recuerdo concreto con intrusiones, trabajo del núcleo insuficiente y estresor ya no activo.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9_gad7",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 (y GAD-7) cada 2 sesiones y si cambia el estado."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 cada 2 sesiones."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "paso",
+   "tipo": "app",
+   "pieza": "A-COM-08",
+   "descripcion": "Paso de la semana suelto, si hacen falta más."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "ADNM-20 (versión española)",
+   "motivo": "Sin licencia explícita; permiso de los autores pendiente; ventana del formulario español por aclarar",
+   "uso": "Papel en C0, revisión y alta, solo con permiso; cortes no diagnósticos"
+  },
+  {
+   "id": "IADQ",
+   "motivo": "Sus autores piden no usarlo en evaluación clínica sin validar con entrevista",
+   "uso": "No se usa"
+  },
+  {
+   "id": "PSS, WSAS, DASS-21",
+   "motivo": "Condiciones de uso o permisos sin verificar",
+   "uso": "No se usan"
+  }
+ ]
+}

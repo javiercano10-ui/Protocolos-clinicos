@@ -288,6 +288,16 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | M-ESC · Escucha de la grabación | Solo si se acuerda en sesión | — | Módulo |
 | M-FAM · Para quien acompaña | El paciente quiere implicar a un allegado | — | Módulo |
 
+**Añadidos desde el protocolo de trastorno adaptativo**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Mi semana (dos preguntas propias, rol y paso), lista de problemas y plan (A-ADA-*) | Medidas propias; principal | Propias | Privado (Trazo) |
+| PHQ-9 y GAD-7 | Síntomas asociados, cada 2 sesiones | Libres | Global |
+| ADNM-20 (versión española, Quero 2024) | Síntomas específicos en C0, revisión y alta; cortes no diagnósticos; ventana del formulario español por aclarar | Sin licencia explícita; artículo CC BY-NC-ND; permiso de los autores pendiente | Papel solo con permiso; fuera de Trazo |
+| IADQ, PSS, WSAS, DASS-21 | — | Sin verificar o con advertencia de uso | No se usan |
+| M-LAB · Trabajo y baja (D-ADA-LAB) | Baja, riesgo de baja o evitación del trabajo; no autoriza trabajar durante la baja | — | Módulo |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.
