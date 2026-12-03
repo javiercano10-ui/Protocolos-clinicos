@@ -52,6 +52,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de fobia específica ([enlace](https://claude.ai/artifact/LyjaQk6yiP2ZMMQztcwdxZ); en el repositorio, `manuales/13-fobia-especifica.md`)
 - [x] Manual del protocolo de ansiedad por enfermedad ([enlace](https://claude.ai/artifact/Q2BkFa4T9bbpDzbViSeV6W); en el repositorio, `manuales/14-ansiedad-por-enfermedad.md`)
 - [x] Manual del protocolo de insomnio ([enlace](https://claude.ai/artifact/LtvhBkSu9RTzyq7YxKW73a); en el repositorio, `manuales/15-insomnio.md`)
+- [x] Manual del protocolo de duelo prolongado ([enlace](https://claude.ai/artifact/2Yg4ZWtHaepAG3hPneRp4H); en el repositorio, `manuales/16-duelo-prolongado.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -190,6 +191,16 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] SES y Alianza por el Sueño, *Guía práctica de terapia cognitivo-conductual para el insomnio crónico* (2026) (lectura prioritaria en castellano)
 - [ ] Guía europea de insomnio 2023 (Riemann y colaboradores, *Journal of Sleep Research*) (marco de guías)
 - [ ] Formación acreditada recomendada, no obligatoria: curso de la European Academy for CBT-I (ESRS), nivel básico; comprobar si hay ediciones en España o en línea
+
+### Duelo prolongado
+
+- [x] Manual del protocolo de duelo prolongado (formación propia)
+- [ ] Manual de la CGT/PGT de Shear y colaboradores, Center for Prolonged Grief (Columbia) (núcleo; acceso y edición por verificar; hace falta para la pauta exacta de revisitar)
+- [ ] Shear y colaboradores, 2005, *JAMA* 293:2601-2608, y 2016, *JAMA Psychiatry* 73:685-694 (procedimiento y estructura por sesiones)
+- [ ] Boelen y O'Connor, material de taller «Cognitive behavioural therapy for complicated grief reactions in adults» (Danish National Center for Grief) (modelo cognitivo-conductual del duelo)
+- [ ] Killikelly y colaboradores, «Prolonged grief disorder», *The Lancet* 2025;405:1621-1632 (revisión de diagnóstico y tratamientos)
+- [ ] Pearlman, Wortman, Feuer, Farber y Rando, *Treating Traumatic Bereavement* (Guilford, 2014) (duelo traumático; verificar)
+- [ ] Formación acreditada: no obligatoria; el centro de Columbia ofrece formación en PGT (comprobar formato y disponibilidad)
 
 ## Formación transversal de los módulos compartidos
 

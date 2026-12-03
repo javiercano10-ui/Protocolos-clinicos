@@ -277,6 +277,17 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | M-CIRC · Ritmo circadiano; M-BIP · Insomnio en bipolar; M-REL · Relajación aplicada | Fase retrasada o turnos; bipolar; tensión física alta | — | Módulos |
 | M-INS (actualizado) | Versión corta dentro de otros protocolos; mismas reglas de seguridad de la ventana; escalada al protocolo de insomnio con ISI ≥ 15 o si persiste 4 semanas | — | Módulo |
 
+**Añadidos desde el protocolo de duelo prolongado**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Diario del duelo, acercamientos, objetivos y plan (A-DUE-*) | Medidas propias; principal | Propias | Privado (Trazo) |
+| TGI-SR+ (versión española, Fernández-Alcántara 2025) | Síntomas en C0, cada 4 sesiones, alta y seguimientos; cortes no diagnósticos | Descarga gratuita en OSF; licencia y uso en software sin verificar | Papel tras comprobar condiciones; fuera de Trazo |
+| PG-13-R | Alternativa de síntomas | Gratis para uso clínico con permiso de Cornell; formulario en español de España no identificado | Solo con permiso |
+| ICG/IDC | — | Sin verificar | No se usa |
+| M-ESC · Escucha de la grabación | Solo si se acuerda en sesión | — | Módulo |
+| M-FAM · Para quien acompaña | El paciente quiere implicar a un allegado | — | Módulo |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.

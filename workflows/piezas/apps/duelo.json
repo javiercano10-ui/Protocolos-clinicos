@@ -1,0 +1,388 @@
+{
+ "A-DUE-DIA": {
+  "titulo": "Mi diario del duelo",
+  "subtitulo": "Un minuto al día.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No te quedes a solas con esto",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Cada noche, apunta cómo ha sido el día con tu duelo. No hay días buenos ni malos que apuntar «bien»: nos sirve para ver juntos cuándo pesa más y cuándo menos.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "intensidad",
+    "etiqueta": "Cuánto ha pesado hoy el duelo, de media",
+    "corta": "Duelo",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Muchísimo"
+    ]
+   },
+   {
+    "id": "mas_duro",
+    "etiqueta": "El momento más duro: cuándo fue y qué estabas haciendo",
+    "corta": "Más duro",
+    "tipo": "texto"
+   },
+   {
+    "id": "mas_llevadero",
+    "etiqueta": "El momento más llevadero: cuándo fue y qué estabas haciendo",
+    "corta": "Más llevadero",
+    "tipo": "texto"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "¿He hecho hoy algo, aunque sea pequeño, de lo que quiero recuperar?",
+    "corta": "Paso",
+    "tipo": "si_no"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado hoy en no seguir viviendo o en hacerme daño?",
+    "corta": "Pensamientos",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_pasos",
+    "tipo": "proporcion_si",
+    "campo": "paso"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Días registrados"
+   },
+   {
+    "metrica": "intensidad_media",
+    "etiqueta": "Peso medio del duelo"
+   },
+   {
+    "metrica": "pct_pasos",
+    "etiqueta": "Días con un paso hacia lo que quiero"
+   }
+  ]
+ },
+ "A-DUE-OBJ": {
+  "titulo": "Lo que quiero para mi vida",
+  "subtitulo": "Una ficha que iremos revisando.",
+  "modo": "ficha",
+  "intro": "No se trata de dejar de echar de menos. Imagina que el dolor ocupara un poco menos de sitio: ¿qué te gustaría estar haciendo? Puede ser algo pequeño. Lo revisaremos juntos.",
+  "campos": [
+   {
+    "id": "objetivo",
+    "etiqueta": "Algo que me gustaría estar haciendo",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "senal",
+    "etiqueta": "Cómo sabría que voy avanzando",
+    "tipo": "texto"
+   },
+   {
+    "id": "primer_paso",
+    "etiqueta": "Un primer paso pequeño para esta semana (qué, cuándo, dónde)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "apoyo",
+    "etiqueta": "Quién podría acompañarme o ayudarme",
+    "tipo": "texto"
+   },
+   {
+    "id": "otro",
+    "etiqueta": "Otra cosa que querría recuperar más adelante",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-DUE-FECHAS": {
+  "titulo": "Mis fechas señaladas",
+  "subtitulo": "Para prepararlas con tiempo.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Aniversarios, cumpleaños, fiestas o citas (también judiciales) que sabes que van a remover. Apunta una entrada por fecha. Las prepararemos en sesión.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Fecha",
+    "tipo": "fecha"
+   },
+   {
+    "id": "que_es",
+    "etiqueta": "Qué es",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "que_hare",
+    "etiqueta": "Qué me gustaría hacer ese día",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "con_quien",
+    "etiqueta": "Con quién",
+    "tipo": "texto"
+   },
+   {
+    "id": "si_se_complica",
+    "etiqueta": "Qué haré si se me hace muy cuesta arriba",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Fechas apuntadas"
+   }
+  ]
+ },
+ "A-DUE-ACER": {
+  "titulo": "Acercarme a lo que evito",
+  "subtitulo": "Un registro por cada vez.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Haz solo el paso que acordamos en sesión, las veces que acordamos. Puedes parar cuando quieras: parar también da información y lo vemos juntos. No tienes que dejar tus ritos ni lo que te da consuelo. Llorar o echar de menos mientras lo haces no es hacerlo mal.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "A qué me acerqué (lugar, objeto, persona, actividad)",
+    "corta": "Paso",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "temia",
+    "etiqueta": "Qué temía que pasara",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Malestar antes",
+    "corta": "Antes",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Malestar al terminar",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "pare",
+    "etiqueta": "¿Paré antes de lo previsto?",
+    "corta": "Paré",
+    "tipo": "si_no"
+   },
+   {
+    "id": "aprendi",
+    "etiqueta": "Qué pasó de verdad y qué me llevo",
+    "corta": "Me llevo",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Veces que me acerqué"
+   },
+   {
+    "metrica": "antes_media",
+    "etiqueta": "Malestar antes (media)"
+   },
+   {
+    "metrica": "despues_media",
+    "etiqueta": "Malestar después (media)"
+   }
+  ]
+ },
+ "A-DUE-ESC": {
+  "titulo": "Escuchar la grabación",
+  "subtitulo": "Solo en los días que acordamos.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No te quedes a solas con esto",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Escucha la grabación solo en los días, el momento y el lugar que acordamos, una vez como máximo. No lo hagas antes de dormir ni la víspera de una fecha señalada. Ten pensado algo que te reconforte para después. Puedes parar cuando quieras, y decidir no hacerlo: me lo cuentas y lo ajustamos.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Malestar antes",
+    "corta": "Antes",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "maximo",
+    "etiqueta": "Malestar en el peor momento",
+    "corta": "Máximo",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Malestar un rato después",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "entera",
+    "etiqueta": "¿La escuché entera?",
+    "corta": "Entera",
+    "tipo": "si_no"
+   },
+   {
+    "id": "note",
+    "etiqueta": "Qué noté esta vez",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "despues_hice",
+    "etiqueta": "Qué hice después para cuidarme",
+    "tipo": "texto"
+   },
+   {
+    "id": "como_quede",
+    "etiqueta": "Cómo me quedé",
+    "corta": "Cómo quedé",
+    "tipo": "opcion",
+    "opciones": [
+     "Removido, pero bien",
+     "Muy removido durante horas",
+     "Con pensamientos de hacerme daño o de no seguir viviendo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Con pensamientos de hacerme daño o de no seguir viviendo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Escuchas"
+   },
+   {
+    "metrica": "maximo_media",
+    "etiqueta": "Malestar máximo (media)"
+   }
+  ]
+ },
+ "A-DUE-REC": {
+  "titulo": "Recuerdos de quien he perdido",
+  "subtitulo": "Sin prisa; puedes hacerlo en varios ratos.",
+  "modo": "ficha",
+  "intro": "Para recordar a la persona entera, no solo cómo murió. Puedes ayudarte de fotos. Escribe lo que te salga; no hay respuestas correctas, y puedes dejar en blanco lo que no quieras contestar.",
+  "campos": [
+   {
+    "id": "como_era",
+    "etiqueta": "Cómo era: tres cosas que la describen",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "echo_de_menos",
+    "etiqueta": "Lo que más echo de menos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "momentos",
+    "etiqueta": "Un momento juntos que me gusta recordar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dificil",
+    "etiqueta": "Algo que era difícil entre nosotros, o que no echo de menos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pendiente",
+    "etiqueta": "Algo que se quedó sin decir",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "se_queda",
+    "etiqueta": "Lo que me dejó y sigue conmigo",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-DUE-PLAN": {
+  "titulo": "Mi plan para seguir",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Un resumen para ti, para tenerlo a mano. Los días difíciles volverán de vez en cuando, sobre todo en fechas señaladas: es esperable y no significa volver al principio.",
+  "campos": [
+   {
+    "id": "me_ha_servido",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "sigo_haciendo",
+    "etiqueta": "Lo que quiero seguir haciendo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "fechas",
+    "etiqueta": "Próximas fechas señaladas y qué haré",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Señales de que me conviene pedir una sesión",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "personas",
+    "etiqueta": "Personas con las que cuento",
+    "tipo": "texto"
+   },
+   {
+    "id": "siguiente",
+    "etiqueta": "Mi siguiente objetivo",
+    "tipo": "texto_largo"
+   }
+  ]
+ }
+}

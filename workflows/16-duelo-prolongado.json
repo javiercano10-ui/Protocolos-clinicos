@@ -1,0 +1,590 @@
+{
+ "protocolo": "16-duelo-prolongado",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Duelo prolongado",
+ "protocolo_ref": "protocolos/16-duelo-prolongado.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal: inicio, cuatro fases y seguimiento; el diario del duelo va en paralelo desde la primera fase (como en la CGT) e incluye el paso diario hacia los objetivos de vida, para no añadir otro registro. Menos es más: una tarea nueva por semana en la secuencia principal. Los acercamientos usan una pieza propia (A-DUE-ACER), no el registro de pánico. El plan final se escribe en A-DUE-PLAN; A-COM-05 solo revisa señales en el seguimiento. La escucha de la grabación en casa es un módulo apagado (M-ESC): solo se activa si se acuerda en sesión. Revisitar el relato y la conversación imaginaria se hacen en sesión y no tienen pieza. No se usa en la pérdida ambigua sin muerte confirmada ni antes de 6 meses. Limitaciones de Trazo que afectan: el seguimiento espera a que el paciente complete cada control, y no hay forma de programar el control «antes del aniversario» (se asigna a mano). M-MED es coordinación en sesión, sin pieza.",
+ "workflows_trazo": [
+  {
+   "nombre": "DUE · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · 1 · Entender el duelo y fijar objetivos",
+   "descripcion": "Fase 1: modelo, objetivos de vida y fechas señaladas.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cuando el duelo no afloja",
+     "pieza": "D-DUE-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Lo que quiero para mi vida",
+     "pieza": "A-DUE-OBJ",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis fechas señaladas",
+     "pieza": "A-DUE-FECHAS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · 2 · Contar lo que pasó y acercarse",
+   "descripcion": "Fase 2: el relato se trabaja en sesión; entre sesiones, un paso de acercamiento por semana (la repetición es la dosis) y los recuerdos.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Contar lo que pasó y acercarte a lo que evitas",
+     "pieza": "D-DUE-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Acercarme a lo que evito · paso 1",
+     "pieza": "A-DUE-ACER",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Acercarme a lo que evito · paso 2",
+     "pieza": "A-DUE-ACER",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Recuerdos de quien he perdido",
+     "pieza": "A-DUE-REC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Acercarme a lo que evito · paso 3",
+     "pieza": "A-DUE-ACER",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Acercarme a lo que evito · paso 4",
+     "pieza": "A-DUE-ACER",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Acercarme a lo que evito · paso 5",
+     "pieza": "A-DUE-ACER",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · 3 · Culpa, vínculo y vida que sigue",
+   "descripcion": "Fase 3: culpa y creencias tras la exposición, y ampliar la vida. La conversación imaginaria se hace en sesión.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La culpa, lo pendiente y la vida que sigue",
+     "pieza": "D-DUE-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de pensamientos: la culpa",
+     "pieza": "A-MOD-PENS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento: hacer algo que me gusta",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · 4 · Cierre y plan",
+   "descripcion": "Fase 4: el plan escrito para seguir.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para seguir",
+     "pieza": "A-DUE-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · Seguimiento 6 meses",
+   "descripcion": "Tras el alta: PHQ-9 y señales de aviso a 1, 3 y 6 meses. El control previo al aniversario se asigna a mano.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Después del alta",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · 1 mes",
+     "test_id": "phq-9",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de señales · 1 mes",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · 3 meses",
+     "test_id": "phq-9",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de señales · 3 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · 6 meses",
+     "test_id": "phq-9",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de señales · 6 meses",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · Diario del duelo (16 semanas)",
+   "descripcion": "Registro diario en paralelo, una entrega por semana. El campo de pensamientos muestra el aviso (112, 024) en el momento.",
+   "cuando_asignar": "inicio_fase1",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 1",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 2",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 3",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 4",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 5",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 6",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 7",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 8",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 9",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 10",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 11",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 12",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 13",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 14",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 15",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi diario del duelo · semana 16",
+     "pieza": "A-DUE-DIA",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-ESC · Escuchar la grabación",
+   "descripcion": "Activar solo si se ha acordado en sesión escuchar la grabación del relato en casa, con días, momento y lugar pactados. No activar sin grabación ni acuerdo expreso.",
+   "cuando_asignar": "al_activar_M-ESC",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Escuchar la grabación · semana 1",
+     "pieza": "A-DUE-ESC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Escuchar la grabación · semana 2",
+     "pieza": "A-DUE-ESC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Escuchar la grabación · semana 3",
+     "pieza": "A-DUE-ESC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Escuchar la grabación · semana 4",
+     "pieza": "A-DUE-ESC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-FAM · Para quien acompaña",
+   "descripcion": "Activar si el paciente quiere implicar a un allegado (sesión conjunta o texto para compartir).",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para quien acompaña a una persona en duelo",
+     "pieza": "D-DUE-FAM",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-EMDR · Entre sesiones",
+   "descripcion": "Activar con M-EMDR: imágenes intrusivas de la muerte que no ceden, o rechazo informado del revisitar.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-AC · Activación",
+   "descripcion": "Activar si hay retirada marcada de actividades o depresión comórbida.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Activación",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de actividad y ánimo",
+     "pieza": "A-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-ACT · Aceptación",
+   "descripcion": "Activar si la lucha contra el dolor impide empezar o sostener el revisitar; puede activarse desde el inicio.",
+   "cuando_asignar": "al_activar_M-ACT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Aceptación y valores",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-AUTOC · Autocompasión",
+   "descripcion": "Activar si la culpa o el autorreproche no ceden tras la reestructuración y la conversación imaginaria.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Autocrítica y autocompasión",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-RUM · Rumiación",
+   "descripcion": "Activar si los porqués y los «y si» ocupan horas y el lugar de la exposición.",
+   "cuando_asignar": "al_activar_M-RUM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Rumiación",
+     "pieza": "D-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-SUEÑO · Insomnio",
+   "descripcion": "Activar si hay insomnio persistente.",
+   "cuando_asignar": "al_activar_M-SUENO",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Dormir mejor",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DUE · M-DBT · Regulación",
+   "descripcion": "Activar si el desbordamiento o la disociación impiden revisitar aun graduando; puede activarse desde el inicio.",
+   "cuando_asignar": "al_activar_M-DBT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 cada 4 sesiones y si cambia el estado."
+  },
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "acercamiento",
+   "tipo": "app",
+   "pieza": "A-DUE-ACER",
+   "descripcion": "Registro de acercamiento suelto, si hacen falta más pasos."
+  },
+  {
+   "id": "control_aniversario",
+   "tipo": "app",
+   "pieza": "A-COM-05",
+   "descripcion": "Revisión de señales antes del primer aniversario tras el alta (a mano)."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "TGI-SR+ (versión española)",
+   "motivo": "Descarga gratuita en OSF; tipo de licencia y uso en software sin verificar",
+   "uso": "Papel en C0, cada 4 sesiones, alta y seguimientos, tras comprobar las condiciones de uso; cortes no diagnósticos"
+  },
+  {
+   "id": "PG-13-R",
+   "motivo": "Copyright; requiere permiso de Cornell; formulario en español de España no identificado",
+   "uso": "Solo con permiso y formulario identificado"
+  },
+  {
+   "id": "PCL-5",
+   "motivo": "Texto oficial pendiente",
+   "uso": "Papel o Trazo cuando esté el texto oficial, si la muerte fue traumática"
+  },
+  {
+   "id": "WSAS",
+   "motivo": "Permiso pendiente",
+   "uso": "Papel solo con permiso"
+  },
+  {
+   "id": "ICG/IDC",
+   "motivo": "Licencia sin verificar",
+   "uso": "No se usa"
+  }
+ ]
+}

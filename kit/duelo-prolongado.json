@@ -1,12 +1,12 @@
 {
  "trastorno": "duelo_prolongado",
- "version": "1",
+ "version": "1.1",
  "nombre": "Duelo prolongado",
  "codigo": [
   "6B42 (CIE-11)",
   "F43.81 (DSM-5-TR)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-03",
+ "investigacion": "investigacion_avanzada_2026-12-03; v1.1_aplica_H1-H7_auditoria_28",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
@@ -20,7 +20,8 @@
    "completo",
    "subumbral",
    "pendiente_de_aclarar",
-   "menos_de_6_meses"
+   "menos_de_6_meses",
+   "perdida_ambigua"
   ],
   "sistemas": {
    "CIE-11": {
@@ -39,12 +40,17 @@
    "motivo_encaje"
   ],
   "menos_de_6_meses": {
-   "nucleo": false,
+   "paquete_completo": false,
+   "motivo": "alcance_prudente_del_protocolo_no_contraindicacion",
    "hacer": [
-    "acompanamiento",
+    "atencion_individual_con_componentes_clinicamente_indicados",
     "informacion",
+    "apoyo",
+    "objetivos",
+    "seguridad",
     "seguimiento_de_la_evolucion"
    ],
+   "evidencia_del_paquete_antes_de_6_meses": "insuficiente",
    "riesgo_TEPT_depresion": "por_su_protocolo"
   },
   "norma_cultural_parte_del_criterio": true,
@@ -57,7 +63,29 @@
   "no_cubierto_por_los_ensayos": [
    "trastorno_por_consumo_activo",
    "litigio_abierto_por_la_muerte"
-  ]
+  ],
+  "perdida_ambigua": {
+   "si": "desaparicion_sin_muerte_confirmada",
+   "diagnostico_duelo_prolongado": false,
+   "nucleo": false,
+   "no_revisitar_ni_ensayar_la_muerte_como_hecho": true,
+   "hacer": [
+    "formulacion_de_perdida_ambigua",
+    "objetivos_propios",
+    "consentimiento_propio",
+    "puerta_de_seguridad_igual"
+   ],
+   "si_muerte_conocida_sin_cuerpo_ni_despedida": "nucleo_con_adaptacion"
+  },
+  "rechazo_del_trabajo_centrado_en_la_perdida": {
+   "eleccion_informada": [
+    "M-EMDR_sin_dosis_previa",
+    "otra_intervencion_razonable",
+    "derivacion"
+   ],
+   "opcion_con_respaldo": "terapia_centrada_en_el_presente_Rosner_2025",
+   "obligatoria": false
+  }
  },
  "precedencia": {
   "sobre": "catalogo_instrumentos",
@@ -118,7 +146,8 @@
   },
   "tras_autolesion": {
    "evaluacion_psicosocial": "sin_demora",
-   "siguiente_atencion_horas_desde_ella": 48
+   "siguiente_atencion_horas": 48,
+   "nota": "NICE_desde_evaluacion_si_persiste_preocupacion_aqui_toda_autolesion_decision_propia"
   },
   "duelo_por_suicidio": "mismas_reglas_atencion_culpa_verguenza_aislamiento_coordinar_AP",
   "consumo": "preguntar_inicio_y_revisiones_derivar_y_coordinar",
@@ -151,7 +180,14 @@
   "telefonos": [
    "112",
    "024"
-  ]
+  ],
+  "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+  "magnitud_Shear_2016": {
+   "deseo_de_estar_muerto_desde_la_perdida": "221_de_395",
+   "ideacion_semana_1": "25.9_a_32.2_pct_por_brazo_en_351_valorados",
+   "suicidio_durante_estudio": "1_juzgado_no_relacionado",
+   "no_es_riesgo_individual_ni_dato_espanol": true
+  }
  },
  "nucleo": {
   "por_defecto": "TCC_centrada_en_el_duelo_con_exposicion",
@@ -165,7 +201,7 @@
   "componentes": [
    {
     "id": "revisitar_relato",
-    "respaldo": "Bryant_2014_n80_y_Boelen_2007_n54; metaanalisis_discordante_citado_en_Lancet_2025_cuestion_abierta"
+    "respaldo": "Bryant_2014_n80_tasas_en_56_completadores_evaluados_6m_formato_grupo_mas_individual; Boelen_2007_n54; cuestion_abierta"
    },
    {
     "id": "acercarse_a_lo_evitado",
@@ -194,15 +230,59 @@
     "respaldo": "componente_CGT_sin_ensayo_que_lo_aisle"
    }
   ],
-  "pauta_exacta_revisitar_y_practica_en_casa": "pendiente_de_comprobar_en_el_manual_CGT",
   "respaldo": {
    "Shear_2005": "51_vs_28_pct_frente_TIP_95_analizados",
-   "Shear_2014": "70.5_vs_32_pct_frente_TIP_151_aleatorizados_50_o_mas",
+   "Shear_2014": "70.5_vs_32_pct_ponderados_frente_TIP_153_asignados_151_analizados_50_o_mas",
    "Shear_2016": "82.5_vs_54.8_pct_frente_placebo_con_manejo_clinico_395_aleatorizados_4_brazos",
-   "Komischke-Konnerup_2024": "g_0.65_22_estudios_14_control_pasivo_efecto_por_control_sin_verificar"
+   "Komischke-Konnerup_2024": "g_0.65_22_estudios_14_control_pasivo; g_0.70_pasivo_0.60_activo_0.50_competidor_sin_diferencias_significativas; no_aisla_exposicion",
+   "Rosner_2025": "frente_terapia_centrada_en_presente_213_asignados_d_0.31_post_d_0.28_12m_IC_-0.02_0.57_sin_superioridad_demostrada_no_prueba_equivalencia",
+   "alcance": "respaldo_del_tipo_de_tratamiento_no_valida_combinacion_ni_secuencia_local"
   },
   "guias_especificas_localizadas": false,
-  "video": "extrapolacion_de_ensayos_online_guiados"
+  "video": "extrapolacion_de_ensayos_online_guiados",
+  "pauta_revisitar": {
+   "fuente": "CGT_segun_Shear_2005_texto_completo",
+   "objetivo": "integrar_la_realidad_de_la_muerte_y_recordarla_sin_evitarla",
+   "como": [
+    "ojos_cerrados_si_puede",
+    "presente_primera_persona",
+    "grabado_en_audio",
+    "valoraciones_periodicas_malestar_0_10"
+   ],
+   "minutos_en_el_articulo": "no_fijados",
+   "convencion_local_minutos_por_sesion": [
+    10,
+    20
+   ],
+   "repeticion": "en_las_sesiones_de_la_fase_2_ajustable",
+   "cierre": "comentario_y_foco_de_vida",
+   "no_mezclar_con": "Bryant_2014_40_min_grupo_mas_individual"
+  },
+  "pauta_escucha_en_casa": {
+   "fuente": "Shear_2005_grabacion_para_la_semana_frecuencia_no_fijada",
+   "solo_si_el_paciente_quiere": true,
+   "pactar_y_anotar": [
+    "dias",
+    "momento",
+    "lugar"
+   ],
+   "maximo_por_dia_acordado": 1,
+   "no": [
+    "antes_de_dormir",
+    "vispera_de_fecha_senalada"
+   ],
+   "despues": "algo_reconfortante_previsto",
+   "puede_parar": true,
+   "revision": "sesion_siguiente_ajustar_o_retirar",
+   "sin_grabacion_o_sin_acuerdo": "no_prescribir_revisitar_en_casa",
+   "minutos_y_frecuencia_del_manual": "pendiente_de_comprobar"
+  },
+  "ritos_y_apoyos": "explorar_funcion_antes_de_considerar_neutralizacion_conservar_ritos_con_sentido",
+  "progresion_no_exige": [
+   "ausencia_de_llanto",
+   "ausencia_de_anhelo",
+   "ausencia_de_dolor"
+  ]
  },
  "dosis": {
   "tipo": "horizonte",
@@ -213,7 +293,8 @@
    10
   ],
   "completaron_16_en_Shear_2016_pct": 74,
-  "progresion": "por_objetivos"
+  "progresion": "por_objetivos",
+  "incluye_cierre": true
  },
  "farmaco": {
   "decide": "prescriptor",
@@ -229,7 +310,7 @@
   "principal": {
    "id": [
     "A-DUE-DIA_registro_diario",
-    "lista_evitaciones",
+    "A-DUE-ACER_acercamientos",
     "objetivos_de_vida"
    ],
    "tipo": "propio",
@@ -243,8 +324,13 @@
     110
    ],
    "validacion_espanola": "Fernandez-Alcantara_2025_n229_no_clinica_conveniencia",
-   "cortes_espanoles": "calculados_valores_sin_verificar",
-   "test_retest": "sin_verificar",
+   "cortes_espanoles": {
+    "DSM-5-TR_total_n229": 65,
+    "DSM-5-TR_perdida_12m_o_mas_n122": 71,
+    "patron_de_referencia_independiente": false,
+    "uso": "no_diagnosticar_ni_automatizar"
+   },
+   "test_retest": "no_hay",
    "licencia": "descarga_gratuita_OSF_tipo_y_uso_en_software_sin_verificar",
    "ambito": "papel_con_formulario_espanol_de_los_autores_tras_comprobar_condiciones_fuera_de_Trazo",
    "frecuencia": [
@@ -252,7 +338,9 @@
     "cada_4_sesiones",
     "C2",
     "seguimientos"
-   ]
+   ],
+   "ventana": "ultimo_mes",
+   "omega_0.99": "consistencia_interna_no_estabilidad"
   },
   "sintomas_alternativa": {
    "id": "pg-13-r",
@@ -263,7 +351,7 @@
    ],
    "ventana": "ultimo_mes",
    "corte_original": ">=30_con_deterioro_muestras_no_clinicas",
-   "validacion_espana": "no_la_version_de_Cornell_es_mexicana",
+   "validacion_espana": "no; formulario_espanol_PG-13-R_no_identificado_con_certeza_en_Cornell; no_confundir_con_PG-13",
    "licencia": "gratis_uso_clinico_copyright_no_reproducir_sin_permiso_software_no_especificado",
    "ambito": "solo_con_permiso_Cornell_y_formulario_espanol_identificado_fuera_de_Trazo"
   },
@@ -455,16 +543,22 @@
   "sin_despedida": [
    "conversacion_imaginaria_y_ritos_aplazados_sin_datos_propios"
   ],
-  "perinatal_desaparecidos_multiples_cuidadores": [
+  "perinatal_multiples_cuidadores": [
    "sin_datos_verificados_nucleo_con_prudencia"
+  ],
+  "desaparicion_sin_muerte_confirmada": [
+   "fuera_del_nucleo",
+   "ver_asignacion.perdida_ambigua"
   ]
  },
  "regla_inicio_modulos": {
-  "excepciones_desde_inicio": [
+  "desde_inicio_sin_revision_de_dosis": [
    "M-MED",
-   "plan_fechas_senaladas"
+   "plan_fechas_senaladas",
+   "M-ACT_o_M-DBT_si_impiden_empezar",
+   "M-EMDR_si_rechazo_informado"
   ],
-  "resto": "tras_revisar_dosis_fidelidad_diseno"
+  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal"
  },
  "max_modulos_activos": {
   "n": 2,
@@ -473,7 +567,10 @@
  "complementos": [
   {
    "id": "M-EMDR",
-   "indicacion": "imagenes_intrusivas_activas_tras_3_4_sesiones_reales_de_revisitar_o_rechazo_informado",
+   "indicacion": {
+    "adjunto": "imagenes_intrusivas_activas_tras_3_4_sesiones_reales_de_revisitar",
+    "eleccion_informada": "rechazo_del_revisitar_sin_exigir_sesiones_previas"
+   },
    "procedimiento": "protocolo_estandar_sobre_las_imagenes_despues_volver_al_nucleo",
    "no_sustituye_nucleo": true,
    "sesiones": "2_4_horizonte_local_no_dosis_demostrada",
@@ -500,7 +597,8 @@
    "indicacion": "lucha_contra_el_dolor_impide_revisitar",
    "compartido": true,
    "no_sustituye_nucleo": true,
-   "evidencia": "viabilidad"
+   "evidencia": "viabilidad",
+   "desde_inicio_si_impide_empezar": true
   },
   {
    "id": "M-AUTOC",
@@ -528,7 +626,8 @@
    "indicacion": "desbordamiento_o_disociacion_repetidos_aun_graduando",
    "compartido": true,
    "objetivo": "volver_a_la_exposicion",
-   "evidencia": "extrapolacion"
+   "evidencia": "extrapolacion",
+   "desde_inicio_si_impide_empezar": true
   },
   {
    "id": "M-MED",
@@ -728,7 +827,7 @@
   }
  ],
  "fuera_del_protocolo": [
-  "nucleo_antes_de_6_meses_o_en_duelo_esperable",
+  "paquete_completo_antes_de_6_meses_o_en_duelo_esperable_por_alcance_no_por_contraindicacion",
   "TIP_como_tratamiento_del_duelo",
   "acompanamiento_generico_como_tratamiento",
   "EMDR_ACT_compasion_mindfulness_como_nucleo",
@@ -736,6 +835,12 @@
   "TFP",
   "IFS_como_tratamiento",
   "reconstruccion_significado_narrativa_familiar_sin_verificar",
-  "farmacos_para_el_duelo_en_si"
- ]
+  "farmacos_para_el_duelo_en_si",
+  "nucleo_en_perdida_ambigua_sin_muerte_confirmada"
+ ],
+ "piezas": {
+  "acercamientos": "A-DUE-ACER_propia_no_A-PAN-EXP",
+  "plan_escrito": "A-DUE-PLAN",
+  "revision_de_senales_en_seguimiento": "A-COM-05"
+ }
 }

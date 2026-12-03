@@ -51,10 +51,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] Insomnio
   - [x] Investigación avanzada hecha el 3 de diciembre
   - [x] Protocolo v1 (TCC-I multicomponente como núcleo, ACT-I alternativa, ruta breve, retirada de hipnóticos coordinada), workflow y manual del protocolo
-- [ ] Duelo prolongado
+- [x] Duelo prolongado
   - [x] Investigación avanzada hecha el 3 de diciembre
-  - [x] Protocolo v1 y Kit (TCC centrada en el duelo con exposición como núcleo; EMDR como módulo selectivo), subidos para la revisión de Manus
-  - [ ] Tras la revisión: correcciones, workflow y manual del protocolo
+  - [x] Protocolo v1.1 (TCC centrada en el duelo con exposición como núcleo; EMDR como módulo selectivo), con la revisión #28 de Manus aplicada, workflow y manual del protocolo
 - [ ] Adaptativo
 - [x] Síndrome de burnout (CIE-11 QD85: fenómeno ocupacional, no trastorno mental; diferenciar de depresión y adaptativo)
   - [x] Investigación avanzada hecha el 2 de diciembre
@@ -130,7 +129,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Workflow de agorafobia (workflows/12): 13 workflows, 4 documentos y 2 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 
 - [ ] Medidas APA (agorafobia, pánico, nivel 1): la APA permite su uso clínico en papel o en el sistema propio, pero pide permiso para una aplicación comercial como Trazo; pedirlo antes de cargarlas
-- [ ] Duelo prolongado: comprobar en OSF las condiciones de uso del TGI-SR+ en español; pedir permiso a Cornell para el PG-13-R e identificar un formulario en español de España; conseguir el manual de la CGT de Shear para comprobar la pauta de revisitar y de práctica en casa
+- [ ] Duelo prolongado: comprobar en OSF las condiciones de uso del TGI-SR+ en español; pedir permiso a Cornell para el PG-13-R e identificar un formulario en español de España; conseguir el manual de la CGT de Shear para comprobar los minutos y la frecuencia de revisitar y de escucha en casa; revisar el texto de las piezas nuevas (A-DUE-*, D-DUE-*) antes de usarlas; cargar el workflow en Trazo (`16-duelo-prolongado.sql`); decidir si el seguimiento debe ir por calendario
 - [ ] Fobia específica: identificar el formulario español autorizado de la medida APA y documentar su encaje de uso (propio o integración comercial) antes de usarla o cargarla en Trazo; verificar cifras de los ensayos de tensión aplicada; licencias y versiones españolas de los cuestionarios por tipo
 - [ ] Workflow de fobia específica (workflows/13): 9 workflows, 3 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 - [ ] Ansiedad por enfermedad: pedir permiso del SHAI-18 a Salkovskis (original) y al grupo de Belloch (versión española), para papel y para Trazo; verificar licencias de Whiteley, CSS-12, SSD-12, SSS-8 y HAPYS; preparar la carta tipo al médico de referencia; identificar en la Región de Murcia un grupo de MBCT o ACT
