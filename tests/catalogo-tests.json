@@ -802,5 +802,6 @@
     "15-insomnio"
    ]
   }
- ]
+ ],
+ "decision_javier_2026_12_03": "Todos los tests no libres se cargan solo como tests privados de la cuenta de Javier en Trazo, para su uso clínico propio, sin uso comercial ni distribución. Los libres del todo siguen en la biblioteca común. El texto de los ítems sale de la fuente oficial que aporte Javier. La situación de licencia de cada test sigue registrada aquí."
 }

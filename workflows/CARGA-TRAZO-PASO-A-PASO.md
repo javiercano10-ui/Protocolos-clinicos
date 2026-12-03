@@ -44,18 +44,44 @@ Javier Cano (psicólogo, no desarrollador) quiere ver en **su propia cuenta de T
 - Pesan entre 0,6 y 1 MB porque llevan dentro el HTML de cada app y documento. Ejecútalos con `psql` (`psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f archivo.sql`), no pegándolos en el editor web de Supabase.
 - Se insertan con la conexión directa a la base de datos, que no pasa por la RLS. Por eso es tan importante el correo correcto: decide de quién son los workflows.
 
-## 2. Qué cargar ahora (fase 1)
+## 2. Decisión de Javier sobre los tests (3 de diciembre de 2026)
 
-Los workflows citan tests por su `test_id`. Si un test no existe en Trazo, el paciente ve «Test no disponible» en ese paso. Hoy Trazo tiene `phq-9`, `gad-7`, `phq-15`, `dass-21`, `who-5` y `alianza-breve`. Con eso, **se pueden cargar completos estos 6 archivos, en este orden:**
+Javier ha decidido cargar **todos los tests del catálogo como tests privados de su cuenta**, para su uso clínico propio, sin uso comercial ni distribución. Consecuencias:
 
-| Orden | Archivo | Workflows | Tests que usa |
-| --- | --- | --- | --- |
-| 1 | `00-comunes.sql` | 3 | phq-9 |
-| 2 | `07-depresion-mayor.sql` | 13 | phq-9, gad-7 |
-| 3 | `11-ansiedad-social.sql` | 13 | phq-9 |
-| 4 | `13-fobia-especifica.sql` | 9 | phq-9 |
-| 5 | `14-ansiedad-por-enfermedad.sql` | 12 | phq-9, phq-15 |
-| 6 | `15-insomnio.sql` | 11 | phq-9 |
+- Los tests con `ambito: global` en `tests/catalogo-tests.json` (libres del todo) van a la biblioteca común, como hasta ahora: `pcl-5`, `des-b` y `asrs-6` son los que faltan.
+- **Todos los demás** (`privado`, `pendiente`, `fuera`, `revisar`) van **solo a su cuenta**, nunca a la biblioteca común ni al marketplace. Ningún otro clínico debe poder verlos ni copiarlos, tampoco al duplicar un workflow.
+- La situación de licencia de cada uno sigue registrada en el catálogo. La decisión y la responsabilidad sobre esas licencias son de Javier. Si algún día Trazo los ofrece a otros usuarios, hay que volver a revisar las licencias.
+
+### 2.1 Infraestructura de tests privados (requisito R5)
+
+Si Trazo aún no la tiene, hay que crearla primero (detalle en `workflows/CARGA-CLAUDE-CODE.md`, sección 2):
+
+- Tabla `tests_privados (id uuid, clinico_id uuid, test_id text, definicion jsonb, creado timestamptz)`, única por `(clinico_id, test_id)`.
+- RLS: el clínico gestiona los suyos; el paciente solo lee los de su clínico.
+- El portal busca el `test_id` primero en los tests comunes y después en los privados del clínico del paciente; `puntuar()` acepta la definición (suma o media, inversos, subescalas, bandas, `alertaItems`).
+- El editor de workflows muestra los privados solo a su dueño.
+- Sigue el estilo de migraciones del repositorio, revisa la RLS y pruébalo con datos ficticios **antes** de cargar ningún test real.
+
+### 2.2 Cómo se carga cada test
+
+- **El texto de los ítems, las opciones de respuesta y las instrucciones se copian de la fuente oficial que aporte Javier** (PDF del manual, artículo de validación española o formulario del titular), en la versión española que él elija, sin modificarlo y con la atribución del titular en la definición. **No lo redactes, no lo traduzcas y no lo reconstruyas de memoria.** Si falta la fuente, el test se queda sin cargar y se apunta en la lista de pendientes.
+- Puntuación, inversos, subescalas y bandas: solo los de esa fuente. Lo que el catálogo marca como `verificar_con_manual` se comprueba contra el manual antes de activarlo.
+- **Ítems de riesgo** (ideación suicida o autolesión, por ejemplo en PHQ-9, BSL-23 y C-SSRS) llevan `alertaItems`. Al enviarlos, el paciente debe ver en ese momento: 112 si está en peligro ahora, 024 si necesita hablar con alguien, y que el portal no es un canal de crisis (requisito R2). Las alertas al clínico siguen desactivadas.
+- **No se cargan como test para el paciente** las entrevistas o escalas que aplica el clínico: CAPS-5, EGS-R, C-SSRS en versión de entrevista, Y-BOCS (la versión de entrevista) y STOP-Bang (lleva medidas físicas). Se usan en sesión.
+- Los paquetes del catálogo (`fobia-cuestionarios-por-tipo`, `acq-bsq`) se cargan como tests separados, uno por cuestionario.
+- Registra en `tests/catalogo-tests.json`, en una rama o un commit aparte, qué tests quedaron cargados (`cargado_en_trazo: "privado_cuenta_javier"`) y cuáles siguen sin fuente.
+
+Orden recomendado (primero los que piden los workflows):
+
+| Prioridad | Tests | Para qué |
+| --- | --- | --- |
+| 1 | `pcl-5`, `des-b` (comunes, libres); `apa-panico`, `apa-agorafobia`, `docs`, `qids-sr16`, `pid-5-bf`, `ede-q`, `cia`, `bat-12`, `pswq` (privados) | Los citan los workflows de pánico, TOC, distimia, TLP, narcisista, anorexia, burnout, TEPT, TAG y agorafobia |
+| 2 | `shai-18`, `isi`, `spin`, `lsas`, `pdss-sr`, `wsas`, `apa-nivel1`, `itq`, `des-ii`, `asrs-6`, `who-5`, `epworth` | Instrumentos principales o secundarios de los protocolos, hoy en papel |
+| 3 | El resto del catálogo | Secundarios y opcionales |
+
+## 3. Workflows: se cargan los 16 archivos
+
+Con los tests ya cargados, ejecuta **todos** los archivos de `workflows/carga/`, en este orden: `00-comunes.sql` primero y después de `01` a `15`. Si a algún test de la prioridad 1 aún le falta la fuente, el workflow se puede cargar igualmente: ese paso mostrará «Test no disponible» hasta que se añada. Díselo a Javier.
 
 Procedimiento para cada archivo:
 
@@ -65,24 +91,26 @@ Procedimiento para cada archivo:
 4. Si da error, para, no reintentes a ciegas y explícale el error.
 5. Comprueba (sección 4).
 
-## 3. Lo que queda para la fase 2 (no cargar todavía)
-
-Estos protocolos usan tests que aún no están en Trazo:
-
-| Archivo | Test que falta | Situación |
+| Archivo | Workflows | Tests que usa |
 | --- | --- | --- |
-| `01-trastorno-de-panico.sql` | apa-panico | Medida de la APA: pide permiso para apps comerciales; no se carga sin permiso escrito |
-| `02-toc.sql` | docs | Tests privados de cuenta (requisito R5) y texto oficial que aporte Javier |
-| `03-distimia.sql` | qids-sr16 | Ídem |
-| `04-trastorno-limite-personalidad.sql` | pcl-5, des-b | Tests libres (biblioteca común); falta añadirlos con el texto oficial |
-| `05-trastorno-narcisista.sql` | pcl-5, pid-5-bf | Ídem + test privado |
-| `06-anorexia-nerviosa.sql` | ede-q, cia | Tests privados con texto oficial |
-| `08-burnout.sql` | bat-12 | Test privado con texto oficial |
-| `09-tept.sql` | pcl-5 | Test libre; falta añadirlo con el texto oficial |
-| `10-tag.sql` | pswq | Test privado con texto oficial |
-| `12-agorafobia.sql` | apa-agorafobia | Medida de la APA: no sin permiso escrito |
+| `00-comunes.sql` | 3 | phq-9 |
+| `01-trastorno-de-panico.sql` | 12 | phq-9, gad-7, apa-panico |
+| `02-toc.sql` | 12 | phq-9, gad-7, docs |
+| `03-distimia.sql` | 12 | phq-9, qids-sr16 |
+| `04-trastorno-limite-personalidad.sql` | 11 | phq-9, gad-7, pcl-5, des-b |
+| `05-trastorno-narcisista.sql` | 12 | phq-9, pcl-5, pid-5-bf |
+| `06-anorexia-nerviosa.sql` | 11 | phq-9, gad-7, ede-q, cia |
+| `07-depresion-mayor.sql` | 13 | phq-9, gad-7 |
+| `08-burnout.sql` | 15 | phq-9, gad-7, bat-12 |
+| `09-tept.sql` | 14 | phq-9, pcl-5 |
+| `10-tag.sql` | 15 | phq-9, gad-7, pswq |
+| `11-ansiedad-social.sql` | 13 | phq-9 |
+| `12-agorafobia.sql` | 13 | phq-9, apa-agorafobia |
+| `13-fobia-especifica.sql` | 9 | phq-9 |
+| `14-ansiedad-por-enfermedad.sql` | 12 | phq-9, phq-15 |
+| `15-insomnio.sql` | 11 | phq-9 |
 
-Si Javier quiere verlos ya aunque el paso del test muestre «Test no disponible», puede decidirlo él. En ese caso, cárgalos igual que en la fase 1 y díselo claramente. **Nunca** escribas tú el texto de los ítems de un test: se copia de la fuente oficial que aporte Javier, y los que tienen licencia pendiente no se cargan. Lo que hay que preparar en Trazo para los tests privados está en `workflows/CARGA-CLAUDE-CODE.md` (requisito R5).
+Los workflows de cada protocolo citan solo los tests de esta tabla. Los demás tests privados (prioridades 2 y 3) quedan disponibles para que Javier los asigne a mano o los añada a sus workflows.
 
 ## 4. Comprobaciones después de cargar
 
@@ -111,7 +139,7 @@ where clinico_id = (select id from auth.users where email = '<correo de Javier>'
 group by 1 order by 1;
 ```
 
-Cifras esperadas tras la fase 1: 61 workflows (3 + 13 + 13 + 9 + 12 + 11), ninguno publicado y ningún paso vacío. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
+Cifras esperadas tras cargar los 16 archivos: 188 workflows, ninguno publicado y ningún paso vacío. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
 
 ## 5. Prueba en el portal con un paciente ficticio
 
@@ -128,7 +156,7 @@ Cifras esperadas tras la fase 1: 61 workflows (3 + 13 + 13 + 9 + 12 + 11), ningu
 
 - `publicado = false` en todos estos workflows. No se publican, no se venden y no van a la biblioteca común.
 - No modificar el texto clínico de las piezas ni los SQL. Si algo hay que cambiar, se cambia la fuente en el repositorio de protocolos (`workflows/piezas/`) y se vuelve a construir con `python3 workflows/_motor/construir.py`.
-- Ningún test con licencia pendiente o comercial dentro de Trazo (ISI, Epworth, SHAI-18, medidas APA, PDSS-SR, SPIN, LSAS, WSAS y los demás marcados `pendiente` o `fuera` en `tests/catalogo-tests.json`).
+- Los tests que no son libres del todo van **solo** a la cuenta de Javier como tests privados, para su uso clínico propio. Nunca a la biblioteca común, al marketplace ni a otras cuentas. El texto de los ítems sale siempre de la fuente oficial que aporte Javier.
 - Alertas al clínico **desactivadas**: no las actives.
 - No guardes credenciales, correos ni cadenas de conexión en el repositorio. Borra `/tmp/carga-trazo` al terminar.
 - Solo datos ficticios en las pruebas.
@@ -137,5 +165,5 @@ Cifras esperadas tras la fase 1: 61 workflows (3 + 13 + 13 + 9 + 12 + 11), ningu
 
 - Qué archivos se cargaron y cuántos workflows tiene ahora.
 - Si hubo algún nombre repetido o algún error.
-- Qué falta para la fase 2 (tests y permisos de la sección 3).
+- Qué tests quedaron cargados y cuáles siguen sin fuente oficial, y qué workflows muestran aún «Test no disponible».
 - Que cada vez que cambie una pieza o el motor en el repositorio de protocolos, hay que volver a ejecutar el SQL de los protocolos afectados (no duplica; sustituye).
