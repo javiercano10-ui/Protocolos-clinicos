@@ -13,7 +13,7 @@
    {"id": "evite", "etiqueta": "Veces que lo evité o me fui", "corta": "Evité", "tipo": "numero", "min": 0},
    {"id": "lo_mas_cerca", "etiqueta": "Lo más cerca que llegué", "corta": "Lo más cerca", "tipo": "texto"},
    {"id": "miedo", "etiqueta": "Miedo en el peor momento", "corta": "Miedo", "tipo": "escala", "min": 0, "max": 10},
-   {"id": "seguridad", "etiqueta": "¿Usé alguna protección (no mirar, distraerme, ir acompañado, tomar algo antes)?", "corta": "Protecciones", "tipo": "si_no"},
+   {"id": "seguridad", "etiqueta": "¿Usé alguna de las protecciones que acordamos ir dejando (no mirar, distraerme, ir acompañado sin necesidad…)? La tensión aplicada, las protecciones físicas y la medicación pautada no cuentan.", "corta": "Protecciones", "tipo": "si_no"},
    {"id": "desmayo", "etiqueta": "¿Me he desmayado o casi desmayado esta semana?", "corta": "Desmayo", "tipo": "opcion", "opciones": ["No", "Casi me desmayo", "Me desmayé sin golpearme", "Me desmayé y me golpeé"], "riesgo": {"opciones": ["Me desmayé sin golpearme", "Me desmayé y me golpeé"]}}
   ],
   "metricas_extra": [{"id": "pct_protecciones", "tipo": "proporcion_si", "campo": "seguridad"}],
@@ -28,7 +28,7 @@
   "subtitulo": "Un registro por práctica.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Practica cada día como te enseñé: tensa brazos, piernas y tronco unos 10-15 segundos, hasta notar calor en la cara, y suelta sin relajarte del todo. Repite varias veces. Si tienes un problema de corazón o tensión alta, pregúntalo antes a tu médico.",
+  "intro": "Practica cada día como te enseñé: tensa brazos, piernas y tronco unos 10-15 segundos, hasta notar calor en la cara, y suelta sin relajarte del todo. Repite varias veces. Puede ayudarte a no desmayarte, aunque no lo garantiza: si el mareo va a más pese a tensar, para y túmbate si puedes. Si tienes un problema de corazón o tensión alta, pregúntalo antes a tu médico.",
   "campos": [
    {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
    {"id": "repeticiones", "etiqueta": "Repeticiones", "tipo": "numero", "min": 0},

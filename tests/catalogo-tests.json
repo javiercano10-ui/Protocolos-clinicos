@@ -640,9 +640,9 @@
    "id": "apa-fobia-especifica",
    "nombre": "Gravedad de la fobia específica (APA)",
    "ambito": "fuera",
-   "estado": "papel_hasta_permiso_APA",
-   "licencia": "La APA permite uso clínico en papel o sistema propio; pide permiso para app comercial, traducción o modificación",
-   "uso": "Papel",
+   "estado": "papel_solo_con_version_espanola_autorizada_identificada",
+   "licencia": "La APA permite ciertos usos clínicos en papel o sistema propio; pide permiso para app comercial, traducción o modificación. Formulario español autorizado pendiente de identificar",
+   "uso": "Papel solo con versión española autorizada; si no, BAT y objetivos",
    "protocolos": [
     "13-fobia-especifica"
    ]

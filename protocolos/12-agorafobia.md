@@ -4,7 +4,7 @@
 
 ## Cambios v1.1 tras la auditoría de Manus (issue #20)
 
-Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del 02/12/2026 (sobre el primer corte, protocolo y Kit): favorable con modificaciones importantes delimitadas, 7,6/10, sin críticos.
+Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del 02/12/2026 (sobre el primer corte, protocolo y Kit): favorable con modificaciones importantes delimitadas, 7,6/10, sin críticos. Reevaluación focal (issue #21, 8,0/10): H04 y H06 resueltos y H01, H02, H03 y H05 parciales; los residuos se armonizaron el 03/12/2026 en todo el documento, sin nueva ronda, y el ciclo queda cerrado.
 
 **Importantes**
 
@@ -13,7 +13,7 @@ Estos cambios mandan sobre el texto anterior cuando no coincidan. Auditoría del
 
 **Moderados**
 
-- **H03 · Versiones y reglas de puntuación propias.** Se identifican versión, idioma, procedencia y ventana temporal de cada instrumento, y no se empalman formularios. El MI tiene versiones distintas (la de 1985 y otra posterior con 26 situaciones acompañado y 27 solo); se registra cuál se usa. Se aplican las reglas de cada instrumento: el MI admite situaciones no aplicables y la medida APA admite cierto prorrateo; se distingue «no aplicable», «omitido» y «evitado», y se registra el denominador. La exigencia de todos los ítems es una política local más estricta y se nombra así. Lo ausente nunca cuenta como cero. Los datos españoles de la medida APA usaron un marco temporal distinto del semanal.
+- **H03 · Versiones y reglas de puntuación propias.** Se identifican versión, idioma, procedencia y ventana temporal de cada instrumento, y no se empalman formularios. El MI tiene versiones distintas (la de 1985 y otra posterior con 26 situaciones acompañado y 27 solo); se registra cuál se usa. Se aplican las reglas de cada instrumento: el MI admite situaciones no aplicables y la medida APA admite cierto prorrateo; se distingue «no aplicable», «omitido» y «evitado», y se registra el denominador. La exigencia de todos los ítems es una política local más estricta y se nombra así. Lo ausente nunca cuenta como cero. El estudio español de la medida APA (Vidal-Arenas 2021, universitarios) usó una versión con ventana de 6 meses, no la de 7 días del formulario original. La medida APA admite prorrateo con 1 o 2 ítems sin responder; con 3 o más no se calcula total. Para el MI no se fija un máximo de omisiones propio: se registran el denominador y las situaciones no aplicables.
 - **H04 · DSM y CIE-11 por separado.** Se registra qué sistema se usa y sus requisitos; la regla de «al menos dos de cinco situaciones» es del DSM-5-TR, no de la CIE-11, que describe múltiples situaciones sin esa lista cerrada. La remisión diagnóstica se valora con el mismo sistema. Una bajada de escala no equivale a perder el diagnóstico.
 - **H05 · Inferencias más prudentes.** El metaanálisis de componentes da estimaciones favorables pero imprecisas para el formato presencial y la interocepción; no demuestra que una salida acompañada por videollamada sea peor, ni que sea equivalente. Lo presencial se prefiere por motivos clínicos y logísticos cuando conviene. Relajación y respiración no son lo mismo: **se retiran cuando neutralizan la exposición o impiden comprobar la predicción**, no por su nombre, y tampoco se añaden al núcleo. La realidad virtual queda fuera porque no está disponible. Las ausencias de evidencia se expresan como «no localizado en la búsqueda del 2 de diciembre de 2026».
 - **H06 · Autolesión sin secuencia rígida.** Se atiende la urgencia física necesaria y la evaluación psicosocial empieza sin demora, a la vez cuando sea posible. Si persiste la preocupación, la siguiente atención es dentro de las 48 horas desde esa evaluación; la urgencia inmediata no espera ese plazo.
@@ -34,7 +34,7 @@ Versión 1, hecha con la investigación avanzada del 2 de diciembre de 2026 y co
 
 | Núcleo | Cuándo | Respaldo |
 | --- | --- | --- |
-| **TCC con exposición guiada (por defecto)** | Toda agorafobia (completa, subumbral o pendiente) | Cochrane en red (Pompoli 2016; 54 ECA analizados, 3.021 adultos con pánico con o sin agorafobia): evidencia de baja calidad a favor de la TCC en remisión a corto plazo; la terapia conductual sola no pareció alternativa a la TCC. Metaanálisis de componentes (Pompoli 2018; 72 estudios, 4.064 participantes): exposición interoceptiva y formato presencial asociados a más eficacia; relajación muscular y realidad virtual, a menos. Ensayo MAC (Gloster 2011; N = 369 con pánico y agorafobia): la exposición acompañada por el terapeuta fue superior a la solo instruida en evitación, funcionamiento y ataques en el seguimiento |
+| **TCC con exposición guiada (por defecto)** | Toda agorafobia (completa, subumbral o pendiente) | Cochrane en red (Pompoli 2016; 54 ECA analizados, 3.021 adultos con pánico con o sin agorafobia): evidencia de baja calidad a favor de la TCC en remisión a corto plazo; la terapia conductual sola no pareció alternativa a la TCC. Metaanálisis de componentes (Pompoli 2018; 72 estudios, 4.064 participantes): estimaciones favorables pero imprecisas para la exposición interoceptiva y el formato presencial, y desfavorables para la relajación muscular y la realidad virtual (asociaciones entre estudios, no comparaciones directas). Ensayo MAC (Gloster 2011; N = 369 con pánico y agorafobia): la exposición acompañada por el terapeuta fue superior a la solo instruida en evitación, funcionamiento y ataques en el seguimiento |
 | ACT con exposición (alternativa) | Exposición bien dosificada sin respuesta; control experiencial que neutraliza la exposición; preferencia informada | Gloster 2015 (N = 43 resistentes, frente a lista de espera): mejoras en PAS y CGI; en el Mobility Inventory, casi significativa (d 0,50). Sin comparación directa con TCC-exposición en agorafobia. Respaldo menor |
 
 **Asignación por encaje clínico**
@@ -53,7 +53,7 @@ Se registra el estado diagnóstico (completo, subumbral o pendiente) y se revisa
 
 - **Dosis (horizontes, no plazos):** evitación leve-moderada, 10-14 sesiones con revisión en la 6; grave y dependiente del acompañante, 14-20 con revisiones en la 6 y la 12; confinamiento en casa, más de 20 con revisiones en la 4, la 10 y la 20. El MAC usó 12 sesiones, dos por semana. La dosis de NICE para la TCC del pánico (7-14 horas en un máximo de 4 meses) está pendiente de verificar en la fuente.
 - **Exposición acompañada:** 2-4 sesiones largas (90-120 minutos) fuera de la consulta con retirada programada del terapeuta, y después autoexposición entre sesiones. Es la forma de reproducir el componente activo del MAC sin equipo. Cuando no cumpla una función, no se alarga por principio.
-- **Vídeo:** sirve para llevar el núcleo cuando la presencialidad no es posible (estudios de caso y un ensayo no aleatorizado). El metaanálisis de componentes favorece el formato presencial, y se le dice así al paciente.
+- **Vídeo:** sirve para llevar el núcleo cuando la presencialidad no es posible (estudios de caso y un ensayo no aleatorizado). El metaanálisis de componentes da una estimación favorable pero imprecisa para el formato presencial: no demuestra que el vídeo sea peor ni que sea equivalente. Lo presencial se prefiere por motivos clínicos y logísticos cuando conviene, y se le explica así al paciente.
 - **Aprendizaje inhibitorio:** el objetivo de cada ensayo es comprobar una expectativa, no que baje la ansiedad. Se registran expectativa antes y después; el malestar no decide cuándo se termina.
 - **IFS:** solo lenguaje de formulación («una parte quiere salir y otra te protege»), sin tiempo propio ni veto sobre la exposición.
 - **EMDR:** solo módulo, con indicación concreta; en Horst 2017 el resultado en movilidad no fue concluyente.
@@ -80,23 +80,23 @@ Se registra el estado diagnóstico (completo, subumbral o pendiente) y se revisa
 Tres cosas separadas:
 
 - **Diagnóstico:** entrevista con el sistema que se registre (DSM-5-TR: miedo o evitación en al menos dos de cinco situaciones; CIE-11: múltiples situaciones, sin esa lista cerrada); historia de pánico o de ataques limitados; diferencial con fobia específica, ansiedad social, TEPT, TOC, depresión, ideas delirantes y causa médica.
-- **Gravedad:** evitación (Mobility Inventory en papel), medida APA de gravedad de la agorafobia y, si hay pánico, PDSS-SR.
+- **Gravedad:** evitación (jerarquía idiográfica, BAT y función; Mobility Inventory solo con permiso clínico de su titular), medida APA de gravedad de la agorafobia en papel con formulario autorizado y, si hay pánico, PDSS-SR cuando su autorización esté documentada.
 - **Funcionamiento:** objetivos funcionales propios (trabajo, compras, transporte), jerarquía idiográfica y prueba conductual de aproximación (BAT) con una ruta estándar; WSAS cuando se confirme su permiso.
 
 **Instrumentos**
 
 | Uso | Instrumento | Datos | Licencia | Ámbito |
 | --- | --- | --- | --- | --- |
-| Principal: evitación, C0, cada 4 sesiones, alta y seguimientos | Mobility Inventory (MI; Chambless 1985), subescala «solo» | 26 situaciones, 1-5. NHS Talking Therapies: caso desde 2,3 de media por ítem; cambio fiable 0,73. Retest 0,75-0,90 según subescala e intervalo. Sin validación española publicada localizada (hay versión española en un compendio) | Libre para investigación y no para venta según la autora; uso clínico en software pendiente de confirmar | Fuera de Trazo; papel |
-| Gravedad, cada semana | Medida APA de gravedad de la agorafobia (10 ítems, últimos 7 días) | Sin punto de corte clínico validado; datos españoles solo en jóvenes no clínicos | Uso clínico libre según la APA (pendiente de verificar) | Privado (ya en el catálogo) |
-| Pánico, si lo hay | PDSS-SR | Respuesta con reducción ≥ 40 % (Furukawa 2009, PDSS del clínico); sin umbral de remisión propio en la PDSS-SR; validación española: Santacana 2014 (124 pacientes) | Descrita como libre clínica (sin declaración primaria verificada) | Privado (ya en el catálogo) |
+| Principal: evitación, C0, cada 4 sesiones, alta y seguimientos | Mobility Inventory (MI; Chambless 1985), subescala «solo» | Versión de 1985: 26 situaciones, 1-5 (la versión posterior tiene 26 acompañado y 27 solo: se registra cuál se usa). NHS Talking Therapies: caso desde 2,3 de media por ítem; cambio fiable 0,73. Retest 0,75-0,90 según subescala e intervalo. Validación española publicada no localizada en la búsqueda del 2 de diciembre de 2026 (hay versión española en un compendio) | Declaración pública de la autora solo para investigación y no para venta; uso clínico pendiente de permiso | No se usa, ni en papel, hasta permiso clínico del titular; mientras tanto, jerarquía, BAT y función |
+| Gravedad, cada semana | Medida APA de gravedad de la agorafobia (10 ítems, últimos 7 días) | Sin punto de corte clínico validado; el estudio español (Vidal-Arenas 2021) es en universitarios y con una versión de 6 meses, no la de 7 días | La APA permite reproducción clínica en papel o en el sistema propio del clínico para sus pacientes; pide permiso para aplicación comercial, traducción o modificación | Papel solo con formulario español autorizado identificado; en Trazo no se carga sin permiso de la APA; si no, seguimiento clínico sin esta escala |
+| Pánico, si lo hay | PDSS-SR | Respuesta con reducción ≥ 40 % (Furukawa 2009, PDSS del clínico); sin umbral de remisión propio en la PDSS-SR; validación española: Santacana 2014 (124 pacientes) | Descrita como libre clínica (sin declaración primaria verificada) | Papel solo con formulario y autorización aplicables documentados; fuera de Trazo hasta confirmar el permiso; si no, seguimiento clínico sin esta escala |
 | Depresión y seguridad | PHQ-9 | C0 y cada 2 sesiones | Libre total | Global |
 | Proceso | Registro de exposiciones (A-PAN-EXP) y semana de salidas (A-AGO-SEM) | Expectativa y probabilidad antes y después; solo o acompañado; conductas de seguridad | Propios | Privado (Trazo) |
 | Funcionalidad | WSAS | España: Vázquez Morejón 2021 (441 pacientes mixtos; retest 0,78) | Permiso pendiente de confirmar | Pendiente |
 | Mecanismo (opcional) | ACQ y BSQ | Usados en ensayos | Libres para investigación, no para venta | Papel |
 | No se usa | PAS (Bandelow) | — | Comercial | Fuera |
 
-Reglas de puntuación: las de cada instrumento (el MI admite situaciones no aplicables; la medida APA, cierto prorrateo), con versión y denominador registrados; exigir todos los ítems es una política local más estricta; lo que falta no es cero; instrumentos distintos no se empalman; se registran versión, idioma, modalidad y completitud. Este perfil manda sobre el catálogo general en principal, cadencia, criterios y alertas.
+Reglas de puntuación: las de cada instrumento (el MI admite situaciones no aplicables, sin máximo de omisiones propio fijado aquí; la medida APA prorratea con 1 o 2 ítems sin responder y no se calcula con 3 o más), con versión y denominador registrados; exigir todos los ítems es una política local más estricta; lo que falta no es cero; instrumentos distintos no se empalman; se registran versión, idioma, modalidad y completitud. Este perfil manda sobre el catálogo general en principal, cadencia, criterios y alertas.
 
 **Síntomas probables a evaluar**
 
@@ -222,9 +222,9 @@ ACT como núcleo alternativo no es un módulo: si se elige, sustituye a la reest
 
 ## Fuera del protocolo de agorafobia
 
-- **Relajación muscular y técnicas de respiración como afrontamiento:** la relajación se asoció a menos eficacia en el metaanálisis de componentes, y ambas funcionan como conductas de seguridad.
-- **Enfoques somáticos o polivagales, mindfulness o autocompasión aislados, DBT y TFP:** sin evidencia localizada en agorafobia; riesgo de usar la «regulación» como escape. Si hay desregulación grave o patología de la personalidad, protocolos de TLP o narcisista.
-- **Realidad virtual:** asociada a menos eficacia en el metaanálisis de componentes y con solo dos estudios específicos; además, no está disponible.
+- **Relajación muscular y técnicas de respiración como afrontamiento:** no se añaden al núcleo y se retiran cuando neutralizan la exposición o impiden comprobar la predicción, no por su nombre. La relajación tuvo una estimación desfavorable, e imprecisa, en el metaanálisis de componentes.
+- **Enfoques somáticos o polivagales, mindfulness o autocompasión aislados, DBT y TFP:** sin evidencia en agorafobia localizada en la búsqueda del 2 de diciembre de 2026; riesgo de usar la «regulación» como escape. Si hay desregulación grave o patología de la personalidad, protocolos de TLP o narcisista.
+- **Realidad virtual:** queda fuera porque no está disponible. En el metaanálisis de componentes tuvo una estimación desfavorable e imprecisa, con solo dos estudios específicos.
 - **Psicodinámica centrada en el pánico (PFPP):** respaldo en pánico, inconsistente entre sedes (Milrod 2016) y no dirigida a la evitación. Derivación si el paciente rechaza toda exposición.
 - **Formato intensivo de 4 días (Bergen):** sin ensayos controlados y en formato grupal. Puede hacerse un bloque de 2-3 sesiones largas en una semana dentro del núcleo, sin presentarlo como equivalente.
 - **Benzodiacepinas a demanda como estrategia:** conducta de seguridad. En Marks 1993 (N = 154), las ganancias con alprazolam se perdieron al retirarlo y las de la exposición se mantuvieron (hay datos en conflicto sobre si interfieren con la exposición en general).
@@ -242,14 +242,14 @@ ACT como núcleo alternativo no es un módulo: si se elige, sustituye a la reest
 
 ## JSON para el Kit
 
-El JSON completo está en `kit/agorafobia.json`. Lo esencial: relación con pánico y reglas de asignación; núcleo TCC con exposición guiada y retirada del terapeuta, interocepción al síntoma temido y aprendizaje inhibitorio; ACT como alternativa con exposición; dosis como horizontes por perfil; MI (solo) en papel como principal, medida APA semanal y PDSS-SR si hay pánico (remisión ≤ 7 con agorafobia); criterios como convenciones locales; módulos M-MED, M-DOM, M-ACOMP, M-EMDR, M-DEP y M-LAB; reglas para sesiones fuera de la consulta; alertas desactivadas hasta simulaciones.
+El JSON completo está en `kit/agorafobia.json`. Lo esencial: relación con pánico y reglas de asignación; núcleo TCC con exposición guiada y retirada del terapeuta, interocepción al síntoma temido y aprendizaje inhibitorio; ACT como alternativa con exposición; dosis como horizontes por perfil; MI (solo) como principal solo con permiso clínico de su titular (si no, jerarquía, BAT y función), medida APA semanal en papel con formulario autorizado y PDSS-SR si hay pánico y su autorización está documentada (mejoría descriptiva, sin umbral de remisión); criterios como convenciones locales; módulos M-MED, M-DOM, M-ACOMP, M-EMDR, M-DEP y M-LAB; reglas para sesiones fuera de la consulta; alertas desactivadas hasta simulaciones.
 
 ## Evidencia y fuentes
 
 | Afirmación | Fuente | Qué se leyó | Nota |
 | --- | --- | --- | --- |
 | TCC con evidencia de baja calidad a favor; conducta sola no alternativa | [Pompoli y colaboradores, 2016, Cochrane](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD011004.pub2/full) (54 ECA analizados, 3.021 adultos) | Resumen | Pánico con o sin agorafobia |
-| Componentes: interocepción y presencial mejor; relajación y RV peor | [Pompoli y colaboradores, 2018](https://www.cambridge.org/core/journals/psychological-medicine/article/dismantling-cognitivebehaviour-therapy-for-panic-disorder-a-systematic-review-and-component-network-metaanalysis/00842548FA4CEE64747D561E9EB9F65B) (72 estudios, 4.064 participantes) | Resumen | Asociaciones entre estudios |
+| Componentes: estimaciones favorables pero imprecisas para interocepción y presencial; desfavorables para relajación y RV | [Pompoli y colaboradores, 2018](https://www.cambridge.org/core/journals/psychological-medicine/article/dismantling-cognitivebehaviour-therapy-for-panic-disorder-a-systematic-review-and-component-network-metaanalysis/00842548FA4CEE64747D561E9EB9F65B) (72 estudios, 4.064 participantes) | Resumen | Asociaciones entre estudios |
 | Exposición guiada por el terapeuta superior a la instruida | [Gloster y colaboradores, 2011, MAC](https://pubmed.ncbi.nlm.nih.gov/21534651/) (N = 369) | Resumen | 12 sesiones, dos por semana |
 | TCC y psicodinámica breve razonables en primera línea | Papola y colaboradores, 2022, *BJPsych* (enlace por verificar) | Resumen | Pánico con o sin agorafobia |
 | ACT en resistentes | [Gloster y colaboradores, 2015](https://karger.com/pps/article-abstract/84/2/100/289435/Treating-Treatment-Resistant-Patients-with-Panic?redirectedFrom=fulltext) (N = 43) | Resumen | Frente a lista de espera |

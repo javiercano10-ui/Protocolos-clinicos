@@ -140,7 +140,7 @@ Horizontes: 10-14 sesiones si la evitación es leve o moderada; 14-20 si es grav
 - **Acomodación:** cambios del entorno (acompañar siempre, hacer recados) que sostienen la evitación.
 - **Exposición interoceptiva:** provocar a propósito las sensaciones temidas.
 - **BAT:** prueba conductual de aproximación con una ruta estándar.
-- **Mobility Inventory (MI):** cuestionario de evitación de 26 situaciones, solo y acompañado.
+- **Mobility Inventory (MI):** cuestionario de evitación, solo y acompañado; la versión de 1985 tiene 26 situaciones y la posterior, 26 acompañado y 27 solo (se registra cuál se usa). No se usa hasta tener permiso clínico de su titular.
 
 **Lecturas**
 

@@ -127,7 +127,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Workflow de agorafobia (workflows/12): 13 workflows, 4 documentos y 2 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 
 - [ ] Medidas APA (agorafobia, pánico, nivel 1): la APA permite su uso clínico en papel o en el sistema propio, pero pide permiso para una aplicación comercial como Trazo; pedirlo antes de cargarlas
-- [ ] Fobia específica: permiso de la APA para cargar su medida en Trazo; verificar cifras de los ensayos de tensión aplicada; licencias y versiones españolas de los cuestionarios por tipo
+- [ ] Fobia específica: identificar el formulario español autorizado de la medida APA y documentar su encaje de uso (propio o integración comercial) antes de usarla o cargarla en Trazo; verificar cifras de los ensayos de tensión aplicada; licencias y versiones españolas de los cuestionarios por tipo
 - [ ] Workflow de fobia específica (workflows/13): 9 workflows, 3 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 - [ ] Ansiedad por enfermedad: pedir permiso del SHAI-18 a Salkovskis (original) y al grupo de Belloch (versión española), para papel y para Trazo; verificar licencias de Whiteley, CSS-12, SSD-12, SSS-8 y HAPYS; preparar la carta tipo al médico de referencia; identificar en la Región de Murcia un grupo de MBCT o ACT
 - [ ] Workflow de ansiedad por enfermedad (workflows/14): 12 workflows, 5 documentos y 3 apps nuevas; revisar su texto clínico antes de usarlo con pacientes. Tests en Trazo: solo PHQ-9 y PHQ-15, que ya están

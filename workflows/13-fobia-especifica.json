@@ -8,7 +8,7 @@
  "workflows_trazo": [
   {
    "nombre": "FOB · 0 · Inicio",
-   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9 e historia breve. El BAT se hace en sesión; la medida APA, en papel hasta tener permiso para Trazo.",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9 e historia breve. El BAT se hace en sesión; la medida APA, en papel solo con versión española autorizada identificada (si no, BAT, objetivos y entrevista).",
    "cuando_asignar": "al_dar_la_primera_cita",
    "pasos": [
     {
@@ -211,7 +211,7 @@
   },
   {
    "nombre": "FOB · Seguimiento 6 meses",
-   "descripcion": "Tras el alta: semana con el miedo y señales de aviso a 1 y 6 meses. BAT u objetivo funcional y medida APA (papel) en la sesión de seguimiento.",
+   "descripcion": "Tras el alta: semana con el miedo y señales de aviso a 1 y 6 meses. BAT u objetivo funcional y medida APA (papel, si está habilitada) en la sesión de seguimiento.",
    "cuando_asignar": "al_alta",
    "pasos": [
     {
@@ -351,8 +351,8 @@
  "fuera_de_trazo": [
   {
    "id": "Medida APA de gravedad de la fobia específica",
-   "motivo": "La APA pide permiso para una aplicación comercial",
-   "uso": "Papel en C0, C1, C2 y seguimientos"
+   "motivo": "La APA pide autorización para traducirla, modificarla o integrarla en una aplicación comercial; encaje de uso en Trazo sin documentar",
+   "uso": "Papel en C0, C1, C2 y seguimientos, solo con versión española autorizada identificada; si no, BAT, objetivos y entrevista"
   },
   {
    "id": "BAT idiográfico",

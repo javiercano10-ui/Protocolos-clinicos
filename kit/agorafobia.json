@@ -316,27 +316,30 @@
     "C2",
     "seguimientos"
    ],
-   "validacion_espanola": "no_localizada",
+   "validacion_espanola": "no_localizada_en_busqueda_2026-12-02",
    "alternativa": [
     "jerarquia_idiografica",
     "BAT",
     "funcion"
    ],
-   "versiones": "1985_o_posterior_26_acompanado_27_solo_registrar_cual",
+   "versiones": "1985_26_situaciones_o_posterior_26_acompanado_27_solo_registrar_cual",
+   "maximo_omisiones": "no_fijado_registrar_denominador_y_no_aplicables",
    "no_aplicable_omitido_evitado": "distinguir_y_registrar_denominador"
   },
   "gravedad_semanal": {
    "id": "apa-agorafobia",
-   "ambito": "papel_hasta_permiso_APA_para_Trazo",
+   "ambito": "papel_solo_con_formulario_espanol_autorizado_identificado_fuera_de_Trazo_hasta_permiso_APA",
+   "si_no_habilitada": "seguimiento_clinico_sin_esta_escala",
    "frecuencia": "semanal",
    "corte_clinico": "no_validado",
    "permiso": "APA_permite_papel_o_sistema_propio_pide_permiso_para_app_comercial_traduccion_modificacion",
-   "prorrateo": "segun_reglas_APA",
-   "datos_espanoles": "marco_temporal_distinto"
+   "prorrateo": "1_o_2_omisiones_prorrateo_3_o_mas_no_se_calcula",
+   "datos_espanoles": "Vidal-Arenas_2021_universitarios_version_6_meses_no_7_dias"
   },
   "panico": {
    "id": "pdss-sr",
-   "ambito": "no_en_Trazo_hasta_permiso",
+   "ambito": "papel_solo_con_formulario_y_autorizacion_documentados_fuera_de_Trazo_hasta_permiso",
+   "si_no_habilitada": "seguimiento_clinico_sin_esta_escala",
    "si": "hay_panico",
    "respuesta": "reduccion_>=40_pct",
    "remision": "sin_umbral_en_PDSS-SR_mejoria_descriptiva"

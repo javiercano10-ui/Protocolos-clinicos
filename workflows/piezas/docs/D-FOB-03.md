@@ -6,7 +6,8 @@ Has dado un paso importante. Ahora toca que lo aprendido se quede contigo y sirv
 
 - Busca **ocasiones de encontrarte** con lo que temías, a propósito, varias veces por semana.
 - **Cambia el contexto:** otros sitios, otras horas, otros ejemplos (otra araña, otro ascensor, otro dentista).
-- Hazlo **sin protecciones**: sin distraerte, sin ir acompañado si no hace falta, sin tomar nada antes.
+- Ve dejando poco a poco **las protecciones que hemos acordado quitar** (distraerte, no mirar, ir acompañado si no hace falta).
+- Mantén la **tensión aplicada** si te la he indicado, las protecciones físicas necesarias y el tratamiento que te hayan pautado. No cambies la medicación sin hablar con quien te la recetó.
 - Antes de cada práctica, piensa qué quieres comprobar esa vez.
 
 Usa el **Registro de exposición** para apuntar las prácticas.

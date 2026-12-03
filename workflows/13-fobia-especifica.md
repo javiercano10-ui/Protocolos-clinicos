@@ -30,7 +30,7 @@ Reutiliza D-PAN-EXP y A-PAN-EXP. La sesión única prolongada se hace en consult
 
 | Medida | Motivo | Uso |
 | --- | --- | --- |
-| Medida APA de gravedad de la fobia específica | La APA pide permiso para una aplicación comercial | Papel en C0, C1, C2 y seguimientos |
+| Medida APA de gravedad de la fobia específica | La APA pide autorización para traducirla, modificarla o integrarla en una aplicación comercial; encaje de uso en Trazo sin documentar | Papel en C0, C1, C2 y seguimientos, solo con versión española autorizada identificada; si no, BAT, objetivos y entrevista |
 | BAT idiográfico | Prueba conductual en sesión | C0, durante la exposición, C2 y seguimiento |
 | Cuestionarios por tipo | Licencias y versiones españolas sin verificar | Papel, opcional, con permiso |
 

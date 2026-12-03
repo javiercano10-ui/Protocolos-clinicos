@@ -45,7 +45,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Distimia | PHQ-9 (seguimiento mensual) | Libre total | Comprobado | Sí | Sí |
 | TAG | GAD-7 | Libre total | Comprobado | Sí | Sí |
 | TEPT | PCL-5 | Libre total | Comprobado | Sí | Sí |
-| Fobia específica | BAT idiográfico + medida APA (papel) | Propio / APA con permiso para Trazo | — | Papel y sesión | No |
+| Fobia específica | BAT idiográfico + medida APA (papel, solo con versión española autorizada identificada) | Propio / APA con permiso para Trazo | — | Papel y sesión | No |
 | Agorafobia | Mobility Inventory (solo) | Libre para investigación; no para venta | Comprobado en la página de la autora | Papel | No (uso en software por confirmar) |
 | Ansiedad social | SPIN o LSAS-SR | Con licencia (permiso del autor) | Comprobado el aviso de copyright | Papel, solo con permiso | No |
 | Síntomas somáticos | PHQ-15 | Libre total | Comprobado | Sí | Sí |
@@ -231,8 +231,8 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
 | Mobility Inventory (MI) | Principal (evitación, subescala solo) si hay permiso; caso ≥ 2,3 y cambio 0,73 según NHS Talking Therapies | Declaración pública solo para investigación | No se usa hasta permiso clínico del titular |
-| Medida APA de gravedad de la agorafobia | Semanal | La APA permite uso clínico en papel o sistema propio; pide permiso para app comercial, traducción o modificación | Papel hasta permiso de la APA para Trazo |
-| PDSS-SR | Solo si hay pánico; mejoría descriptiva, sin umbral de remisión propio | Permiso no acreditado | Papel hasta confirmar |
+| Medida APA de gravedad de la agorafobia | Semanal | La APA permite uso clínico en papel o sistema propio; pide permiso para app comercial, traducción o modificación | Papel solo con formulario español autorizado identificado; fuera de Trazo hasta permiso de la APA |
+| PDSS-SR | Solo si hay pánico; mejoría descriptiva, sin umbral de remisión propio | Permiso no acreditado | Papel solo con formulario y autorización aplicables documentados; si no, seguimiento clínico sin esa escala |
 | ACQ y BSQ | Mecanismo, opcional | Libres para investigación; no para venta | Papel |
 | PAS (Bandelow) | — | Comercial | Fuera |
 | Semana de salidas; plan para seguir saliendo | Medidas propias | Propias | Privado (Trazo) |
@@ -245,7 +245,7 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
 | BAT idiográfico | Principal: paso más alto, miedo y expectativa | Propio | Sesión |
-| Medida APA de gravedad de la fobia específica | C0, C1, alta y seguimientos | La APA permite uso clínico en papel o sistema propio; pide permiso para app comercial o traducción | Papel hasta permiso |
+| Medida APA de gravedad de la fobia específica | C0, C1, alta y seguimientos | La APA permite ciertos usos clínicos en papel o sistema propio; pide permiso para app comercial, traducción o modificación. Estudio español solo de una versión modificada de 6 meses en universitarios (Vidal-Arenas 2021) | Papel solo con versión española autorizada identificada; fuera de Trazo; si no, BAT y objetivos |
 | Cuestionarios por tipo (FSQ, SPQ, ansiedad dental, EmetQ-13, sangre-inyección) | Opcionales | Sin verificar | Papel con permiso |
 | Mi semana con el miedo; tensión aplicada; plan | Medidas propias | Propias | Privado (Trazo) |
 | M-TA · Tensión aplicada | Sangre-inyección-daño con desmayo | — | Módulo |
