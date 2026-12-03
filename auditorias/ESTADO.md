@@ -23,7 +23,7 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 | Agorafobia | 1.1 | `b6e42020fef1aaa0990d11823eba543d515291aa` | #20 (SHA `1f59337`, 7,6/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #20, sobre el SHA indicado |
 | Fobia específica | 1 | `2d7ee1551222e9635dfbb48ffc8a24fad59f4304` | — | — | **Listo para auditoría inicial.** Ciclo completo subido de una vez: protocolo, Kit, workflow con piezas y manual |
 | Ansiedad por enfermedad | 1 | `7c394050ee194b2ec667cff8d028ad59cbc41b7d` | — | — | **Listo para auditoría inicial.** Ciclo completo subido de una vez: protocolo, Kit, workflow con piezas y manual |
-| Insomnio | 1 | `08f553aff89ab90ad1ac85454008845d83b62b7f` | — | — | **Listo para auditoría inicial.** Ciclo completo subido de una vez. Incluye la ampliación del módulo compartido M-INS (diario con somnolencia y aviso de seguridad), que cambia también las piezas de los workflows 07-10 |
+| Insomnio | 1.1 | `b83cde800d26a93452a32bb21a330bb987cc2c0a` | #24 (SHA `08f553a`, 7,9/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #24, sobre el SHA indicado. H01 corrige el cálculo de eficiencia del motor común (cambia la carga de todos los workflows) |
 | Pánico, TOC, distimia, TLP, narcisista y anorexia | — | — | #1–#9 | — | Sin revisión pendiente. No auditar salvo que esta tabla lo pida |
 
 Nota: la auditoría inicial de ansiedad social (#18) se hizo sobre `9bfdcc1`, cuando este archivo lo marcaba «En construcción». Sus hallazgos se han aplicado igualmente. **Recordatorio: comprobar este archivo antes de abrir cualquier revisión.** La auditoría inicial de agorafobia (#20) también se hizo sobre un corte «En construcción» (`1f59337`).
