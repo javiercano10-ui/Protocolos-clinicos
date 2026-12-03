@@ -93,7 +93,7 @@ Los módulos (familia, sensaciones, EMDR, autocompasión, depresión) se inserta
 
 - **De dónde viene:** recomendaciones de la guía S3 alemana de síntomas corporales funcionales (2018, consta como vencida) y práctica de CHAMP en clínicas médicas.
 - **Por qué funciona:** las consultas ligadas a síntomas son reafirmación; las visitas fijas cortan ese circuito sin dejar de cuidar. Nivel: consenso de guía.
-- **Cómo se hace:** carta breve al médico de referencia, con permiso: diagnóstico, plan, regla de síntomas nuevos y la petición de visitas programadas, pruebas solo por signos objetivos y comunicar los resultados una vez.
+- **Cómo se hace:** carta breve al médico de referencia, con permiso: diagnóstico, plan, regla de síntomas nuevos y la petición de visitas programadas, pruebas y reevaluaciones según su criterio clínico (evitando las que solo buscan certeza) y comunicar los resultados con claridad.
 - **Frase al paciente:** «Tu médico sigue siendo quien decide sobre tu salud. Lo que cambiamos es cuándo vas: con cita, no con miedo».
 - **Pieza:** D-SAL-04 (sin pieza para el clínico).
 - **Errores:** pedir al médico que «no le haga caso»; escribir sin permiso; olvidar los cribados por edad.
@@ -109,7 +109,7 @@ Los módulos (familia, sensaciones, EMDR, autocompasión, depresión) se inserta
 ### 4.7 ACT como núcleo alternativo
 
 - **De dónde viene:** terapia de aceptación y compromiso (Hayes); protocolo para ansiedad por la salud grave del grupo de Eilenberg (Aarhus). No se localizó un manual publicado de ese protocolo en inglés ni en castellano.
-- **Por qué funciona:** cambia la relación con los síntomas y la duda (aceptación, defusión) y orienta la conducta a los valores. La flexibilidad psicológica medió parte del cambio. Nivel: ECA de un solo grupo frente a lista de espera; **menos respaldo que la TCC**.
+- **Por qué funciona:** cambia la relación con los síntomas y la duda (aceptación, defusión) y orienta la conducta a los valores. La flexibilidad psicológica medió parte del cambio. Nivel: ECA de un solo grupo, en grupo frente a lista de espera (9 sesiones de 3 horas más refuerzo) y por internet frente a un foro activo; el formato individual es una adaptación; **menos respaldo que la TCC**.
 - **Cómo se hace:** 8-10 sesiones: desesperanza creativa sobre la búsqueda de certeza, defusión de «¿y si es cáncer?», observación del cuerpo sin evaluar, valores y acción comprometida; soltar comprobaciones como acción al servicio de los valores.
 - **Frase:** «Tu mente te ofrece "¿y si es grave?". ¿Puedes llevar ese pensamiento contigo y aun así ir a la cena de tu hija?».
 - **Pieza:** D-MOD-EE y A-MOD-EE.
@@ -142,7 +142,7 @@ Exposición interoceptiva (M-INT) remite al manual de pánico (pendiente); autoc
 - **Diagnóstico real tras el alta.** No es un fracaso. Se sigue el plan médico y, si reaparecen conductas desproporcionadas, se ofrece una sesión de refuerzo.
 - **Convicción fija.** Si tras varios experimentos la certeza sigue en 100 y no admite ninguna otra explicación, se coordina con psiquiatría un diferencial con trastorno delirante de tipo somático.
 - **Ideación suicida.** Puerta transversal de seguridad: pregunta directa, sin estratificar con escalas, plan de seguridad y 112 o 024.
-- **Carta al médico (modelo breve).** «Atiendo a [paciente] por ansiedad por la salud, con su permiso para escribirle. Trabajamos reduciendo comprobaciones y consultas no programadas. Nos ayudaría: un médico de referencia, visitas programadas cada [plazo], pruebas solo ante signos objetivos y comunicar los resultados una vez. Hemos pactado que consulte siempre ante [banderas rojas] y ante síntomas nuevos que duren más de [plazo]».
+- **Carta al médico (modelo breve).** «Atiendo a [paciente] por ansiedad por la salud, con su permiso para escribirle. Trabajamos reduciendo comprobaciones y consultas no programadas. Nos ayudaría: un médico de referencia, visitas programadas cada [plazo], pruebas y reevaluaciones según su criterio, evitando las que solo buscan certeza, y comunicar los resultados con claridad. Hemos pactado que consulte siempre ante [banderas rojas] y ante síntomas nuevos que duren más de [plazo], que vuelva cuando usted lo indique y que llame al 112 ante signos de ictus u otra urgencia».
 
 ## 7. Glosario y lecturas
 

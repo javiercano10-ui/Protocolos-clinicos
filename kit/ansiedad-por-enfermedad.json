@@ -1,6 +1,6 @@
 {
  "trastorno": "ansiedad_por_enfermedad",
- "version": "1",
+ "version": "1.1",
  "nombre": "Ansiedad por enfermedad (hipocondría)",
  "codigo": [
   "F45.2 (CIE-10)",
@@ -192,11 +192,14 @@
     "perdida_de_peso_no_buscada",
     "sangrado",
     "fiebre_persistente",
-    "deficit_neurologico",
     "sintoma_nuevo_progresivo_distinto_del_patron",
     "cambio_de_edad_o_riesgo_que_pide_revision"
    ],
-   "112": [
+   "lista_no_exhaustiva": true,
+   "112_sin_esperar": [
+    "perdida_brusca_fuerza_o_sensibilidad_un_lado",
+    "dificultad_brusca_hablar_o_entender",
+    "perdida_brusca_vision",
     "dolor_toracico_intenso",
     "dificultad_respiratoria_grave",
     "perdida_de_conciencia"
@@ -209,10 +212,11 @@
     "sintoma_nuevo_persiste_mas_del_plazo_pactado",
     "bandera_roja"
    ],
-   "accion": "una_consulta_al_medico_de_referencia_y_seguir_su_plan",
-   "no_repetir_pruebas_normales": true,
+   "accion": "consulta_inicial_y_seguimiento_que_indique_el_medico_volver_si_cambio_relevante_persiste_o_empeora_segun_plan_o_urgencia",
    "resto": "material_de_exposicion",
-   "plazo": "pactado_por_caso"
+   "plazo": "pactado_por_caso",
+   "se_evita": "pruebas_o_consultas_sin_indicacion_cuyo_unico_fin_es_certeza",
+   "pruebas": "segun_criterio_medico_historia_evolucion_riesgo_exploracion"
   },
   "controles_medicos_nunca_se_retiran": [
    "revisiones_y_cribados_recomendados",
@@ -279,7 +283,7 @@
      8,
      10
     ],
-    "respaldo": "ECA_un_grupo_controles_pasivos_menor_que_TCC",
+    "respaldo": "ECA_grupo_9x3h_frente_lista_espera_y_internet_frente_foro_activo_un_grupo_formato_individual_adaptado_menor_que_TCC",
     "equivalente_a_nucleo": false
    },
    {
@@ -358,9 +362,10 @@
     "refuerzos"
    ],
    "version_espanola": "Arnaez_Garcia-Soriano_Lopez-Santiago_Belloch_2019",
-   "puntuacion_espanola": "1_4_por_item_rango_18_72_corte_40.5_verificar",
+   "puntuacion_espanola": "1_4_por_item_rango_18_72_alfa_0.86_comunitaria_corte_40.5_cribado_frente_a_no_clinica_no_remision_traduccion_Caballo_2006",
    "no_comparar_formas_de_puntuar": true,
-   "rci_espanol": "no_disponible"
+   "rci_espanol": "no_disponible",
+   "licencia": "suplemento_original_permite_uso_sin_modificar_no_cubre_traduccion_ni_software"
   },
   "conducta_y_proceso": {
    "id": "A-SAL-SEM",
@@ -385,7 +390,8 @@
     "C2",
     "C1_si_carga_alta"
    ],
-   "cortes": "5_10_15_verificar_manual"
+   "cortes": "Kroenke_5_9_baja_10_14_moderada_>=15_alta_registrar_version_espanola",
+   "licencia": "permisos_amplios_PHQ_fuente_secundaria_CORC_sin_motivo_para_bloquear"
   },
   "depresion": {
    "id": "phq-9",
@@ -482,8 +488,8 @@
   },
   {
    "prioridad": 8,
-   "sintoma": "carga_somatica_alta_PHQ15_>=10",
-   "accion": "valorar_ACT_y_coordinacion"
+   "sintoma": "carga_somatica_PHQ15_>=10_al_menos_moderada_con_interferencia",
+   "accion": "revisar_valoracion_medica_formulacion_preferencias_valorar_ACT_por_encaje"
   },
   {
    "prioridad": 9,
@@ -562,7 +568,7 @@
   {
    "id": "M-AP",
    "indicacion": "consultas_pruebas_urgencias_repetidas_o_TSS",
-   "procedimiento": "carta_medico_referencia_visitas_programadas_pruebas_por_signos_objetivos",
+   "procedimiento": "carta_medico_referencia_visitas_programadas_pruebas_y_reevaluaciones_segun_criterio_medico_evitar_las_que_solo_buscan_certeza",
    "medida": {
     "id": [
      "consultas_y_urgencias_A-SAL-SEM"
@@ -709,13 +715,27 @@
  },
  "criterios": {
   "tipo": "convenciones_locales",
-  "respuesta": "conductas_a_la_mitad_o_menos_sin_sustitucion_con_preocupacion_y_conviccion_menores_y_si_hay_SHAI_reduccion_>=30pct_misma_forma",
+  "respuesta": "1_3_conductas_diana_con_unidad_y_linea_base_por_separado_a_la_mitad_o_menos_sin_sustitucion_preocupacion_y_conviccion_menores",
   "resultado_mixto": true,
   "escala": "sin_RCI_espanol_descriptiva",
   "remision_diagnostica": {
    "metodo": "entrevista",
    "mismo_sistema": true,
    "solo_si_completo_al_inicio": true
+  },
+  "excluir_del_exceso": [
+   "consultas_pruebas_y_autocontroles_indicados_aunque_no_programados"
+  ],
+  "tipo_evitador": "cumplimiento_de_cuidados_necesarios_y_objetivo_funcional_no_reducir_asistencia",
+  "shai": {
+   "informar": "cambio_absoluto_y_tendencia",
+   "porcentaje_descriptivo_forma_espanola": "100*(C0-actual)/(C0-18)_solo_si_C0>18_sin_imputar",
+   "obligatorio": false,
+   "no_es": [
+    "cambio_fiable",
+    "remision",
+    "umbral_validado"
+   ]
   }
  },
  "revision_sin_cambio": {
@@ -799,7 +819,7 @@
   }
  ],
  "grafico_paciente": [
-  "conductas_de_seguridad_por_semana"
+  "conductas_diana_por_separado"
  ],
  "publicacion_paciente": "tras_revision_clinico",
  "alertas": [

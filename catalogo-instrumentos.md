@@ -254,7 +254,7 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| SHAI-18 (Salkovskis 2002; versión española de Arnáez, García-Soriano, López-Santiago y Belloch, 2019) | Principal: C0, C1, alta y refuerzos | Sin licencia pública; pedir permiso a los autores del original y de la versión española | Papel solo con permiso; fuera de Trazo |
+| SHAI-18 (Salkovskis 2002; versión española de Arnáez, García-Soriano, López-Santiago y Belloch, 2019) | Principal: C0, C1, alta y refuerzos | El suplemento original permite usarlo sin modificaciones; no cubre por sí solo la traducción española ni el software: documentar cobertura y modalidad | Papel solo con permiso documentado; fuera de Trazo |
 | Whiteley-7/8; CSS-12; SSD-12; SSS-8; HAPYS | Opcionales (cibercondría, carga somática, por poderes) | No verificadas; descarga libre no es permiso para software | Papel solo con permiso |
 | PHQ-15 | Carga somática en C0 y alta | Libre total (Pfizer) | Global (ya en Trazo) |
 | WSAS | Funcionalidad | Copyright de Isaac Marks | Papel solo con permiso |

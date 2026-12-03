@@ -5,27 +5,116 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "Esto es para tu médico, no para el registro",
-  "aviso_riesgo": "- Si tienes dolor intenso en el pecho, mucha dificultad para respirar, pérdida de fuerza o del habla, o te has desmayado: **112** ahora.\n- Si es una de las señales que acordamos (pérdida de peso sin buscarla, sangrado, fiebre que no se va, un síntoma nuevo que dura más del plazo pactado o que va a más): **pide cita con tu médico de referencia** y sigue lo que te diga. Ir por esto no es un fallo del tratamiento.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa en la última semana. Apunta los números de forma aproximada; no hace falta exactitud. Nos sirve para ver juntos cómo cambian las comprobaciones, no es un examen.\n- Si notas una de las señales que acordamos llevar al médico, márcala abajo y pide cita: eso no se trabaja con ejercicios.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- **112 ahora, sin esperar:** pérdida brusca de fuerza o de sensibilidad en un lado del cuerpo, dificultad brusca para hablar o entender, pérdida brusca de visión, dolor intenso en el pecho, mucha dificultad para respirar o desmayo.\n- Si es una de las señales que acordamos (pérdida de peso sin buscarla, sangrado, fiebre que no se va, un síntoma nuevo que dura más del plazo pactado o que va a más): **pide cita con tu médico de referencia** y sigue lo que te diga, también si te pide volver. Ir por esto no es un fallo del tratamiento.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa en la última semana. Apunta los números de forma aproximada; no hace falta exactitud. Nos sirve para ver juntos cómo cambian las comprobaciones, no es un examen. Cada una se mira por separado.\n- Si notas una de las señales que acordamos llevar al médico, márcala abajo y pide cita: eso no se trabaja con ejercicios.\n- Este registro no lo revisa nadie entre sesiones.",
   "campos": [
-   {"id": "fecha", "etiqueta": "Semana del", "tipo": "fecha"},
-   {"id": "chequeos", "etiqueta": "Veces al día, de media, que me revisé el cuerpo (tocarme, mirarme, tomarme el pulso o la tensión, apps)", "corta": "Chequeos al día", "tipo": "numero", "min": 0},
-   {"id": "reafirmacion", "etiqueta": "Veces en la semana que pregunté a alguien si estaba bien o que me tranquilizara", "corta": "Reafirmación", "tipo": "numero", "min": 0},
-   {"id": "busqueda_min", "etiqueta": "Minutos al día, de media, buscando síntomas o enfermedades en internet", "corta": "Búsqueda (min/día)", "tipo": "numero", "min": 0},
-   {"id": "consultas", "etiqueta": "Consultas médicas, urgencias o pruebas que pedí esta semana sin que estuvieran programadas", "corta": "Consultas extra", "tipo": "numero", "min": 0},
-   {"id": "evite", "etiqueta": "¿Evité algo por miedo a enterarme de que estoy enfermo (médico, revisión, noticias, hospital)?", "corta": "Evité", "tipo": "si_no"},
-   {"id": "preocupacion", "etiqueta": "Preocupación por mi salud en el peor momento", "corta": "Preocupación", "tipo": "escala", "min": 0, "max": 10},
-   {"id": "conviccion", "etiqueta": "Cuánto creo ahora que tengo una enfermedad grave", "corta": "Convicción", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
-   {"id": "senal_medico", "etiqueta": "¿He notado alguna de las señales que acordamos llevar al médico?", "corta": "Señal para el médico", "tipo": "opcion", "opciones": ["No", "Sí, y ya he pedido cita", "Sí, y aún no he pedido cita"], "riesgo": {"opciones": ["Sí, y ya he pedido cita", "Sí, y aún no he pedido cita"]}},
-   {"id": "nota", "etiqueta": "Algo que quiera contar", "tipo": "texto"}
+   {
+    "id": "fecha",
+    "etiqueta": "Semana del",
+    "tipo": "fecha"
+   },
+   {
+    "id": "chequeos",
+    "etiqueta": "Veces al día, de media, que me revisé el cuerpo (tocarme, mirarme, tomarme el pulso o la tensión, apps)",
+    "corta": "Chequeos al día",
+    "tipo": "numero",
+    "min": 0
+   },
+   {
+    "id": "reafirmacion",
+    "etiqueta": "Veces en la semana que pregunté a alguien si estaba bien o que me tranquilizara",
+    "corta": "Reafirmación",
+    "tipo": "numero",
+    "min": 0
+   },
+   {
+    "id": "busqueda_min",
+    "etiqueta": "Minutos al día, de media, buscando síntomas o enfermedades en internet",
+    "corta": "Búsqueda (min/día)",
+    "tipo": "numero",
+    "min": 0
+   },
+   {
+    "id": "consultas",
+    "etiqueta": "Consultas, urgencias o pruebas que pedí esta semana solo para quedarme tranquilo (no cuentes las que te indicó tu médico ni las urgencias necesarias)",
+    "corta": "Consultas para tranquilizarme",
+    "tipo": "numero",
+    "min": 0
+   },
+   {
+    "id": "evite",
+    "etiqueta": "¿Evité algo por miedo a enterarme de que estoy enfermo (médico, revisión, noticias, hospital)?",
+    "corta": "Evité",
+    "tipo": "si_no"
+   },
+   {
+    "id": "preocupacion",
+    "etiqueta": "Preocupación por mi salud en el peor momento",
+    "corta": "Preocupación",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "conviccion",
+    "etiqueta": "Cuánto creo ahora que tengo una enfermedad grave",
+    "corta": "Convicción",
+    "tipo": "escala",
+    "min": 0,
+    "max": 100,
+    "paso": 10
+   },
+   {
+    "id": "senal_medico",
+    "etiqueta": "¿He notado alguna de las señales que acordamos llevar al médico?",
+    "corta": "Señal para el médico",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Sí, y ya he pedido cita",
+     "Sí, y aún no he pedido cita"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, y ya he pedido cita",
+      "Sí, y aún no he pedido cita"
+     ]
+    }
+   },
+   {
+    "id": "nota",
+    "etiqueta": "Algo que quiera contar",
+    "tipo": "texto"
+   }
   ],
-  "metricas_extra": [{"id": "pct_evitacion", "tipo": "proporcion_si", "campo": "evite"}],
+  "metricas_extra": [
+   {
+    "id": "pct_evitacion",
+    "tipo": "proporcion_si",
+    "campo": "evite"
+   }
+  ],
   "mostrar": [
-   {"metrica": "entradas", "etiqueta": "Semanas registradas"},
-   {"metrica": "chequeos_media", "etiqueta": "Chequeos al día (media)"},
-   {"metrica": "reafirmacion_media", "etiqueta": "Peticiones de reafirmación por semana"},
-   {"metrica": "busqueda_min_media", "etiqueta": "Minutos de búsqueda al día"},
-   {"metrica": "conviccion_media", "etiqueta": "Convicción media"}
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas registradas"
+   },
+   {
+    "metrica": "chequeos_media",
+    "etiqueta": "Chequeos al día (media)"
+   },
+   {
+    "metrica": "reafirmacion_media",
+    "etiqueta": "Peticiones de reafirmación por semana"
+   },
+   {
+    "metrica": "busqueda_min_media",
+    "etiqueta": "Minutos de búsqueda al día"
+   },
+   {
+    "metrica": "conviccion_media",
+    "etiqueta": "Convicción media"
+   }
   ]
  },
  "A-SAL-CIRC": {
@@ -34,14 +123,58 @@
   "modo": "ficha",
   "intro": "Elige una vez reciente en la que te preocupó tu salud. Rellena lo que puedas; no tiene que quedar perfecto. Nos sirve para ver qué mantiene la preocupación.",
   "campos": [
-   {"id": "desencadenante", "etiqueta": "Qué pasó primero (una sensación, algo que vi o leí, algo que le pasó a otra persona)", "tipo": "texto_largo"},
-   {"id": "interpretacion", "etiqueta": "Qué pensé que significaba", "tipo": "texto_largo"},
-   {"id": "conviccion", "etiqueta": "Cuánto me lo creí en ese momento", "tipo": "escala", "min": 0, "max": 100, "paso": 10},
-   {"id": "sensaciones", "etiqueta": "Qué sentí en el cuerpo y en el ánimo", "tipo": "texto_largo"},
-   {"id": "conductas", "etiqueta": "Qué hice para comprobarlo o calmarme", "tipo": "multiple", "opciones": ["Revisarme el cuerpo", "Buscar en internet", "Preguntar a alguien", "Ir al médico o a urgencias", "Pedir una prueba", "Evitar pensar en ello o enterarme", "Otra"]},
-   {"id": "corto_plazo", "etiqueta": "Qué pasó justo después", "tipo": "texto_largo"},
-   {"id": "largo_plazo", "etiqueta": "Qué pasó con la duda horas o días después", "tipo": "texto_largo"},
-   {"id": "coste", "etiqueta": "Lo que me está costando esta preocupación", "tipo": "texto_largo"}
+   {
+    "id": "desencadenante",
+    "etiqueta": "Qué pasó primero (una sensación, algo que vi o leí, algo que le pasó a otra persona)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "interpretacion",
+    "etiqueta": "Qué pensé que significaba",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "conviccion",
+    "etiqueta": "Cuánto me lo creí en ese momento",
+    "tipo": "escala",
+    "min": 0,
+    "max": 100,
+    "paso": 10
+   },
+   {
+    "id": "sensaciones",
+    "etiqueta": "Qué sentí en el cuerpo y en el ánimo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "conductas",
+    "etiqueta": "Qué hice para comprobarlo o calmarme",
+    "tipo": "multiple",
+    "opciones": [
+     "Revisarme el cuerpo",
+     "Buscar en internet",
+     "Preguntar a alguien",
+     "Ir al médico o a urgencias",
+     "Pedir una prueba",
+     "Evitar pensar en ello o enterarme",
+     "Otra"
+    ]
+   },
+   {
+    "id": "corto_plazo",
+    "etiqueta": "Qué pasó justo después",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "largo_plazo",
+    "etiqueta": "Qué pasó con la duda horas o días después",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "coste",
+    "etiqueta": "Lo que me está costando esta preocupación",
+    "tipo": "texto_largo"
+   }
   ]
  },
  "A-SAL-PREV": {
@@ -50,13 +183,41 @@
   "modo": "ficha",
   "intro": "La preocupación por la salud puede volver en momentos difíciles (una enfermedad cercana, una noticia, un síntoma nuevo). No significa empezar de cero. Este plan te ayuda a reconocerlo pronto y a cuidarte de verdad.",
   "campos": [
-   {"id": "aprendido", "etiqueta": "Lo que he aprendido sobre mi preocupación", "tipo": "texto_largo"},
-   {"id": "senales", "etiqueta": "Mis señales de aviso (por ejemplo, volver a buscar cada día o a revisarme)", "tipo": "texto_largo"},
-   {"id": "detonantes", "etiqueta": "Momentos en los que puede volver", "tipo": "texto_largo"},
-   {"id": "regla", "etiqueta": "Mi regla para síntomas nuevos (cuándo voy al médico y qué hago después)", "tipo": "texto_largo"},
-   {"id": "si_vuelve", "etiqueta": "Qué haré si vuelvo a comprobar", "tipo": "texto_largo"},
-   {"id": "revisiones", "etiqueta": "Revisiones médicas que me tocan y cuándo", "tipo": "texto_largo"},
-   {"id": "como_volver", "etiqueta": "Cuándo pediré una sesión de refuerzo", "tipo": "texto_largo"}
+   {
+    "id": "aprendido",
+    "etiqueta": "Lo que he aprendido sobre mi preocupación",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (por ejemplo, volver a buscar cada día o a revisarme)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "detonantes",
+    "etiqueta": "Momentos en los que puede volver",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "regla",
+    "etiqueta": "Mi regla para síntomas nuevos (cuándo voy al médico y qué hago después)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "si_vuelve",
+    "etiqueta": "Qué haré si vuelvo a comprobar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "revisiones",
+    "etiqueta": "Revisiones médicas que me tocan y cuándo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "como_volver",
+    "etiqueta": "Cuándo pediré una sesión de refuerzo",
+    "tipo": "texto_largo"
+   }
   ]
  }
 }

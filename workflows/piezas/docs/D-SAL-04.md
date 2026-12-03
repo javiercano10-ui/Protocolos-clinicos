@@ -10,9 +10,10 @@ Lo ideal es tener **un solo médico de referencia**, normalmente tu médico de f
 
 La escribiremos juntos en sesión y, si es posible, con tu médico. Suele decir algo así:
 
-- Hay señales que **van siempre al médico**: pérdida de peso sin buscarla, sangrado, fiebre que no se va, pérdida de fuerza, del habla o de la visión, o un síntoma nuevo que va a más.
-- Ante **dolor intenso en el pecho, mucha dificultad para respirar o pérdida de conciencia**, llama al **112**.
-- Un síntoma nuevo que dura más del plazo que acordemos va **una vez** a tu médico. Después se sigue su plan, sin repetir pruebas que ya salieron bien.
+- Llama al **112 sin esperar** al plazo acordado ni a la próxima sesión ante: **pérdida brusca de fuerza o de sensibilidad en un lado del cuerpo, dificultad brusca para hablar o entender, pérdida brusca de visión, dolor intenso en el pecho, mucha dificultad para respirar o pérdida de conciencia**.
+- Hay señales que **van siempre al médico**: pérdida de peso sin buscarla, sangrado, fiebre que no se va, o un síntoma nuevo que va a más. La lista no es completa: ante la duda sobre algo nuevo, consulta.
+- Un síntoma nuevo que dura más del plazo que acordemos va a tu médico. Él decide qué pruebas y qué seguimiento hacen falta, y tú sigues su plan. Vuelve si aparece un cambio importante, si sigue o empeora según lo que te dijo, o si es urgente.
+- Lo que intentamos evitar son las consultas y pruebas que solo buscan quedarte tranquilo.
 - Lo demás (sensaciones que ya conoces, dudas que vuelven) lo trabajamos en terapia.
 
 ## Si evitas ir al médico
