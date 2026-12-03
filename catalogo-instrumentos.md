@@ -64,7 +64,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Narcisista | PNI o PNI-B | Libre para investigación probable | Verificar con Pincus | Verificar | Verificar |
 | Tricotilomanía | MGH-HPS | Libre probable | Verificar | Verificar | Verificar |
 | Excoriación | SPS-R | Libre probable | Verificar | Verificar | Verificar |
-| Adaptativo | ADNM-8 / ADNM-20 | Libre probable | Verificar | Verificar | Verificar |
+| Adaptativo | Medidas propias, PHQ-9 y GAD-7; ADNM-20 en español solo en papel con permiso de sus autores | ADNM-20: el documento original no indica licencia; formulario español en el material adicional de Quero 2024 | Parcial (muestra no clínica) | No, hasta tener permiso | Con permiso |
 | Ansiedad por enfermedad | Índice de Whiteley o SHAI | Libre probable | Verificar | Verificar | Verificar |
 | Juego | PGSI | Libre probable | Verificar | Verificar | Verificar |
 | Insomnio | ISI (o diario de sueño propio) | Con licencia (Mapi; uso clínico individual gratis con permiso) | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
