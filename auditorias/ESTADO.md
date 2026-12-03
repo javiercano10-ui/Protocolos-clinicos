@@ -11,7 +11,7 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 5. **Un commit que no toca `protocolos/NN-*.md` ni `kit/*.json` no abre auditoría.** Eso incluye workflows, manuales, hoja de ruta, catálogo y formación, aunque sean del mismo protocolo.
 6. **Solo se reabre un protocolo cerrado si Javier lo pide en esta tabla**, con una versión mayor (por ejemplo, v2) por un cambio sustancial de población, núcleo o alcance.
 
-## Tabla de estado (actualizada el 02-12-2026)
+## Tabla de estado (actualizada el 03-12-2026)
 
 | Protocolo | Versión vigente | SHA a auditar | Auditoría inicial | Reevaluación focal | Estado |
 |---|---|---|---|---|---|
@@ -20,10 +20,10 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 | TEPT | 1.1 | — | #12 | #16 (SHA `422dd15`, 7,5/10) | **Cerrado** tras dos rondas. El residuo C4 del Kit se ha corregido después, sin pedir otra ronda |
 | TAG | 1.1 | — | #13 (SHA `6d077c0`) | #17 (SHA `422dd15`, solo H7) | **Cerrado.** Las correcciones de H1–H6 están en `a0030dffb724d4b1cde07592fcc845ccb2b2354f`, sin verificación externa. No se pide tercera ronda |
 | Ansiedad social | 1.1 | — | #18 (SHA `9bfdcc1`, 7,3/10) | #19 (SHA `4e52cca`, 8,0/10) | **Cerrado** tras dos rondas. El residuo H03 (descripción del workflow de ACT) se corrigió después, sin pedir otra ronda |
-| Agorafobia | 1.1 | `b6e42020fef1aaa0990d11823eba543d515291aa` | #20 (SHA `1f59337`, 7,6/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #20, sobre el SHA indicado |
-| Fobia específica | 1 | `2d7ee1551222e9635dfbb48ffc8a24fad59f4304` | — | — | **Listo para auditoría inicial.** Ciclo completo subido de una vez: protocolo, Kit, workflow con piezas y manual |
-| Ansiedad por enfermedad | 1.1 | `86d5ef41d36d97a6444416d64d569b52cb17d45c` | #23 (SHA `7c39405`, 7,9/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #23, sobre el SHA indicado |
-| Insomnio | 1.1 | `b83cde800d26a93452a32bb21a330bb987cc2c0a` | #24 (SHA `08f553a`, 7,9/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #24, sobre el SHA indicado. H01 corrige el cálculo de eficiencia del motor común (cambia la carga de todos los workflows) |
+| Agorafobia | 1.1 | — | #20 (SHA `1f59337`, 7,6/10) | #21 (SHA `b6e4202`, 8,0/10) | **Cerrado** tras dos rondas. Los residuos de H01, H02, H03 y H05 se corrigieron después en `c115dea`, sin pedir otra ronda |
+| Fobia específica | 1.1 | `c115deabeda26407eac7c2404653f14db2f6655a` | #22 (SHA `2d7ee15`, 7,7/10) | Pendiente | **Listo para reevaluación focal** de H01–H06 de #22, sobre el SHA indicado |
+| Ansiedad por enfermedad | 1.1 | `86d5ef41d36d97a6444416d64d569b52cb17d45c` | #23 (SHA `7c39405`, 7,9/10) | #26 en curso | **Listo para reevaluación focal** de H01–H06 de #23, sobre el SHA indicado |
+| Insomnio | 1.1 | `b83cde800d26a93452a32bb21a330bb987cc2c0a` | #24 (SHA `08f553a`, 7,9/10) | #25 en curso | **Listo para reevaluación focal** de H01–H06 de #24, sobre el SHA indicado. H01 corrige el cálculo de eficiencia del motor común (cambia la carga de todos los workflows) |
 | Pánico, TOC, distimia, TLP, narcisista y anorexia | — | — | #1–#9 | — | Sin revisión pendiente. No auditar salvo que esta tabla lo pida |
 
 Nota: la auditoría inicial de ansiedad social (#18) se hizo sobre `9bfdcc1`, cuando este archivo lo marcaba «En construcción». Sus hallazgos se han aplicado igualmente. **Recordatorio: comprobar este archivo antes de abrir cualquier revisión.** La auditoría inicial de agorafobia (#20) también se hizo sobre un corte «En construcción» (`1f59337`).
