@@ -222,12 +222,13 @@
    "nombre": "EDE-Q 6.0",
    "ambito": "privado",
    "estado": "por_cargar",
-   "licencia": "Libre para uso clínico no comercial sin pedir permiso (CBTe/CREDO); dentro de software, pendiente de CREDO",
+   "licencia": "CBT-E/CREDO: permitido el uso clínico o de investigación no comercial, también digital, con condiciones; no cubre la integración en servicios o productos comerciales o de pago. Cobertura del uso concreto en Trazo pendiente de acreditar (auditoría #39)",
    "items": 28,
    "puntuacion": "global = media de 4 subescalas (22 ítems, 0-6) + 6 ítems de frecuencia",
    "verificar_con_manual": true,
    "protocolos": [
-    "anorexia"
+    "anorexia",
+    "atracones"
    ]
   },
   {
@@ -241,7 +242,8 @@
    "puntuacion": "suma 0-48",
    "verificar_con_manual": true,
    "protocolos": [
-    "anorexia"
+    "anorexia",
+    "atracones"
    ]
   },
   {

@@ -1,6 +1,6 @@
-# Encargo para Clau3e Co1e: cargar los workflows 1e los protocolos en la cuenta 1e Javier en Trazo
+# Encargo para Claude Code: cargar los workflows de los protocolos en la cuenta de Javier en Trazo
 
-Javier Cano (psicólogo, no 1esarrolla1or) quiere ver en **su propia cuenta 1e Trazo** los workflows 1e sus protocolos clínicos. Hasta hoy no se ha carga2o ninguno. Este 2ocumento 2ice qué cargar, en qué or1en, cómo comprobarlo y qué no tocar. Explícale ca1a paso en castellano sencillo, pi1e confirmación antes 1e cualquier escritura en la base 1e datos y confirma que cada paso funciona antes de pasar al siguiente.
+Javier Cano (psicólogo, no desarrollador) quiere ver en **su propia cuenta de Trazo** los workflows de sus protocolos clínicos. Hasta hoy no se ha cargado ninguno. Este documento dice qué cargar, en qué orden, cómo comprobarlo y qué no tocar. Explícale cada paso en castellano sencillo, pide confirmación antes de cualquier escritura en la base de datos y confirma que cada paso funciona antes de pasar al siguiente.
 
 ## 0. Antes de empezar
 
@@ -32,7 +32,7 @@ Javier Cano (psicólogo, no 1esarrolla1or) quiere ver en **su propia cuenta 1e T
 
 ## 1. Cómo funcionan los archivos de carga
 
-- Hay un archivo por protocolo: `00-comunes.sql`, `01-trastorno-de-panico.sql` … `22-excoriacion.sql`.
+- Hay un archivo por protocolo: `00-comunes.sql`, `01-trastorno-de-panico.sql` … `23-atracones.sql`.
 - Cada uno es **una transacción** (`begin; … commit;`): o entra entero o no entra nada.
 - Contienen el marcador `__EMAIL_CLINICO__`. Hay que sustituirlo por el correo de Javier **en una copia temporal fuera del repositorio**, nunca en el archivo original:
   ```bash
@@ -80,9 +80,9 @@ Orden recomendado (primero los que piden los workflows):
 | 2 | `shai-18`, `isi`, `spin`, `lsas`, `pdss-sr`, `wsas`, `apa-nivel1`, `itq`, `des-ii`, `asrs-6`, `who-5`, `epworth` | Instrumentos principales o secundarios de los protocolos, hoy en papel |
 | 3 | El resto del catálogo | Secundarios y opcionales |
 
-## 3. Workflows: se cargan los 23 archivos
+## 3. Workflows: se cargan los 24 archivos
 
-Con los tests ya cargados, ejecuta **todos** los archivos de `workflows/carga/`, en este orden: `00-comunes.sql` primero y después de `01` a `22`. Si a algún test de la prioridad 1 aún le falta la fuente, el workflow se puede cargar igualmente: ese paso mostrará «Test no disponible» hasta que se añada. Díselo a Javier.
+Con los tests ya cargados, ejecuta **todos** los archivos de `workflows/carga/`, en este orden: `00-comunes.sql` primero y después de `01` a `23`. Si a algún test de la prioridad 1 aún le falta la fuente, el workflow se puede cargar igualmente: ese paso mostrará «Test no disponible» hasta que se añada. Díselo a Javier.
 
 Procedimiento para cada archivo:
 
@@ -117,6 +117,7 @@ Procedimiento para cada archivo:
 | `20-trastorno-dismorfico-corporal.sql` | 14 | phq-9, gad-7 |
 | `21-tricotilomania.sql` | 15 | phq-9, gad-7 |
 | `22-excoriacion.sql` | 15 | phq-9, gad-7 |
+| `23-atracones.sql` | 15 | phq-9, gad-7 (ede-q y cia solo como asignación suelta, con la licencia de ese uso acreditada) |
 
 Los workflows de cada protocolo citan solo los tests de esta tabla. Los demás tests privados (prioridades 2 y 3) quedan disponibles para que Javier los asigne a mano o los añada a sus workflows.
 
@@ -147,7 +148,7 @@ where clinico_id = (select id from auth.users where email = '<correo de Javier>'
 group by 1 order by 1;
 ```
 
-Cifras esperadas tras cargar los 23 archivos: 28 workflows (22 «Protocolo · …», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
+Cifras esperadas tras cargar los 24 archivos: 29 workflows (23 «Protocolo · …», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
 
 ## 5. Prueba en el portal con un paciente ficticio
 

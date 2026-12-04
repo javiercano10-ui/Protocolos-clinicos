@@ -59,6 +59,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno dismórfico corporal ([enlace](https://claude.ai/artifact/F9KMu1B98rEZbmTUwViUYA); en el repositorio, `manuales/20-trastorno-dismorfico-corporal.md`)
 - [x] Manual del protocolo de tricotilomanía ([enlace](https://claude.ai/artifact/2Z6qxHTjETCVuV6YfRDkVz); en el repositorio, `manuales/21-tricotilomania.md`)
 - [x] Manual del protocolo de trastorno de excoriación ([enlace](https://claude.ai/artifact/9TfY3fL5FFPKweLQmz5gja); en el repositorio, `manuales/22-excoriacion.md`)
+- [x] Manual del protocolo de trastorno por atracón ([enlace](https://claude.ai/artifact/7fR9zptGd652iLg488Jtbk); en el repositorio, `manuales/23-atracones.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -257,6 +258,15 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Asplund 2025, ensayo de referencia de terapia conductual con aceptación para la excoriación
 - [ ] Grant, Stein, Woods y Keuthen (eds.), *Trichotillomania, Skin Picking, and Other Body-Focused Repetitive Behaviors* (American Psychiatric Publishing, 2012) (verificar)
 - [ ] Consenso de la TLC Foundation for BFRBs (2016), ya en la lista de tricotilomanía
+
+### Trastorno por atracón
+
+- [x] Manual del protocolo de trastorno por atracón (formación propia)
+- [ ] Fairburn, *Cognitive Behavior Therapy and Eating Disorders* (Guilford, 2008) (traducción española por verificar)
+- [ ] Fairburn, *Overcoming Binge Eating* (2.ª ed., Guilford, 2013) (edición española por verificar)
+- [ ] NICE NG69 y guía de la APA de 2023, apartados de trastorno por atracón
+- [ ] Formación en línea de TCC-E de CREDO (existencia y requisitos por verificar); ninguna guía revisada exige acreditación para aplicar la TCC
+- [ ] Safer, Telch y Chen, *Dialectical Behavior Therapy for Binge Eating and Bulimia* (Guilford, 2009), para el módulo M-REG (traducción por verificar)
 
 ## Formación transversal de los módulos compartidos
 

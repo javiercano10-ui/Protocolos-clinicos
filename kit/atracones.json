@@ -1,12 +1,12 @@
 {
  "trastorno": "atracones",
- "version": "1",
+ "version": "1.1",
  "nombre": "Trastorno por atracón",
  "codigo": [
   "6B82 (CIE-11)",
   "trastorno_por_atracon_DSM-5-TR"
  ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_fuentes_secundarias_no_del_original",
+ "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_fuentes_secundarias_no_del_original; auditoria_inicial_39_aplicada_2026-12-04",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
@@ -58,13 +58,14 @@
   "sin_perdida_de_control": "fuera",
   "criterios": {
    "referencia": "DSM-5-TR_o_CIE-11_anotar_el_sistema_usado",
-   "CIE-11": "admite_atracones_subjetivos_texto_primario_pendiente_de_cotejar",
-   "DSM-5-TR": "gran_cantidad_al_menos_1_por_semana_3_meses_gravedad_por_episodios_texto_primario_pendiente_de_cotejar",
-   "verificados_en_fuente": false
+   "CIE-11": "traduccion_espanola_autorizada_2026_6B82_pp_343_345_admite_episodios_subjetivos_y_no_exige_obesidad_duracion_pendiente_de_cotejar_con_el_ingles",
+   "DSM-5-TR": "texto_primario_no_cotejado",
+   "verificados_en_fuente": "solo_CIE-11_en_traduccion"
   },
   "comorbilidad": "primero_el_cuadro_mas_grave",
   "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "subumbral_no_convierte_criterios_en_cumplidos": true
+  "subumbral_no_convierte_criterios_en_cumplidos": true,
+  "consentimiento_subumbral": "decir_que_los_ensayos_se_hicieron_con_el_cuadro_completo"
  },
  "precedencia": {
   "sobre": "catalogo_instrumentos",
@@ -129,7 +130,8 @@
   "valoracion_medica_inicial": {
    "pedir_a": "atencion_primaria_por_escrito",
    "contenido": "valoracion_fisica_y_analitica_la_indica_el_medico_APA_hemograma_y_perfil_metabolico",
-   "bloquea_el_inicio": false
+   "bloquea_el_inicio": false,
+   "nota": "electrolitos_o_ECG_segun_riesgo_los_valora_el_medico; sin_alarma_se_puede_empezar_mientras_llega; con_riesgo_no_se_retrasa"
   },
   "senales_de_alarma": {
    "urgencias_sin_esperar": [
@@ -164,8 +166,8 @@
   },
   "medicacion": {
    "decide": "medico",
-   "evidencia": "modesta",
-   "lisdexanfetamina": "ficha_tecnica_espanola_solo_TDAH_uso_fuera_de_ficha",
+   "evidencia": "limitada",
+   "lisdexanfetamina": "ficha_tecnica_espanola_consultada_solo_TDAH_uso_fuera_de_ficha_lo_decide_un_medico_no_es_contraindicacion_por_si_mismo",
    "antidepresivos": "apoyo_modesto",
    "NICE": "no_como_unico_tratamiento",
    "psicologo": "informa_y_deriva_no_recomienda"
@@ -182,14 +184,24 @@
    "malestar_intenso_con_imagen_corporal",
    "ideacion_nueva_o_mas_intensa",
    "abandono_tras_recaida"
-  ]
+  ],
+  "tres_salidas": {
+   "1_urgencia_o_riesgo_inmediato": "112_urgencias_o_mismo_dia_segun_gravedad_la_gravedad_clinica_manda_sobre_cualquier_lista",
+   "2_valoracion_medica_diferencial_y_coordinacion": "compensaciones_insulina_farmacos_perdida_rapida_de_peso_duda_diagnostica_antes_de_decidir_mas_sesiones",
+   "3_intensificacion_psicologica": "solo_si_el_encaje_sigue_siendo_este_protocolo",
+   "aplican_en": [
+    "nucleo",
+    "ruta_breve",
+    "seguimiento"
+   ]
+  }
  },
  "nucleo": {
   "por_defecto": "TCC_centrada_en_el_trastorno_alimentario_individual_presencial_manuales_de_Fairburn",
   "ruta_breve": "autoayuda_guiada_basada_en_TCC_4_a_9_contactos_de_20_30_min_en_16_semanas_con_materiales_propios",
-  "ruta_breve_cuando": "preferencia_y_perfil_favorable_autoestima_conservada_psicopatologia_moderada_sin_comorbilidad_grave_ni_riesgo",
-  "ruta_breve_escalada": "semana_4_reduccion_menor_del_65_por_ciento_o_senal_de_seguridad_pasar_al_nucleo",
-  "ruta_breve_nota": "sin_edicion_espanola_verificada_del_libro_de_referencia_materiales_propios_son_adaptacion_local",
+  "ruta_breve_cuando": "preferencia_sin_comorbilidad_grave_ni_riesgo; autoestima_y_gravedad_son_factores_de_formulacion_no_asignadores_automaticos",
+  "ruta_breve_escalada": "semana_4_decision_compartida_segun_episodios_comida_regular_adherencia_funcion_y_preferencia_sin_umbral_automatico",
+  "ruta_breve_nota": "materiales_propios_que_siguen_el_orden_de_programas_reconocidos_adaptacion_local_declarada_la_evidencia_de_los_ensayos_no_se_le_atribuye_tal_cual; sin_materiales_no_se_ofrece",
   "por_que": [
    "tratamiento_psicologico_mejor_estudiado_y_recomendado_por_NICE_APA_y_S3",
    "encaje_con_la_formacion_del_clinico",
@@ -197,8 +209,8 @@
   ],
   "limites": [
    "efectos_grandes_solo_frente_a_controles_inactivos",
-   "frente_a_activos_diferencias_pequenas_o_nulas",
-   "NICE_solo_un_estudio_de_TCC_individual_tercer_lugar_por_falta_de_datos_y_coste",
+   "frente_a_activos_diferencias_pequenas_o_no_halladas_no_demuestra_equivalencia",
+   "NICE_la_situa_tercera_y_la_ofrece_si_el_grupo_no_esta_disponible_o_se_rechaza",
    "sin_desmantelamiento"
   ],
   "componentes": [
@@ -225,7 +237,8 @@
    },
    {
     "id": "alternativas_a_los_atracones",
-    "fase": 1
+    "fase": 1,
+    "regla": "nunca_para_aplazar_una_comida_necesaria"
    },
    {
     "id": "restriccion_y_reglas_dieteticas",
@@ -249,13 +262,25 @@
    "NICE_NG69": "autoayuda_guiada_4_9_sesiones_20_min_16_semanas; grupo_16_sesiones_90_min; individual_16_20_sesiones",
    "APA_2023": "TCC_o_terapia_interpersonal_individual_o_grupo_1C",
    "Hilbert_2019": "metaanalisis_efectos_grandes_frente_a_inactivos_calidad_muy_baja_resumen",
-   "Grilo_2011": "TCC_vs_perdida_de_peso_conductual_vs_secuencia_remision_ITT_12_meses_51_36_40_por_ciento_resumen",
-   "Wilson_2010": "205_personas_TIP_vs_autoayuda_guiada_vs_perdida_de_peso_a_2_anos_mejor_TIP_y_autoayuda_moderadores_autoestima_baja_y_psicopatologia_alta",
+   "Grilo_2011": "tres_tratamientos_en_grupo_adultos_con_obesidad_TCC_vs_perdida_de_peso_conductual_vs_secuencia_remision_ITT_12_meses_51_36_40_por_ciento_resumen",
+   "Wilson_2010": "205_personas_TIP_vs_autoayuda_guiada_vs_perdida_de_peso_a_2_anos_mejor_TIP_y_autoayuda_moderadores_exploratorios",
    "Wilfley_2002": "162_personas_TCC_grupo_vs_TIP_grupo_parecidos_fuente_secundaria",
-   "Grilo_2012": "respuesta_rapida_57_por_ciento_en_TCC_los_no_respondedores_evolucionan_de_forma_comparable"
+   "Grilo_2012": "respuesta_rapida_70_por_ciento_prediccion_no_prueba_de_escalada_en_TCC_los_no_respondedores_evolucionan_de_forma_comparable",
+   "Hilbert_2015": "no_prueba_estrategia_de_escalada_ROC_propia_no_significativa",
+   "van_Beers_2025": "187_adultos_un_centro_neerlandes_videollamada_autoayuda_guiada_estructurada_no_inferior_a_TCC_individual_al_final_y_20_semanas_no_valida_materiales_locales"
   },
   "secuencia_local": "cadencia_semanal_del_primer_mes_dos_revisiones_materiales_propios_y_controles_son_adaptacion_local",
-  "es": "diseno_operativo_no_manual_validado"
+  "es": "diseno_operativo_no_manual_validado",
+  "ruta_breve_materiales": [
+   "D-ATR-01",
+   "D-ATR-02",
+   "D-ATR-03",
+   "D-ATR-04",
+   "D-ATR-05",
+   "A-ATR-SEM",
+   "A-ATR-REG"
+  ],
+  "ruta_breve_seguridad": "una_senal_de_seguridad_sigue_las_tres_salidas_no_lleva_al_nucleo"
  },
  "no_se_ofrecen": {
   "terapia_interpersonal": "respaldo_comparable_se_deriva_clinico_no_formado",
@@ -320,7 +345,7 @@
  "farmaco": {
   "decide": "medico",
   "evidencia": "modesta",
-  "lisdexanfetamina": "efecto_pequeno_frente_a_placebo_fuera_de_ficha_en_Espana",
+  "lisdexanfetamina": "Hilbert_2019_efecto_medio_en_episodios_y_abstinencia_en_su_analisis_especifico_el_conjunto_de_farmacos_pequeno; fuera_de_ficha_en_Espana; no_es_recomendacion",
   "antidepresivos": "apoyo_modesto",
   "semaglutida": "ensayo_de_120_personas_solo_18_con_atracon_fuente_secundaria_preliminar",
   "topiramato": "sin_verificar",
@@ -363,11 +388,15 @@
     "C3",
     "seguimientos"
    ],
-   "version_en_espanol": "Pelaez-Fernandez_2012_1543_estudiantes_12_21_anos; Villarroel_2011_708_universitarias_fuente_secundaria",
-   "muestra_clinica_espanola_con_atracon": "no",
+   "version_en_espanol": "antecedentes_indirectos_Pelaez-Fernandez_2012_1543_estudiantes_12_21_anos_adaptacion_de_version_anterior_ventanas_mixtas; Villarroel_2011_708_universitarias_EDE-Q-4_de_38_items; no_son_validaciones_directas_del_formulario_6.0",
+   "muestra_clinica_espanola_con_atracon": "no_verificada_aqui",
    "RCI": "sin_datos_espanoles",
-   "licencia": "CREDO_Oxford_libre_uso_clinico_no_comercial_uso_comercial_y_software_con_licencia",
-   "ambito": "privado_cuenta_de_Javier_decision_2026-12-03"
+   "licencia": "CBT-E_CREDO_uso_clinico_o_de_investigacion_no_comercial_tambien_digital_con_condiciones_no_cubre_integracion_en_servicios_o_productos_comerciales_o_de_pago",
+   "ambito": "test_privado_cuenta_de_Javier_decision_2026-12-03",
+   "uso": "descriptivo_sin_normas_de_estudiantes_como_cortes",
+   "formulario_espanol_6.0": "procedencia_y_autoria_por_identificar",
+   "cobertura_del_uso_concreto_en_Trazo": "pendiente_de_acreditar_documentar_licencia_o_consultar_a_CREDO_privado_no_autoriza_por_si_solo_papel_no_es_exencion_automatica",
+   "sin_instrumento": "hoja_propia_y_entrevista"
   },
   "deterioro": {
    "id": "cia",
@@ -378,10 +407,18 @@
     48
    ],
    "ventana": "28_dias",
-   "corte": "16_estudio_original_Bohn_2008",
-   "version_en_espanol": "Martin_2015_178_pacientes_con_TCA_fuente_secundaria",
-   "licencia": "CREDO_gratuita_citando_copyright_uso_comercial_con_licencia",
-   "ambito": "privado_cuenta_de_Javier"
+   "corte": "16_referencia_de_caso_del_original_no_criterio_de_alta_ni_remision",
+   "version_en_espanol": "Martin_2015_178_pacientes_con_TCA_resumen_sin_corte_ni_sensibilidad_al_cambio_para_este_subgrupo",
+   "licencia": "mismas_condiciones_que_EDE-Q",
+   "ambito": "privado_cuenta_de_Javier",
+   "frecuencia": [
+    "C0",
+    "C3",
+    "seguimientos"
+   ],
+   "administracion": "justo_despues_del_EDE-Q",
+   "total": "solo_con_al_menos_12_de_16_respuestas_prorrateado_si_no_no_se_calcula",
+   "cobertura_del_uso_concreto_en_Trazo": "pendiente_de_acreditar"
   },
   "sintomas_generales": {
    "id": [
@@ -524,7 +561,7 @@
    "n": "C1",
    "nombre": "revision_temprana",
    "semana": 4,
-   "regla": "ruta_breve_escalar_si_menos_del_65_por_ciento; nucleo_revisar_fidelidad_y_dosis_sin_cambiar_de_modelo"
+   "regla": "decision_compartida_sin_umbral_automatico; ruta_breve_seguir_o_pasar_al_nucleo; nucleo_revisar_fidelidad_y_dosis"
   },
   {
    "n": 2,
@@ -569,26 +606,27 @@
   }
  ],
  "rutas_por_presentacion": {
-  "perfil_favorable_y_preferencia_breve": "ruta_breve_con_regla_de_semana_4",
-  "autoestima_baja_o_psicopatologia_alta": "nucleo_completo_Wilson_2010",
+  "autoestima_baja_o_psicopatologia_alta": "factores_de_formulacion_que_inclinan_al_nucleo_completo_no_asignan_de_forma_automatica_Wilson_2010_exploratorio",
   "sobre_todo_atracones_subjetivos": "mismo_nucleo",
   "obesidad_y_peticion_de_adelgazar": "primero_atracones_coordinar_sin_dieta",
   "GLP1_o_cirugia": "M-FARM_desde_el_inicio",
   "diabetes": "pauta_acordada_con_quien_la_trata",
   "depresion": "psiquiatria_si_grave_M-ACTIV",
   "TEPT": "su_protocolo_antes_o_en_paralelo",
-  "base": "criterio_clinico_salvo_donde_se_indica"
+  "base": "criterio_clinico_salvo_donde_se_indica",
+  "preferencia_breve_sin_comorbilidad_grave_ni_riesgo": "ruta_breve_con_revision_compartida_en_semana_4"
  },
  "regla_inicio_modulos": {
   "desde_inicio_sin_revision_de_dosis": [
    "M-MED",
-   "M-DERM_si_enfermedad_de_la_piel_o_picor",
-   "M-OTRA_si_otra_conducta",
-   "M-FAM_si_vigilancia_o_reproches"
+   "M-COMP_si_conductas_compensatorias",
+   "M-FARM_si_farmaco_para_el_peso_o_cirugia",
+   "M-NUT_si_trabaja_con_dietista",
+   "M-FAM_si_vigilancia_o_comentarios_sobre_el_peso"
   ],
-  "resto": "cuando_aparece_su_indicacion",
+  "resto": "cuando_aparece_su_indicacion_y_tras_revisar_dosis_fidelidad_y_diseno",
   "M-AUTOC": "cualquier_fase",
-  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal",
+  "una_intervencion_por_diana": "regulacion_aceptacion_o_autocompasion_no_acumular",
   "tarea_digital_incompleta_no_bloquea_avance_clinico": true
  },
  "max_modulos_activos": {
@@ -596,7 +634,8 @@
   "nota": "activos_no_simultaneos_alternar",
   "no_cuentan_ni_esperan": [
    "M-MED",
-   "M-DERM",
+   "M-COMP",
+   "M-FARM",
    "acciones_de_seguridad"
   ]
  },
@@ -750,8 +789,8 @@
  },
  "criterios": {
   "tipo": "convenciones_locales",
-  "respuesta_rapida": "reduccion_de_al_menos_65_por_ciento_de_atracones_objetivos_en_semana_4_solo_para_decidir_estudios_65_o_70",
-  "sin_atracones": "ningun_atracon_objetivo_en_4_semanas_por_registro_propio_se_anota_aparte_de_EDE-Q_CIA_y_criterios",
+  "respuesta_rapida": "indicador_exploratorio_65_a_70_por_ciento_en_semana_4_ni_necesario_ni_suficiente; formula_100x(basal-semana4)/basal_solo_con_basal_mayor_que_cero_y_ventanas_comparables_si_no_no_calculable_sin_imputar_ceros; con_predominio_subjetivo_revisar_esos_episodios_control_y_funcion_sin_otro_corte",
+  "sin_atracones": "ningun_atracon_objetivo_en_4_semanas_por_registro_propio_se_anota_aparte_de_EDE-Q_CIA_y_criterios; en_presentaciones_subjetivas_o_subumbral_no_basta_describir_tambien_subjetivos_perdida_de_control_y_funcion",
   "respuesta": "mejoria_clara_valoracion_clinica_menos_atracones_comida_regular_estable_y_un_objetivo_de_vida",
   "resultado_mixto": true,
   "nota_mixto": "menos_atracones_con_la_misma_preocupacion_por_el_peso_es_avance_y_riesgo_de_recaida",
@@ -774,13 +813,14 @@
   "EMDR_o_IFS_como_salida": false
  },
  "reentrada": {
-  "si": [
+  "primero": "reevaluar_riesgo_y_diagnostico_con_las_tres_salidas",
+  "compensaciones_insulina_perdida_rapida_o_alarma": "valoracion_medica_y_reevaluacion_antes_de_decidir_refuerzos_urgencia_si_la_gravedad_lo_pide",
+  "si_el_encaje_sigue": [
    "al_menos_un_atracon_objetivo_por_semana_durante_4_semanas",
-   "vuelta_a_la_dieta_o_a_saltarse_comidas",
-   "conductas_compensatorias"
+   "vuelta_a_la_dieta_o_a_saltarse_comidas"
   ],
   "accion": "3_o_4_sesiones_de_refuerzo_registro_y_comida_regular_si_no_basta_nuevo_ciclo",
-  "alarma_o_ideacion_activa": "puerta_seguridad_sin_esperar",
+  "no_esperar_4_semanas_si": "interferencia_o_riesgo_ya_justifican_actuar",
   "naturaleza": "convencion_de_apoyo_sin_ensayo"
  },
  "checkpoints": [
@@ -810,16 +850,23 @@
    "id": "C1",
    "semana": 4,
    "instrumentos": [
-    "atracones_objetivos_frente_a_linea_base",
+    "atracones_objetivos_y_subjetivos_frente_a_linea_base",
     "dias_de_registro",
-    "dias_de_comida_regular"
+    "dias_de_comida_regular",
+    "funcion",
+    "preferencia",
+    "seguridad"
    ]
   },
   {
    "id": "C2",
    "cuando": "hacia_la_mitad",
    "instrumentos": [
-    "lo_de_C0",
+    "entrevista",
+    "A-ATR-SEM",
+    "ede-q",
+    "PHQ-9",
+    "gad-7",
     "dosis_real"
    ]
   },
@@ -963,10 +1010,44 @@
   "registro_y_comida_regular": "D-ATR-02",
   "dietas_y_reglas": "D-ATR-03",
   "cuerpo_y_peso": "D-ATR-04",
+  "mantener_y_deslices": "D-ATR-05",
+  "diagnostico_M-DX": "D-ATR-DX",
   "registro_semanal": "A-ATR-SEM",
   "registro_de_comidas": "A-ATR-REG",
   "reglas": "A-ATR-REGLAS",
+  "cuerpo": "A-ATR-CUERPO",
   "plan_final": "A-ATR-PLAN",
-  "estado": "por_crear_en_la_segunda_tanda"
+  "modulos": {
+   "M-DX": "D-ATR-DX",
+   "M-COMP": "D-ATR-COMP",
+   "M-FARM": "A-ATR-FARM",
+   "M-FAM": [
+    "D-ATR-FAM",
+    "A-ATR-FAM"
+   ],
+   "M-REG": [
+    "D-MOD-DBT",
+    "A-MOD-DBT"
+   ],
+   "M-AUTOC": [
+    "D-MOD-AC",
+    "A-MOD-AC"
+   ],
+   "M-ACEPT": [
+    "D-MOD-EE",
+    "A-MOD-EE"
+   ],
+   "M-NOCHE": [
+    "D-MOD-INS",
+    "A-MOD-INS"
+   ],
+   "M-ACTIV": "A-MOD-PLAN",
+   "M-MED": "en_sesion_sin_pieza",
+   "M-NUT": "en_sesion_sin_pieza",
+   "M-EMDR": "en_sesion_segun_protocolo_de_TEPT"
+  },
+  "diagnostico_sensible": "el_nombre_del_diagnostico_solo_en_M-DX",
+  "workflow": "workflows/23-atracones.json",
+  "estado": "creadas_en_workflows_23_tras_la_revision_39"
  }
 }

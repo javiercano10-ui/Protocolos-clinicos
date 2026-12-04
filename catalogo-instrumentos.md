@@ -59,7 +59,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Estrés agudo | Medida APA de gravedad del estrés agudo | Libre clínico | Comprobado | Sí | Con permiso de la APA |
 | TOC | DOCS (Y-BOCS solo con licencia) | Libre clínico | Comprobado | Sí | Licencia de pago (DOCS en producto de pago) |
 | Duelo prolongado | Medidas propias (registro diario, evitaciones, objetivos); TGI-SR+ en español o PG-13-R solo en papel con condiciones de uso documentadas | TGI-SR+: descarga gratuita en OSF, licencia sin verificar. PG-13-R: gratis para uso clínico con permiso de Cornell; sin versión validada en español de España | Parcial | No, hasta documentar el permiso | Con permiso |
-| Atracones | Registro propio (A-ATR-SEM y A-ATR-REG); EDE-Q 6.0 y CIA 3.0 | EDE-Q y CIA: libres para uso clínico no comercial (CREDO, Oxford); uso comercial y software con licencia | Validaciones españolas del EDE-Q en estudiantes, no en pacientes con atracón | Sí, como tests privados | Licencia de CREDO (Oxford) |
+| Atracones | Registro propio (A-ATR-SEM y A-ATR-REG); EDE-Q 6.0 y CIA 3.0 | EDE-Q y CIA: uso no comercial permitido (CBT-E/CREDO); no cubre servicios o productos comerciales o de pago | Antecedentes españoles indirectos del EDE-Q, en estudiantes | Solo como asignación suelta y con la cobertura acreditada | Cobertura del uso concreto en Trazo pendiente de acreditar |
 | TLP | BSL-23 (seguimiento) + lista propia de criterios (resultado); PID-5 como apoyo | BSL-23: solo uso no comercial; lista propia: libre | BSL-23 comprobado en el ZI de Mannheim: excluye uso comercial | Lista propia sí; BSL-23 tras permiso del ZI | Lista propia sí; BSL-23 no |
 | Narcisista | PNI o PNI-B | Libre para investigación probable | Verificar con Pincus | Verificar | Verificar |
 | Tricotilomanía | Registro propio (A-TRI-SEM y A-TRI-REG); MGH-HPS solo opcional | MGH-HPS: derechos de Karger (1995), otros usos requieren consultar a la editorial | Sin validación española localizada | No (MGH-HPS) | No |
@@ -364,11 +364,11 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
 | Mi semana con la comida (A-ATR-SEM) y registro de comidas (A-ATR-REG) | Medidas propias; principales | Propias | Privado (Trazo) |
-| EDE-Q 6.0 (28 ítems, 28 días) | C0, mitad, alta y seguimientos | Fairburn y Beglin (CREDO): libre para uso clínico no comercial; uso comercial y software con licencia | Privado (cuenta de Javier; `ede-q`) |
-| CIA 3.0 (16 ítems, 28 días) | Deterioro: C0, alta y seguimientos | CREDO: gratuita citando el copyright; uso comercial con licencia | Privado (`cia`) |
+| EDE-Q 6.0 (28 ítems, 28 días) | C0, mitad, alta y seguimientos; uso descriptivo. Antecedentes españoles indirectos (versiones anteriores, en estudiantes) | CBT-E/CREDO: uso clínico o de investigación no comercial, también digital, con condiciones; no cubre servicios o productos comerciales o de pago | Test privado (`ede-q`), como asignación suelta; **cobertura del uso concreto en Trazo pendiente de acreditar** |
+| CIA 3.0 (16 ítems, 28 días) | Deterioro: C0, alta y seguimientos, tras el EDE-Q; total solo con 12 de 16 respuestas; el 16 es referencia del original, no criterio de alta | Mismas condiciones que el EDE-Q | Test privado (`cia`), como asignación suelta; cobertura pendiente de acreditar |
 | PHQ-9 y GAD-7 | C0, mitad y alta | Libres | Global |
 | BES, BEDS-7, YFAS 2.0, LOCES, EDE-QS, EDE en entrevista | — | Copyright sin aclarar, de pago para uso comercial, sin validación española o medida de ensayos | No se usan |
-| Módulos M-COMP (conductas compensatorias), M-FARM (fármacos para adelgazar y cirugía), M-NUT (dietista-nutricionista) | Seguridad y coordinación propias del protocolo | — | Módulo |
+| Módulos M-DX (D-ATR-DX), M-COMP (D-ATR-COMP), M-FARM (A-ATR-FARM), M-FAM (D-ATR-FAM, A-ATR-FAM), M-NUT (en sesión) | Piezas propias del workflow 23; el diagnóstico solo se nombra en M-DX | Propias | Privado (Trazo) |
 
 ## Huecos y cómo cubrirlos
 

@@ -1,0 +1,433 @@
+{
+ "A-ATR-SEM": {
+  "titulo": "Mi semana con la comida",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Dolor de barriga muy fuerte con hinchazón, sin poder vomitar, después de comer mucho: **urgencias ahora**.\n- Vómitos repetidos, debilidad, palpitaciones, mareo o desmayo: **médico hoy**.\n- Si has vomitado, tomado laxantes o ayunado para compensar: cuéntamelo en la próxima sesión, o pide una antes. No es un fallo: necesito saberlo para cuidarte bien.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Para quitar una respuesta, vuelve a pulsarla; si guardas dos veces la misma semana, se queda la última. Aquí no se apunta el peso. No es un examen: sirve para ver juntos cómo va cambiando.\n- **Atracón:** un rato en el que comes sintiendo que no puedes parar. «Grande» si fue mucha más comida de la que comería la mayoría en ese rato; «pequeño» si la cantidad no fue grande pero perdiste el control igual.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "conocidos",
+    "etiqueta": "De cuántos de estos siete días me acuerdo bien",
+    "tipo": "escala",
+    "corta": "Días con dato",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "objetivos",
+    "etiqueta": "Atracones grandes esta semana (mucha comida y sin poder parar)",
+    "tipo": "numero",
+    "corta": "Atracones grandes",
+    "min": 0,
+    "max": 99
+   },
+   {
+    "id": "subjetivos",
+    "etiqueta": "Atracones pequeños esta semana (sin poder parar, pero no mucha comida)",
+    "tipo": "numero",
+    "corta": "Atracones pequeños",
+    "min": 0,
+    "max": 99
+   },
+   {
+    "id": "dias",
+    "etiqueta": "Días de esta semana con algún atracón",
+    "tipo": "escala",
+    "corta": "Días con atracón",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "regular",
+    "etiqueta": "Días en que hice mis comidas y tentempiés sin pasar más de unas 4 horas sin comer",
+    "tipo": "escala",
+    "corta": "Días de comida regular",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "registro",
+    "etiqueta": "Días en que apunté lo que comía en el momento",
+    "tipo": "escala",
+    "corta": "Días de registro",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "compensar",
+    "etiqueta": "Días en que vomité, tomé laxantes o diuréticos, ayuné o hice ejercicio para compensar",
+    "tipo": "escala",
+    "corta": "Días compensando",
+    "min": 0,
+    "max": 7,
+    "riesgo": {
+     "desde": 1
+    }
+   },
+   {
+    "id": "alarma",
+    "etiqueta": "¿He tenido dolor de barriga muy fuerte con hinchazón, vómitos repetidos, palpitaciones, mareo o desmayo?",
+    "tipo": "si_no",
+    "corta": "Señal de alarma",
+    "riesgo": {}
+   },
+   {
+    "id": "objetivo",
+    "etiqueta": "Mi objetivo de vida de esta semana (el que acordamos en sesión): ¿lo he hecho?",
+    "tipo": "opcion",
+    "corta": "Objetivo",
+    "opciones": [
+     "Sí",
+     "En parte",
+     "No",
+     "No tenía uno acordado"
+    ]
+   },
+   {
+    "id": "vida",
+    "etiqueta": "Algo que he hecho esta semana y que antes evitaba por la comida o por el cuerpo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Semanas registradas (fechas distintas)"
+   },
+   {
+    "metrica": "conocidos_media",
+    "etiqueta": "Días con dato por semana (media de las semanas que lo responden)"
+   },
+   {
+    "metrica": "objetivos_ultimo",
+    "etiqueta": "Atracones grandes en la última semana apuntada"
+   },
+   {
+    "metrica": "objetivos_media",
+    "etiqueta": "Atracones grandes por semana (media de las semanas que lo responden)"
+   },
+   {
+    "metrica": "regular_media",
+    "etiqueta": "Días de comida regular por semana (media de las semanas que lo responden)"
+   }
+  ]
+ },
+ "A-ATR-REG": {
+  "titulo": "Registro de comidas",
+  "subtitulo": "Un apunte cada vez que comes, en el momento.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Apunta lo que comes y bebes **en el momento**, no al final del día: es lo que más ayuda. No hace falta pesar ni contar calorías. Apunta también los atracones, sin juzgarte: los miraremos juntos con curiosidad. Si un día no apuntas, sigue al siguiente.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "hora",
+    "etiqueta": "Hora",
+    "tipo": "hora"
+   },
+   {
+    "id": "que",
+    "etiqueta": "Qué he comido y bebido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "tipo",
+    "etiqueta": "Era",
+    "tipo": "opcion",
+    "corta": "Era",
+    "opciones": [
+     "Comida planificada",
+     "Tentempié planificado",
+     "Algo entre horas",
+     "Atracón grande",
+     "Atracón pequeño"
+    ]
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde estaba y con quién",
+    "tipo": "texto"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Cuántas horas llevaba sin comer",
+    "tipo": "opcion",
+    "corta": "Horas sin comer",
+    "opciones": [
+     "Menos de 2",
+     "De 2 a 4",
+     "Más de 4"
+    ]
+   },
+   {
+    "id": "pasaba",
+    "etiqueta": "Qué pasaba o qué sentía justo antes",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "compensar",
+    "etiqueta": "¿He hecho algo después para compensar (vomitar, laxantes, ayunar, ejercicio)?",
+    "tipo": "si_no",
+    "corta": "Compensé",
+    "riesgo": {}
+   }
+  ],
+  "aviso_riesgo_titulo": "Cuéntamelo",
+  "aviso_riesgo": "- Compensar no controla el peso y puede hacerte daño. No es un fallo: necesito saberlo para cuidarte bien. Cuéntamelo en la próxima sesión, o pide una antes.\n- Si te encuentras mal (vómitos repetidos, debilidad, palpitaciones, mareo): **médico hoy**.\n- Si estás en peligro: **112**. Si necesitas hablar con alguien: **024**.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Apuntes"
+   },
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Días con algún apunte"
+   }
+  ]
+ },
+ "A-ATR-REGLAS": {
+  "titulo": "Mis reglas con la comida",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Las reglas rígidas («nada de pan», «si he comido mal, no ceno») y los alimentos prohibidos preparan el siguiente atracón. Aquí las apuntamos y elegimos por cuál empezar a soltar, de menos a más. Un alimento que evitas se prueba dentro de una comida planificada, nunca después de un atracón.",
+  "campos": [
+   {
+    "id": "reglas",
+    "etiqueta": "Mis reglas con la comida",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "evitados",
+    "etiqueta": "Alimentos que evito o que «no debería» comer",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pasa",
+    "etiqueta": "Qué pasa cuando rompo una regla",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "primera",
+    "etiqueta": "La primera regla o alimento con el que voy a probar",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "como",
+    "etiqueta": "Cómo y cuándo lo voy a probar (en qué comida planificada)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "prediccion",
+    "etiqueta": "Qué creo que pasará",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "resultado",
+    "etiqueta": "Qué pasó de verdad",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "siguiente",
+    "etiqueta": "El siguiente paso",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-ATR-CUERPO": {
+  "titulo": "Mi cuerpo y yo",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Cuando casi todo lo que vales depende del peso o de la figura, cualquier mal día con el cuerpo se vuelve un mal día entero. Aquí miramos qué más cuenta en tu vida, qué haces para comprobar o esconder el cuerpo y qué vas a probar a cambiar. Vamos de lo fácil a lo difícil y tú decides el ritmo.",
+  "campos": [
+   {
+    "id": "ambitos",
+    "etiqueta": "Lo que cuenta en mi vida además del peso y la figura (personas, trabajo, aficiones, valores)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "mas",
+    "etiqueta": "A qué quiero dar más sitio y un paso concreto para esta semana",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "chequeo",
+    "etiqueta": "Lo que hago para comprobar el cuerpo (espejo, pellizcarme, compararme, pesarme en casa)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "evito",
+    "etiqueta": "Lo que evito por el cuerpo (ropa, fotos, piscina, que me vean comer)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cambio",
+    "etiqueta": "Lo que voy a probar a cambiar primero y cuándo",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "gordo",
+    "etiqueta": "Cuando «me siento gordo o gorda», qué más puede estar pasando (cansancio, tristeza, haber comido, la ropa)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "resultado",
+    "etiqueta": "Cómo fue",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-ATR-PLAN": {
+  "titulo": "Mi plan para los días difíciles",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Los atracones pueden volver en épocas de estrés, tras una dieta o después de un mal día. Un atracón no es una recaída y no borra lo aprendido. Este es tu resumen para reaccionar pronto. Nos vemos a los tres, a los seis y a los doce meses.",
+  "campos": [
+   {
+    "id": "me_sirve",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "mantener",
+    "etiqueta": "Lo que voy a seguir haciendo (comidas regulares, sin dietas, lo que he recuperado)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "riesgo",
+    "etiqueta": "Situaciones de riesgo que veo venir",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (me salto comidas, vuelvo a la dieta, me peso en casa, dejo de quedar)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "desliz",
+    "etiqueta": "Si un día tengo un atracón: qué haré en las primeras 24 horas (la siguiente comida a su hora, sin compensar, apuntar unos días)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "me_digo",
+    "etiqueta": "Lo que me diré, en lugar de castigarme",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cuando_pedir_sesion",
+    "etiqueta": "Cuándo pediré una sesión sin esperar (y cuándo iré al médico)",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-ATR-FARM": {
+  "titulo": "Mi medicación o mi operación y las comidas",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Si tomas un medicamento para el peso o el apetito, o te han operado o te van a operar, apuntamos aquí lo que te ha indicado tu médico. Yo no indico ni cambio medicación ni pautas médicas: lo que hacemos es que tus comidas regulares encajen con ellas. Con menos hambre es fácil saltarse comidas sin querer, y eso puede traer de vuelta los atracones.",
+  "campos": [
+   {
+    "id": "que",
+    "etiqueta": "Qué tomo o qué operación, desde cuándo y quién lo lleva",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "pauta",
+    "etiqueta": "Lo que me han indicado sobre las comidas, tal como lo entiendo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "comidas",
+    "etiqueta": "Mis comidas y tentempiés acordados (horas aproximadas)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "salto",
+    "etiqueta": "Qué hago si no tengo hambre a la hora de comer",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "avisar",
+    "etiqueta": "Cuándo aviso a quien me lo lleva (vómitos, no poder comer, mareo)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dudas",
+    "etiqueta": "Dudas para preguntar a mi médico",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-ATR-FAM": {
+  "titulo": "Nuestros acuerdos",
+  "subtitulo": "Lo rellenamos en la sesión conjunta.",
+  "modo": "ficha",
+  "intro": "Pocos acuerdos, concretos, y decididos por la persona que está en tratamiento. Nada de vigilar lo que come, comentar su cuerpo ni proponerle dietas.",
+  "campos": [
+   {
+    "id": "pido",
+    "etiqueta": "Lo que pido a mi familia o pareja",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "dejar",
+    "etiqueta": "Lo que acordamos que dejen de hacer (comentar el peso, vigilar la comida, esconder o prohibir alimentos)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "comidas",
+    "etiqueta": "Cómo vamos a hacer las comidas en casa",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dificil",
+    "etiqueta": "Qué haremos un día difícil",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "revisar",
+    "etiqueta": "Cuándo lo revisamos",
+    "tipo": "texto"
+   }
+  ]
+ }
+}

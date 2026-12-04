@@ -1,0 +1,602 @@
+{
+ "protocolo": "23-atracones",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno por atracón",
+ "protocolo_ref": "protocolos/23-atracones.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal con inicio, tres fases y seguimiento de 12 meses; el registro semanal va en paralelo 20 semanas y es la medida principal. Diagnóstico sensible: ninguna pieza de la secuencia principal, del registro paralelo ni del seguimiento nombra el diagnóstico; el documento que lo nombra va en el módulo M-DX, que se activa solo después de hablarlo en sesión y si el paciente lo acepta. Ruta breve (autoayuda guiada): usa esta misma secuencia como material (D-ATR-01 a D-ATR-05 y los registros), con contactos breves; es adaptación local. La semana 4 se revisa en sesión, sin umbral automático. El peso no se registra en ninguna pieza: se anota en sesión. EDE-Q y CIA no van en la secuencia: se asignan sueltos, y solo cuando esté acreditada la cobertura de licencia de ese uso en Trazo (auditoría #39, H03); mientras tanto, hoja propia y entrevista. M-COMP, M-FARM y M-MED son seguridad y coordinación: no esperan por el límite de dos módulos. M-MED, M-NUT y M-EMDR se hacen en sesión, sin pieza. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar (se asigna el bloque siguiente a mano); el seguimiento cuenta desde el alta y espera a que se complete cada control.",
+ "workflows_trazo": [
+  {
+   "nombre": "ATR · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, GAD-7 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · 1 · Empezar bien",
+   "descripcion": "Fases 0-1: el círculo que mantiene los atracones, expectativas (atracones, no peso), registro en el momento, comida regular y qué hacer con el impulso. Señales de alarma médicas.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Los atracones: qué pasa y cómo vamos a trabajar",
+     "pieza": "D-ATR-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "pieza": "A-ATR-REG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Apuntar lo que comes y comer de forma regular",
+     "pieza": "D-ATR-02",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "pieza": "A-ATR-REG",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "pieza": "A-ATR-REG",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "pieza": "A-ATR-REG",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · 2 · Lo que mantiene los atracones",
+   "descripcion": "Fase 2, tras la revisión de la semana 4: reglas y dietas, peso y figura, y resolución de problemas. El orden se ajusta a la formulación; el registro y la comida regular siguen.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Las dietas y las reglas con la comida",
+     "pieza": "D-ATR-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis reglas con la comida",
+     "pieza": "A-ATR-REGLAS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "pieza": "A-ATR-REG",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "documento",
+     "titulo": "El cuerpo, el peso y cómo te valoras",
+     "pieza": "D-ATR-04",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi cuerpo y yo",
+     "pieza": "A-ATR-CUERPO",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "pieza": "A-MOD-PROB",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "pieza": "A-ATR-REG",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · 3 · Cierre",
+   "descripcion": "Dos o tres sesiones espaciadas: qué mantener, desliz frente a recaída y plan.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mantener lo conseguido y qué hacer si vuelve un atracón",
+     "pieza": "D-ATR-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para los días difíciles",
+     "pieza": "A-ATR-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · Seguimiento 12 meses",
+   "descripcion": "Controles a los 3, 6 y 12 meses (decisión asistencial, sin ensayos que la respalden).",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · Mi semana con la comida (20 semanas)",
+   "descripcion": "Registro semanal en paralelo, con la ventana de siete días y los días con dato: atracones grandes y pequeños, días con atracón, días de comida regular y de registro, conductas compensatorias y señales de alarma (con aviso médico) y objetivo de vida. Un apunte por semana; el último sustituye al anterior. La línea base, el alta y las semanas adicionales se asignan a mano o en papel. Es la medida principal.",
+   "cuando_asignar": "tras_C0",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "pieza": "A-ATR-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-DX · Psicoeducación del diagnóstico",
+   "descripcion": "Documento que nombra y explica el diagnóstico. Se activa solo después de haberlo hablado en sesión y si el paciente lo acepta y quiere tenerlo por escrito.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El trastorno por atracón: qué es",
+     "pieza": "D-ATR-DX",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-COMP · Conductas compensatorias",
+   "descripcion": "Vómitos, laxantes, diuréticos, ayunos o ejercicio para compensar, aunque sean ocasionales. Seguridad: no cuenta en el límite de módulos. Valoración médica y reevaluación del diagnóstico si son regulares. Se sigue preguntando aunque se cierre.",
+   "cuando_asignar": "al_activar_M-COMP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Vomitar, laxantes, ayunos y ejercicio para compensar",
+     "pieza": "D-ATR-COMP",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-FARM · Fármacos para el peso y cirugía",
+   "descripcion": "Toma un agonista GLP-1 u otro fármaco para el peso, o cirugía bariátrica hecha o prevista. Coordinación con quien prescribe u opera; comida regular adaptada y acordada. Seguridad: no cuenta en el límite de módulos.",
+   "cuando_asignar": "al_activar_M-FARM",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi medicación o mi operación y las comidas",
+     "pieza": "A-ATR-FARM",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-FAM · Familia o pareja",
+   "descripcion": "Comentarios sobre el peso, vigilancia de la comida, dieta impuesta o comida escondida. Una sesión conjunta; el apoyo lo decide el paciente. Revisar a las 3 semanas.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para la familia o la pareja",
+     "pieza": "D-ATR-FAM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos",
+     "pieza": "A-ATR-FAM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-REG · Regulación emocional",
+   "descripcion": "El registro muestra atracones para calmar emociones intensas que persisten con el núcleo bien aplicado. Habilidades breves y vuelta al núcleo; una sola intervención por diana. Formato breve individual: extrapolación.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 4
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-AUTOC · Vergüenza",
+   "descripcion": "Vergüenza o autocrítica que impiden registrar, pesarse o volver tras un atracón. Breve y vuelta a la tarea.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-ACEPT · Aceptación y valores",
+   "descripcion": "Evitación del cuerpo o pensamientos sobre el peso que no ceden con la exposición de la fase 2.",
+   "cuando_asignar": "al_activar_M-ACEPT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-NOCHE · Comer de noche y sueño",
+   "descripcion": "Come tras la cena o de madrugada, o insomnio. Cena y tentempié suficientes; diario de sueño. Las pautas de horario de sueño se dan solo en sesión.",
+   "cuando_asignar": "al_activar_M-NOCHE",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    }
+   ]
+  },
+  {
+   "nombre": "ATR · M-ACTIV · Activación",
+   "descripcion": "Ánimo bajo o aislamiento que quitan fuerza al trabajo.",
+   "cuando_asignar": "al_activar_M-ACTIV",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "edeq",
+   "tipo": "test",
+   "test_id": "ede-q",
+   "descripcion": "EDE-Q en C0, mitad, alta y seguimientos. Solo con la cobertura de licencia de este uso en Trazo acreditada; si no, hoja propia y entrevista."
+  },
+  {
+   "id": "cia",
+   "tipo": "test",
+   "test_id": "cia",
+   "descripcion": "CIA en C0, alta y seguimientos, justo después del EDE-Q. Misma condición de licencia."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 a mitad y al alta."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 a mitad y al alta."
+  },
+  {
+   "id": "semana",
+   "tipo": "app",
+   "pieza": "A-ATR-SEM",
+   "descripcion": "Mi semana con la comida suelta: línea base, alta o semanas adicionales."
+  },
+  {
+   "id": "registro",
+   "tipo": "app",
+   "pieza": "A-ATR-REG",
+   "descripcion": "Registro de comidas suelto."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Peso",
+   "motivo": "Se anota en sesión, pactado; no se pide al paciente por el portal",
+   "uso": "Kit, en sesión"
+  },
+  {
+   "id": "EDE-Q y CIA en la secuencia",
+   "motivo": "Cobertura del uso concreto en Trazo pendiente de acreditar (CBT-E/CREDO: uso no comercial)",
+   "uso": "Asignación suelta solo con cobertura; si no, hoja propia y entrevista"
+  },
+  {
+   "id": "BES, BEDS-7, YFAS 2.0, LOCES, EDE-QS",
+   "motivo": "Copyright sin aclarar, de pago para uso comercial o sin validación española",
+   "uso": "No se usan"
+  },
+  {
+   "id": "M-MED, M-NUT, M-EMDR",
+   "motivo": "Coordinación y trabajo en sesión",
+   "uso": "Sin piezas"
+  }
+ ]
+}
