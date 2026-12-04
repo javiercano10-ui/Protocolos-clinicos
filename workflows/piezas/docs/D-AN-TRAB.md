@@ -1,10 +1,10 @@
 # Cómo vamos a trabajar: peso en sesión, médico y dietista
 
-El tratamiento de la anorexia funciona mejor con un equipo y unas reglas claras. Esto es lo que vamos a hacer y por qué.
+Este tratamiento funciona mejor con un equipo y unas reglas claras. Esto es lo que vamos a hacer y por qué.
 
 ## Un médico responsable
 
-Antes de empezar y durante todo el tratamiento, un médico revisa tu salud física (tensión, pulso, analíticas, electrocardiograma). La anorexia puede afectar al cuerpo aunque te encuentres bien. El psicólogo no decide si estás médicamente estable: lo decide el médico.
+Antes de empezar y durante todo el tratamiento, un médico revisa tu salud física (tensión, pulso, analíticas, electrocardiograma). Comer poco y perder peso puede afectar al cuerpo aunque te encuentres bien. El psicólogo no decide si estás médicamente estable: lo decide el médico.
 
 ## El peso, juntos y en sesión
 

@@ -121,6 +121,13 @@ Ejemplo de bloque (de `10-tag.json`):
 - Nada de pautas de riesgo por workflow: restricción del tiempo en cama, exposición con el
   cuerpo o el peso se pautan en sesión.
 - El paciente puede dejar las tareas o la terapia cuando quiera.
+- **Etiquetas diagnósticas sensibles (TLP, trastorno narcisista, anorexia):** el nombre del
+  diagnóstico no aparece en ningún título ni en ninguna pieza de la secuencia principal, de
+  los paralelos ni del seguimiento, porque el paciente puede no haberlo aceptado aún. El
+  documento que lo nombra va en un módulo propio, `M-DX · Psicoeducación del diagnóstico`
+  (`cuando_asignar: "al_activar_M-DX"`), que llega apagado y se activa solo cuando se ha
+  hablado en sesión y el paciente lo acepta. El nombre del workflow y de los bloques no lo
+  ve el paciente: en el portal solo salen los títulos de los pasos y su contenido.
 - En pruebas, **solo datos ficticios**.
 
 ## 8. Checklist para un protocolo nuevo
@@ -133,6 +140,8 @@ Ejemplo de bloque (de `10-tag.json`):
 5. Los módulos con `cuando_asignar: "al_activar_M-XXX"` y una descripción que diga cuándo
    activarlos.
 6. El test de cada sesión, si lo hay, como bloque `cada_sesion` aparte.
+6b. Si el diagnóstico es de etiqueta sensible (ver §7), comprobar que su nombre no sale en
+   títulos ni piezas fuera del módulo `M-DX`.
 7. Ejecutar `python3 workflows/_motor/construir.py`. Debe salir
    «NN-…: N workflow(s), M pasos» sin errores. Luego revisar la ficha `.md` generada, que
    muestra el resumen por carriles.
