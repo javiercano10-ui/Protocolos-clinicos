@@ -27,6 +27,7 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 | Duelo prolongado | 1.1 | — | #28 (SHA `5d7f232`, 7,7/10) | No se pide (una sola revisión) | **Cerrado tras una revisión.** H1–H7 aplicados en `86cd894`, junto con el workflow y el manual |
 | Trastorno adaptativo | 1.1 | — | #29 (SHA `664c1d2`, 7,9/10) | No se pide (una sola revisión) | **Cerrado tras una revisión.** H01–H06 aplicados en `4325fab`, junto con el workflow y el manual |
 | Estrés agudo | 1.1 | — | #30 (SHA `1b54d2e`, 8,0/10) | No se pide (una sola revisión) | **Cerrado tras una revisión.** H01–H06 aplicados en `c34d7e6`, junto con el workflow y el manual |
+| TDAH adulto | 1 | `4b45dea1a9527601457a13d32d816fe512da7b82` | Pendiente | No habrá (una sola revisión) | **Listo para auditoría inicial** del protocolo y el Kit, sobre el SHA indicado. Workflow y manual se escribirán después de aplicar la revisión |
 | Pánico, TOC, distimia, TLP, narcisista y anorexia | — | — | #1–#9 | — | Sin revisión pendiente. No auditar salvo que esta tabla lo pida |
 
 Nota: la auditoría inicial de ansiedad social (#18) se hizo sobre `9bfdcc1`, cuando este archivo lo marcaba «En construcción». Sus hallazgos se han aplicado igualmente. **Recordatorio: comprobar este archivo antes de abrir cualquier revisión.** La auditoría inicial de agorafobia (#20) también se hizo sobre un corte «En construcción» (`1f59337`).
