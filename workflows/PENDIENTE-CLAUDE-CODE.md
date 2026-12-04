@@ -1,0 +1,37 @@
+# Pendiente para Claude Code · recarga de workflows (4 de diciembre de 2026)
+
+Encargo de Javier. Léelo junto con `CARGA-TRAZO-PASO-A-PASO.md`, que manda sobre este resumen si difieren. Javier no es desarrollador: explícale cada paso en castellano sencillo, de uno en uno, y confirma que funciona antes de seguir. **Pide confirmación antes de escribir en la base de datos y usa solo datos ficticios en las pruebas.**
+
+## Qué ha cambiado en el repositorio `Protocolos-clinicos`
+
+| Commit | Cambio | A qué afecta |
+| --- | --- | --- |
+| `c9f142f` | Protocolo nuevo: trastorno de excoriación (workflow 22) | `carga/22-excoriacion.sql` es nuevo |
+| `2d17348` | Motor común de las apps (`_motor/registro.html`) | **Todos** los `carga/NN-*.sql` y `dist/*.html` se han regenerado |
+| `2d17348` | Textos de piezas de insomnio, ansiedad por enfermedad y excoriación | `A-MOD-INS`, `D-INS-02`, `D-INS-04`, `D-MOD-INS`, `D-SAL-FAM`, `A-EXC-REG`, `A-EXC-SEM`, `A-EXC-NOCHE`, `D-EXC-01` |
+| `3ee3f67` | `construir.py` acepta piezas externas (`piezas/externas/`) | Nada que cargar: hoy no hay ninguna |
+
+Qué hace el motor nuevo: volver a pulsar una respuesta la quita; no guarda entradas vacías; en las apps que lo piden, un segundo apunte con la misma fecha sustituye al primero; algunos resúmenes dan «X de Y»; la eficiencia del sueño usa solo las noches de los 7 días que terminan en la última noche apuntada y muestra sus fechas.
+
+**No hace falta tocar el código de Trazo.** El motor va dentro del HTML de cada paso y usa el mismo puente de siempre (`trazo_request` / `trazo_progress`).
+
+## Qué hay que hacer
+
+1. **Mirar qué hay cargado.** En la cuenta de Javier, lista los workflows de la carga (solo lectura):
+   ```sql
+   select w.nombre, jsonb_array_length(w.pasos) as pasos, w.publicado
+   from public.workflows w join auth.users u on u.id = w.clinico_id
+   where u.email = '<correo de Javier>'
+   order by w.nombre;
+   ```
+   Enséñale la lista a Javier.
+2. **Si no hay ninguno cargado:** no hay nada que recargar. Sigue la carga normal de `CARGA-TRAZO-PASO-A-PASO.md`, que ya incluye el 22 (23 archivos, 28 workflows).
+3. **Si ya hay workflows cargados:** vuelve a ejecutar el SQL de cada protocolo que esté cargado, más `00-comunes.sql` y `22-excoriacion.sql`. Cada SQL es una transacción que borra los workflows con el mismo nombre y los crea de nuevo, así que se puede repetir sin duplicar. Usa una copia temporal fuera del repositorio con el correo sustituido, como dice el paso a paso.
+4. **Comprobar** con la consulta del punto 1: ningún workflow publicado (`publicado = false`), ningún paso vacío y, si se cargan todos, 28 workflows de la carga (22 «Protocolo · …», 3 comunes y 3 tests de sesión).
+5. **Probar en el portal con un paciente ficticio:** abre «Registro de episodios» del protocolo de excoriación, guarda dos apuntes con la misma fecha y comprueba que queda uno; abre el diario de sueño y comprueba que bajo la eficiencia salen las fechas de las noches usadas.
+
+## Avisos para Javier
+
+- **Pacientes que ya tienen un workflow asignado:** recargar la plantilla no cambia lo que ya tienen asignado; siguen con las piezas antiguas. Si Javier quiere que un paciente use las nuevas, hay que reasignarle el workflow o la pieza suelta. Pregúntale antes; no lo hagas por tu cuenta.
+- **Tests:** esta recarga no cambia ningún test. El workflow 22 solo cita `phq-9` y `gad-7`, que ya están en Trazo.
+- Si el borrado por nombre fuera a tocar un workflow que Javier haya editado a mano en Trazo, avísale antes: la recarga lo sustituye por el del repositorio.
