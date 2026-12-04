@@ -1,0 +1,829 @@
+{
+ "A-EXC-SEM": {
+  "titulo": "Mi semana con el rascado",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si una herida se pone roja y el rojo se extiende, está caliente, duele cada vez más, supura mucho o tienes fiebre: **médico hoy** (centro de salud o tu médico).\n- Con fiebre alta, mal estado general o un sangrado que no para: **urgencias**.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. No hace falta contar heridas ni hacer fotos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "conocidos",
+    "etiqueta": "De cuántos de estos siete días me acuerdo bien",
+    "corta": "Días con dato",
+    "tipo": "escala",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "dias",
+    "etiqueta": "Días de esta semana en que me he rascado, pellizcado o apretado la piel",
+    "corta": "Días con rascado",
+    "tipo": "escala",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "tiempo",
+    "etiqueta": "En un día normal de los que me he rascado, cuánto tiempo en total",
+    "corta": "Tiempo al día",
+    "tipo": "opcion",
+    "opciones": [
+     "Nada",
+     "Menos de 15 minutos",
+     "De 15 minutos a 1 hora",
+     "De 1 a 3 horas",
+     "Más de 3 horas"
+    ]
+   },
+   {
+    "id": "impulso",
+    "etiqueta": "Fuerza del impulso más fuerte de la semana",
+    "ayuda": "0: nada. 5: se nota y cuesta no hacerle caso. 10: el más fuerte que recuerdo.",
+    "corta": "Impulso",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "El más fuerte"
+    ]
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "Con qué frecuencia he usado la otra respuesta cuando llegaba la señal o el impulso",
+    "corta": "Otra respuesta",
+    "tipo": "opcion",
+    "opciones": [
+     "Aún no la tengo",
+     "Casi nunca",
+     "Algunas veces",
+     "Bastantes veces",
+     "Casi siempre"
+    ]
+   },
+   {
+    "id": "instrumentos",
+    "etiqueta": "Días en que he usado pinzas, agujas u otro objeto",
+    "corta": "Días con objetos",
+    "tipo": "escala",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "heridas",
+    "etiqueta": "¿Tengo ahora heridas abiertas?",
+    "corta": "Heridas abiertas",
+    "tipo": "si_no"
+   },
+   {
+    "id": "infeccion",
+    "etiqueta": "¿Alguna herida está roja y el rojo se extiende, caliente, con más dolor, con pus, o tengo fiebre?",
+    "corta": "Signos de infección",
+    "tipo": "si_no",
+    "riesgo": {}
+   },
+   {
+    "id": "objetivo",
+    "etiqueta": "Mi objetivo de vida de esta semana (el que acordamos en sesión): ¿lo he hecho?",
+    "corta": "Objetivo",
+    "tipo": "opcion",
+    "opciones": [
+     "Sí",
+     "En parte",
+     "No",
+     "No tenía uno acordado"
+    ]
+   },
+   {
+    "id": "vida",
+    "etiqueta": "Algo que he hecho esta semana y que antes evitaba por la piel",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "corta": "Pensamientos",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas con respuesta"
+   },
+   {
+    "metrica": "conocidos_media",
+    "etiqueta": "Días con dato por semana (media)"
+   },
+   {
+    "metrica": "dias_media",
+    "etiqueta": "Días con rascado por semana (media de las semanas con respuesta)"
+   },
+   {
+    "metrica": "impulso_media",
+    "etiqueta": "Impulso más fuerte (media)"
+   },
+   {
+    "metrica": "instrumentos_media",
+    "etiqueta": "Días con objetos por semana (media de las semanas con respuesta)"
+   }
+  ]
+ },
+ "A-EXC-REG": {
+  "titulo": "Registro de episodios",
+  "subtitulo": "Un apunte al final de cada día.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Un apunte por día, al final del día, también los días sin episodio. Si hubo varios, apunta siempre **el primero que notaste**. Si no hubo episodio, marca «Sin episodio» y deja en blanco el resto. Si no te acuerdas, marca «No lo recuerdo»: no es lo mismo que no haber tenido episodio. No hace falta contar heridas. Si un día no apuntas, no pasa nada: sigue al siguiente. Los porcentajes de abajo se refieren a los días apuntados con episodio, no a todos los episodios.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "resultado",
+    "etiqueta": "Hoy",
+    "corta": "Hoy",
+    "tipo": "opcion",
+    "opciones": [
+     "Sin episodio",
+     "Hubo impulso y no me rasqué",
+     "Me rasqué menos de lo habitual",
+     "Me rasqué como siempre",
+     "No lo recuerdo"
+    ]
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde estaba y qué hacía en el primer episodio",
+    "corta": "Situación",
+    "tipo": "texto"
+   },
+   {
+    "id": "senal",
+    "etiqueta": "Qué noté justo antes (los dedos buscando, el espejo, una irregularidad, nervios, aburrimiento)",
+    "tipo": "texto"
+   },
+   {
+    "id": "estilo",
+    "etiqueta": "¿Cómo fue?",
+    "corta": "Cómo fue",
+    "tipo": "opcion",
+    "opciones": [
+     "Sin darme cuenta",
+     "A propósito, por algo que vi o noté en la piel",
+     "A propósito, para calmar algo",
+     "Más de una cosa"
+    ]
+   },
+   {
+    "id": "impulso",
+    "etiqueta": "Fuerza del impulso en ese episodio",
+    "ayuda": "0: nada. 5: se nota y cuesta no hacerle caso. 10: el más fuerte que recuerdo.",
+    "corta": "Impulso",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "El más fuerte"
+    ]
+   },
+   {
+    "id": "cuenta",
+    "etiqueta": "¿Me di cuenta antes de empezar o al principio?",
+    "corta": "Me di cuenta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "¿Hice la otra respuesta?",
+    "corta": "Otra respuesta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "note",
+    "etiqueta": "Qué me llevo",
+    "tipo": "texto_largo"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_cuenta",
+    "tipo": "proporcion_si",
+    "campo": "cuenta"
+   },
+   {
+    "id": "pct_respuesta",
+    "tipo": "proporcion_si",
+    "campo": "respuesta"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Días apuntados"
+   },
+   {
+    "metrica": "pct_cuenta",
+    "etiqueta": "Días apuntados con episodio en que me di cuenta a tiempo"
+   },
+   {
+    "metrica": "pct_respuesta",
+    "etiqueta": "Días apuntados con episodio en que hice la otra respuesta"
+   }
+  ]
+ },
+ "A-EXC-HAB": {
+  "titulo": "Mi plan de hábito",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Tus señales, tu otra respuesta, los cambios en tu entorno y el cuidado de la piel. Pocas cosas y concretas. Si algo duele, irrita o no se puede mantener, lo cambiamos.",
+  "campos": [
+   {
+    "id": "situaciones",
+    "etiqueta": "Mis situaciones de riesgo (sitio, hora, espejo, luz, qué estoy haciendo)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales tempranas (los dedos que buscan, acercarme al espejo)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "Mi otra respuesta con las manos",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "quitar",
+    "etiqueta": "Lo que quito de en medio (pinzas, agujas, espejo de aumento)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cambios",
+    "etiqueta": "Cambios en la luz, el espejo, el tiempo en el baño o lo que tengo en las manos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "barreras",
+    "etiqueta": "Barreras que voy a probar y en qué ratos (tiritas, apósitos, guantes finos, uñas cortas)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "curas",
+    "etiqueta": "Mi pauta de curas, tal como me la ha dado el personal sanitario, y cuándo toca",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "si_rasco",
+    "etiqueta": "Si llego a rascarme: qué hago después (parar, curar si toca según la pauta, apartarme)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "apoyo",
+    "etiqueta": "Persona de apoyo, si quiero una, y qué le pido",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-EXC-IMP": {
+  "titulo": "Practicar con el impulso",
+  "subtitulo": "Un apunte cada vez que lo intentes.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Cuando llegue el impulso: nótalo, ponle nombre, déjalo estar y vuelve a lo que estabas haciendo. Usa la otra respuesta si la necesitas. Notar no es buscar: no explores la piel con los dedos ni toques costras o heridas para practicar. Usa solo las situaciones que acordamos en sesión. Si hay dolor, sangrado o una herida, para y sigue tu pauta de curas. Apunta también las veces que no salió.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde estaba y qué lo trajo",
+    "tipo": "texto"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Fuerza del impulso al llegar",
+    "corta": "Al llegar",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "El más fuerte"
+    ]
+   },
+   {
+    "id": "note",
+    "etiqueta": "Dónde lo noté y cómo era",
+    "tipo": "texto"
+   },
+   {
+    "id": "permiso",
+    "etiqueta": "Pensamiento que me daba permiso, si lo hubo",
+    "tipo": "texto"
+   },
+   {
+    "id": "hice",
+    "etiqueta": "Qué hice",
+    "corta": "Qué hice",
+    "tipo": "opcion",
+    "opciones": [
+     "Lo dejé estar y seguí con lo mío",
+     "Lo dejé estar con la otra respuesta",
+     "Me rasqué menos de lo habitual",
+     "Me rasqué como siempre"
+    ]
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Fuerza del impulso unos minutos después",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "El más fuerte"
+    ]
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Un paso de hoy hacia algo que evitaba por la piel",
+    "tipo": "texto"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Prácticas"
+   },
+   {
+    "metrica": "antes_media",
+    "etiqueta": "Impulso al llegar (media)"
+   },
+   {
+    "metrica": "despues_media",
+    "etiqueta": "Impulso después (media)"
+   }
+  ]
+ },
+ "A-EXC-PLAN": {
+  "titulo": "Mi plan para los días difíciles",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "El rascado puede volver a apretar: con un brote de la piel, con estrés o tras un mal día. Un desliz no es una recaída y no borra lo aprendido. Este es tu resumen para reaccionar pronto. Nos vemos al mes y a los tres meses, y hablamos a los seis.",
+  "campos": [
+   {
+    "id": "me_sirve",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "mantener",
+    "etiqueta": "Lo que voy a seguir haciendo (mi otra respuesta, cambios del entorno, cuidado de la piel)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "riesgo",
+    "etiqueta": "Situaciones de riesgo que veo venir (un brote, exámenes, épocas de estrés)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (vuelvo al espejo de cerca, saco las pinzas, dejo de apuntar, me tapo más)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "desliz",
+    "etiqueta": "Si un día me rasco: qué haré en las primeras 24 horas",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "me_digo",
+    "etiqueta": "Lo que me diré, en lugar de castigarme",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "vida",
+    "etiqueta": "Lo que he recuperado y no quiero volver a dejar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cuando_pedir_sesion",
+    "etiqueta": "Cuándo pediré una sesión sin esperar (y cuándo iré al médico)",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-EXC-FAM": {
+  "titulo": "Nuestros acuerdos",
+  "subtitulo": "Lo rellenamos en la sesión conjunta.",
+  "modo": "ficha",
+  "intro": "Pocos acuerdos, concretos, y decididos por quien se rasca. Nada de vigilar, revisar la piel, regañar ni apartar las manos.",
+  "campos": [
+   {
+    "id": "pido",
+    "etiqueta": "Lo que pido a mi familia o pareja",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "senal",
+    "etiqueta": "La señal acordada, si quiero que me avisen",
+    "tipo": "texto"
+   },
+   {
+    "id": "dejar",
+    "etiqueta": "Lo que acordamos que dejen de hacer (mirar la piel, comentar, regañar, apartarme las manos)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "juntos",
+    "etiqueta": "Lo que sí vamos a hacer juntos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dificil",
+    "etiqueta": "Qué haremos un día difícil",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "revisar",
+    "etiqueta": "Cuándo lo revisamos",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-EXC-NOCHE": {
+  "titulo": "Registro de la noche",
+  "subtitulo": "Un apunte al despertar.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Apunta por la mañana cómo ha ido la noche. Las barreras (guantes de algodón, apósitos, uñas cortas) son una ayuda pactada, no un castigo: si molestan o no te dejan dormir, las cambiamos. Si te pica la piel por la noche, cuéntaselo a tu médico: no todo lo que aparece por la mañana tiene por qué ser del hábito.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "dormirme",
+    "etiqueta": "¿Me rasqué en la cama antes de dormirme?",
+    "corta": "Antes de dormir",
+    "tipo": "si_no"
+   },
+   {
+    "id": "manana",
+    "etiqueta": "¿He amanecido con lesiones nuevas?",
+    "corta": "Lesiones nuevas",
+    "tipo": "si_no"
+   },
+   {
+    "id": "picor",
+    "etiqueta": "¿Me picaba la piel por la noche?",
+    "corta": "Picor",
+    "tipo": "si_no"
+   },
+   {
+    "id": "recuerdo",
+    "etiqueta": "¿Recuerdo haberme rascado?",
+    "corta": "Lo recuerdo",
+    "tipo": "opcion",
+    "opciones": [
+     "No ha pasado",
+     "Sí",
+     "A medias",
+     "No"
+    ]
+   },
+   {
+    "id": "barrera",
+    "etiqueta": "Barrera o cambio que usé",
+    "tipo": "texto"
+   },
+   {
+    "id": "molestia",
+    "etiqueta": "¿Me molestó o me quitó sueño?",
+    "corta": "Molestia",
+    "tipo": "si_no"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_manana",
+    "tipo": "proporcion_si",
+    "campo": "manana"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Noches registradas"
+   },
+   {
+    "metrica": "pct_manana",
+    "etiqueta": "Mañanas con lesiones nuevas (de las noches registradas)"
+   }
+  ]
+ },
+ "A-EXC-EMO": {
+  "titulo": "Emoción y rascado",
+  "subtitulo": "Un apunte cuando la emoción apriete.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Cuando notes una emoción fuerte y ganas de rascarte: ponle nombre, prueba una de las formas de bajarla y vuelve a lo que estabas haciendo. Apunta cómo fue. Si te rascas igual, apúntalo sin castigarte: es información.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "emocion",
+    "etiqueta": "Qué sentía",
+    "corta": "Emoción",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "intensidad",
+    "etiqueta": "Intensidad",
+    "corta": "Intensidad",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Máxima"
+    ]
+   },
+   {
+    "id": "que",
+    "etiqueta": "Qué había pasado",
+    "tipo": "texto"
+   },
+   {
+    "id": "probe",
+    "etiqueta": "Qué probé",
+    "corta": "Qué probé",
+    "tipo": "opcion",
+    "opciones": [
+     "Respiración lenta",
+     "Tensar y soltar",
+     "Moverme",
+     "Manos y sentidos",
+     "Hacer lo contrario",
+     "Nada"
+    ]
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Intensidad unos minutos después",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Máxima"
+    ]
+   },
+   {
+    "id": "rasque",
+    "etiqueta": "¿Me rasqué?",
+    "corta": "Me rasqué",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Menos de lo habitual",
+     "Como siempre"
+    ]
+   },
+   {
+    "id": "volvi",
+    "etiqueta": "¿Pude volver a lo que estaba haciendo?",
+    "corta": "Volví a la tarea",
+    "tipo": "si_no"
+   },
+   {
+    "id": "problema",
+    "etiqueta": "Si hay un problema detrás, cuál es",
+    "tipo": "texto_largo"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_volvi",
+    "tipo": "proporcion_si",
+    "campo": "volvi"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Apuntes"
+   },
+   {
+    "metrica": "intensidad_media",
+    "etiqueta": "Intensidad (media)"
+   },
+   {
+    "metrica": "despues_media",
+    "etiqueta": "Después (media)"
+   },
+   {
+    "metrica": "pct_volvi",
+    "etiqueta": "Apuntes en que volví a la tarea"
+   }
+  ]
+ },
+ "A-EXC-COG": {
+  "titulo": "Los pensamientos que dan permiso",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Antes de rascarte suele pasar un pensamiento que abre la puerta. No hace falta discutir con él: basta con reconocerlo a tiempo y tener preparada una respuesta corta.",
+  "campos": [
+   {
+    "id": "permisos",
+    "etiqueta": "Mis pensamientos de permiso («solo este», «tengo que sacarlo», «ya lo he estropeado»)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "cuando",
+    "etiqueta": "Cuándo aparecen más",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "Lo que me diré cuando los note",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "dejar",
+    "etiqueta": "Qué irregularidad voy a probar a dejar como está, sin tocarla",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "prediccion",
+    "etiqueta": "Qué creo que pasará si la dejo («irá a peor», «no podré pensar en otra cosa»)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "resultado",
+    "etiqueta": "Qué pasó de verdad",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-EXC-OTRA": {
+  "titulo": "Registro de la otra conducta",
+  "subtitulo": "Arrancarse el pelo, morderse las uñas o las mejillas.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "El método es el mismo que con la piel: darte cuenta, otra respuesta y cambios en el entorno. Apunta una conducta cada vez, una vez al día. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "conducta",
+    "etiqueta": "Qué conducta",
+    "corta": "Conducta",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "veces",
+    "etiqueta": "Cuántas veces ha pasado hoy, más o menos",
+    "corta": "Veces",
+    "tipo": "opcion",
+    "opciones": [
+     "Ninguna",
+     "Una o dos",
+     "De tres a cinco",
+     "Más de cinco",
+     "No lo recuerdo"
+    ]
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde estaba y qué hacía",
+    "tipo": "texto"
+   },
+   {
+    "id": "cuenta",
+    "etiqueta": "¿Me di cuenta antes de empezar o al principio?",
+    "corta": "Me di cuenta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "otra",
+    "etiqueta": "¿Hice la otra respuesta?",
+    "corta": "Otra respuesta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "herida",
+    "etiqueta": "¿Me he hecho herida?",
+    "corta": "Herida",
+    "tipo": "si_no"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_cuenta",
+    "tipo": "proporcion_si",
+    "campo": "cuenta"
+   },
+   {
+    "id": "pct_otra",
+    "tipo": "proporcion_si",
+    "campo": "otra"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Días apuntados"
+   },
+   {
+    "metrica": "pct_cuenta",
+    "etiqueta": "Días apuntados en que me di cuenta a tiempo"
+   },
+   {
+    "metrica": "pct_otra",
+    "etiqueta": "Días apuntados en que hice la otra respuesta"
+   }
+  ]
+ },
+ "A-EXC-DERM": {
+  "titulo": "Mi piel y su tratamiento",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Aquí apuntas, con tus palabras, lo que te ha indicado tu médico, enfermería o dermatología para la piel. Yo no indico tratamientos para la piel: lo que sí hacemos es que esa pauta forme parte de tu plan. Si algo no está claro, pregúntalo a quien te la dio.",
+  "campos": [
+   {
+    "id": "problema",
+    "etiqueta": "Qué me han dicho que tengo en la piel (acné, dermatitis, otro), si me lo han dicho",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "quien",
+    "etiqueta": "Quién me lo trata y cuándo es la próxima revisión",
+    "tipo": "texto"
+   },
+   {
+    "id": "pauta",
+    "etiqueta": "La pauta que me han dado, tal como la entiendo",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "picor",
+    "etiqueta": "Cómo distingo cuando me rasco por picor y cuando es el hábito",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "brote",
+    "etiqueta": "Qué hago si tengo un brote (seguir la pauta, avisar a quien me trata, reforzar mi plan de hábito)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dudas",
+    "etiqueta": "Dudas para preguntar a quien me trata la piel",
+    "tipo": "texto_largo"
+   }
+  ]
+ }
+}

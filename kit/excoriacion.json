@@ -1,19 +1,19 @@
 {
  "trastorno": "excoriacion",
- "version": "1",
+ "version": "1.1",
  "nombre": "Trastorno de excoriación",
  "codigo": [
   "6B25.1 (CIE-11)",
   "F42.4 (DSM-5-TR / CIE-10-MC, pendiente de verificar)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_revisiones_no_del_original; parte_del_como_se_extrapola_de_tricotilomania",
+ "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_revisiones_no_del_original; parte_del_como_se_extrapola_de_tricotilomania; auditoria_inicial_37_aplicada_2026-12-04",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
   "terapeutas": 1,
   "menores": "derivar_a_salud_mental_infanto_juvenil"
  },
- "evidencia_global": "terapia_conductual_con_inversion_del_habito_reduce_el_rascado_frente_a_lista_de_espera_en_varios_ECA_pequenos; ningun_ensayo_de_terapia_presencial_individual_frente_a_control_activo; sin_desmantelamiento_ni_dosis; Selles_2016_efecto_comparativo_g_0.47_en_ensayos_controlados; remision_minoritaria_Asplund_2025_31_por_ciento; evidencia_farmacologica_limitada_no_permite_prometer_respuesta_NAC_un_ECA_favorable_memantina_muestra_mixta_lo_valora_un_medico; decirlo_al_paciente",
+ "evidencia_global": "terapia_conductual_con_inversion_del_habito_reduce_el_rascado_frente_a_lista_de_espera_en_varios_ECA_pequenos; comparaciones_activas_solo_de_formato_Xavier_2020_o_digital_frente_a_videos_SOSkin_2025; ningun_ensayo_verificado_frente_a_intervencion_presencial_distinta_bien_equiparada; sin_desmantelamiento_ni_dosis; Selles_2016_g_0.47_del_conjunto_de_tratamientos_controlados_no_efecto_aislado_de_HRT_ni_aceptacion; Barber_2026_digital_TTM_y_excoriacion_g_0.63_estimacion_conjunta; Asplund_2025_remision_clinica_11_de_35_vs_1_de_35_al_final; evidencia_farmacologica_limitada_no_permite_prometer_respuesta_NAC_un_ECA_favorable_memantina_muestra_mixta_lo_valora_un_medico; decirlo_al_paciente",
  "asignacion": {
   "decide": "clinico",
   "por": "encaje_clinico",
@@ -63,8 +63,9 @@
   },
   "criterios": {
    "referencia": "DSM-5-TR_o_CIE-11_anotar_el_sistema_usado",
-   "texto_primario": "pendiente_de_cotejar_en_ambos",
-   "verificados_en_fuente": false
+   "CIE-11": "cotejada_OMS_CDDR_2024_6B25.1",
+   "DSM-5-TR": "texto_primario_pendiente_de_cotejar",
+   "verificados_en_fuente": "solo_CIE-11"
   },
   "comorbilidad": "primero_el_cuadro_mas_grave",
   "kit_propone_salida_por_criterios_no_cumplidos": false,
@@ -75,7 +76,7 @@
    "sustancias": "estimulantes_cocaina_farmacos_informar_a_quien_prescribe",
    "enfermedad_de_la_piel_no_excluye": "si_el_rascado_va_mas_alla_de_lo_que_explica_el_picor"
   },
-  "acne_excoriado": "se_considera_excoriacion_sobre_acne_AWMF_2018_tratar_acne_y_conducta"
+  "acne_excoriado": "se_considera_excoriacion_sobre_acne_AWMF_2018_caducada_y_en_revision_tratar_acne_y_conducta"
  },
  "precedencia": {
   "sobre": "catalogo_instrumentos",
@@ -114,7 +115,8 @@
   "formulacion_riesgo_cada_valoracion": true,
   "item9_PHQ9": {
    "mayor_que_0": "valoracion_misma_sesion",
-   "cero_no_descarta": true
+   "cero_no_descarta": true,
+   "nota": "no_promete_vigilancia_entre_citas"
   },
   "tras_autolesion": {
    "evaluacion_psicosocial": "sin_demora",
@@ -190,20 +192,32 @@
   },
   "sustancias_y_farmacos": "preguntar_por_estimulantes_y_cocaina_cambios_los_decide_quien_prescribe",
   "fotos": "datos_de_salud_solo_con_acuerdo_expreso_nunca_en_movil_personal_ni_en_Trazo_lo_habitual_es_no_usarlas",
-  "barreras_fisicas": "ayudas_pactadas_no_castigos_ni_requisito; sustituir_si_dolor_irritacion_o_estorban; sin_datos_de_eficacia_aislada"
+  "barreras_fisicas": "ayudas_pactadas_no_castigos_ni_requisito; sustituir_si_dolor_irritacion_o_estorban; sin_datos_de_eficacia_aislada",
+  "efectos_adversos": [
+   "aumento_sostenido_del_rascado_al_registrar",
+   "desplazamiento_a_otra_conducta",
+   "infeccion",
+   "irritacion_o_lesion_por_barreras",
+   "curas_repetidas_como_otra_forma_de_tocar",
+   "malestar_intenso_con_ejercicios",
+   "ideacion_nueva_o_mas_intensa",
+   "abandono_tras_recaida"
+  ]
  },
  "nucleo": {
   "por_defecto": "terapia_conductual_con_inversion_del_habito_control_de_estimulos_aceptacion_integrada_y_cuidado_de_la_piel_individual_presencial",
   "nucleo_alternativo": "terapia_conductual_sin_aceptacion_por_preferencia_o_rascado_casi_todo_automatico",
   "por_que": [
-   "unica_familia_con_ECA_propios_de_excoriacion",
+   "familia_psicologica_con_respaldo_especifico_en_ECA_de_excoriacion_tambien_hay_ECA_farmacologicos",
    "encaje_con_la_formacion_del_clinico",
    "viabilidad_individual"
   ],
   "limites": [
    "casi_todos_los_ensayos_frente_a_lista_de_espera",
    "varios_son_internet_o_autoayuda",
-   "ningun_ensayo_presencial_individual_frente_a_control_activo",
+   "Xavier_2020_compara_formatos_del_mismo_tratamiento_sin_control_inactivo_ni_alternativo",
+   "SOSkin_2025_digital_frente_a_videos_no_equivale_a_control_psicologico_equiparado",
+   "ningun_ensayo_verificado_frente_a_intervencion_presencial_distinta_bien_equiparada",
    "valor_anadido_de_la_aceptacion_no_demostrado"
   ],
   "componentes": [
@@ -227,7 +241,8 @@
    {
     "id": "curar_en_lugar_de_rascar",
     "fase": 2,
-    "pauta": "sanitaria"
+    "pauta": "sanitaria",
+    "regla": "las_curas_siguen_la_pauta_sanitaria_no_cada_impulso_ni_superficie_perfecta"
    },
    {
     "id": "persona_de_apoyo_opcional",
@@ -236,7 +251,8 @@
    },
    {
     "id": "disposicion_ante_el_impulso_tolerar_la_irregularidad_distancia_de_pensamientos_y_valores",
-    "fase": 3
+    "fase": 3,
+    "tolerar_irregularidad": "notar_no_es_buscar_apretar_ni_desprender; sin_explorar_con_los_dedos_ni_manipular_costras_o_heridas_abiertas_como_ejercicio; senales_seguras_pactadas_en_sesion; parar_ante_dolor_sangrado_o_lesion_y_seguir_pauta_sanitaria"
    },
    {
     "id": "prevencion_de_recaidas_desliz_no_es_recaida",
@@ -245,14 +261,17 @@
   ],
   "desmantelamiento": "ningun_estudio",
   "respaldo": {
-   "Asplund_2025": "70_aleatorizados_35_y_35_AEBT_por_internet_guiada_10_semanas_vs_lista_de_espera_diferencia_5.1_SPS-R_respondedores_43_vs_0_por_ciento_remision_31_vs_3_por_ciento_umbrales_y_n_por_brazo_sin_verificar",
+   "Asplund_2025": "70_aleatorizados_35_y_35_AEBT_por_internet_guiada_10_semanas_vs_lista_de_espera_diferencia_5.1_SPS-R_al_final_respuesta_CGI-I_1-2_15_de_35_vs_0_de_35_remision_clinica_11_de_35_vs_1_de_35; a_1_mes_26_por_ciento_SPS-R_menor_de_9_remision_por_autoinforme_otro_criterio; a_6_meses_sin_comparador_remision_clinica_7_de_35_y_por_autoinforme_17_por_ciento; efectos_adversos_leves_7_vs_1_sin_graves; cortes_no_se_usan_en_seguimiento_individual",
    "Teng_2006": "25_personas_HRT_vs_lista_de_espera_autoinforme_y_fotografias_seguimiento_3_meses_sin_denominadores",
    "Schuck_2011": "TCC_4_sesiones_vs_lista_de_espera_estudiantes_n_de_fuente_secundaria",
-   "Xavier_2020": "54_aleatorizados_27_y_27_individual_vs_grupo_8_sesiones_sin_control",
+   "Xavier_2020": "54_aleatorizados_27_y_27_comparacion_de_formatos_individual_y_grupo_8_sesiones_sin_control_inactivo_ni_tratamiento_alternativo_LOCF_y_perdidas_no_demuestra_equivalencia_sin_seguimiento",
    "Gallinat_2019": "133_aleatorizados_64_y_69_autoayuda_internet_vs_lista_de_espera_d_0.67_en_SPS-R",
    "Bowers_2024": "84_aleatorizados_web_automatizada_vs_lista_de_espera_resumen",
-   "Selles_2016": "g_0.47_en_ensayos_controlados",
-   "extrapolado_de_tricotilomania": "Woods_2022_frente_a_control_activo_es_de_otro_trastorno"
+   "Selles_2016": "g_0.47_conjunto_de_tratamientos_en_ensayos_controlados_no_efecto_aislado_de_HRT_ni_aceptacion",
+   "extrapolado_de_tricotilomania": "Woods_2022_frente_a_control_activo_es_de_otro_trastorno",
+   "SOSkin_2025": "163_adultos_TCC_digital_autoguiada_4_modulos_en_portugues_vs_videos_efecto_pequeno_en_gravedad_no_significativo_tras_Bonferroni_mejor_en_calidad_de_vida_perdidas_mas_del_50_por_ciento",
+   "Loftus_2025": "revision_no_farmacologica_estudios_2017_2023_disenos_heterogeneos_sin_superioridad_de_una_mezcla",
+   "Barber_2026": "14_estudios_digitales_TTM_y_excoriacion_5468_participantes_g_0.63_entre_grupos_en_ECA_estimacion_conjunta_no_presencial_ACT_sin_beneficio_incremental_demostrado"
   },
   "secuencia_ensayada": "Asplund_internet_10_semanas_HRT_control_de_estimulos_y_aceptacion; presenciales_3_a_8_sesiones_sin_aceptacion",
   "secuencia_local": "adaptacion_no_demostrada_superior_ni_inferior; aceptacion_en_cuanto_aporta_sin_esperar_a_C1; cuidado_de_la_piel_como_componente_es_local",
@@ -313,7 +332,7 @@
   "decide": "medico",
   "evidencia": "limitada",
   "NAC": "Grant_2016_66_aleatorizados_35_y_31_12_semanas_15_de_32_vs_4_de_21_entre_completadores_sin_diferencia_en_funcionamiento",
-  "memantina": "Grant_2023_100_aleatorizados_muestra_mixta_60.5_vs_8.3_por_ciento_entre_quienes_tenian_evaluacion_final_sin_datos_separados_de_excoriacion",
+  "memantina": "Grant_2023_100_aleatorizados_muestra_mixta_26_de_43_vs_3_de_36_respuestas_observadas_dos_retiradas_por_mareo_sin_datos_separados_de_excoriacion_ni_comparacion_con_TCC",
   "lamotrigina": "Grant_2010_32_aleatorizados_7_de_16_vs_5_de_16_sin_diferencia",
   "ISRS": "inconsistentes_leido_en_revision",
   "combinacion_con_terapia": "sin_ensayos",
@@ -326,21 +345,21 @@
     "A-EXC-REG"
    ],
    "contenido": [
-    "dias_con_dato",
-    "dias_con_rascado",
-    "tiempo_aproximado",
-    "impulso_0_10",
-    "uso_de_la_otra_respuesta_categorias",
-    "uso_de_instrumentos",
-    "heridas_abiertas",
-    "signos_de_infeccion",
-    "objetivo_funcional"
+    "dias_con_dato_0_7",
+    "dias_con_rascado_0_7",
+    "tiempo_dia_tipico_con_rascado_categorias",
+    "impulso_0_10_el_mas_fuerte_de_la_semana",
+    "uso_de_la_otra_respuesta_categorias_ordinales",
+    "dias_con_instrumentos_0_7",
+    "heridas_abiertas_si_no",
+    "signos_de_infeccion_si_no",
+    "objetivo_funcional_si_en_parte_no"
    ],
    "tipo": "propio",
    "sin_suma_corte_ni_indice": true,
    "ambito": "privado_Trazo",
    "ventana": "7_dias_siempre_la_misma",
-   "estimacion_de_tiempo": "misma_forma_cada_semana",
+   "estimacion_de_tiempo": "dia_tipico_con_rascado_categorias_fijas_nada_menos_15_min_15_min_a_1_h_1_a_3_h_mas_de_3_h",
    "faltante": "ausente_no_cero",
    "revisar_cada_semana": [
     "estado_de_la_piel",
@@ -348,10 +367,16 @@
     "objetivo_funcional"
    ],
    "dias_con_dato": "se_anotan",
-   "registro_de_episodios_unidad": "un_apunte_por_dia_proporciones_sobre_dias_apuntados",
+   "registro_de_episodios_unidad": "un_apunte_por_dia_al_final_del_dia_sobre_el_primer_episodio_notado; sin_episodio_y_sin_dato_son_respuestas_distintas; proporciones_sobre_dias_apuntados_con_episodio; no_inferir_tasas_de_todos_los_episodios",
    "uso_de_la_otra_respuesta": "categorias_ordinales_no_recuento",
-   "C0_alta_y_semanas_adicionales": "a_mano_si_el_workflow_no_las_entrega",
-   "contar_o_fotografiar_lesiones": "no_se_pide"
+   "C0_alta_y_semanas_adicionales": "a_mano_o_en_papel_si_el_workflow_no_las_entrega_incluidos_seguimientos",
+   "contar_o_fotografiar_lesiones": "no_se_pide",
+   "anclajes_impulso": {
+    "0": "nada",
+    "5": "se_nota_y_cuesta_no_hacerle_caso",
+    "10": "el_mas_fuerte_que_recuerda"
+   },
+   "papel": "la_misma_hoja_sirve_en_papel"
   },
   "sintomas_generales": {
    "id": [
@@ -363,7 +388,7 @@
     "C1",
     "C2"
    ],
-   "nota": "apoyo_para_animo_y_ansiedad_no_gravedad_de_tricotilomania_ni_diagnostico_por_puntuacion"
+   "nota": "apoyo_para_animo_y_ansiedad_no_gravedad_de_excoriacion_ni_diagnostico_por_puntuacion"
   },
   "gravedad_opcional": {
    "id": "SPS-R",
@@ -377,18 +402,18 @@
     "gravedad",
     "deterioro"
    ],
-   "version_en_espanol": "Barrios_2020_Paraguay_muestra_en_linea_tamano_sin_verificar",
+   "version_en_espanol": "Barrios_2020_Paraguay_reclutamiento_en_linea_637_encuestados_499_con_sintomas_seleccionados_segun_vista_previa_editorial",
    "muestra_clinica_espanola": "no",
    "corte": "9_propuesto_en_estudio_en_ingles_para_deteccion_no_criterio_individual",
-   "licencia": "titularidad_y_condiciones_sin_verificar_articulo_de_Elsevier_sin_declaracion_de_licencia_localizada",
-   "modalidad": "no_se_carga_en_Trazo_papel_solo_con_permiso_de_autores_del_original_y_de_la_version_en_espanol"
+   "licencia": "autorizacion_de_Keuthen_para_el_estudio_de_Barrios_2020_no_licencia_general; derechos_del_original_y_de_la_traduccion_por_delimitar",
+   "modalidad": "no_se_carga_en_Trazo_por_ahora; antes_de_reproducirla_delimitar_derechos; si_una_licencia_aplicable_cubre_el_uso_no_hace_falta_permiso_especifico"
   },
   "impacto_opcional": {
    "id": "SPIS_y_SPIS-S",
    "items": 10,
-   "version_en_espanol": "Barrios_2021_Paraguay_281_personas_diagnostico_autoinformado_sin_sensibilidad_al_cambio",
-   "licencia": "items_publicados_en_acceso_abierto_licencia_de_reutilizacion_sin_verificar",
-   "modalidad": "no_se_carga_papel_solo_con_permiso"
+   "version_en_espanol": "Barrios_2021_Paraguay_281_personas_diagnostico_autoinformado_transversal_sin_datos_de_sensibilidad_al_cambio_ni_a_favor_ni_en_contra",
+   "licencia": "articulo_espanol_CC_BY_4.0; no_resuelve_por_si_solo_derechos_del_original",
+   "modalidad": "no_se_carga_por_ahora; delimitar_derechos_del_original_antes_de_reproducir"
   },
   "valoracion_global": "juicio_clinico_anotado_no_se_presenta_como_escala",
   "no_usar": {
@@ -622,7 +647,7 @@
   {
    "id": "M-NOCHE",
    "indicacion": "rasca_en_la_cama_o_amanece_con_lesiones",
-   "procedimiento": "antes_consulta_medica_si_picor_nocturno_barreras_pactadas_registro_al_despertar",
+   "procedimiento": "antes_consulta_medica_si_picor_nocturno; no_atribuir_sin_mas_las_lesiones_al_habito_mantener_consulta_por_picor_u_otra_causa; barreras_pactadas_registro_al_despertar",
    "medida": "mananas_con_lesiones_nuevas",
    "revision": "3_semanas",
    "salida": "reducido_o_estable",
@@ -632,9 +657,9 @@
    "id": "M-REG",
    "indicacion": "emociones_intensas_que_la_disposicion_no_alcanza",
    "procedimiento": "habilidades_breves_y_vuelta_al_nucleo",
-   "medida": "uso_de_la_habilidad_ante_la_emocion",
+   "medida": "uso_de_la_habilidad_ante_la_emocion_y_si_retoma_la_tarea_sin_rascar",
    "revision": "3_sesiones",
-   "salida": "usa_la_habilidad_y_vuelve_a_la_tarea",
+   "salida": "usa_la_habilidad_retoma_la_tarea_sin_rascar_y_la_habilidad_no_es_requisito_para_actuar",
    "evidencia": "sin_ensayos_en_excoriacion_dosis_breve_no_ensayada",
    "sesiones": [
     2,
@@ -818,7 +843,8 @@
    "si": "PHQ-9.item9 > 0",
    "accion": "valoracion_misma_sesion",
    "circuito": "comun_TLP_v3.1",
-   "estado": "desactivada_hasta_simulaciones"
+   "estado": "desactivada_hasta_simulaciones",
+   "nota": "valoracion_cuando_el_clinico_lo_ve_en_sesion_no_hay_vigilancia_entre_citas"
   }
  ],
  "portal_no_vigilado_visible": true,
@@ -905,6 +931,27 @@
   "plan_de_habito": "A-EXC-HAB",
   "impulsos_registro": "A-EXC-IMP",
   "plan_final": "A-EXC-PLAN",
-  "estado": "por_crear_en_la_segunda_tanda"
+  "estado": "creadas_en_workflows_22_tras_la_revision_37",
+  "modulos": {
+   "M-DERM": "A-EXC-DERM",
+   "M-OTRA": "A-EXC-OTRA",
+   "M-FAM": [
+    "D-EXC-FAM",
+    "A-EXC-FAM"
+   ],
+   "M-NOCHE": "A-EXC-NOCHE",
+   "M-REG": [
+    "D-EXC-REG",
+    "A-EXC-EMO"
+   ],
+   "M-COG": "A-EXC-COG",
+   "M-ACTIV": "A-MOD-PLAN",
+   "M-AUTOC": [
+    "D-MOD-AC",
+    "A-MOD-AC"
+   ],
+   "M-MED": "en_sesion_sin_pieza"
+  },
+  "workflow": "workflows/22-excoriacion.json"
  }
 }

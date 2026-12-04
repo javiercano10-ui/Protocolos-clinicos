@@ -58,6 +58,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de TDAH adulto ([enlace](https://claude.ai/artifact/U9nmS3TYj8TJUX6poKQARW); en el repositorio, `manuales/19-tdah-adulto.md`)
 - [x] Manual del protocolo de trastorno dismórfico corporal ([enlace](https://claude.ai/artifact/F9KMu1B98rEZbmTUwViUYA); en el repositorio, `manuales/20-trastorno-dismorfico-corporal.md`)
 - [x] Manual del protocolo de tricotilomanía ([enlace](https://claude.ai/artifact/2Z6qxHTjETCVuV6YfRDkVz); en el repositorio, `manuales/21-tricotilomania.md`)
+- [x] Manual del protocolo de trastorno de excoriación ([enlace](https://claude.ai/artifact/9TfY3fL5FFPKweLQmz5gja); en el repositorio, `manuales/22-excoriacion.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -248,6 +249,14 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Franklin y Tolin, *Treating Trichotillomania* (Springer, 2007) (traducción no localizada)
 - [ ] Woods 2022 y Barber 2024, ensayo de referencia y su seguimiento
 - [ ] Consenso de la TLC Foundation for BFRBs (2016)
+
+### Trastorno de excoriación
+
+- [x] Manual del protocolo de trastorno de excoriación (formación propia)
+- [ ] Woods y Twohig, *Trichotillomania: An ACT-enhanced Behavior Therapy Approach* (Oxford, 2008): el mismo manual que en tricotilomanía, base del programa de Asplund (traducción no localizada)
+- [ ] Asplund 2025, ensayo de referencia de terapia conductual con aceptación para la excoriación
+- [ ] Grant, Stein, Woods y Keuthen (eds.), *Trichotillomania, Skin Picking, and Other Body-Focused Repetitive Behaviors* (American Psychiatric Publishing, 2012) (verificar)
+- [ ] Consenso de la TLC Foundation for BFRBs (2016), ya en la lista de tricotilomanía
 
 ## Formación transversal de los módulos compartidos
 

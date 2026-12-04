@@ -1,0 +1,548 @@
+{
+ "protocolo": "22-excoriacion",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno de excoriación",
+ "protocolo_ref": "protocolos/22-excoriacion.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal con inicio, tres fases, cierre y seguimiento de 6 meses; el registro semanal va en paralelo y es la medida principal, con ventana fija de siete días, días con dato y unidades fijas (protocolo, «Hoja semanal mínima»). El registro de episodios es un apunte al día sobre el primer episodio, con «Sin episodio» y «No lo recuerdo» separados. Ninguna pieza pide contar heridas, enseñar zonas ni hacer fotos. La respuesta incompatible y el ejercicio con el impulso se ensayan en sesión antes de asignarse; el ejercicio con irregularidades no pide explorar ni manipular costras o heridas, y las curas siguen la pauta sanitaria, no cada impulso. M-MED (coordinación) se hace en sesión, sin pieza. M-DERM y M-MED son seguridad y coordinación: no esperan por el límite de dos módulos. Cada módulo conserva su indicación, medida, revisión y salida de la tabla del protocolo. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar (se asigna el bloque siguiente a mano); para adelantar la aceptación se asigna A-EXC-IMP suelta; el seguimiento cuenta desde el alta y espera a que se complete cada control. La SPS-R y la SPIS quedan fuera de Trazo.",
+ "workflows_trazo": [
+  {
+   "nombre": "EXC · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, GAD-7 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · 1 · Darse cuenta",
+   "descripcion": "Fases 0-1: qué es, expectativas realistas (menos rascado y menos daño, no piel perfecta; recaídas posibles), señales de alarma médicas y primer registro.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Rascarse la piel: qué pasa y cómo vamos a trabajar",
+     "pieza": "D-EXC-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-EXC-REG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-EXC-REG",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-EXC-REG",
+     "delay_dias": 2
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · 2 · Otra respuesta, entorno y piel",
+   "descripcion": "Fase 2: respuesta incompatible (alrededor de un minuto, cómoda y discreta), control de estímulos (espejo, luz, instrumentos, barreras), curar según la pauta sanitaria en lugar de rascar y persona de apoyo si la quiere. Se ensaya en sesión.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Otra respuesta, cambios en el entorno y cuidado de la piel",
+     "pieza": "D-EXC-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de hábito",
+     "pieza": "A-EXC-HAB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-EXC-REG",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-EXC-REG",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-EXC-REG",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-EXC-REG",
+     "delay_dias": 4
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · 3 · Impulsos y emociones",
+   "descripcion": "Fase 3: tener el impulso sin obedecerlo, ver una irregularidad y dejarla estar sin buscarla ni manipularla, distancia de los pensamientos de permiso y valores. Puede adelantarse en cuanto aporta; la inversión del hábito, el entorno y el cuidado de la piel siguen.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tener el impulso sin obedecerlo",
+     "pieza": "D-EXC-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-EXC-IMP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-EXC-IMP",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-EXC-IMP",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-EXC-IMP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-EXC-IMP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · 4 · Cierre",
+   "descripcion": "Una o dos sesiones espaciadas: qué mantener, desliz frente a recaída y plan.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para los días difíciles",
+     "pieza": "A-EXC-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · Seguimiento 6 meses",
+   "descripcion": "Refuerzos al mes y a los 3 meses y control a los 6 (decisión asistencial, sin beneficio añadido demostrado).",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · Mi semana con el rascado (12 semanas)",
+   "descripcion": "Registro semanal en paralelo, siempre con la ventana de siete días y anotando de cuántos días hay dato: días con rascado, tiempo en un día típico (categorías fijas), impulso con anclajes, uso de la otra respuesta (categorías), días con objetos, heridas abiertas, signos de infección (con aviso médico) y objetivo de vida. La línea base, el alta y las semanas adicionales se asignan a mano o en papel si hacen falta. Es la medida principal.",
+   "cuando_asignar": "tras_C0",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el rascado",
+     "pieza": "A-EXC-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · M-DERM · Enfermedad de la piel de base",
+   "descripcion": "Acné, dermatitis u otra afección, o picor que dispara el rascado. Seguridad y coordinación: entra desde el inicio y no cuenta en el límite de módulos. Se coordina con dermatología o atención primaria; el psicólogo no indica tratamientos. Revisar cada 3 sesiones; cerrar el módulo no significa que la piel esté resuelta.",
+   "cuando_asignar": "al_activar_M-DERM",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi piel y su tratamiento",
+     "pieza": "A-EXC-DERM",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · M-OTRA · Arrancado de pelo u otra conducta",
+   "descripcion": "Se arranca pelo o se muerde uñas o mejillas con daño. Mismo método por conducta; revisar a las 3 sesiones.",
+   "cuando_asignar": "al_activar_M-OTRA",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de la otra conducta",
+     "pieza": "A-EXC-OTRA",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la otra conducta",
+     "pieza": "A-EXC-OTRA",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la otra conducta",
+     "pieza": "A-EXC-OTRA",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la otra conducta",
+     "pieza": "A-EXC-OTRA",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · M-FAM · Familia o pareja",
+   "descripcion": "Vigilan, regañan, apartan las manos o esconden cosas sin acuerdo. Una sesión conjunta; el papel de apoyo lo decide el paciente. Revisar a las 3 semanas.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para la familia o la pareja",
+     "pieza": "D-EXC-FAM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos",
+     "pieza": "A-EXC-FAM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · M-NOCHE · Rascado en la cama o dormido",
+   "descripcion": "Rasca al dormirse o amanece con lesiones nuevas. Antes, consulta médica si hay picor nocturno; las lesiones nocturnas no se atribuyen sin más al hábito. Barreras pactadas y registro al despertar; hipótesis clínica sin datos. Revisar a las 3 semanas.",
+   "cuando_asignar": "al_activar_M-NOCHE",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-EXC-NOCHE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-EXC-NOCHE",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-EXC-NOCHE",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-EXC-NOCHE",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-EXC-NOCHE",
+     "delay_dias": 3
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · M-REG · Regulación emocional",
+   "descripcion": "Rasca para calmar emociones intensas y la disposición del núcleo no alcanza. Habilidades breves y vuelta al núcleo. Salida: usa la habilidad, retoma la tarea sin rascar y la habilidad no se ha vuelto un requisito para actuar.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cuando te rascas para calmar una emoción",
+     "pieza": "D-EXC-REG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Emoción y rascado",
+     "pieza": "A-EXC-EMO",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Emoción y rascado",
+     "pieza": "A-EXC-EMO",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Emoción y rascado",
+     "pieza": "A-EXC-EMO",
+     "delay_dias": 4
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · M-COG · Pensamientos de permiso",
+   "descripcion": "«Solo este», «tengo que sacarlo», «si lo dejo irá a peor», «ya lo he estropeado». Revisar a las 2 sesiones.",
+   "cuando_asignar": "al_activar_M-COG",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Los pensamientos que dan permiso",
+     "pieza": "A-EXC-COG",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · M-ACTIV · Activación",
+   "descripcion": "Ánimo bajo o aislamiento que quitan fuerza al trabajo. Es activación; la autocompasión es M-AUTOC.",
+   "cuando_asignar": "al_activar_M-ACTIV",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "EXC · M-AUTOC · Vergüenza",
+   "descripcion": "Vergüenza o autocrítica que dificultan el registro, el enganche o la vuelta tras un desliz, en cualquier fase. Breve y vuelta a la tarea.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 en la revisión de la sesión 5 y al alta."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 en la revisión de la sesión 5 y al alta."
+  },
+  {
+   "id": "impulso",
+   "tipo": "app",
+   "pieza": "A-EXC-IMP",
+   "descripcion": "Practicar con el impulso, suelta, para adelantar la fase 3."
+  },
+  {
+   "id": "registro",
+   "tipo": "app",
+   "pieza": "A-EXC-REG",
+   "descripcion": "Registro de episodios suelto."
+  },
+  {
+   "id": "semana",
+   "tipo": "app",
+   "pieza": "A-EXC-SEM",
+   "descripcion": "Mi semana con el rascado suelta: línea base, alta o semanas adicionales."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "SPS-R",
+   "motivo": "Autorización de Keuthen solo para el estudio de Barrios 2020; derechos del original y de la traducción por delimitar",
+   "uso": "No se carga por ahora; delimitar derechos antes de reproducirla"
+  },
+  {
+   "id": "SPIS y SPIS-S",
+   "motivo": "Artículo español con licencia CC BY 4.0; derechos del original por delimitar",
+   "uso": "No se carga por ahora"
+  },
+  {
+   "id": "MIDAS, NE-YBOCS, SP-SAS, Skin Picking Reward Scale, SPD-D, CGI",
+   "motivo": "Sin versión española localizada, condiciones sin verificar o medida de ensayos",
+   "uso": "No se usan"
+  },
+  {
+   "id": "Fotos de las zonas",
+   "motivo": "Datos de salud; no se toman ni se guardan sin acuerdo expreso",
+   "uso": "No se usan en Trazo"
+  }
+ ]
+}

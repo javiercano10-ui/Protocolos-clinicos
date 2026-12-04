@@ -63,7 +63,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | TLP | BSL-23 (seguimiento) + lista propia de criterios (resultado); PID-5 como apoyo | BSL-23: solo uso no comercial; lista propia: libre | BSL-23 comprobado en el ZI de Mannheim: excluye uso comercial | Lista propia sí; BSL-23 tras permiso del ZI | Lista propia sí; BSL-23 no |
 | Narcisista | PNI o PNI-B | Libre para investigación probable | Verificar con Pincus | Verificar | Verificar |
 | Tricotilomanía | Registro propio (A-TRI-SEM y A-TRI-REG); MGH-HPS solo opcional | MGH-HPS: derechos de Karger (1995), otros usos requieren consultar a la editorial | Sin validación española localizada | No (MGH-HPS) | No |
-| Excoriación | Registro propio (A-EXC-SEM y A-EXC-REG); SPS-R y SPIS solo opcionales | SPS-R y SPIS: titularidad y condiciones sin verificar | Versiones en español validadas en Paraguay; sin muestra clínica española | No | No |
+| Excoriación | Registro propio (A-EXC-SEM y A-EXC-REG); SPS-R y SPIS solo opcionales | SPS-R: autorización de Keuthen solo para el estudio español; SPIS: artículo español CC BY 4.0; derechos de los originales por delimitar | Versiones en español validadas en Paraguay; sin muestra clínica española | No | No |
 | Adaptativo | Medidas propias, PHQ-9 y GAD-7; ADNM-20 en español solo en papel con permiso de sus autores | ADNM-20: el documento original no indica licencia; formulario español en el material adicional de Quero 2024 | Parcial (muestra no clínica) | No, hasta tener permiso | Con permiso |
 | Ansiedad por enfermedad | Índice de Whiteley o SHAI | Libre probable | Verificar | Verificar | Verificar |
 | Juego | PGSI | Libre probable | Verificar | Verificar | Verificar |
@@ -354,9 +354,10 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | --- | --- | --- | --- |
 | Mi semana con el rascado (A-EXC-SEM) y registro de episodios (A-EXC-REG) | Medidas propias; principales | Propias | Privado (Trazo) |
 | PHQ-9 y GAD-7 | C0, revisión y alta | Libres | Global |
-| SPS-R (8 ítems, semana previa) | Gravedad, opcional; versión en español validada en Paraguay con muestra en línea (Barrios 2020), sin muestra clínica española | Titularidad y condiciones sin verificar | No se carga; papel solo con permiso de los autores del original y de la versión en español |
-| SPIS (10 ítems) y forma breve | Impacto, opcional; versión en español validada en Paraguay (Barrios 2021, 281 personas) | Ítems publicados en acceso abierto; licencia de reutilización sin verificar | No se carga; papel solo con permiso |
+| SPS-R (8 ítems, semana previa) | Gravedad, opcional; versión en español validada en Paraguay con muestra reclutada en línea (Barrios 2020: 637 encuestados, 499 con síntomas seleccionados), sin muestra clínica española | El artículo español documenta una autorización de Keuthen para ese estudio; no es una licencia general. Derechos del original y de la traducción por delimitar | No se carga por ahora; delimitar derechos antes de reproducirla (si una licencia aplicable cubre el uso, no hace falta un permiso específico) |
+| SPIS (10 ítems) y forma breve | Impacto, opcional; versión en español validada en Paraguay (Barrios 2021, 281 personas, transversal; sin datos de sensibilidad al cambio) | Artículo español con licencia CC BY 4.0; no resuelve por sí solo los derechos del original | No se carga por ahora; delimitar derechos del original antes de reproducirla |
 | MIDAS, NE-YBOCS, SP-SAS, Skin Picking Reward Scale, SPD-D, CGI | — | Sin versión española localizada o condiciones sin verificar | No se usan |
+| Módulos M-DERM (A-EXC-DERM), M-OTRA (A-EXC-OTRA), M-NOCHE (A-EXC-NOCHE), M-REG (D-EXC-REG, A-EXC-EMO), M-COG (A-EXC-COG), M-FAM (D-EXC-FAM, A-EXC-FAM) | Piezas propias del workflow 22 | Propias | Privado (Trazo) |
 
 ## Huecos y cómo cubrirlos
 

@@ -75,11 +75,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 - [x] Tricotilomanía
   - [x] Investigación avanzada hecha el 4 de diciembre
   - [x] Protocolo v1.1 (terapia conductual con inversión del hábito, control de estímulos y aceptación como núcleo; regulación emocional y trabajo cognitivo solo como módulos; ingesta de pelo como puerta de seguridad), con la revisión #35 de Manus aplicada, workflow y manual del protocolo
-- [ ] Excoriación
+- [x] Excoriación
   - [x] Investigación avanzada hecha el 4 de diciembre
-  - [x] Protocolo v1 y Kit (terapia conductual con inversión del hábito, control de estímulos, aceptación integrada y cuidado de la piel como núcleo; coordinación con dermatología), pendiente de la revisión de Manus
-  - [x] Revisión #37 de Manus publicada el 4 de diciembre
-  - [ ] Aplicar la revisión #37, workflow y manual del protocolo (siguiente paso)
+  - [x] Protocolo v1.1 (terapia conductual con inversión del hábito, control de estímulos, aceptación integrada y cuidado de la piel como núcleo; coordinación con dermatología), con la revisión #37 de Manus aplicada, workflow y manual del protocolo
 - [ ] Atracones
 - [ ] Síntomas somáticos
 - [ ] Conversión (síntomas neurológicos funcionales)
@@ -146,6 +144,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] TDAH adulto: confirmar con el Colegio el alcance del informe de compatibilidad y las competencias diagnósticas; anotar la ventana de la edición española oficial del ASRS; comprar la DIVA-5 (10 euros) si se va a usar; identificar la edición española autorizada de la WFIRS-S; revisar el texto de las piezas nuevas (A-TDA-*, D-TDA-*); cargar el test `asrs-6` y el workflow en Trazo (`19-tdah-adulto.sql`)
 - [ ] Trastorno dismórfico corporal: cotejar los criterios (DSM-5-TR o CIE-11) con el manual; decidir si se pide autorización para la BDD-YBOCS y localizar una versión española autorizada; verificar la licencia del DCQ; acordar con psiquiatría la vía de derivación para la valoración de medicación; revisar el texto de las piezas nuevas (A-TDC-*, D-TDC-*); cargar el workflow en Trazo (`20-trastorno-dismorfico-corporal.sql`)
 - [ ] Tricotilomanía: cotejar el texto primario del DSM-5-TR; decidir si se consulta a Karger por la MGH-HPS; acordar con atención primaria y dermatología la vía de derivación (ingesta de pelo, lesiones); localizar recursos en español para pacientes; revisar el texto de las piezas nuevas (A-TRI-*, D-TRI-*); cargar el workflow en Trazo (`21-tricotilomania.sql`)
+- [ ] Excoriación: cotejar el texto primario del DSM-5-TR; delimitar los derechos del original y de la traducción de la SPS-R y del original de la SPIS antes de usarlas; acordar con atención primaria y dermatología la vía de derivación (infección, pauta de curas, enfermedad de base); localizar recursos en español para pacientes; revisar el texto de las piezas nuevas (A-EXC-*, D-EXC-*); cargar el workflow en Trazo (`22-excoriacion.sql`)
 - [ ] Estrés agudo: cotejar los criterios con el DSM-5-TR antes de registrar un diagnóstico «completo»; decidir la base jurídica y la custodia de las grabaciones del relato; confirmar el acceso y la población del CAIVAX al coordinar; revisar el texto de las piezas nuevas (A-EST-*, D-EST-*); cargar el workflow en Trazo (`18-estres-agudo.sql`)
 - [ ] Trastorno adaptativo: pedir permiso a los autores del ADNM-20 en español (Quero y colaboradores) para usar el formulario y aclarar su ventana temporal; confirmar con el Colegio el alcance de los informes para bajas; revisar el texto de las piezas nuevas (A-ADA-*, D-ADA-*); cargar el workflow en Trazo (`17-trastorno-adaptativo.sql`)
 - [ ] Duelo prolongado: comprobar en OSF las condiciones de uso del TGI-SR+ en español; pedir permiso a Cornell para el PG-13-R e identificar un formulario en español de España; conseguir el manual de la CGT de Shear para comprobar los minutos y la frecuencia de revisitar y de escucha en casa; revisar el texto de las piezas nuevas (A-DUE-*, D-DUE-*) antes de usarlas; cargar el workflow en Trazo (`16-duelo-prolongado.sql`); decidir si el seguimiento debe ir por calendario
