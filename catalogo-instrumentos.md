@@ -69,7 +69,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Juego | PGSI | Libre probable | Verificar | Verificar | Verificar |
 | Insomnio | ISI (o diario de sueño propio) | © Charles M. Morin, distribuido por Mapi Research Trust; gratuidad, tarifa y versión española autorizada sin verificar; confirmar permiso para papel y para digital por separado | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
 | Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
-| Conversión | Sin instrumento específico; PHQ-15 como apoyo | Hueco | — | — | — |
+| Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM, pendientes); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
 | Pesadillas | Nightmare Disorder Index (con licencia) | Hueco | Comprobado | — | — |
 | Explosivo intermitente | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Evitativo | PID-5 (rasgos) + medida APA de ansiedad social | Hueco específico | Verificar | — | — |
@@ -379,6 +379,16 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | PHQ-9 y GAD-7 | C0, mitad y alta | Libres | Global |
 | SSD-12, SSS-8, Whiteley, WSAS, WHODAS 2.0, PCS, SF-36, SF-12, EQ-5D | — | Sin validación española localizada, sin condiciones publicadas, con permiso pendiente o de pago para uso comercial | No se usan |
 | Módulos M-DX (D-SOM-DX), M-MED (A-SOM-MED), M-ENERG (D-SOM-ENERG, A-SOM-ENERG), M-DOLOR (D-SOM-DOLOR), M-FAM (D-SOM-FAM, A-SOM-FAM), M-SALUD, M-ANALG | Piezas propias del workflow 24; el diagnóstico solo se nombra en M-DX; M-ENERG manda sobre las demás tareas | Propias | Privado (Trazo) |
+
+**Añadidos desde el protocolo de trastorno neurológico funcional (conversión)**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Diario de crisis (A-TNF-CRI) y hoja semanal (A-TNF-SEM), pendientes de crear | Medidas propias; principales. En este protocolo mandan sus checkpoints sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni propuesta de alta | Propias | Privado (Trazo) |
+| PHQ-9 y GAD-7 | C0, mitad y alta; no determinan la evolución del cuadro | Libres | Global |
+| DES-B y PCL-5 | Solo con los módulos M-DISOC y M-EMDR | Según este catálogo | Global |
+| WSAS, CORE-10, EQ-5D, SF-36, DES-II, SDQ-20, B-IPQ, CGI-I, S-FMDRS, QOLIE-31 | — | Permiso sin acreditar, licencia no comercial (CORE-10: CC BY-NC-ND), de pago o condiciones no publicadas | No se usan |
+| Módulos M-NEURO (coordinación con neurología y plan de crisis), M-REHAB (fisioterapia, logopedia, vestibular), M-MOTIV, M-PANICO, M-DISOC | Propios del protocolo 25; el resto son módulos compartidos | — | Módulo |
 
 ## Huecos y cómo cubrirlos
 
