@@ -10,7 +10,7 @@ Hay tres niveles de «libre», y para los workflows importa la diferencia:
 
 | Nivel | Qué permite | Ejemplos |
 | --- | --- | --- |
-| **Libre total** | Reproducir, traducir y distribuir sin permiso, también dentro de software comercial | PHQ-9, GAD-7, PHQ-15, PCL-5, DES-B (APA), ASRS v1.1 (6 preguntas, con condiciones: cita, copyright y sin cambios en texto ni puntuación) |
+| **Libre total** | Reproducir, traducir y distribuir sin permiso, también dentro de software comercial | PHQ-9, GAD-7, PHQ-15, PCL-5, DES-B (APA), ASRS v1.1 (6 preguntas: autorización gratuita condicionada a fidelidad, cita y copyright; no es dominio público ni permite traducir o modificar) |
 | **Libre clínico** | Gratis para usarlo con tus pacientes, también en formato electrónico propio. Para incluirlo en una aplicación o historia clínica comercial hace falta permiso | Medidas de gravedad APA del DSM-5-TR, PDSS, DOCS, EDE-Q, DES-II, PG-13-R, DIVA-5 |
 | **Con licencia** | Requiere licencia o pago para uso digital, aunque a veces el uso clínico individual sea gratis | Y-BOCS, ISI, Nightmare Disorder Index; LSAS (sin licencia clara para uso comercial) |
 
@@ -315,10 +315,10 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
 | Mi semana (A-TDA-SEM: tareas hechas, días con agenda, retrasos y tarea aplazada) | Medida propia; principal | Propia | Privado (Trazo) |
-| ASRS v1.1 de 6 preguntas | Dato descriptivo en C0, revisión, alta y refuerzos; es un cribado, no una escala de cambio | Libre con condiciones (cita, copyright, sin cambios) | Global |
+| ASRS v1.1 de 6 preguntas | Contexto en C0 y, si acaso, a los 6 meses; es un cribado con ventana larga, no mide el cambio a corto plazo | Autorización gratuita condicionada a fidelidad, cita y copyright; no es dominio público | Global |
 | PHQ-9 y GAD-7 | C0, revisión y alta | Libres | Global |
-| DIVA-5 | Entrevista diagnóstica con infancia y edad adulta | De pago (10 euros por clínico); prohibido reproducirla o pasarla a software; versión española por confirmar | Papel o PDF oficial |
-| WFIRS-S | Funcionamiento por áreas, descriptivo; sin validación española | Gratis para clínicos sin modificar; software comercial con permiso de la autora | Papel hasta tener permiso |
+| DIVA-5 | Entrevista diagnóstica con infancia y edad adulta | De pago (10 euros por clínico); no se incorpora a Trazo sin contrato con la fundación; el español figura en el selector, PDF no adquirido | Papel o PDF oficial |
+| WFIRS-S | Funcionamiento por áreas, descriptivo; validación española específica no verificada y edición autorizada por identificar | Gratis para clínicos sin modificar; software comercial con permiso de la autora | Papel hasta tener permiso |
 | WURS, CAARS, escalas de Barkley, Brown, BRIEF-A, ASRS de 18 ítems, ASRS-5 | — | De pago, sin baremo español o sin permiso | No se usan |
 | M-ALL · Con quien convive | Sesiones conjuntas de psicoeducación y acuerdos | — | Módulo |
 | M-REG · Regulación emocional | Explosiones, impulsividad o autolesión; apoyo | — | Módulo |

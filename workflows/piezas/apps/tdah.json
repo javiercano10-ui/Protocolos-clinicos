@@ -1,0 +1,491 @@
+{
+ "A-TDA-SEM": {
+  "titulo": "Mi semana",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No te quedes a solas con esto",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa en estos últimos siete días. Contesta con lo que pasó de verdad, no con lo que te habría gustado: una semana floja nos sirve tanto como una buena para ajustar el plan. No es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana del",
+    "tipo": "fecha"
+   },
+   {
+    "id": "tarea",
+    "etiqueta": "La tarea que acordamos para esta semana",
+    "tipo": "texto"
+   },
+   {
+    "id": "tarea_hecha",
+    "etiqueta": "¿La hice?",
+    "corta": "Tarea",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "A medias",
+     "Sí"
+    ]
+   },
+   {
+    "id": "dias_agenda",
+    "etiqueta": "Días que revisé la agenda y la lista (de 0 a 7)",
+    "corta": "Días con agenda",
+    "tipo": "escala",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "retrasos",
+    "etiqueta": "Veces que llegué tarde u olvidé una cita o un plazo",
+    "corta": "Retrasos y olvidos",
+    "tipo": "opcion",
+    "opciones": [
+     "Ninguna",
+     "Una o dos",
+     "Tres o más"
+    ]
+   },
+   {
+    "id": "aplazada",
+    "etiqueta": "La tarea que vengo aplazando: ¿he dado algún paso?",
+    "corta": "Tarea aplazada",
+    "tipo": "si_no"
+   },
+   {
+    "id": "ajustes",
+    "etiqueta": "Los ajustes del entorno que acordamos: ¿los he mantenido?",
+    "corta": "Ajustes",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Algunos días",
+     "Casi siempre"
+    ]
+   },
+   {
+    "id": "que_ayudo",
+    "etiqueta": "Qué me ayudó y qué se interpuso",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "animo",
+    "etiqueta": "Cómo me he sentido conmigo esta semana",
+    "corta": "Conmigo",
+    "tipo": "opcion",
+    "opciones": [
+     "Bien",
+     "Regular",
+     "Muy mal, machacándome"
+    ]
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "corta": "Pensamientos",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_aplazada",
+    "tipo": "proporcion_si",
+    "campo": "aplazada"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas registradas"
+   },
+   {
+    "metrica": "dias_agenda_media",
+    "etiqueta": "Días con agenda (media)"
+   },
+   {
+    "metrica": "pct_aplazada",
+    "etiqueta": "Semanas con un paso en la tarea aplazada"
+   }
+  ]
+ },
+ "A-TDA-PASOS": {
+  "titulo": "Partir una tarea en pasos",
+  "subtitulo": "Una entrada por cada tarea que se atraganta.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Elige una tarea que te abruma o que llevas tiempo aplazando. Pártela hasta que el primer paso quepa en diez minutos y sepas exactamente qué es. Luego ponle día y hora en tu agenda. No hace falta tener ganas para empezar.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "tarea",
+    "etiqueta": "La tarea",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "para_que",
+    "etiqueta": "Para qué me importa hacerla",
+    "tipo": "texto"
+   },
+   {
+    "id": "pasos",
+    "etiqueta": "Los pasos, uno por línea",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "primer_paso",
+    "etiqueta": "El primer paso (de diez minutos como mucho)",
+    "corta": "Primer paso",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "cuando",
+    "etiqueta": "Cuándo lo haré (día y hora, ya en la agenda)",
+    "tipo": "texto"
+   },
+   {
+    "id": "estorbo",
+    "etiqueta": "Qué puede estorbar y qué haré",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "hecho",
+    "etiqueta": "¿Hice el primer paso?",
+    "corta": "Hecho",
+    "tipo": "si_no"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_hecho",
+    "tipo": "proporcion_si",
+    "campo": "hecho"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Tareas partidas"
+   },
+   {
+    "metrica": "pct_hecho",
+    "etiqueta": "Con el primer paso hecho"
+   }
+  ]
+ },
+ "A-TDA-FOCO": {
+  "titulo": "Tramos de trabajo",
+  "subtitulo": "Un registro por cada rato de práctica.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Pon la alarma con tu tramo, deja a mano un papel para apuntar lo que se te ocurra y empieza. Cuando te distraigas, apúntalo y vuelve. No buscamos que no te distraigas: buscamos que vuelvas antes.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "tarea",
+    "etiqueta": "En qué trabajé",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "minutos",
+    "etiqueta": "Minutos de cada tramo",
+    "corta": "Minutos",
+    "tipo": "texto"
+   },
+   {
+    "id": "tramos",
+    "etiqueta": "Tramos que completé",
+    "corta": "Tramos",
+    "tipo": "opcion",
+    "opciones": [
+     "Ninguno",
+     "Uno",
+     "Dos",
+     "Tres o más"
+    ]
+   },
+   {
+    "id": "apunte",
+    "etiqueta": "¿Apunté las distracciones y volví?",
+    "corta": "Apunté y volví",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Alguna vez",
+     "Casi siempre"
+    ]
+   },
+   {
+    "id": "entorno",
+    "etiqueta": "Qué cambié en el sitio (móvil, avisos, mesa, ruido)",
+    "tipo": "texto"
+   },
+   {
+    "id": "saco",
+    "etiqueta": "Qué me sacó de la tarea y qué me ayudó a volver",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Ratos de práctica"
+   }
+  ]
+ },
+ "A-TDA-PENS": {
+  "titulo": "Pensamientos que frenan",
+  "subtitulo": "Uno cada vez que te pille delante de una tarea.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Justo antes de una tarea que cuesta suele pasar un pensamiento: «luego lo hago», «me da tiempo», «para qué, si lo voy a hacer mal». Apúntalo tal cual. Lo que más cuenta no es la respuesta perfecta, sino qué hiciste después.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "tarea",
+    "etiqueta": "La tarea que tenía delante",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "pensamiento",
+    "etiqueta": "Lo que me dije",
+    "corta": "Me dije",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "tipo",
+    "etiqueta": "De qué familia era",
+    "corta": "Familia",
+    "tipo": "opcion",
+    "opciones": [
+     "Demasiado negro",
+     "Demasiado optimista",
+     "Otro"
+    ]
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "Una respuesta que me lleve a actuar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "hice",
+    "etiqueta": "Qué hice después",
+    "corta": "Después",
+    "tipo": "opcion",
+    "opciones": [
+     "Lo dejé",
+     "Hice el primer paso",
+     "Hice la tarea"
+    ]
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Pensamientos cazados"
+   }
+  ]
+ },
+ "A-TDA-PLAN": {
+  "titulo": "Mi sistema y cómo mantenerlo",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Los sistemas se caen: por unas vacaciones, un cambio de trabajo, una mala racha. No es volver a empezar. Este es tu resumen para reponerlo pronto. Nos vemos al mes, a los tres y a los seis meses.",
+  "campos": [
+   {
+    "id": "sistema",
+    "etiqueta": "Mi sistema: qué agenda, qué lista y cuándo las reviso",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "me_sirve",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "se_cae",
+    "etiqueta": "Lo primero que se me suele caer",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (papeles sin abrir, retrasos, dejar de mirar la agenda)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "reponer",
+    "etiqueta": "Qué haré para reponerlo: el primer paso",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "personas",
+    "etiqueta": "Quién me puede echar una mano y cómo",
+    "tipo": "texto"
+   },
+   {
+    "id": "cuando_pedir_sesion",
+    "etiqueta": "Cuándo pediré una sesión antes de la revisión",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-TDA-LAB": {
+  "titulo": "Trabajo o estudios: qué falla y qué pedir",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Vemos qué tareas concretas se te atascan y qué cambios sencillos ayudarían. Pedirlos, y a quién, lo decides tú. Yo puedo hacerte un informe si lo necesitas; no decido bajas ni adaptaciones.",
+  "campos": [
+   {
+    "id": "situacion",
+    "etiqueta": "Mi situación",
+    "tipo": "opcion",
+    "opciones": [
+     "Trabajando",
+     "Estudiando u opositando",
+     "De baja",
+     "Sin trabajo",
+     "Otra"
+    ]
+   },
+   {
+    "id": "falla",
+    "etiqueta": "Las tareas o momentos que más fallan",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "ya_hago",
+    "etiqueta": "Lo que ya hago por mi cuenta para compensar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "ajustes",
+    "etiqueta": "Ajustes que ayudarían (instrucciones por escrito, sitio con menos ruido, plazos intermedios, más tiempo en exámenes)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "a_quien",
+    "etiqueta": "A quién se lo pediría y cómo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "contar",
+    "etiqueta": "Qué quiero contar de mi diagnóstico y qué no",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "fechas",
+    "etiqueta": "Fechas importantes (entregas, exámenes, evaluaciones)",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-TDA-ALL": {
+  "titulo": "Nuestros acuerdos en casa",
+  "subtitulo": "Lo rellenamos en la sesión conjunta.",
+  "modo": "ficha",
+  "intro": "Pocos acuerdos, concretos y revisables. Un aviso pactado ayuda; diez que nadie pidió agobian. Los revisamos en unas tres semanas.",
+  "campos": [
+   {
+    "id": "roces",
+    "etiqueta": "Las dos o tres situaciones que más roces dan",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "acuerdos",
+    "etiqueta": "Lo que acordamos (quién hace qué y cuándo)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "avisos",
+    "etiqueta": "Los avisos que sí valen y cómo se dan",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "no",
+    "etiqueta": "Lo que acordamos dejar de hacer (vigilar, regañar, hacerlo todo uno)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "repaso",
+    "etiqueta": "Nuestro rato semanal de repaso: día y hora",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-TDA-MIND": {
+  "titulo": "Práctica de atención",
+  "subtitulo": "Corta y a diario, mejor que larga y un día.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Elige una de las prácticas que ensayamos (la respiración, los sonidos o caminar atento) y hazla los minutos que acordamos. Distraerte no es hacerlo mal: darte cuenta y volver es justo el ejercicio. Si un día no puedes sentarte, hazla de pie o andando.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "practica",
+    "etiqueta": "Qué práctica hice",
+    "tipo": "opcion",
+    "opciones": [
+     "Respiración",
+     "Sonidos",
+     "Caminar atento",
+     "Otra"
+    ]
+   },
+   {
+    "id": "minutos",
+    "etiqueta": "Minutos",
+    "corta": "Minutos",
+    "tipo": "texto"
+   },
+   {
+    "id": "note",
+    "etiqueta": "Qué noté",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Días de práctica"
+   }
+  ]
+ }
+}

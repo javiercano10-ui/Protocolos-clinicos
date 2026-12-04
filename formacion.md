@@ -55,6 +55,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de duelo prolongado ([enlace](https://claude.ai/artifact/2Yg4ZWtHaepAG3hPneRp4H); en el repositorio, `manuales/16-duelo-prolongado.md`)
 - [x] Manual del protocolo de trastorno adaptativo ([enlace](https://claude.ai/artifact/8RUBbLHhnTdhsbzG7bXy4D); en el repositorio, `manuales/17-trastorno-adaptativo.md`)
 - [x] Manual del protocolo de estrés agudo ([enlace](https://claude.ai/artifact/D6CJwqSPNWosTYiPddDMaZ); en el repositorio, `manuales/18-estres-agudo.md`)
+- [x] Manual del protocolo de TDAH adulto ([enlace](https://claude.ai/artifact/U9nmS3TYj8TJUX6poKQARW); en el repositorio, `manuales/19-tdah-adulto.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -221,6 +222,14 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Foa, Hembree y Rothbaum, *Prolonged Exposure Therapy for PTSD: Therapist Guide* (Oxford) (edición por verificar)
 - [ ] Ehlers y Clark, materiales de terapia cognitiva para el TEPT (verificar), para la ruta alternativa
 - [ ] Si se quiere usar M-EMDR: formación específica en el protocolo de eventos recientes (manual por verificar)
+
+### TDAH adulto
+
+- [x] Manual del protocolo de TDAH adulto (formación propia)
+- [ ] Safren, Sprich, Perlman y Otto, *Mastering Your Adult ADHD* (Oxford), guía del terapeuta y cuaderno del paciente (edición y traducción por verificar)
+- [ ] Solanto, *Cognitive-Behavioral Therapy for Adult ADHD* (Guilford) (verificar)
+- [ ] DIVA-5: instrucciones de la entrevista, si se adquiere
+- [ ] NICE NG87, recomendaciones para adultos, y consenso europeo de Kooij 2019
 
 ## Formación transversal de los módulos compartidos
 

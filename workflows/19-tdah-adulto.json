@@ -1,0 +1,518 @@
+{
+ "protocolo": "19-tdah-adulto",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "TDAH adulto",
+ "protocolo_ref": "protocolos/19-tdah-adulto.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal con inicio, cinco bloques de habilidades, cierre y seguimiento de 6 meses; el registro semanal va en paralelo y es la medida principal. Una habilidad cada vez y poca carga: cada bloque entrega una hoja y un registro que se repite. El uso de la agenda no es puerta de acceso: si no se sostiene, se simplifica y se adelanta el bloque que ayude con la barrera (distracción o pensamientos). Limitación de Trazo: las fases avanzan al completar, así que adelantar un bloque exige asignar sus piezas sueltas o completar el anterior; el seguimiento cuenta desde el alta y espera a que el paciente complete cada control. El ASRS se pasa al inicio y a los 6 meses, como contexto: no mide el cambio a corto plazo. La DIVA-5 y la WFIRS-S quedan fuera de Trazo. M-MED es coordinación en sesión, sin pieza.",
+ "workflows_trazo": [
+  {
+   "nombre": "TDA · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, ASRS de 6 preguntas como contexto, PHQ-9, GAD-7 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "ASRS de 6 preguntas",
+     "test_id": "asrs-6",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · 1 · Entender y primeros ajustes",
+   "descripcion": "Fases 0-1: qué es, opciones, ajustes del entorno desde el principio y cómo serán las sesiones.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "TDAH en adultos: qué es y cómo vamos a trabajar",
+     "pieza": "D-TDA-01",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · 2 · Organizarte",
+   "descripcion": "Fase 2: agenda única, lista única, revisión diaria, prioridades y partir tareas (la repetición es la dosis).",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Organizarte: una agenda, una lista y tareas en pasos",
+     "pieza": "D-TDA-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Partir una tarea en pasos",
+     "pieza": "A-TDA-PASOS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Partir una tarea en pasos",
+     "pieza": "A-TDA-PASOS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Partir una tarea en pasos",
+     "pieza": "A-TDA-PASOS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · 3 · Distraerte menos",
+   "descripcion": "Fase 3: medir el tramo, trabajar en tramos, apuntar la distracción y volver, arreglar el sitio. Puede adelantarse si la distracción impide usar el sistema.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Distraerte menos y volver antes",
+     "pieza": "D-TDA-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tramos de trabajo",
+     "pieza": "A-TDA-FOCO",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tramos de trabajo",
+     "pieza": "A-TDA-FOCO",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tramos de trabajo",
+     "pieza": "A-TDA-FOCO",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Tramos de trabajo",
+     "pieza": "A-TDA-FOCO",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · 4 · Pensamientos que frenan",
+   "descripcion": "Fase 4: cazar el «luego lo hago» y el «para qué» y responder con una acción. Puede adelantarse si la autocrítica bloquea.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Los pensamientos que te frenan",
+     "pieza": "D-TDA-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Pensamientos que frenan",
+     "pieza": "A-TDA-PENS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Pensamientos que frenan",
+     "pieza": "A-TDA-PENS",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Pensamientos que frenan",
+     "pieza": "A-TDA-PENS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · 5 · Dejar de aplazar y cierre",
+   "descripcion": "Fase 5 y cierre: aplicar todo a una tarea aplazada y escribir el plan de mantenimiento.",
+   "cuando_asignar": "inicio_fase5",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Partir una tarea en pasos",
+     "pieza": "A-TDA-PASOS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi sistema y cómo mantenerlo",
+     "pieza": "A-TDA-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · Seguimiento 6 meses",
+   "descripcion": "Refuerzos al mes, a los 3 y a los 6 meses: registro semanal y señales de aviso. El ASRS solo a los 6 meses, como contexto.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "test",
+     "titulo": "ASRS de 6 preguntas",
+     "test_id": "asrs-6",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · Mi semana (14 semanas)",
+   "descripcion": "Registro semanal en paralelo: tarea acordada, días con agenda, retrasos, tarea aplazada y ajustes. Es la medida principal.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TDA-SEM",
+     "delay_dias": 7
+    }
+   ],
+   "rol": "paralelo"
+  },
+  {
+   "nombre": "TDA · M-ALL · Con quien convive",
+   "descripcion": "El paciente quiere implicar a su pareja o a un familiar. Una o dos sesiones conjuntas; no es terapia de pareja.",
+   "cuando_asignar": "al_activar_M-ALL",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para quien convive con una persona con TDAH",
+     "pieza": "D-TDA-ALL",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos en casa",
+     "pieza": "A-TDA-ALL",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · M-REG · Regulación emocional",
+   "descripcion": "Explosiones, impulsividad o autolesión. Es apoyo, no el tratamiento completo.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · M-MIND · Atención plena",
+   "descripcion": "Preferencia del paciente, o distracción y reactividad que siguen con el sistema en uso. Las prácticas se ensayan antes en sesión.",
+   "cuando_asignar": "al_activar_M-MIND",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Práctica de atención",
+     "pieza": "A-TDA-MIND",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica de atención",
+     "pieza": "A-TDA-MIND",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica de atención",
+     "pieza": "A-TDA-MIND",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica de atención",
+     "pieza": "A-TDA-MIND",
+     "delay_dias": 3
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · M-SUEÑO · Sueño",
+   "descripcion": "Se acuesta muy tarde, insomnio o somnolencia. Al médico si ronca, hace pausas o la medicación parece influir.",
+   "cuando_asignar": "al_activar_M-SUENO",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · M-AUTOC · Autocrítica y vergüenza",
+   "descripcion": "Autocrítica que bloquea la acción tras trabajar los pensamientos.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDA · M-LAB · Trabajo y estudios",
+   "descripcion": "Riesgo de perder el empleo o el curso, o necesidad de ajustes. No decide bajas ni adaptaciones.",
+   "cuando_asignar": "al_activar_M-LAB",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Trabajo o estudios: qué falla y qué pedir",
+     "pieza": "A-TDA-LAB",
+     "delay_dias": 0
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 en la revisión de la sesión 6 y al alta."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 en la revisión de la sesión 6 y al alta."
+  },
+  {
+   "id": "foco",
+   "tipo": "app",
+   "pieza": "A-TDA-FOCO",
+   "descripcion": "Tramos de trabajo, suelta, para adelantar el manejo de la distracción."
+  },
+  {
+   "id": "pens",
+   "tipo": "app",
+   "pieza": "A-TDA-PENS",
+   "descripcion": "Pensamientos que frenan, suelta, para adelantar el trabajo con la autocrítica."
+  },
+  {
+   "id": "paso",
+   "tipo": "app",
+   "pieza": "A-COM-08",
+   "descripcion": "Paso de la semana suelto, si hace falta."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "DIVA-5",
+   "motivo": "De pago; no se incorpora sin contrato con la DIVA Foundation",
+   "uso": "PDF o papel oficial adquirido, en sesión"
+  },
+  {
+   "id": "WFIRS-S",
+   "motivo": "Validación española no verificada; software comercial requiere permiso",
+   "uso": "Papel, descriptivo, si se identifica la edición autorizada"
+  },
+  {
+   "id": "WURS, CAARS, escalas de Barkley, Brown, BRIEF-A, ASRS de 18 ítems, ASRS-5",
+   "motivo": "De pago, sin baremo español o sin permiso",
+   "uso": "No se usan"
+  }
+ ]
+}

@@ -66,10 +66,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 
 ## Tanda 3 · Menos frecuentes
 
-- [ ] TDAH adulto
+- [x] TDAH adulto
   - [x] Investigación avanzada hecha el 4 de diciembre
-  - [x] Protocolo v1 y Kit (TCC específica para TDAH individual como núcleo, con derivación para confirmar el diagnóstico y valorar medicación), pendiente de la revisión de Manus
-  - [ ] Aplicar la revisión, workflow y manual del protocolo
+  - [x] Protocolo v1.1 (TCC específica para TDAH individual como núcleo, con ajustes del entorno desde el inicio y derivación para la valoración médica), con la revisión #31 de Manus aplicada, workflow y manual del protocolo
 - [ ] Dismórfico corporal
 - [ ] Tricotilomanía
 - [ ] Excoriación
@@ -136,6 +135,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Workflow de agorafobia (workflows/12): 13 workflows, 4 documentos y 2 apps nuevas; revisar su texto clínico antes de usarlo con pacientes
 
 - [ ] Medidas APA (agorafobia, pánico, nivel 1): la APA permite su uso clínico en papel o en el sistema propio, pero pide permiso para una aplicación comercial como Trazo; pedirlo antes de cargarlas
+- [ ] TDAH adulto: confirmar con el Colegio el alcance del informe de compatibilidad y las competencias diagnósticas; anotar la ventana de la edición española oficial del ASRS; comprar la DIVA-5 (10 euros) si se va a usar; identificar la edición española autorizada de la WFIRS-S; revisar el texto de las piezas nuevas (A-TDA-*, D-TDA-*); cargar el test `asrs-6` y el workflow en Trazo (`19-tdah-adulto.sql`)
 - [ ] Estrés agudo: cotejar los criterios con el DSM-5-TR antes de registrar un diagnóstico «completo»; decidir la base jurídica y la custodia de las grabaciones del relato; confirmar el acceso y la población del CAIVAX al coordinar; revisar el texto de las piezas nuevas (A-EST-*, D-EST-*); cargar el workflow en Trazo (`18-estres-agudo.sql`)
 - [ ] Trastorno adaptativo: pedir permiso a los autores del ADNM-20 en español (Quero y colaboradores) para usar el formulario y aclarar su ventana temporal; confirmar con el Colegio el alcance de los informes para bajas; revisar el texto de las piezas nuevas (A-ADA-*, D-ADA-*); cargar el workflow en Trazo (`17-trastorno-adaptativo.sql`)
 - [ ] Duelo prolongado: comprobar en OSF las condiciones de uso del TGI-SR+ en español; pedir permiso a Cornell para el PG-13-R e identificar un formulario en español de España; conseguir el manual de la CGT de Shear para comprobar los minutos y la frecuencia de revisitar y de escucha en casa; revisar el texto de las piezas nuevas (A-DUE-*, D-DUE-*) antes de usarlas; cargar el workflow en Trazo (`16-duelo-prolongado.sql`); decidir si el seguimiento debe ir por calendario

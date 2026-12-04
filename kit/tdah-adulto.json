@@ -1,18 +1,18 @@
 {
  "trastorno": "tdah_adulto",
- "version": "1",
+ "version": "1.1",
  "nombre": "TDAH en adultos",
  "codigo": [
   "6A05 (CIE-11)",
   "F90.x (CIE-10-ES, pendiente de verificar)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-04; casi_todo_resumenes_y_fuentes_secundarias_ninguna_cifra_cotejada_con_texto_completo",
+ "investigacion": "investigacion_avanzada_2026-12-04; casi_todo_resumenes_y_fuentes_secundarias_ninguna_cifra_cotejada_con_texto_completo; v1.1_aplica_H01-H06_auditoria_31_que_cotejo_NICE_Safren_COMPAS_Ostinelli",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
   "terapeutas": 1
  },
- "evidencia_global": "medicacion_primera_linea_NICE_NG87; TCC_mejor_demostrada_como_complemento_y_en_medida_del_clinico; Ostinelli_2025_TCC_superior_a_placebo_en_clinico_no_en_autoinforme_28_ECA_psicologicos_1116_participantes; Cochrane_Lopez_2018_calidad_muy_baja_a_moderada; decirlo_al_paciente",
+ "evidencia_global": "NICE_NG87_1.5.15_medicacion_si_deterioro_significativo_persiste_tras_implementar_y_revisar_ajustes_del_entorno; TCC_mejor_correspondencia_en_adulto_medicado_con_sintomas_residuales; resultados_varian_por_medida_comparador_y_tratamiento_concomitante; Ostinelli_2025_113_ECA_14887_TCC_superior_en_clinico_a_12_semanas_sin_diferencia_clara_en_autoinforme_no_equivale_a_sin_beneficio; Lopez_2018_14_ensayos_700_certeza_muy_baja_a_moderada; no_demostrada_equivalencia_con_medicacion; decirlo_al_paciente",
  "asignacion": {
   "decide": "clinico",
   "por": "encaje_clinico",
@@ -64,11 +64,13 @@
     "informe_psicologico_de_compatibilidad"
    ],
    "especialista": [
-    "confirmacion_del_diagnostico_medico",
+    "evaluacion_medica",
     "valoracion_de_farmacos"
    ],
    "reparto_legal_verificado": false,
-   "diagnostico_solo_con_escalas_autoinformadas": false
+   "diagnostico_solo_con_escalas_autoinformadas": false,
+   "via_local": "psiquiatria_por_atencion_primaria_o_privada_decision_de_circuito_no_exclusividad_legal",
+   "NICE": "especialista_con_formacion_en_TDAH_no_necesariamente_psiquiatra"
   },
   "criterios": {
    "referencia": "DSM-5-TR_o_CIE-11_cotejar_con_el_manual_antes_de_informar",
@@ -132,20 +134,33 @@
    "evaluacion_psicosocial": "sin_demora",
    "siguiente_atencion_horas": 48,
    "nota": "decision_propia_mas_amplia_que_NICE",
-   "no_retrasa_urgencias": true
+   "no_retrasa_urgencias": true,
+   "plazo_no_es_espera_ante_urgencia": true
   },
   "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
   "cifras_de_suicidio_en_TDAH_adulto": "no_obtenidas",
   "accidentes_y_conduccion": {
-   "dato": "Dalsgaard_2015_cohorte_danesa_mortalidad_doble_sobre_todo_accidentes_riesgo_absoluto_bajo",
+   "dato": "Dalsgaard_2015_resumen_no_cotejado_no_estima_riesgo_individual",
    "preguntar": [
     "multas",
     "accidentes",
     "conducir_con_sueno_movil_o_alcohol"
    ],
-   "norma": "RD_818_2009_anexo_IV_10.10",
-   "valora_aptitud": "centro_de_reconocimiento_y_medico_no_psicologo",
-   "conduccion_de_riesgo": "derivacion_preferente"
+   "norma": "RD_818_2009_anexo_IV_10.10_dictamen_de_psiquiatra_o_psicologo; RD_170_2010_arts_4_6_7",
+   "valora_aptitud": "centro_de_reconocimiento_no_el_terapeuta_que_trata",
+   "conduccion_de_riesgo": "derivacion_preferente",
+   "diagnostico_equivale_a_no_apto": false,
+   "distinguir": [
+    "valoracion_de_riesgo_como_terapeuta",
+    "informe_clinico_si_lo_pide",
+    "aptitud_administrativa_centro_de_reconocimiento_donde_tambien_hay_psicologos"
+   ],
+   "si_no_puede_conducir_con_seguridad_ahora": [
+    "acordar_no_conducir",
+    "transporte_alternativo_desde_ese_dia",
+    "atencion_medica_segun_el_caso",
+    "sin_esperar_tramite"
+   ]
   },
   "consumo": "preguntar_inicio_y_revision; si_domina_coordinar_o_derivar_antes",
   "medicacion": {
@@ -220,14 +235,14 @@
    }
   ],
   "respaldo": {
-   "Safren_2010": "86_adultos_medicados_con_sintomas_residuales_12_sesiones_individuales_vs_relajacion_con_apoyo_educativo_respondedores_CGI_53_vs_23_por_ciento_evaluador_ciego_79_completaron_reparto_por_brazo_e_ITT_sin_verificar",
-   "Lopez_2018_Cochrane": "vs_lista_de_espera_autoinforme_5_estudios_251; vs_terapia_de_apoyo_clinico_1_estudio_81_autoinforme_no_significativo",
-   "Ostinelli_2025": "113_ECA_28_psicologicos_1116_participantes_TCC_superior_a_placebo_en_clinico_no_en_autoinforme",
+   "Safren_2010": "86_aleatorizados_43_y_43_medicados_con_sintomas_persistentes_12_sesiones_individuales_vs_relajacion_con_apoyo_educativo_d_0.60_evaluador_ciego_autoinforme_tambien_mejora_ITT_79_completaron; mantenimiento_12_meses_solo_en_respondedores_no_prueba_ventaja_comparativa",
+   "Lopez_2018_Cochrane": "14_ensayos_700; vs_espera_autoinforme_5_estudios_251_DME_-0.84; vs_apoyo_clinico_1_estudio_81_autoinforme_2_estudios_122_sin_diferencia_clara",
+   "Ostinelli_2025": "113_ECA_14887_busqueda_hasta_2023-09_28_psicologicos_1116_TCC_clinico_DME_-0.76_a_12_semanas_autoinforme_sin_diferencia_clara",
    "NICE_NG87": "1.5.16_a_1.5.18_no_farmacologico_si_eleccion_informada_adherencia_ineficacia_o_intolerancia_o_combinado_si_deterioro_persiste"
   },
   "sin_medicacion": {
    "cuando": "eleccion_informada_intolerancia_ineficacia_o_mala_adherencia",
-   "respaldo": "escaso; Cherkasova_2020_n88_46_sin_y_42_con_medicacion_no_ciego_combinada_mejor_diferencia_menor_a_6_meses; Kooij_2019_no_respalda_del_todo_TCC_sola",
+   "respaldo": "escaso; Cherkasova_n88_46_sin_y_42_con_medicacion_TCC_grupal_con_coaching_individual_no_este_formato_no_ciego; Kooij_2019_no_respalda_del_todo_TCC_sola",
    "revisar_decision": "sesion_6_si_no_hay_avance"
   },
   "presentar_como_equivalente_a_medicacion": false,
@@ -244,7 +259,7 @@
    50,
    60
   ],
-  "nota": "Safren_2010_12_sesiones_individuales; refuerzos_decision_local",
+  "nota": "Safren_2010_12_sesiones_individuales; refuerzos_decision_local; no_sumar_filas_como_cuotas_en_Safren_psicoeducacion_y_organizacion_en_4_primeras_sesiones",
   "fases_orientativas_no_cuotas": {
    "evaluacion": [
     1,
@@ -305,25 +320,31 @@
     "tareas_acordadas_hechas",
     "dias_con_agenda_revisada",
     "retrasos_u_olvidos",
-    "tarea_aplazada"
+    "tarea_aplazada",
+    "ajustes_del_entorno_mantenidos"
    ],
    "tipo": "propio",
    "sin_suma_corte_ni_indice": true,
-   "ambito": "privado_Trazo"
+   "ambito": "privado_Trazo",
+   "acordar_con_cada_paciente": [
+    "tarea_prevista",
+    "que_cuenta_como_hecha",
+    "dias_con_ocasion_de_usar_la_habilidad"
+   ]
   },
   "sintomas": {
-   "id": "asrs-v1.1-6",
    "es": "cribado_no_escala_de_cambio",
-   "uso": "dato_descriptivo_en_bruto",
+   "uso": "contexto_no_mide_cambio_a_corto_plazo",
    "cuando": [
     "C0",
-    "C1",
-    "C2",
-    "refuerzos"
+    "refuerzo_6_meses_opcional"
    ],
    "validacion_espanola": "Ramos-Quiroga_2009_90_casos_90_controles_frente_a_entrevista; Daigre_2009_adicciones",
-   "licencia": "libre_con_condiciones_cita_copyright_sin_cambios",
-   "ambito": "global"
+   "licencia": "autorizacion_gratuita_condicionada_a_fidelidad_cita_y_copyright_no_dominio_publico",
+   "ambito": "global",
+   "ventana": "original_ingles_6_meses; edicion_espanola_oficial_anotar_antes_de_usar_no_modificar",
+   "test_id": "asrs-6",
+   "id": "asrs-6"
   },
   "sintomas_generales": {
    "id": [
@@ -339,15 +360,16 @@
   "entrevista": {
    "id": "DIVA-5",
    "coste": "10_euros_pago_unico_por_clinico",
-   "version_espanola": "por_confirmar",
-   "software": "prohibido_reproducir_o_convertir_en_formulario",
+   "version_espanola": "figura_en_el_selector_PDF_no_adquirido",
+   "software": "no_incorporar_sin_contrato_la_fundacion_ofrece_integracion_bajo_acuerdo",
    "modalidad": "papel_o_PDF_oficial_fuera_de_Trazo"
   },
   "funcionamiento_opcional": {
    "id": "WFIRS-S",
-   "validacion_espanola": false,
+   "validacion_espanola": "especifica_no_verificada",
    "licencia": "gratis_para_clinicos_sin_modificar_software_comercial_con_permiso",
-   "modalidad": "papel_hasta_permiso"
+   "modalidad": "papel_hasta_permiso",
+   "edicion_espanola_autorizada": "por_identificar"
   },
   "infancia_opcional": {
    "id": "WURS-25",
@@ -451,7 +473,8 @@
     "M-MED"
    ],
    "progresion": "estado_diagnostico_anotado_y_derivacion_hecha_u_ofrecida",
-   "esperar_al_especialista_para_seguir": false
+   "esperar_al_especialista_para_seguir": false,
+   "incluye": "primeros_ajustes_del_entorno"
   },
   {
    "n": 1,
@@ -477,13 +500,19 @@
    "insercion": [
     "M-LAB"
    ],
-   "progresion": "usa_agenda_y_lista_la_mayoria_de_los_dias"
+   "progresion": "usa_agenda_y_lista_con_regularidad_creciente",
+   "es_condicion_para_seguir": false
   },
   {
    "n": "C1",
    "nombre": "revision",
    "sesion": 6,
-   "regla": "si_el_sistema_basico_no_se_usa_no_se_avanza_ajustar_diseno_y_volver_a_ofrecer_derivacion"
+   "regla": "revision_no_examen_de_acceso; si_no_usa_el_sistema_analizar_y_simplificar_mantener_practica_e_introducir_la_habilidad_que_supere_la_barrera_documentar_ajuste_volver_a_ofrecer_derivacion",
+   "pausa_solo_por": [
+    "seguridad",
+    "razon_clinica_concreta",
+    "decision_del_paciente"
+   ]
   },
   {
    "n": 3,
@@ -570,7 +599,7 @@
    "id": "M-REG",
    "indicacion": "explosiones_impulsividad_conflicto_frecuente_autolesion",
    "es": "apoyo_no_tratamiento_completo",
-   "evidencia": "ensayos_grupales_DBT_Hirvikoski_2011_n51_COMPAS_n419_sin_superioridad_en_medida_ciega; uso_individual_extrapolacion"
+   "evidencia": "ensayos_grupales_DBT_Hirvikoski_2011_n51_COMPAS_433_aleatorizados_419_analizados_sin_superioridad_en_medida_ciega; uso_individual_extrapolacion"
   },
   {
    "id": "M-MIND",
@@ -631,8 +660,9 @@
    "A-TDA-SEM"
   ],
   "sintomas_mide": [
-   "asrs-v1.1-6_en_bruto",
-   "entrevista"
+   "entrevista",
+   "lo_que_el_paciente_refiere",
+   "asrs-6_solo_contexto"
   ],
   "funcionalidad_mide": [
    "objetivos",
@@ -644,10 +674,11 @@
   "tipo": "convenciones_locales",
   "respuesta": "mejoria_clara_valoracion_clinica_con_agenda_y_lista_en_uso_y_un_objetivo_funcional_alcanzado_o_encaminado",
   "resultado_mixto": true,
-  "nota_mixto": "frecuente_mejora_conducta_sin_menos_sintomas_referidos_explicar_no_es_fracaso",
-  "escala": "descriptiva_en_bruto_sin_RCI",
+  "nota_mixto": "si_conducta_y_vivencia_no_coinciden_explorar_con_el_paciente_su_valoracion_cuenta",
+  "escala": "ASRS_no_se_usa_para_cambio_a_corto_plazo",
   "reduccion_30_por_ciento_de_los_ensayos": "otra_escala_y_evaluador_ciego_no_se_traslada",
-  "deterioro": "atender_sin_esperar_umbral"
+  "deterioro": "atender_sin_esperar_umbral",
+  "alta": "objetivos_acordados_autonomia_suficiente_y_plan_de_mantenimiento_no_puntuacion_ni_agenda_perfecta"
  },
  "revision_sin_cambio": {
   "orden": [
@@ -675,7 +706,7 @@
    "instrumentos": [
     "estado_diagnostico_y_quien",
     "medicacion",
-    "asrs-v1.1-6",
+    "asrs-6",
     "PHQ-9",
     "gad-7",
     "consumo",
@@ -694,7 +725,12 @@
    "id": "C1",
    "sesion": 6,
    "instrumentos": [
-    "lo_de_C0",
+    "entrevista",
+    "A-TDA-SEM",
+    "objetivos",
+    "PHQ-9",
+    "gad-7",
+    "efecto_de_los_ajustes",
     "dosis_real"
    ]
   },
@@ -702,7 +738,7 @@
    "id": "C2",
    "instrumentos": [
     "entrevista",
-    "asrs-v1.1-6",
+    "A-TDA-SEM",
     "PHQ-9",
     "gad-7",
     "objetivos",
@@ -724,8 +760,8 @@
    ],
    "instrumentos": [
     "A-TDA-SEM",
-    "asrs-v1.1-6",
-    "funcionamiento"
+    "funcionamiento",
+    "asrs-6_solo_a_los_6_meses_como_contexto"
    ]
   }
  ],
@@ -819,10 +855,10 @@
   "neurofeedback_estimulacion_entrenamiento_cognitivo",
   "coaching_sin_estructura",
   "dietas_y_suplementos_no_investigados",
-  "valorar_aptitud_para_conducir_o_decidir_bajas"
+  "decidir_como_terapeuta_que_trata_la_aptitud_administrativa_para_conducir_o_las_bajas"
  ],
  "piezas": {
-  "informacion": "D-TDA-01",
+  "informacion_y_ajustes": "D-TDA-01",
   "organizacion": "D-TDA-02",
   "distraccion": "D-TDA-03",
   "pensamiento": "D-TDA-04",
@@ -832,6 +868,25 @@
   "pensamientos": "A-TDA-PENS",
   "plan_final": "A-TDA-PLAN",
   "laboral": "A-TDA-LAB",
-  "estado": "por_crear_en_la_segunda_tanda"
+  "allegado": "D-TDA-ALL_y_A-TDA-ALL",
+  "atencion_plena": "A-TDA-MIND"
+ },
+ "ajustes_del_entorno": {
+  "desde": "primera_sesion",
+  "ejemplos": [
+   "menos_distractores",
+   "instrucciones_por_escrito",
+   "tramos_con_pausas"
+  ],
+  "n": [
+   2,
+   3
+  ],
+  "revisar": [
+   "sesion_siguiente",
+   "C1"
+  ],
+  "retrasan_valoracion_medica": false,
+  "respaldo": "NICE_NG87_1.5.15"
  }
 }
