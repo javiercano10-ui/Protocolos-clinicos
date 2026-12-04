@@ -62,7 +62,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Atracones | EDE-Q | Libre clínico (no comercial) | Comprobado | Sí | Licencia de CREDO (Oxford) |
 | TLP | BSL-23 (seguimiento) + lista propia de criterios (resultado); PID-5 como apoyo | BSL-23: solo uso no comercial; lista propia: libre | BSL-23 comprobado en el ZI de Mannheim: excluye uso comercial | Lista propia sí; BSL-23 tras permiso del ZI | Lista propia sí; BSL-23 no |
 | Narcisista | PNI o PNI-B | Libre para investigación probable | Verificar con Pincus | Verificar | Verificar |
-| Tricotilomanía | MGH-HPS | Libre probable | Verificar | Verificar | Verificar |
+| Tricotilomanía | Registro propio (A-TRI-SEM y A-TRI-REG); MGH-HPS solo opcional | MGH-HPS: derechos de Karger (1995), otros usos requieren consultar a la editorial | Sin validación española localizada | No (MGH-HPS) | No |
 | Excoriación | SPS-R | Libre probable | Verificar | Verificar | Verificar |
 | Adaptativo | Medidas propias, PHQ-9 y GAD-7; ADNM-20 en español solo en papel con permiso de sus autores | ADNM-20: el documento original no indica licencia; formulario español en el material adicional de Quero 2024 | Parcial (muestra no clínica) | No, hasta tener permiso | Con permiso |
 | Ansiedad por enfermedad | Índice de Whiteley o SHAI | Libre probable | Verificar | Verificar | Verificar |
@@ -338,6 +338,15 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | M-HAB · Rascado o arrancado | Inversión del hábito junto a la exposición | — | Módulo |
 | M-MUSC · Dismorfia muscular | Ejercicio, dieta y sustancias; valoración médica | — | Módulo |
 | M-IMG · Rescripción de imágenes | Imagen intrusa ligada a un recuerdo de burla | — | Módulo |
+
+**Añadidos desde el protocolo de tricotilomanía**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Mi semana con el arrancado (A-TRI-SEM) y registro de episodios (A-TRI-REG) | Medidas propias; principales | Propias | Privado (Trazo) |
+| PHQ-9 y GAD-7 | C0, revisión y alta | Libres | Global |
+| MGH-HPS (7 ítems, semana previa) | Gravedad, opcional; sin validación española localizada ni corte oficial | Derechos de Karger Publishers (1995); para usos distintos de la investigación hay que consultar a la editorial; no consta si hay tarifa | No se carga; papel solo con permiso y versión española autorizada |
+| MIST-A, NIMH-TSS, NIMH-TIS, PITS, TDI-R, AAQ-TTM, CGI | — | Sin versión española localizada o titularidad sin verificar | No se usan |
 
 ## Huecos y cómo cubrirlos
 

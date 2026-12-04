@@ -1,19 +1,19 @@
 {
  "trastorno": "trastorno_dismorfico_corporal",
- "version": "1.1",
+ "version": "1.2",
  "nombre": "Trastorno dismórfico corporal",
  "codigo": [
   "6B21 (CIE-11)",
   "F45.22 (CIE-10-ES, pendiente de verificar)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_de_ensayos_proceden_de_tablas_de_revisiones_no_del_original; revision_33_de_Manus_aplicada_H01_a_H06",
+ "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_de_ensayos_proceden_de_tablas_de_revisiones_no_del_original; revision_33_de_Manus_aplicada_H01_a_H06; reevaluacion_34_residuos_del_Kit_sincronizados",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
   "terapeutas": 1,
   "menores": "derivar_a_salud_mental_infanto_juvenil"
  },
- "evidencia_global": "TCC_especifica_supera_a_lista_de_espera_y_controles_breves; frente_a_terapia_de_apoyo_larga_ventaja_no_consistente_Wilhelm_2019; Liu_2024_15_ECA_905_efecto_mayor_frente_a_espera_que_frente_a_control_activo; ISRS_es_otra_opcion_con_ensayos_la_valora_un_medico; procedimientos_esteticos_rara_vez_alivian; decirlo_al_paciente",
+ "evidencia_global": "TCC_especifica_supera_a_lista_de_espera_y_a_algunos_controles_activos_manejo_de_la_ansiedad_Veale_2014; frente_a_terapia_de_apoyo_larga_ventaja_variable_por_centro_Wilhelm_2019; Liu_2024_15_ECA_905_efecto_mayor_frente_a_espera_que_frente_a_control_activo_heterogeneidad_alta; ISRS_es_otra_opcion_con_ensayos_la_valora_un_medico; procedimientos_esteticos_rara_vez_alivian; decirlo_al_paciente",
  "asignacion": {
   "decide": "clinico",
   "por": "encaje_clinico",
@@ -234,13 +234,13 @@
    "Liu_2024": "15_ECA_905_efecto_mayor_frente_a_espera_que_frente_a_control_activo_menor_en_seguimiento_enlace_verificado",
    "fuentes": "resumenes_y_tablas_de_revisiones",
    "Willson_2016_rescripcion": "linea_base_multiple_6_personas_4_respondieron_sin_ensayo_aleatorizado",
-   "ACT": "sin_ensayo_aleatorizado_en_TDC_solo_proceso_dentro_de_la_exposicion"
+   "ACT": "evidencia_escasa_un_piloto_grupal_sin_control_y_un_ensayo_pequeno_no_revisado_por_pares_citado_en_Liu_2024_original_no_verificado; solo_proceso_dentro_de_la_exposicion"
   },
   "es": "diseno_operativo_no_manual_validado"
  },
  "no_se_ofrecen": {
   "TCC_por_internet_o_app": "sin_version_espanola_verificada",
-  "ACT": "piloto_grupal_sin_control_n21",
+  "ACT": "evidencia_escasa_piloto_grupal_sin_control_n21_y_un_ensayo_pequeno_no_revisado_por_pares_no_verificado_en_el_original",
   "terapia_metacognitiva": "un_ECA_n20_vs_lista_de_espera"
  },
  "dosis": {
@@ -252,7 +252,7 @@
   "incluye_cierre": true,
   "minutos": 60,
   "sesiones_largas": "algunas_de_90_para_exposicion_fuera_de_consulta",
-  "nota": "ensayos_12_a_24_sesiones; Wilhelm_2019_22_sesiones_en_24_semanas; no_cuotas",
+  "nota": "horizonte_local_16_a_24; ensayos_citados_12_sesiones_mas_4_opcionales_Veale_2014_y_22_sesiones_en_24_semanas_Wilhelm_2019; no_cuotas",
   "fases_orientativas_no_cuotas": {
    "evaluacion": [
     1,
@@ -335,13 +335,13 @@
    "validacion_espanola": "no_localizada",
    "licencia": "autorizacion_previa_del_titular_OCD_Scales_y_del_codesarrollador_software_y_traduccion_con_licencia_propia",
    "modalidad": "papel_solo_con_permiso_y_version_autorizada_fuera_de_Trazo",
-   "referencias_de_ensayos": "respuesta_reduccion_de_30_por_ciento_o_mas_y_remision_parcial_o_total_16_o_menos_Fernandez_de_la_Cruz_n153_no_son_criterio_individual"
+   "referencias_de_ensayos": "respuesta_reduccion_de_30_por_ciento_o_mas_desde_linea_base_mantenida_al_menos_1_semana; remision_parcial_o_total_16_o_menos_mantenida_al_menos_1_semana; Fernandez_de_la_Cruz_n153; no_son_criterio_individual_ni_de_alta_sin_RCI"
   },
   "cribado_opcional": {
    "id": "DCQ",
    "items": 7,
    "validacion_espanola": "Senin-Calderon_2017_920_universitarios_y_poblacion_general_sin_muestra_clinica_ni_de_centros_esteticos",
-   "uso": "cribado_no_cambio",
+   "uso": "cribado; no_usar_aqui_como_desenlace_validado_de_cambio_el_estudio_espanol_no_estudio_sensibilidad_al_cambio",
    "licencia": "sin_verificar",
    "cargar": false
   },
@@ -608,9 +608,10 @@
   },
   {
    "id": "M-AUTOC",
-   "indicacion": "verguenza_que_bloquea_tras_fase_4",
+   "indicacion": "verguenza_o_autocritica_que_dificulta_enganche_o_experimentos_en_cualquier_fase",
    "compartido": true,
-   "evidencia": "sin_ensayos_en_TDC"
+   "evidencia": "sin_ensayos_en_TDC",
+   "formato": "breve_y_vuelta_a_la_tarea_sin_calma_ni_autoestima_como_requisito_previo"
   },
   {
    "id": "M-MED",
@@ -834,7 +835,7 @@
   "programas_por_internet_sin_version_espanola",
   "traducir_cuestionarios_por_cuenta_propia",
   "pautar_o_desaconsejar_medicacion_supervisar_retiradas",
-  "tratar_peso_y_figura_o_defecto_visible_con_este_protocolo"
+  "tratar_con_este_protocolo_una_preocupacion_mejor_explicada_por_un_TCA_evaluado_o_la_adaptacion_a_un_rasgo_objetivamente_marcado; no_excluir_por_zona_o_visibilidad_sin_evaluacion; TDC_por_otra_zona_se_evalua_aparte"
  ],
  "piezas": {
   "workflow": "workflows/20-trastorno-dismorfico-corporal.json",

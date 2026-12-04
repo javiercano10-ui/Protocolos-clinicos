@@ -73,6 +73,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
   - [x] Investigación avanzada hecha el 4 de diciembre
   - [x] Protocolo v1.1 (TCC específica con exposición y prevención de rituales como núcleo único; rescripción de imágenes y EMDR solo como módulos; valoración médica ofrecida desde el inicio si el deterioro es grave), con la revisión #33 de Manus aplicada, workflow y manual del protocolo
 - [ ] Tricotilomanía
+  - [x] Investigación avanzada hecha el 4 de diciembre
+  - [x] Protocolo v1 y Kit (terapia conductual con inversión del hábito, control de estímulos y aceptación como núcleo; regulación emocional y trabajo cognitivo solo como módulos), pendiente de la revisión de Manus
+  - [ ] Aplicar la revisión, workflow y manual del protocolo
 - [ ] Excoriación
 - [ ] Atracones
 - [ ] Síntomas somáticos
