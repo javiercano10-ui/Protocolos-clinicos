@@ -57,6 +57,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de estrés agudo ([enlace](https://claude.ai/artifact/D6CJwqSPNWosTYiPddDMaZ); en el repositorio, `manuales/18-estres-agudo.md`)
 - [x] Manual del protocolo de TDAH adulto ([enlace](https://claude.ai/artifact/U9nmS3TYj8TJUX6poKQARW); en el repositorio, `manuales/19-tdah-adulto.md`)
 - [x] Manual del protocolo de trastorno dismórfico corporal ([enlace](https://claude.ai/artifact/F9KMu1B98rEZbmTUwViUYA); en el repositorio, `manuales/20-trastorno-dismorfico-corporal.md`)
+- [x] Manual del protocolo de tricotilomanía ([enlace](https://claude.ai/artifact/2Z6qxHTjETCVuV6YfRDkVz); en el repositorio, `manuales/21-tricotilomania.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -239,6 +240,14 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Veale y Neziroglu, *Body Dysmorphic Disorder: A Treatment Manual* (Wiley, 2010) (traducción por verificar)
 - [ ] Veale, Willson y Clarke, *Overcoming Body Image Problems Including Body Dysmorphic Disorder*, para pacientes (edición por verificar)
 - [ ] NICE CG31, recomendaciones para adultos (en actualización), y consenso de Castle 2021
+
+### Tricotilomanía
+
+- [x] Manual del protocolo de tricotilomanía (formación propia)
+- [ ] Woods y Twohig, *Trichotillomania: An ACT-enhanced Behavior Therapy Approach* (Oxford, 2008), guía del terapeuta y cuaderno (traducción no localizada)
+- [ ] Franklin y Tolin, *Treating Trichotillomania* (Springer, 2007) (traducción no localizada)
+- [ ] Woods 2022 y Barber 2024, ensayo de referencia y su seguimiento
+- [ ] Consenso de la TLC Foundation for BFRBs (2016)
 
 ## Formación transversal de los módulos compartidos
 

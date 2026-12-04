@@ -1,0 +1,737 @@
+{
+ "A-TRI-SEM": {
+  "titulo": "Mi semana con el arrancado",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No te quedes a solas con esto",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa siempre en los últimos siete días y calcula el tiempo de la misma manera cada semana. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. No hace falta contar pelos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Si tragas pelo y notas dolor o un bulto en el estómago, vómitos, que te llenas enseguida o que pierdes peso: médico el mismo día. Con dolor fuerte o vómitos que no paran: urgencias.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana del",
+    "tipo": "fecha"
+   },
+   {
+    "id": "dias",
+    "etiqueta": "Días de esta semana en que me he arrancado pelo",
+    "corta": "Días con arrancado",
+    "tipo": "escala",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "tiempo",
+    "etiqueta": "Tiempo en un día normal de los que ha pasado",
+    "corta": "Tiempo al día",
+    "tipo": "opcion",
+    "opciones": [
+     "Nada",
+     "Menos de 15 minutos",
+     "De 15 minutos a 1 hora",
+     "De 1 a 3 horas",
+     "Más de 3 horas"
+    ]
+   },
+   {
+    "id": "impulso",
+    "etiqueta": "Fuerza del impulso esta semana",
+    "corta": "Impulso",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Muy fuerte"
+    ]
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "He usado la otra respuesta cuando llegaba la señal o el impulso",
+    "corta": "Otra respuesta",
+    "tipo": "opcion",
+    "opciones": [
+     "Aún no la tengo",
+     "Casi nunca",
+     "Algunas veces",
+     "Bastantes veces",
+     "Casi siempre"
+    ]
+   },
+   {
+    "id": "boca",
+    "etiqueta": "¿He mordido o chupado el pelo?",
+    "corta": "Morder o chupar",
+    "tipo": "si_no"
+   },
+   {
+    "id": "tragar",
+    "etiqueta": "¿He tragado pelo?",
+    "corta": "Tragar",
+    "tipo": "si_no"
+   },
+   {
+    "id": "heridas",
+    "etiqueta": "¿Tengo heridas, costras o irritación en la zona?",
+    "corta": "Heridas",
+    "tipo": "si_no"
+   },
+   {
+    "id": "vida",
+    "etiqueta": "Algo que he hecho esta semana y que antes evitaba por el pelo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "corta": "Pensamientos",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_tragar",
+    "tipo": "proporcion_si",
+    "campo": "tragar"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas registradas"
+   },
+   {
+    "metrica": "dias_media",
+    "etiqueta": "Días con arrancado (media)"
+   },
+   {
+    "metrica": "impulso_media",
+    "etiqueta": "Impulso (media)"
+   },
+   {
+    "metrica": "pct_tragar",
+    "etiqueta": "Semanas con pelo tragado"
+   }
+  ]
+ },
+ "A-TRI-REG": {
+  "titulo": "Registro de episodios",
+  "subtitulo": "Un apunte por episodio, o uno al final del día.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Apunta los episodios que puedas, también los que has conseguido parar. No hace falta contar pelos. Lo que más nos sirve es dónde estabas, qué notaste justo antes y qué hiciste. Si un día no apuntas, no pasa nada: sigue al siguiente.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde estaba y qué hacía",
+    "corta": "Situación",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "senal",
+    "etiqueta": "Qué noté justo antes (la mano en el pelo, un pelo distinto, nervios, aburrimiento)",
+    "tipo": "texto"
+   },
+   {
+    "id": "estilo",
+    "etiqueta": "¿Cómo fue?",
+    "corta": "Cómo fue",
+    "tipo": "opcion",
+    "opciones": [
+     "Sin darme cuenta",
+     "A propósito, para calmar algo",
+     "Las dos cosas"
+    ]
+   },
+   {
+    "id": "impulso",
+    "etiqueta": "Fuerza del impulso",
+    "corta": "Impulso",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Muy fuerte"
+    ]
+   },
+   {
+    "id": "cuenta",
+    "etiqueta": "¿Me di cuenta antes de empezar o al principio?",
+    "corta": "Me di cuenta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "¿Hice la otra respuesta?",
+    "corta": "Otra respuesta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "resultado",
+    "etiqueta": "Qué pasó",
+    "corta": "Resultado",
+    "tipo": "opcion",
+    "opciones": [
+     "No arranqué",
+     "Arranqué menos de lo habitual",
+     "Arranqué como siempre"
+    ]
+   },
+   {
+    "id": "note",
+    "etiqueta": "Qué me llevo",
+    "tipo": "texto_largo"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_cuenta",
+    "tipo": "proporcion_si",
+    "campo": "cuenta"
+   },
+   {
+    "id": "pct_respuesta",
+    "tipo": "proporcion_si",
+    "campo": "respuesta"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Apuntes"
+   },
+   {
+    "metrica": "pct_cuenta",
+    "etiqueta": "Me di cuenta a tiempo"
+   },
+   {
+    "metrica": "pct_respuesta",
+    "etiqueta": "Hice la otra respuesta"
+   }
+  ]
+ },
+ "A-TRI-HAB": {
+  "titulo": "Mi plan de hábito",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Tus señales, tu otra respuesta y los cambios que vas a hacer en tu entorno. Pocas cosas y concretas. Si algo duele, molesta o no se puede mantener, lo cambiamos.",
+  "campos": [
+   {
+    "id": "situaciones",
+    "etiqueta": "Mis situaciones de riesgo (sitio, hora, postura, qué estoy haciendo)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales tempranas",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "Mi otra respuesta con las manos",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "quitar",
+    "etiqueta": "Lo que quito de en medio (pinzas, espejo de aumento)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cambios",
+    "etiqueta": "Cambios en el sitio, la luz, la postura o lo que tengo en las manos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "barreras",
+    "etiqueta": "Barreras que voy a probar y en qué ratos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "si_arranco",
+    "etiqueta": "Si llego a arrancar, qué hago con el pelo y qué hago después",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "apoyo",
+    "etiqueta": "Persona de apoyo, si quiero una, y qué le pido",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-TRI-IMP": {
+  "titulo": "Practicar con el impulso",
+  "subtitulo": "Un apunte cada vez que lo intentes.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Cuando llegue el impulso: nótalo, ponle nombre, déjalo estar y vuelve a lo que estabas haciendo. Usa la otra respuesta si la necesitas. No se trata de que el impulso desaparezca, sino de que deje de mandar. Apunta también las veces que no salió.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde estaba",
+    "tipo": "texto"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Fuerza del impulso al llegar",
+    "corta": "Al llegar",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Muy fuerte"
+    ]
+   },
+   {
+    "id": "note",
+    "etiqueta": "Dónde lo noté y cómo era",
+    "tipo": "texto"
+   },
+   {
+    "id": "permiso",
+    "etiqueta": "Pensamiento que me daba permiso, si lo hubo",
+    "tipo": "texto"
+   },
+   {
+    "id": "hice",
+    "etiqueta": "Qué hice",
+    "corta": "Qué hice",
+    "tipo": "opcion",
+    "opciones": [
+     "Lo dejé estar y seguí con lo mío",
+     "Lo dejé estar con la otra respuesta",
+     "Arranqué menos de lo habitual",
+     "Arranqué como siempre"
+    ]
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Fuerza del impulso unos minutos después",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Muy fuerte"
+    ]
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Un paso de hoy hacia algo que evitaba por el pelo",
+    "tipo": "texto"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Prácticas"
+   },
+   {
+    "metrica": "antes_media",
+    "etiqueta": "Impulso al llegar (media)"
+   },
+   {
+    "metrica": "despues_media",
+    "etiqueta": "Impulso después (media)"
+   }
+  ]
+ },
+ "A-TRI-PLAN": {
+  "titulo": "Mi plan para los días difíciles",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "El arrancado puede volver a apretar: en épocas de estrés, de aburrimiento o tras un mal día. Un desliz no es una recaída y no borra lo aprendido. Este es tu resumen para reaccionar pronto. Nos vemos al mes y a los tres meses, y hablamos a los seis.",
+  "campos": [
+   {
+    "id": "me_sirve",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "mantener",
+    "etiqueta": "Lo que voy a seguir haciendo (mi otra respuesta, cambios del entorno)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "riesgo",
+    "etiqueta": "Situaciones de riesgo que veo venir",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (vuelvo a tocarme el pelo, dejo de apuntar, me escondo)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "desliz",
+    "etiqueta": "Si un día arranco: qué haré en las primeras 24 horas",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "me_digo",
+    "etiqueta": "Lo que me diré, en lugar de castigarme",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "vida",
+    "etiqueta": "Lo que he recuperado y no quiero volver a dejar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cuando_pedir_sesion",
+    "etiqueta": "Cuándo pediré una sesión sin esperar",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-TRI-FAM": {
+  "titulo": "Nuestros acuerdos",
+  "subtitulo": "Lo rellenamos en la sesión conjunta.",
+  "modo": "ficha",
+  "intro": "Pocos acuerdos, concretos, y decididos por quien se arranca el pelo. Nada de vigilar ni de regañar.",
+  "campos": [
+   {
+    "id": "pido",
+    "etiqueta": "Lo que pido a mi familia o pareja",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "senal",
+    "etiqueta": "La señal acordada, si quiero que me avisen",
+    "tipo": "texto"
+   },
+   {
+    "id": "dejar",
+    "etiqueta": "Lo que acordamos que dejen de hacer (revisar, comentar, regañar)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "juntos",
+    "etiqueta": "Lo que sí vamos a hacer juntos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dificil",
+    "etiqueta": "Qué haremos un día difícil",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "revisar",
+    "etiqueta": "Cuándo lo revisamos",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-TRI-NOCHE": {
+  "titulo": "Registro de la noche",
+  "subtitulo": "Un apunte al despertar.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Apunta por la mañana cómo ha ido la noche. Las barreras (gorro, guantes finos, tiritas) son una ayuda pactada, no un castigo: si molestan o no te dejan dormir, las cambiamos.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "dormirme",
+    "etiqueta": "¿Me arranqué pelo en la cama antes de dormirme?",
+    "corta": "Antes de dormir",
+    "tipo": "si_no"
+   },
+   {
+    "id": "manana",
+    "etiqueta": "¿He encontrado pelo arrancado al despertar?",
+    "corta": "Al despertar",
+    "tipo": "si_no"
+   },
+   {
+    "id": "recuerdo",
+    "etiqueta": "¿Recuerdo haberlo hecho?",
+    "corta": "Lo recuerdo",
+    "tipo": "opcion",
+    "opciones": [
+     "No ha pasado",
+     "Sí",
+     "A medias",
+     "No"
+    ]
+   },
+   {
+    "id": "barrera",
+    "etiqueta": "Barrera o cambio que usé",
+    "tipo": "texto"
+   },
+   {
+    "id": "molestia",
+    "etiqueta": "¿Me molestó o me quitó sueño?",
+    "corta": "Molestia",
+    "tipo": "si_no"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_manana",
+    "tipo": "proporcion_si",
+    "campo": "manana"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Noches registradas"
+   },
+   {
+    "metrica": "pct_manana",
+    "etiqueta": "Mañanas con pelo arrancado"
+   }
+  ]
+ },
+ "A-TRI-EMO": {
+  "titulo": "Emoción y arrancado",
+  "subtitulo": "Un apunte cuando la emoción apriete.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Cuando notes una emoción fuerte y ganas de arrancar: ponle nombre, prueba una de las formas de bajarla y apunta cómo fue. Si arrancas igual, apúntalo sin castigarte: es información.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "emocion",
+    "etiqueta": "Qué sentía",
+    "corta": "Emoción",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "intensidad",
+    "etiqueta": "Intensidad",
+    "corta": "Intensidad",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Máxima"
+    ]
+   },
+   {
+    "id": "que",
+    "etiqueta": "Qué había pasado",
+    "tipo": "texto"
+   },
+   {
+    "id": "probe",
+    "etiqueta": "Qué probé",
+    "corta": "Qué probé",
+    "tipo": "opcion",
+    "opciones": [
+     "Respiración lenta",
+     "Tensar y soltar",
+     "Moverme",
+     "Manos y sentidos",
+     "Hacer lo contrario",
+     "Nada"
+    ]
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Intensidad unos minutos después",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Máxima"
+    ]
+   },
+   {
+    "id": "arranque",
+    "etiqueta": "¿Arranqué?",
+    "corta": "Arranqué",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Menos de lo habitual",
+     "Como siempre"
+    ]
+   },
+   {
+    "id": "problema",
+    "etiqueta": "Si hay un problema detrás, cuál es",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Apuntes"
+   },
+   {
+    "metrica": "intensidad_media",
+    "etiqueta": "Intensidad (media)"
+   },
+   {
+    "metrica": "despues_media",
+    "etiqueta": "Después (media)"
+   }
+  ]
+ },
+ "A-TRI-COG": {
+  "titulo": "Los pensamientos que dan permiso",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Antes de arrancar suele pasar un pensamiento que abre la puerta. No hace falta discutir con él: basta con reconocerlo a tiempo y tener preparada una respuesta corta.",
+  "campos": [
+   {
+    "id": "permisos",
+    "etiqueta": "Mis pensamientos de permiso («solo uno», «este sobra», «ya da igual»)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "cuando",
+    "etiqueta": "Cuándo aparecen más",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "respuesta",
+    "etiqueta": "Lo que me diré cuando los note",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "perfecto",
+    "etiqueta": "Si busco pelos «distintos» o que queden igualados: qué voy a probar a dejar como está",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "prediccion",
+    "etiqueta": "Qué creo que pasará si lo dejo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "resultado",
+    "etiqueta": "Qué pasó de verdad",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-TRI-PIEL": {
+  "titulo": "Registro de la otra conducta",
+  "subtitulo": "Rascar la piel, morderse las uñas o las mejillas.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "El método es el mismo que con el pelo: darte cuenta, otra respuesta y cambios en el entorno. Apunta una conducta cada vez. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "conducta",
+    "etiqueta": "Qué conducta",
+    "corta": "Conducta",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "veces",
+    "etiqueta": "Veces que ha pasado hoy",
+    "corta": "Veces",
+    "tipo": "opcion",
+    "opciones": [
+     "Ninguna",
+     "Una o dos",
+     "De tres a cinco",
+     "Más de cinco"
+    ]
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde estaba y qué hacía",
+    "tipo": "texto"
+   },
+   {
+    "id": "cuenta",
+    "etiqueta": "¿Me di cuenta antes de empezar o al principio?",
+    "corta": "Me di cuenta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "otra",
+    "etiqueta": "¿Hice la otra respuesta?",
+    "corta": "Otra respuesta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "herida",
+    "etiqueta": "¿Me he hecho herida?",
+    "corta": "Herida",
+    "tipo": "si_no"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_cuenta",
+    "tipo": "proporcion_si",
+    "campo": "cuenta"
+   },
+   {
+    "id": "pct_otra",
+    "tipo": "proporcion_si",
+    "campo": "otra"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Días registrados"
+   },
+   {
+    "metrica": "pct_cuenta",
+    "etiqueta": "Me di cuenta a tiempo"
+   },
+   {
+    "metrica": "pct_otra",
+    "etiqueta": "Hice la otra respuesta"
+   }
+  ]
+ }
+}

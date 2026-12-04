@@ -1,19 +1,19 @@
 {
  "trastorno": "tricotilomania",
- "version": "1",
+ "version": "1.1",
  "nombre": "Tricotilomanía",
  "codigo": [
   "6B25.0 (CIE-11)",
   "F63.3 (DSM-5-TR / CIE-10-ES, pendiente de verificar)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_revisiones_no_del_original",
+ "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_revisiones_no_del_original; revision_35_de_Manus_aplicada_H01_a_H06",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
   "terapeutas": 1,
   "menores": "derivar_a_salud_mental_infanto_juvenil"
  },
- "evidencia_global": "terapia_conductual_con_inversion_del_habito_supera_a_lista_de_espera_y_atencion_minima; frente_a_control_activo_Woods_2022_64_vs_38_por_ciento_al_final_sin_diferencia_a_6_meses; Slikboer_2017_eficacia_similar_frente_a_controles_activos; recaida_frecuente; ningun_farmaco_con_eficacia_demostrada_Cochrane_2021; decirlo_al_paciente",
+ "evidencia_global": "terapia_conductual_con_inversion_del_habito_supera_a_lista_de_espera_y_atencion_minima; frente_a_control_activo_Woods_2022_respuesta_estimada_64.2_vs_37.7_por_ciento_al_final; a_6_meses_no_se_demostro_diferencia_lo_que_no_prueba_equivalencia_ambos_grupos_mejor_que_al_inicio; no_demostrada_superioridad_de_AEBT_sobre_HRT_con_control_de_estimulos; Slikboer_2017_eficacia_similar_frente_a_controles_activos; recaida_frecuente; evidencia_farmacologica_limitada_no_permite_prometer_respuesta_algunos_estudios_en_adultos_con_beneficio_de_NAC_y_memantina_lo_valora_un_medico; decirlo_al_paciente",
  "asignacion": {
   "decide": "clinico",
   "por": "encaje_clinico",
@@ -52,7 +52,8 @@
    "TOC": "sigue_reglas_u_obsesiones",
    "TDC": "corrige_un_defecto_percibido",
    "psicosis": "responde_a_un_delirio",
-   "hacer": "protocolo_del_cuadro_principal_la_inversion_del_habito_sola_no_basta"
+   "hacer": "protocolo_del_cuadro_principal_la_inversion_del_habito_sola_no_basta",
+   "TOC_comorbido": "no_excluye_si_el_arrancado_independiente_cumple_requisitos"
   },
   "causa_medica_posible": "dermatologia_antes_de_seguir_el_psicologo_no_diagnostica_alopecias",
   "estilos": {
@@ -60,13 +61,17 @@
    "nota": "hipotesis_de_los_autores_sin_ensayos_por_estilo_solo_ordena_el_trabajo"
   },
   "criterios": {
-   "referencia": "DSM-5-TR_o_CIE-11_cotejar_con_el_manual_antes_de_informar",
-   "verificados_en_fuente": false,
+   "referencia": "DSM-5-TR_o_CIE-11_anotar_el_sistema_usado",
+   "CIE-11": "contrastada_en_auditoria_35_perdida_significativa_que_con_patron_difuso_puede_no_ser_claramente_visible",
+   "DSM-5-TR_texto_primario": "pendiente_de_cotejar",
+   "no_visible_no_equivale_a_requisito_no_cumplido": true,
+   "corroboracion": "acordada_sin_obligar_a_ensenar_zonas_ni_fotos",
    "DSM-5_no_exige_tension_ni_alivio": true
   },
   "comorbilidad": "primero_el_cuadro_mas_grave",
   "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "subumbral_no_convierte_criterios_en_cumplidos": true
+  "subumbral_no_convierte_criterios_en_cumplidos": true,
+  "estado_subumbral": "sin_evidencia_suficiente_del_requisito_de_perdida_de_pelo_o_sin_intentos_previos_de_parar"
  },
  "precedencia": {
   "sobre": "catalogo_instrumentos",
@@ -135,7 +140,7 @@
   },
   "ingesta_de_pelo": {
    "preguntar": "siempre_de_forma_expresa",
-   "dato": "Grant_Odlaug_2008_en_torno_a_uno_de_cada_cinco_de_68_adultos",
+   "dato": "Grant_Odlaug_2008_14_de_68_con_tricofagia_definida_ampliamente_incluye_manipulacion_oral_sin_deglucion_no_es_la_proporcion_que_traga",
    "proporcion_con_bezoar": "desconocida",
    "alarma_mismo_dia": [
     "dolor_o_bulto_epigastrico",
@@ -144,7 +149,16 @@
     "perdida_de_peso",
     "estrenimiento_con_dolor"
    ],
-   "sin_sintomas": "informar_y_consulta_con_su_medico"
+   "sin_sintomas": "informar_y_consulta_con_su_medico_sin_esperar_a_revision",
+   "registrar_por_separado": [
+    "morder_o_chupar",
+    "tragar"
+   ],
+   "urgencias_sin_esperar": [
+    "dolor_intenso",
+    "vomitos_persistentes"
+   ],
+   "seguir_preguntando_mientras_continue": true
   },
   "urgente_mismo_dia": [
    "ideacion_con_plan",
@@ -154,15 +168,23 @@
   "diagnostico_medico": "si_la_perdida_no_cuadra_dermatologia",
   "medicacion": {
    "decide": "medico",
-   "eficacia_demostrada": false,
-   "psicologo": "informa_deriva_y_anota_no_recomienda_suplementos"
+   "evidencia": "limitada_no_permite_prometer_respuesta",
+   "Cochrane_2021": "busqueda_hasta_noviembre_2020_no_confirma_ni_refuta",
+   "posterior": "ensayo_favorable_de_memantina_muestra_mixta",
+   "psicologo": "informa_deriva_y_anota_no_recomienda_suplementos",
+   "no_es": [
+    "obligatoria",
+    "primera_linea_universal",
+    "requisito_para_terapia"
+   ]
   },
   "verguenza": "no_pedir_ensenar_zonas_ni_quitar_peluca_gorro_o_maquillaje",
   "fotos": "solo_con_acuerdo_expreso_finalidad_custodia_y_borrado_lo_habitual_es_no_usarlas",
-  "barreras_fisicas": "ayudas_pactadas_no_castigos_sin_datos_de_eficacia_aislada",
+  "barreras_fisicas": "ayudas_pactadas_no_castigos_ni_requisito; sustituir_si_dolor_entumecimiento_o_estorban; sin_datos_de_eficacia_aislada",
   "dispositivos_de_aviso": "sin_ensayos_aleatorizados_no_recomendar_compra",
-  "embarazo": "sin_datos_cualquier_farmaco_o_suplemento_con_su_medico",
-  "menores": "salud_mental_infanto_juvenil"
+  "embarazo": "sin_datos_la_terapia_no_expone_a_farmacos_lo_que_no_equivale_a_seguridad_demostrada; farmaco_o_suplemento_con_su_medico",
+  "menores": "salud_mental_infanto_juvenil",
+  "item9_negativo_no_descarta_riesgo": true
  },
  "nucleo": {
   "por_defecto": "terapia_conductual_con_inversion_del_habito_control_de_estimulos_y_aceptacion_modelo_AEBT-TTM_individual_presencial",
@@ -201,18 +223,31 @@
   ],
   "desmantelamiento": "ningun_estudio_en_adultos",
   "respaldo": {
-   "Woods_2022": "85_aleatorizados_43_y_42_10_sesiones_de_60_min_en_12_semanas_vs_psicoeducacion_con_terapia_de_apoyo_ITT_evaluador_ciego_respuesta_64_vs_38_por_ciento_n_por_brazo_no_consta",
-   "Barber_2024": "6_meses_65_evaluados_64.2_a_50.9_por_ciento_sin_diferencia_entre_grupos",
+   "Woods_2022": "85_aleatorizados_43_y_42_78_mujeres_10_sesiones_de_60_min_en_12_semanas_vs_psicoeducacion_con_terapia_de_apoyo_evaluador_ciego_ITT_con_imputacion_multiple_respuesta_estimada_64.17_vs_37.68_por_ciento_no_reconstruir_fracciones_observadas",
+   "Barber_2024": "misma_muestra_6_meses_65_evaluados_ITT_de_los_85_respuesta_estimada_50.92_vs_30.45_por_ciento_p_0.106_no_se_demostro_diferencia_no_equivalencia",
    "Woods_2006": "vs_lista_de_espera_25_completadoras_12_y_13_tasas_de_fuente_secundaria_no_se_citan",
    "van_Minnen_2003": "43_aleatorizados_completan_14_11_15_vs_fluoxetina_y_lista_de_espera_64_9_20_por_ciento_completadores",
    "Keijsers_2016": "56_aleatorizados_48_completadores_cognitiva_vs_conductual_sin_diferencia_recaida_a_3_meses",
    "Farhat_2020": "24_ensayos_857_SMD_-1.22_IC_-1.71_a_-0.73_resumen",
    "fuentes": "resumenes_y_revisiones_salvo_Woods_2022_y_Barber_2024"
   },
-  "es": "diseno_operativo_no_manual_validado"
+  "es": "diseno_operativo_no_manual_validado",
+  "por_que": [
+   "respaldo_directo_frente_a_control_activo",
+   "encaje_con_la_formacion_del_clinico",
+   "viabilidad_individual"
+  ],
+  "superioridad_sobre_HRT_sin_aceptacion": "no_demostrada",
+  "secuencia_ensayada": {
+   "sesion_1": "psicoeducacion",
+   "sesion_2": "HRT_y_control_de_estimulos",
+   "sesiones_3_a_8": "aceptacion_integrada",
+   "sesiones_9_y_10": "cierre_y_prevencion_de_recaidas"
+  },
+  "secuencia_local": "adaptacion_no_demostrada_superior_ni_inferior; aceptacion_en_cuanto_aporta_sin_esperar_a_C1; HRT_y_entorno_siguen_durante_ella"
  },
  "no_se_ofrecen": {
-  "ComB": "un_ECA_n36_ventaja_solo_en_autoinforme",
+  "ComB": "alternativa_conductual_preliminar_un_ECA_n36_ventaja_solo_en_autoinforme_no_se_selecciona_por_defecto_no_implica_ineficacia",
   "terapia_metacognitiva": "un_ECA_vs_lista_de_espera",
   "decoupling_y_programas_web": "autoayuda_sin_version_espanola_verificada",
   "EMDR_IFS_hipnosis_autocompasion_como_tratamiento": "ningun_ensayo_localizado",
@@ -256,16 +291,18 @@
    3
   ],
   "control_meses": 6,
-  "refuerzos_evidencia": "decision_local_ningun_ensayo_los_aleatoriza",
-  "progresion": "por_objetivos_orden_orientativo"
+  "refuerzos_evidencia": "decision_asistencial_no_beneficio_demostrado",
+  "progresion": "por_objetivos_orden_orientativo",
+  "ampliar_o_espaciar": "anotar_motivo",
+  "modulos": "anaden_sesiones_acordarlo_no_ocultarlo_en_la_cifra_del_nucleo"
  },
  "farmaco": {
   "decide": "medico",
-  "eficacia_demostrada": false,
-  "Cochrane_2021": "evidencia_insuficiente_datos_preliminares_NAC_clomipramina_olanzapina_ISRS_sin_efecto_claro",
-  "NAC": "Grant_2009_50_adultos_56_vs_16_por_ciento; Bloch_2013_menores_sin_diferencia",
-  "memantina": "Grant_2023_100_aleatorizados_un_solo_ensayo",
-  "psicologo": "informa_deriva_no_recomienda_suplementos"
+  "evidencia": "limitada",
+  "Cochrane_2021": "busqueda_hasta_noviembre_2020_insuficiente_para_confirmar_o_refutar_datos_preliminares_NAC_clomipramina_olanzapina_ISRS_sin_efecto_claro",
+  "NAC": "Grant_2009_50_adultos_56_vs_16_por_ciento; Bloch_2013_menores_sin_diferencia; Fisak_2026_resumen_apoyo",
+  "memantina": "Grant_2023_100_aleatorizados_muestra_mixta_8_semanas_respuesta_26_de_43_vs_3_de_36_entre_quienes_tenian_evaluacion_final_no_especifico_de_tricotilomania_dos_retiradas_por_mareo_sin_datos_a_largo_plazo",
+  "psicologo": "informa_deriva_no_prescribe_ni_recomienda_suplementos"
  },
  "instrumentos": {
   "principal": {
@@ -278,13 +315,23 @@
     "tiempo_aproximado",
     "impulso_0_10",
     "uso_de_la_otra_respuesta",
-    "situaciones_de_riesgo",
-    "ingesta"
+    "morder_o_chupar",
+    "tragar",
+    "heridas",
+    "objetivo_funcional"
    ],
    "tipo": "propio",
    "sin_suma_corte_ni_indice": true,
    "contar_pelos": "no_se_pide_salvo_preferencia",
-   "ambito": "privado_Trazo"
+   "ambito": "privado_Trazo",
+   "ventana": "7_dias_siempre_la_misma",
+   "estimacion_de_tiempo": "misma_forma_cada_semana",
+   "faltante": "ausente_no_cero",
+   "revisar_cada_semana": [
+    "ingesta",
+    "lesiones",
+    "objetivo_funcional"
+   ]
   },
   "sintomas_generales": {
    "id": [
@@ -295,7 +342,8 @@
     "C0",
     "C1",
     "C2"
-   ]
+   ],
+   "nota": "apoyo_para_animo_y_ansiedad_no_gravedad_de_tricotilomania_ni_diagnostico_por_puntuacion"
   },
   "gravedad_opcional": {
    "id": "MGH-HPS",
@@ -307,7 +355,7 @@
    "ventana": "7_dias",
    "validacion_espanola": "no_localizada",
    "corte_oficial": null,
-   "licencia": "derechos_de_Karger_Publishers_1995_otros_usos_requieren_consultar_a_la_editorial_tarifa_no_consta",
+   "licencia": "copyright_de_Karger_Publishers_1995_el_aviso_de_NCT03797521_cede_derechos_no_exclusivos_solo_para_ese_estudio_otros_usos_requieren_consultar_al_titular_tarifa_no_consta",
    "modalidad": "no_se_carga_en_Trazo_papel_solo_con_permiso_y_version_espanola_autorizada_no_localizada"
   },
   "valoracion_global": "juicio_clinico_anotado_no_se_presenta_como_escala",
@@ -345,7 +393,7 @@
   {
    "prioridad": 2,
    "sintoma": "depresion_grave",
-   "accion": "psiquiatria_y_M-AC"
+   "accion": "psiquiatria_y_M-ACTIV"
   },
   {
    "prioridad": 3,
@@ -455,9 +503,10 @@
     "M-REG",
     "M-COG",
     "M-AUTOC",
-    "M-AC"
+    "M-ACTIV"
    ],
-   "progresion": "deja_pasar_impulsos_y_sigue_con_lo_que_importa"
+   "progresion": "deja_pasar_impulsos_y_sigue_con_lo_que_importa",
+   "cuando": "en_cuanto_aporta_sin_esperar_a_C1"
   },
   {
    "n": "cierre",
@@ -484,7 +533,7 @@
   "ingesta": "M-ING_y_coordinacion_medica",
   "rascado": "M-PIEL",
   "cejas_y_pestanas": "pinzas_espejos_de_aumento_oftalmologia_si_irritacion",
-  "depresion": "grave_primero_o_a_la_vez_M-AC",
+  "depresion": "grave_primero_o_a_la_vez_M-ACTIV",
   "pelo_de_otros_o_estados_disociativos": "sin_datos"
  },
  "regla_inicio_modulos": {
@@ -496,36 +545,68 @@
   ],
   "resto": "cuando_aparece_su_indicacion",
   "M-AUTOC": "cualquier_fase",
-  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal"
+  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal",
+  "tarea_digital_incompleta_no_bloquea_avance_clinico": true
  },
  "max_modulos_activos": {
   "n": 2,
-  "nota": "activos_no_simultaneos_alternar"
+  "nota": "activos_no_simultaneos_alternar",
+  "no_cuentan_ni_esperan": [
+   "M-MED",
+   "M-ING",
+   "acciones_de_seguridad"
+  ]
  },
  "complementos": [
   {
    "id": "M-ING",
    "indicacion": "muerde_chupa_o_traga_el_pelo",
    "procedimiento": "informar_alarma_consulta_medica_incluir_en_la_cadena",
-   "evidencia": "sin_ensayos_criterio_de_seguridad"
+   "evidencia": "sin_ensayos_criterio_de_seguridad",
+   "medida": "dias_con_ingesta_morder_chupar_y_tragar_por_separado",
+   "revision": "cada_sesion",
+   "salida": "sin_ingesta_un_mes_o_seguimiento_medico_en_marcha_la_salida_no_equivale_a_riesgo_resuelto",
+   "piezas": [
+    "D-TRI-ING"
+   ],
+   "seguridad_no_espera_por_el_limite": true
   },
   {
    "id": "M-PIEL",
    "indicacion": "rascado_u_otra_conducta_repetitiva_con_dano",
    "procedimiento": "mismo_metodo_por_conducta_dermatologia_si_lesion",
-   "evidencia": "extrapolacion"
+   "evidencia": "extrapolacion",
+   "medida": "registro_por_conducta",
+   "revision": "3_sesiones",
+   "salida": "conducta_reducida_o_encaminada",
+   "piezas": [
+    "A-TRI-PIEL"
+   ]
   },
   {
    "id": "M-FAM",
    "indicacion": "vigilan_reganan_o_revisan",
    "procedimiento": "una_sesion_conjunta_papel_de_apoyo_que_quiere_el_paciente",
-   "evidencia": "consenso_sin_ensayos_en_adultos"
+   "evidencia": "consenso_sin_ensayos_en_adultos",
+   "medida": "acuerdos_cumplidos",
+   "revision": "3_semanas",
+   "salida": "acuerdos_en_marcha",
+   "piezas": [
+    "D-TRI-FAM",
+    "A-TRI-FAM"
+   ]
   },
   {
    "id": "M-NOCHE",
    "indicacion": "arranca_en_la_cama_o_dormido",
    "procedimiento": "barreras_pactadas_rutina_registro_al_despertar",
-   "evidencia": "sin_datos"
+   "evidencia": "sin_datos",
+   "medida": "mananas_con_pelo_arrancado",
+   "revision": "3_semanas",
+   "salida": "reducido_o_estable; si_no_se_explica_lesiona_o_persiste_aclarar_consciencia_y_coordinacion_medica",
+   "piezas": [
+    "A-TRI-NOCHE"
+   ]
   },
   {
    "id": "M-REG",
@@ -535,7 +616,14 @@
     4
    ],
    "despues": "vuelta_al_nucleo",
-   "evidencia": "Keuthen_2012_n38_vs_atencion_minima"
+   "evidencia": "Keuthen_2012_n38_vs_atencion_minima; el_ensayo_probo_un_paquete_completo_no_esta_dosis_breve",
+   "medida": "uso_de_la_habilidad_ante_la_emocion",
+   "revision": "3_sesiones",
+   "salida": "usa_la_habilidad_y_vuelve_a_la_tarea",
+   "piezas": [
+    "D-TRI-REG",
+    "A-TRI-EMO"
+   ]
   },
   {
    "id": "M-COG",
@@ -544,23 +632,48 @@
     1,
     2
    ],
-   "evidencia": "Keijsers_2016_cognitiva_sin_diferencia_con_conductual"
+   "evidencia": "Keijsers_2016_cognitiva_sin_diferencia_con_conductual; el_ensayo_probo_una_terapia_completa_no_esta_dosis_breve",
+   "medida": "episodios_precedidos_de_permiso",
+   "revision": "2_sesiones",
+   "salida": "reconoce_el_permiso_a_tiempo",
+   "piezas": [
+    "A-TRI-COG"
+   ]
   },
   {
-   "id": "M-AC",
+   "id": "M-ACTIV",
    "indicacion": "animo_bajo_o_aislamiento",
-   "evidencia": "extrapolacion"
+   "evidencia": "extrapolacion",
+   "medida": "actividades_por_semana",
+   "revision": "2_sesiones",
+   "salida": "puede_seguir_el_nucleo",
+   "piezas": [
+    "A-MOD-PLAN"
+   ],
+   "nota": "activacion_no_autocompasion_que_es_M-AUTOC"
   },
   {
    "id": "M-AUTOC",
    "indicacion": "verguenza_o_autocritica_que_dificulta_registro_enganche_o_vuelta_tras_desliz_en_cualquier_fase",
    "formato": "breve_y_vuelta_a_la_tarea",
-   "evidencia": "sin_ensayos"
+   "evidencia": "sin_ensayos",
+   "medida": "vuelve_al_registro_tras_un_desliz",
+   "revision": "2_sesiones",
+   "salida": "registra_y_practica_sin_castigo",
+   "piezas": [
+    "D-MOD-AC",
+    "A-MOD-AC"
+   ]
   },
   {
    "id": "M-MED",
    "indicacion": "ingesta_lesiones_depresion_grave_duda_diagnostica_quiere_valorar_medicacion_sin_respuesta",
-   "evidencia": "buena_practica"
+   "evidencia": "buena_practica",
+   "medida": "contacto_hecho_y_anotado",
+   "revision": "no_aplica",
+   "salida": "via_abierta",
+   "piezas": [],
+   "seguridad_no_espera_por_el_limite": true
   }
  ],
  "lenguaje_formulacion": {
@@ -763,13 +876,15 @@
   "contar_pelos_como_obligacion",
   "terapia_de_apoyo_o_psicoeducacion_sola",
   "EMDR_IFS_hipnosis_autocompasion_como_tratamiento",
-  "ComB_metacognitiva_decoupling_programas_web_como_tratamiento",
+  "ComB_metacognitiva_decoupling_programas_web_en_lugar_del_nucleo",
   "recomendar_NAC_suplementos_o_farmacos",
   "recomendar_compra_de_dispositivos_de_aviso",
   "traducir_cuestionarios_por_cuenta_propia",
   "tratar_con_este_protocolo_el_arrancado_de_un_TOC_TDC_o_delirio"
  ],
  "piezas": {
+  "workflow": "workflows/21-tricotilomania.json",
+  "manual": "manuales/21-tricotilomania.md",
   "informacion": "D-TRI-01",
   "habito_y_entorno": "D-TRI-02",
   "impulsos": "D-TRI-03",
@@ -778,6 +893,9 @@
   "plan_de_habito": "A-TRI-HAB",
   "impulsos_registro": "A-TRI-IMP",
   "plan_final": "A-TRI-PLAN",
-  "estado": "por_crear_en_la_segunda_tanda"
+  "sin_pieza": [
+   "M-MED"
+  ],
+  "estado": "creadas"
  }
 }

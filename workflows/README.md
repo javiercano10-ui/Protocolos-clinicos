@@ -39,8 +39,9 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `18-estres-agudo` | Estrés agudo (vigilancia activa o TCC breve centrada en el trauma; relato en casa solo como módulo pactado) | 17 | 49 |
 | `19-tdah-adulto` | TDAH adulto (TCC específica individual; registro semanal en paralelo; ASRS solo como contexto) | 14 | 59 |
 | `20-trastorno-dismorfico-corporal` | Trastorno dismórfico corporal (TCC específica con exposición y prevención de rituales; registro semanal en paralelo; BDD-YBOCS y DCQ fuera de Trazo) | 14 | 65 |
+| `21-tricotilomania` | Tricotilomanía (inversión del hábito, control de estímulos y aceptación; registro semanal en paralelo; MGH-HPS fuera de Trazo) | 15 | 62 |
 
-Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 20 workflows de protocolo, 3 comunes y 3 tests de sesión.
+Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 21 workflows de protocolo, 3 comunes y 3 tests de sesión.
 
 Piezas: 76 apps y 65 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 

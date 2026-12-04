@@ -1,0 +1,537 @@
+{
+ "protocolo": "21-tricotilomania",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Tricotilomanía",
+ "protocolo_ref": "protocolos/21-tricotilomania.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal con inicio, tres bloques, cierre y seguimiento de 6 meses; el registro semanal va en paralelo y es la medida principal. Ninguna pieza pide contar pelos, enseñar zonas ni hacer fotos. La respuesta incompatible y el ejercicio con el impulso se ensayan en sesión antes de asignarse. M-MED (coordinación) se hace en sesión, sin pieza. M-ING y M-MED son seguridad: no esperan por el límite de dos módulos. Cada módulo conserva su indicación, medida, revisión y salida de la tabla del protocolo. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar (se asigna el bloque siguiente a mano); para adelantar la aceptación se asigna A-TRI-IMP suelta; el seguimiento cuenta desde el alta. La MGH-HPS queda fuera de Trazo.",
+ "workflows_trazo": [
+  {
+   "nombre": "TRI · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, GAD-7 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · 1 · Darse cuenta",
+   "descripcion": "Fases 0-1: qué es, expectativas realistas (reducir, no perfección; recaídas frecuentes), señales y primer registro. Se pregunta siempre qué hace con el pelo.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Arrancarse el pelo: qué pasa y cómo vamos a trabajar",
+     "pieza": "D-TRI-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TRI-REG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TRI-REG",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TRI-REG",
+     "delay_dias": 2
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · 2 · Otra respuesta y entorno",
+   "descripcion": "Fase 2: respuesta incompatible (alrededor de un minuto, cómoda y discreta), control de estímulos y persona de apoyo si la quiere. Se ensaya en sesión.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Otra respuesta para las manos y cambios en el entorno",
+     "pieza": "D-TRI-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de hábito",
+     "pieza": "A-TRI-HAB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TRI-REG",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TRI-REG",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TRI-REG",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de episodios",
+     "pieza": "A-TRI-REG",
+     "delay_dias": 4
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · 3 · Impulsos y emociones",
+   "descripcion": "Fase 3: tener el impulso sin obedecerlo, distancia de los pensamientos de permiso y valores. Puede adelantarse en cuanto aporta; la inversión del hábito y el entorno siguen.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tener el impulso sin obedecerlo",
+     "pieza": "D-TRI-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-TRI-IMP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-TRI-IMP",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-TRI-IMP",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-TRI-IMP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar con el impulso",
+     "pieza": "A-TRI-IMP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · 4 · Cierre",
+   "descripcion": "Dos sesiones espaciadas: qué mantener, desliz frente a recaída y plan.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para los días difíciles",
+     "pieza": "A-TRI-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · Seguimiento 6 meses",
+   "descripcion": "Refuerzos al mes y a los 3 meses y control a los 6 (decisión asistencial; ningún ensayo los ha puesto a prueba).",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · Mi semana con el arrancado (12 semanas)",
+   "descripcion": "Registro semanal en paralelo, siempre con la ventana de siete días: días con arrancado, tiempo, impulso, uso de la otra respuesta, ingesta (morder o chupar y tragar, por separado), heridas y un objetivo de vida. Es la medida principal.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el arrancado",
+     "pieza": "A-TRI-SEM",
+     "delay_dias": 7
+    }
+   ],
+   "rol": "paralelo"
+  },
+  {
+   "nombre": "TRI · M-ING · Ingesta de pelo",
+   "descripcion": "Muerde, chupa o traga el pelo. Seguridad: entra desde el inicio y no cuenta en el límite de módulos. Consulta médica si traga; señales de alarma el mismo día. Se sigue preguntando mientras la conducta continúe.",
+   "cuando_asignar": "al_activar_M-ING",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Si muerdes, chupas o tragas el pelo",
+     "pieza": "D-TRI-ING",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · M-PIEL · Rascado u otra conducta",
+   "descripcion": "Rasca la piel o se muerde uñas o mejillas con daño. Mismo método por conducta; dermatología si hay lesión.",
+   "cuando_asignar": "al_activar_M-PIEL",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de la otra conducta",
+     "pieza": "A-TRI-PIEL",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la otra conducta",
+     "pieza": "A-TRI-PIEL",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la otra conducta",
+     "pieza": "A-TRI-PIEL",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la otra conducta",
+     "pieza": "A-TRI-PIEL",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · M-FAM · Familia o pareja",
+   "descripcion": "Vigilan, regañan o revisan. Una sesión conjunta; el papel de apoyo lo decide el paciente.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para la familia o la pareja",
+     "pieza": "D-TRI-FAM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos",
+     "pieza": "A-TRI-FAM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · M-NOCHE · Arrancado en la cama o dormido",
+   "descripcion": "Arranca al dormirse o amanece con pelo arrancado. Barreras pactadas y registro al despertar; hipótesis clínica sin datos. Si no se explica, lesiona o persiste: aclarar el estado de consciencia y valorar coordinación médica.",
+   "cuando_asignar": "al_activar_M-NOCHE",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-TRI-NOCHE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-TRI-NOCHE",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-TRI-NOCHE",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-TRI-NOCHE",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de la noche",
+     "pieza": "A-TRI-NOCHE",
+     "delay_dias": 3
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · M-REG · Regulación emocional",
+   "descripcion": "Arranca para calmar emociones intensas y la disposición del núcleo no alcanza. Habilidades breves y vuelta al núcleo.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cuando arrancas para calmar una emoción",
+     "pieza": "D-TRI-REG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Emoción y arrancado",
+     "pieza": "A-TRI-EMO",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Emoción y arrancado",
+     "pieza": "A-TRI-EMO",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Emoción y arrancado",
+     "pieza": "A-TRI-EMO",
+     "delay_dias": 4
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · M-COG · Pensamientos de permiso",
+   "descripcion": "«Solo uno», perfeccionismo con el pelo, «ya lo he estropeado».",
+   "cuando_asignar": "al_activar_M-COG",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Los pensamientos que dan permiso",
+     "pieza": "A-TRI-COG",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · M-ACTIV · Activación",
+   "descripcion": "Ánimo bajo o aislamiento que quitan fuerza al trabajo. Es activación; la autocompasión es M-AUTOC.",
+   "cuando_asignar": "al_activar_M-ACTIV",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TRI · M-AUTOC · Vergüenza",
+   "descripcion": "Vergüenza o autocrítica que dificultan el registro, el enganche o la vuelta tras un desliz, en cualquier fase. Breve y vuelta a la tarea.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 en la revisión de la sesión 6 y al alta."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 en la revisión de la sesión 6 y al alta."
+  },
+  {
+   "id": "impulso",
+   "tipo": "app",
+   "pieza": "A-TRI-IMP",
+   "descripcion": "Practicar con el impulso, suelta, para adelantar la fase 3."
+  },
+  {
+   "id": "registro",
+   "tipo": "app",
+   "pieza": "A-TRI-REG",
+   "descripcion": "Registro de episodios suelto."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "MGH-HPS",
+   "motivo": "Derechos de Karger Publishers (1995); otros usos requieren consultar a la editorial; sin versión española autorizada localizada",
+   "uso": "No se carga; papel solo con permiso y versión autorizada"
+  },
+  {
+   "id": "MIST-A, NIMH-TSS, NIMH-TIS, PITS, TDI-R, AAQ-TTM, CGI",
+   "motivo": "Sin versión española localizada o titularidad sin verificar",
+   "uso": "No se usan"
+  },
+  {
+   "id": "Fotos de las zonas",
+   "motivo": "No se toman ni se guardan sin acuerdo expreso",
+   "uso": "No se usan en Trazo"
+  }
+ ]
+}
