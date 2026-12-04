@@ -26,9 +26,11 @@ lo importante al escribir un protocolo nuevo es que **cada bloque tenga bien su 
 | Carril | Qué contiene | Cómo avanza | ¿Bloquea? |
 | --- | --- | --- | --- |
 | **Secuencia principal** | Inicio → fases del núcleo en orden → seguimiento | **Al completar**: cada paso se abre `delay_dias` días después de que el paciente complete el anterior. Al acabar una fase empieza sola la siguiente. | Sí. Un paso sin hacer frena los siguientes. |
-| **En paralelo** | Registros semanales: diario de sueño, ataques, rituales, comidas, energía… | **Por tiempo**: empiezan con la primera fase y cada paso se abre `delay_dias` días después de que se **abriera** el anterior, lo haya hecho el paciente o no. | No. Ni bloquea ni queda bloqueado. |
+| **En paralelo** | Ramas que avanzan a la vez que la principal: registros semanales (diario de sueño, ataques, rituales, comidas, energía…), lecturas para la familia, una segunda secuencia… | Cada rama elige cómo avanza: **por calendario** (cada paso se abre `delay_dias` días después de que se **abriera** el anterior, lo haya hecho el paciente o no) o **al completar** (como la principal, pero sin bloquearla). Empiezan con la primera fase salvo que se diga otra. | No. Ni bloquea ni queda bloqueada. |
 | **Módulos** | M-… opcionales, núcleos alternativos (ACT), ruta breve | Llegan **apagados**. El clínico los activa por paciente, al asignar o más tarde desde la ficha. Una vez activado, avanza al completar. | Solo dentro de su propio módulo. |
 | **Tests «de la sesión»** | Test atado a cada cita (GAD-7, PCL-5, BAT-12…) | **Fuera** del workflow: se quedan como workflow suelto de un paso que se asigna sesión a sesión. | — |
+
+> **Ramas en paralelo y cómo avanzan.** Una rama no es «paralela» por avanzar por calendario: lo es porque va a la vez que la principal sin bloquearla. En Trazo, cada rama en paralelo tiene la opción «Avanza: por calendario / al completar el paso anterior» (en el árbol, al editar la plantilla). Hoy `construir.py` genera todas las paralelas **por calendario**. Si un protocolo necesita una rama paralela que avance al completar, dilo en `notas` y a Javier: se ajusta en Trazo o se añade al generador un campo por bloque (por ejemplo `"avance": "completar"`).
 
 Además, en Trazo el clínico puede:
 - **pausar** un workflow asignado: el paciente no ve ni completa nada, y al reanudar todo lo programado se retrasa lo que duró la pausa;
@@ -70,19 +72,21 @@ Ejemplo de bloque (de `10-tag.json`):
 
 - **Secuencia principal y módulos:** días que se esperan **después de que el paciente
   complete** el paso anterior. `0` = en cuanto lo complete.
-- **Paralelo:** días **desde que se abrió** el paso anterior del mismo carril. Un diario
-  semanal lleva `0` en la semana 1 y `7` en las demás. Va anclado al calendario: llega
-  cada 7 días aunque el paciente no haya rellenado la semana anterior.
+- **Rama en paralelo por calendario** (lo que genera hoy `construir.py`): días **desde que
+  se abrió** el paso anterior de la misma rama. Un diario semanal lleva `0` en la semana 1
+  y `7` en las demás: llega cada 7 días aunque el paciente no haya rellenado la anterior.
+- **Rama en paralelo que avanza al completar** (se elige en Trazo): días tras completar el
+  paso anterior de la misma rama, como en la secuencia principal.
 - **Seguimiento** (está en la secuencia principal): la demora cuenta desde que se completó
   el paso anterior. Para «1, 3, 6 y 12 meses» hay que calcular la diferencia entre
   controles (30, 60, 90 y 180), no el total.
 
 ## 5. Limitaciones actuales (tenerlas en cuenta al diseñar)
 
-- **Los registros en paralelo empiezan siempre con la primera fase**, aunque el bloque diga
+- **Las ramas en paralelo empiezan siempre con la primera fase**, aunque el bloque diga
   `inicio_fase2`. El motor de Trazo permite que un carril empiece con cualquier fase
   (`empieza_con_fase`), pero `construir.py` siempre pone la primera. Si un protocolo
-  necesita que un registro empiece más tarde, **dilo expresamente**: hay que hacer un
+  necesita que una rama empiece más tarde, **dilo expresamente**: hay que hacer un
   cambio pequeño en el generador, por ejemplo un campo `"empieza_con_fase"` en el bloque.
 - **El seguimiento espera a que el paciente complete.** Como va en la secuencia principal,
   si no rellena los tests del mes 1, los del mes 3 no llegan. Si se prefiere que lleguen
@@ -95,7 +99,7 @@ Ejemplo de bloque (de `10-tag.json`):
 - **Un paralelo no puede depender de otro paralelo**, y un módulo no avanza sin que el
   clínico lo active.
 - Dentro de un carril el orden es lineal. Si hace falta una segunda secuencia
-  independiente, se crea otro bloque paralelo o módulo.
+  independiente, se crea otra rama en paralelo (otro bloque) o un módulo.
 
 ## 6. Piezas y tests
 
@@ -137,7 +141,7 @@ Ejemplo de bloque (de `10-tag.json`):
 1. Exactamente **un** bloque de inicio (`al_dar_la_primera_cita`).
 2. Las fases numeradas en el nombre (`· 1 ·`, `· 2 ·`, `· 3-4 ·`…), en el orden clínico real.
 3. Un bloque de seguimiento (`al_alta`) con las demoras **entre** controles.
-4. Los registros semanales como bloques paralelos: semana 1 con `0` y el resto con `7`.
+4. Los registros semanales y demás ramas en paralelo como bloques paralelos: semana 1 con `0` y el resto con `7`.
    Si alguno no debe empezar con la primera fase, avisar (ver §5).
 5. Los módulos con `cuando_asignar: "al_activar_M-XXX"` y una descripción que diga cuándo
    activarlos.
