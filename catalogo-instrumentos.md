@@ -310,6 +310,20 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | M-PROB · Problemas prácticos | Gestiones que desbordan tras el suceso | — | Módulo |
 | M-EMDR · EMDR de eventos recientes | Preferencia expresa, rechazo informado o falta de respuesta; varias sesiones, no sesión única | — | Módulo |
 
+**Añadidos desde el protocolo de TDAH adulto**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Mi semana (A-TDA-SEM: tareas hechas, días con agenda, retrasos y tarea aplazada) | Medida propia; principal | Propia | Privado (Trazo) |
+| ASRS v1.1 de 6 preguntas | Dato descriptivo en C0, revisión, alta y refuerzos; es un cribado, no una escala de cambio | Libre con condiciones (cita, copyright, sin cambios) | Global |
+| PHQ-9 y GAD-7 | C0, revisión y alta | Libres | Global |
+| DIVA-5 | Entrevista diagnóstica con infancia y edad adulta | De pago (10 euros por clínico); prohibido reproducirla o pasarla a software; versión española por confirmar | Papel o PDF oficial |
+| WFIRS-S | Funcionamiento por áreas, descriptivo; sin validación española | Gratis para clínicos sin modificar; software comercial con permiso de la autora | Papel hasta tener permiso |
+| WURS, CAARS, escalas de Barkley, Brown, BRIEF-A, ASRS de 18 ítems, ASRS-5 | — | De pago, sin baremo español o sin permiso | No se usan |
+| M-ALL · Con quien convive | Sesiones conjuntas de psicoeducación y acuerdos | — | Módulo |
+| M-REG · Regulación emocional | Explosiones, impulsividad o autolesión; apoyo | — | Módulo |
+| M-MIND · Atención plena | Preferencia, o distracción y reactividad que siguen con el sistema en uso | — | Módulo |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.

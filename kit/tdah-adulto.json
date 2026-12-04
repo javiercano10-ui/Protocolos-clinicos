@@ -1,0 +1,837 @@
+{
+ "trastorno": "tdah_adulto",
+ "version": "1",
+ "nombre": "TDAH en adultos",
+ "codigo": [
+  "6A05 (CIE-11)",
+  "F90.x (CIE-10-ES, pendiente de verificar)"
+ ],
+ "investigacion": "investigacion_avanzada_2026-12-04; casi_todo_resumenes_y_fuentes_secundarias_ninguna_cifra_cotejada_con_texto_completo",
+ "poblacion": {
+  "edad": "adultos",
+  "ambito": "ambulatorio_privado",
+  "terapeutas": 1
+ },
+ "evidencia_global": "medicacion_primera_linea_NICE_NG87; TCC_mejor_demostrada_como_complemento_y_en_medida_del_clinico; Ostinelli_2025_TCC_superior_a_placebo_en_clinico_no_en_autoinforme_28_ECA_psicologicos_1116_participantes; Cochrane_Lopez_2018_calidad_muy_baja_a_moderada; decirlo_al_paciente",
+ "asignacion": {
+  "decide": "clinico",
+  "por": "encaje_clinico",
+  "requiere_diagnostico_completo": false,
+  "estado_diagnostico": [
+   "otro_problema_manda",
+   "diagnostico_confirmado_por_especialista",
+   "evaluacion_compatible_pendiente_de_confirmar",
+   "dificultades_de_organizacion_sin_criterios",
+   "pendiente_de_aclarar"
+  ],
+  "registrar": [
+   "estado_diagnostico",
+   "sistema",
+   "quien_diagnostico",
+   "presentacion",
+   "medicacion_y_prescriptor",
+   "motivo_encaje",
+   "decision_informada_sobre_derivacion"
+  ],
+  "otro_problema_manda": {
+   "ejemplos": [
+    "depresion_grave",
+    "riesgo_suicida",
+    "TEPT",
+    "TLP_con_conductas_suicidas",
+    "consumo_activo",
+    "sospecha_bipolar_o_psicosis"
+   ],
+   "hacer": "tratar_o_derivar_primero",
+   "TDAH": "despues_o_en_paralelo_si_no_interfiere"
+  },
+  "evaluacion_compatible": {
+   "hacer": [
+    "derivar_para_confirmar_y_valorar_medicacion",
+    "empezar_nucleo_sin_esperar"
+   ]
+  },
+  "sin_criterios": {
+   "hacer": "trabajar_habilidades",
+   "registrar_o_informar_como_TDAH": false
+  },
+  "quien_diagnostica": {
+   "psicologo": [
+    "evaluacion",
+    "entrevista_e_historia_infantil",
+    "informante_si_es_posible",
+    "escalas",
+    "informe_psicologico_de_compatibilidad"
+   ],
+   "especialista": [
+    "confirmacion_del_diagnostico_medico",
+    "valoracion_de_farmacos"
+   ],
+   "reparto_legal_verificado": false,
+   "diagnostico_solo_con_escalas_autoinformadas": false
+  },
+  "criterios": {
+   "referencia": "DSM-5-TR_o_CIE-11_cotejar_con_el_manual_antes_de_informar",
+   "verificados_en_fuente": false
+  },
+  "kit_propone_salida_por_criterios_no_cumplidos": false,
+  "subumbral_no_convierte_criterios_en_cumplidos": true
+ },
+ "precedencia": {
+  "sobre": "catalogo_instrumentos",
+  "campos": [
+   "principal",
+   "modalidad",
+   "cadencia",
+   "criterios",
+   "alertas"
+  ],
+  "no_importar": [
+   "alerta_inmediata_item9_catalogo",
+   "criterios_genericos_cambio_fiable_catalogo"
+  ]
+ },
+ "decisiones": {
+  "modo": "propuesta_pendiente_aprobacion_clinica",
+  "registrar": [
+   "motivo",
+   "aprobado_por",
+   "fecha_revision"
+  ],
+  "excepcion_seguridad": true
+ },
+ "derecho_a_parar": {
+  "en_cualquier_momento": true,
+  "sesion_cierre_obligatoria": false,
+  "ofrecer": [
+   "sesion_final_opcional",
+   "informe_con_plan_seguridad_y_como_volver"
+  ]
+ },
+ "seguridad": {
+  "estratificacion_por_escalas": false,
+  "formulacion_riesgo_cada_valoracion": true,
+  "preguntar_directo": [
+   "ideacion",
+   "intencion",
+   "planes",
+   "intentos",
+   "autolesion",
+   "acceso_medios",
+   "consumo"
+  ],
+  "cuando_preguntar": [
+   "primera_sesion",
+   "cambio_de_estado_empleo_ruptura_animo_medicacion"
+  ],
+  "item9_PHQ9": {
+   "mayor_que_0": "valoracion_misma_sesion",
+   "cero_no_descarta": true
+  },
+  "tras_autolesion": {
+   "evaluacion_psicosocial": "sin_demora",
+   "siguiente_atencion_horas": 48,
+   "nota": "decision_propia_mas_amplia_que_NICE",
+   "no_retrasa_urgencias": true
+  },
+  "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+  "cifras_de_suicidio_en_TDAH_adulto": "no_obtenidas",
+  "accidentes_y_conduccion": {
+   "dato": "Dalsgaard_2015_cohorte_danesa_mortalidad_doble_sobre_todo_accidentes_riesgo_absoluto_bajo",
+   "preguntar": [
+    "multas",
+    "accidentes",
+    "conducir_con_sueno_movil_o_alcohol"
+   ],
+   "norma": "RD_818_2009_anexo_IV_10.10",
+   "valora_aptitud": "centro_de_reconocimiento_y_medico_no_psicologo",
+   "conduccion_de_riesgo": "derivacion_preferente"
+  },
+  "consumo": "preguntar_inicio_y_revision; si_domina_coordinar_o_derivar_antes",
+  "medicacion": {
+   "psicologo_pauta_ajusta_o_retira": false,
+   "hacer": "preguntar_anotar_y_remitir_al_prescriptor",
+   "guardar_farmacos_en_consulta": false
+  },
+  "uso_indebido_de_estimulantes": {
+   "preguntar": [
+    "custodia",
+    "compartir_vender_o_tomar_de_otra_forma"
+   ],
+   "sospecha": "hablar_con_paciente_y_con_prescriptor_con_consentimiento",
+   "informes_orientados_a_receta": false
+  },
+  "embarazo_lactancia": "al_prescriptor",
+  "desanimo_por_tareas": {
+   "es": "efecto_adverso_previsible",
+   "prevenir": [
+    "tareas_pequenas",
+    "ensayo_en_sesion",
+    "revision_sin_reproche"
+   ],
+   "si_aparece": "ajustar_tarea_antes_de_seguir"
+  },
+  "dinero_y_decisiones_impulsivas": "preguntar_y_priorizar_si_hay_riesgo",
+  "telefonos": [
+   "112",
+   "024"
+  ],
+  "seguridad_fuera_del_limite_de_modulos": true
+ },
+ "nucleo": {
+  "por_defecto": "TCC_especifica_para_TDAH_individual_estructurada_modelo_Safren",
+  "nucleo_alternativo": null,
+  "primer_paso": "psicoeducacion_con_allegado_si_quiere_Kooij_2019_consenso_no_basta_sola",
+  "componentes": [
+   {
+    "id": "psicoeducacion_y_objetivos",
+    "fase": 1
+   },
+   {
+    "id": "organizacion_y_planificacion",
+    "fase": 2,
+    "contenido": [
+     "agenda_unica",
+     "lista_unica",
+     "revision_diaria",
+     "prioridades",
+     "partir_en_pasos",
+     "sistema_de_papeles"
+    ]
+   },
+   {
+    "id": "manejo_de_la_distraccion",
+    "fase": 3,
+    "contenido": [
+     "medir_tiempo_de_atencion",
+     "tramos",
+     "apuntar_y_seguir",
+     "entorno",
+     "avisos_y_sitios_fijos"
+    ]
+   },
+   {
+    "id": "pensamiento_adaptativo",
+    "fase": 4
+   },
+   {
+    "id": "aplazar",
+    "fase": 5
+   }
+  ],
+  "respaldo": {
+   "Safren_2010": "86_adultos_medicados_con_sintomas_residuales_12_sesiones_individuales_vs_relajacion_con_apoyo_educativo_respondedores_CGI_53_vs_23_por_ciento_evaluador_ciego_79_completaron_reparto_por_brazo_e_ITT_sin_verificar",
+   "Lopez_2018_Cochrane": "vs_lista_de_espera_autoinforme_5_estudios_251; vs_terapia_de_apoyo_clinico_1_estudio_81_autoinforme_no_significativo",
+   "Ostinelli_2025": "113_ECA_28_psicologicos_1116_participantes_TCC_superior_a_placebo_en_clinico_no_en_autoinforme",
+   "NICE_NG87": "1.5.16_a_1.5.18_no_farmacologico_si_eleccion_informada_adherencia_ineficacia_o_intolerancia_o_combinado_si_deterioro_persiste"
+  },
+  "sin_medicacion": {
+   "cuando": "eleccion_informada_intolerancia_ineficacia_o_mala_adherencia",
+   "respaldo": "escaso; Cherkasova_2020_n88_46_sin_y_42_con_medicacion_no_ciego_combinada_mejor_diferencia_menor_a_6_meses; Kooij_2019_no_respalda_del_todo_TCC_sola",
+   "revisar_decision": "sesion_6_si_no_hay_avance"
+  },
+  "presentar_como_equivalente_a_medicacion": false,
+  "es": "diseno_operativo_no_manual_validado"
+ },
+ "dosis": {
+  "tipo": "horizonte",
+  "sesiones": [
+   12,
+   14
+  ],
+  "incluye_cierre": true,
+  "minutos": [
+   50,
+   60
+  ],
+  "nota": "Safren_2010_12_sesiones_individuales; refuerzos_decision_local",
+  "fases_orientativas_no_cuotas": {
+   "evaluacion": [
+    1,
+    2
+   ],
+   "entender": [
+    1,
+    1
+   ],
+   "organizacion": [
+    4,
+    4
+   ],
+   "distraccion": [
+    2,
+    3
+   ],
+   "pensamiento": [
+    2,
+    3
+   ],
+   "aplazar": [
+    1,
+    1
+   ],
+   "cierre": [
+    1,
+    1
+   ]
+  },
+  "revision_sesion": 6,
+  "refuerzos_meses": [
+   1,
+   3,
+   6
+  ],
+  "progresion": "por_objetivos_con_fases_solapadas"
+ },
+ "formato_adaptado": [
+  "misma_estructura_cada_sesion",
+  "revisar_tareas_al_inicio",
+  "un_solo_tema",
+  "ensayo_en_sesion",
+  "tarea_por_escrito",
+  "recordatorios_pactados",
+  "retrasos_y_olvidos_son_material_de_trabajo"
+ ],
+ "farmaco": {
+  "decide": "prescriptor",
+  "primera_linea_guias": "medicacion_NICE_NG87",
+  "psicologo": "informa_y_deriva_no_valora",
+  "situacion_en_Espana": "pendiente_de_verificar_salvo_lisdexanfetamina_indicada_en_adultos_con_sintomas_desde_la_infancia_ficha_tecnica"
+ },
+ "instrumentos": {
+  "principal": {
+   "id": "A-TDA-SEM",
+   "contenido": [
+    "tareas_acordadas_hechas",
+    "dias_con_agenda_revisada",
+    "retrasos_u_olvidos",
+    "tarea_aplazada"
+   ],
+   "tipo": "propio",
+   "sin_suma_corte_ni_indice": true,
+   "ambito": "privado_Trazo"
+  },
+  "sintomas": {
+   "id": "asrs-v1.1-6",
+   "es": "cribado_no_escala_de_cambio",
+   "uso": "dato_descriptivo_en_bruto",
+   "cuando": [
+    "C0",
+    "C1",
+    "C2",
+    "refuerzos"
+   ],
+   "validacion_espanola": "Ramos-Quiroga_2009_90_casos_90_controles_frente_a_entrevista; Daigre_2009_adicciones",
+   "licencia": "libre_con_condiciones_cita_copyright_sin_cambios",
+   "ambito": "global"
+  },
+  "sintomas_generales": {
+   "id": [
+    "PHQ-9",
+    "gad-7"
+   ],
+   "frecuencia": [
+    "C0",
+    "C1",
+    "C2"
+   ]
+  },
+  "entrevista": {
+   "id": "DIVA-5",
+   "coste": "10_euros_pago_unico_por_clinico",
+   "version_espanola": "por_confirmar",
+   "software": "prohibido_reproducir_o_convertir_en_formulario",
+   "modalidad": "papel_o_PDF_oficial_fuera_de_Trazo"
+  },
+  "funcionamiento_opcional": {
+   "id": "WFIRS-S",
+   "validacion_espanola": false,
+   "licencia": "gratis_para_clinicos_sin_modificar_software_comercial_con_permiso",
+   "modalidad": "papel_hasta_permiso"
+  },
+  "infancia_opcional": {
+   "id": "WURS-25",
+   "validacion_espanola": "Rodriguez-Jimenez_2001_unidad_de_conductas_adictivas",
+   "licencia": "sin_verificar",
+   "cargar": false
+  },
+  "no_usar": [
+   "CAARS",
+   "BAARS-IV",
+   "BDEFS",
+   "Brown",
+   "BRIEF-A",
+   "ASRS-18_sin_permiso",
+   "ASRS-5_sin_licencia"
+  ],
+  "reglas": [
+   "registrar_version_idioma_ventana_denominador",
+   "ausente_no_es_cero",
+   "no_empalmar_instrumentos",
+   "sin_cambio_fiable",
+   "ninguna_escala_autoinformada_diagnostica_ni_descarta"
+  ]
+ },
+ "sintomas_probables": [
+  {
+   "prioridad": 0,
+   "sintoma": "riesgo_suicida",
+   "accion": "puerta_seguridad"
+  },
+  {
+   "prioridad": 1,
+   "sintoma": "otro_cuadro_que_manda",
+   "accion": "su_protocolo_o_derivacion"
+  },
+  {
+   "prioridad": 2,
+   "sintoma": "consumo_o_uso_indebido",
+   "modulo": "M-MED"
+  },
+  {
+   "prioridad": 3,
+   "sintoma": "conduccion_y_accidentes",
+   "accion": "derivacion_preferente",
+   "modulo": "M-MED"
+  },
+  {
+   "prioridad": 4,
+   "sintoma": "diagnostico_sin_confirmar_o_sin_valoracion_de_medicacion",
+   "modulo": "M-MED"
+  },
+  {
+   "prioridad": 5,
+   "sintoma": "desorganizacion_olvidos_retrasos",
+   "accion": "nucleo_fase_2"
+  },
+  {
+   "prioridad": 6,
+   "sintoma": "distraccion",
+   "accion": "nucleo_fase_3"
+  },
+  {
+   "prioridad": 7,
+   "sintoma": "aplazar",
+   "accion": "nucleo_fases_2_y_5"
+  },
+  {
+   "prioridad": 8,
+   "sintoma": "autocritica_y_desanimo",
+   "accion": "nucleo_fase_4",
+   "modulo": "M-AUTOC_si_persiste"
+  },
+  {
+   "prioridad": 9,
+   "sintoma": "desregulacion_emocional",
+   "modulo": "M-REG"
+  },
+  {
+   "prioridad": 10,
+   "sintoma": "sueno",
+   "modulo": "M-SUENO"
+  },
+  {
+   "prioridad": 11,
+   "sintoma": "pareja_familia_trabajo_estudios",
+   "modulo": [
+    "M-ALL",
+    "M-LAB"
+   ]
+  }
+ ],
+ "fases": [
+  {
+   "n": 0,
+   "nombre": "evaluacion_y_derivacion",
+   "sesiones_estimadas": [
+    1,
+    2
+   ],
+   "insercion": [
+    "M-MED"
+   ],
+   "progresion": "estado_diagnostico_anotado_y_derivacion_hecha_u_ofrecida",
+   "esperar_al_especialista_para_seguir": false
+  },
+  {
+   "n": 1,
+   "nombre": "entender_y_objetivos",
+   "sesiones_estimadas": [
+    1,
+    1
+   ],
+   "insercion": [
+    "M-ALL",
+    "M-SUENO",
+    "M-REG"
+   ],
+   "progresion": "entiende_el_plan_y_tiene_objetivos_medibles"
+  },
+  {
+   "n": 2,
+   "nombre": "organizacion_y_planificacion",
+   "sesiones_estimadas": [
+    4,
+    4
+   ],
+   "insercion": [
+    "M-LAB"
+   ],
+   "progresion": "usa_agenda_y_lista_la_mayoria_de_los_dias"
+  },
+  {
+   "n": "C1",
+   "nombre": "revision",
+   "sesion": 6,
+   "regla": "si_el_sistema_basico_no_se_usa_no_se_avanza_ajustar_diseno_y_volver_a_ofrecer_derivacion"
+  },
+  {
+   "n": 3,
+   "nombre": "manejo_de_la_distraccion",
+   "sesiones_estimadas": [
+    2,
+    3
+   ],
+   "insercion": [
+    "M-MIND"
+   ],
+   "progresion": "termina_tareas_partidas_en_tramos"
+  },
+  {
+   "n": 4,
+   "nombre": "pensamiento_adaptativo",
+   "sesiones_estimadas": [
+    2,
+    3
+   ],
+   "insercion": [
+    "M-AUTOC"
+   ],
+   "progresion": "detecta_el_pensamiento_y_actua_pese_a_el"
+  },
+  {
+   "n": 5,
+   "nombre": "aplazar",
+   "sesiones_estimadas": [
+    1,
+    1
+   ],
+   "progresion": "tarea_aplazada_empezada"
+  },
+  {
+   "n": "cierre",
+   "sesiones_estimadas": [
+    1,
+    1
+   ],
+   "progresion": "plan_escrito"
+  },
+  {
+   "n": "refuerzos",
+   "cuando_meses": [
+    1,
+    3,
+    6
+   ]
+  }
+ ],
+ "rutas_por_situacion": {
+  "evidencia": "sin_ensayos_por_subgrupo_criterio_clinico",
+  "con_medicacion_y_sintomas_residuales": "caso_mejor_estudiado_coordinar",
+  "sin_medicacion_por_decision_propia": "respetar_explicar_menor_respaldo_revisar_en_sesion_6",
+  "estudiantes_y_opositores": "fase_2_en_calendario_de_estudio_M-LAB",
+  "con_consumo": "si_domina_primero_consumo",
+  "desregulacion_marcada": "M-REG_desde_inicio_o_protocolo_TLP",
+  "mujeres_diagnostico_tardio_mayores_de_50_autismo": "no_investigado"
+ },
+ "regla_inicio_modulos": {
+  "desde_inicio_sin_revision_de_dosis": [
+   "M-MED",
+   "M-ALL",
+   "M-SUENO_si_impide_funcionar",
+   "M-REG_si_autolesion_o_impulsividad_de_riesgo"
+  ],
+  "resto": "cuando_aparece_su_indicacion",
+  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal"
+ },
+ "max_modulos_activos": {
+  "n": 2,
+  "nota": "activos_no_simultaneos_alternar"
+ },
+ "complementos": [
+  {
+   "id": "M-ALL",
+   "indicacion": "quiere_implicar_a_pareja_o_familiar_o_conflicto_por_sintomas",
+   "procedimiento": "1_2_sesiones_conjuntas_psicoeducacion_y_acuerdos",
+   "es_terapia_de_pareja": false,
+   "evidencia": "Kooij_2019_consenso"
+  },
+  {
+   "id": "M-REG",
+   "indicacion": "explosiones_impulsividad_conflicto_frecuente_autolesion",
+   "es": "apoyo_no_tratamiento_completo",
+   "evidencia": "ensayos_grupales_DBT_Hirvikoski_2011_n51_COMPAS_n419_sin_superioridad_en_medida_ciega; uso_individual_extrapolacion"
+  },
+  {
+   "id": "M-MIND",
+   "indicacion": "preferencia_o_sistema_en_uso_con_distraccion_y_reactividad_persistentes",
+   "evidencia": "Janssen_2019_n120_grupal_8_semanas_clinico_ciego; formato_individual_adaptacion_local"
+  },
+  {
+   "id": "M-SUENO",
+   "indicacion": "se_acuesta_muy_tarde_insomnio_o_somnolencia",
+   "medico_si": "ronquido_pausas_o_medicacion_parece_influir",
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-AUTOC",
+   "indicacion": "autocritica_que_bloquea_tras_fase_4",
+   "compartido": true,
+   "evidencia": "extrapolacion"
+  },
+  {
+   "id": "M-LAB",
+   "indicacion": "riesgo_de_perder_empleo_o_curso_o_necesita_ajustes",
+   "pieza": "A-TDA-LAB_propia",
+   "decide_bajas_o_adaptaciones": false,
+   "evidencia": "NICE_adaptaciones_del_entorno; normativa_espanola_sin_verificar"
+  },
+  {
+   "id": "M-MED",
+   "indicacion": [
+    "diagnostico_sin_confirmar",
+    "valoracion_o_ajuste_de_medicacion",
+    "efectos_referidos",
+    "consumo",
+    "conduccion_de_riesgo",
+    "sospecha_de_uso_indebido"
+   ],
+   "condicion": "consentimiento"
+  }
+ ],
+ "trauma_con_TEPT": "protocolo_TEPT_no_modulo; EMDR_no_se_usa_para_TDAH",
+ "lenguaje_formulacion": {
+  "id": "partes_IFS",
+  "horas_propias": 0,
+  "veto_sobre_nucleo_o_plan_seguridad": false,
+  "permiso_a_partes": false,
+  "busqueda_dirigida_recuerdos": false
+ },
+ "progreso": {
+  "dimensiones": [
+   "aprendizaje",
+   "conducta",
+   "sintomas",
+   "funcionalidad"
+  ],
+  "aprendizaje_mide": [
+   "demostracion_en_sesion_0_2_por_habilidad"
+  ],
+  "conducta_mide": [
+   "A-TDA-SEM"
+  ],
+  "sintomas_mide": [
+   "asrs-v1.1-6_en_bruto",
+   "entrevista"
+  ],
+  "funcionalidad_mide": [
+   "objetivos",
+   "funcionamiento",
+   "WFIRS-S_papel_si_habilitada"
+  ]
+ },
+ "criterios": {
+  "tipo": "convenciones_locales",
+  "respuesta": "mejoria_clara_valoracion_clinica_con_agenda_y_lista_en_uso_y_un_objetivo_funcional_alcanzado_o_encaminado",
+  "resultado_mixto": true,
+  "nota_mixto": "frecuente_mejora_conducta_sin_menos_sintomas_referidos_explicar_no_es_fracaso",
+  "escala": "descriptiva_en_bruto_sin_RCI",
+  "reduccion_30_por_ciento_de_los_ensayos": "otra_escala_y_evaluador_ciego_no_se_traslada",
+  "deterioro": "atender_sin_esperar_umbral"
+ },
+ "revision_sin_cambio": {
+  "orden": [
+   "seguridad_y_consumo",
+   "diagnostico",
+   "dosis_asistencia_y_tareas",
+   "fidelidad_ensayo_en_sesion_una_habilidad_cada_vez",
+   "diseno_tareas_mas_pequenas_avisos_allegado_entorno",
+   "derivacion_para_valorar_o_ajustar_medicacion",
+   "modulos_o_cambio_de_protocolo"
+  ]
+ },
+ "reentrada": {
+  "si": [
+   "sistema_caido_varias_semanas_con_deterioro",
+   "cambio_vital_que_desborda"
+  ],
+  "accion": "sesiones_de_refuerzo",
+  "ideacion_activa": "puerta_seguridad_sin_esperar",
+  "naturaleza": "convencion_de_apoyo_no_obligacion"
+ },
+ "checkpoints": [
+  {
+   "id": "C0",
+   "instrumentos": [
+    "estado_diagnostico_y_quien",
+    "medicacion",
+    "asrs-v1.1-6",
+    "PHQ-9",
+    "gad-7",
+    "consumo",
+    "conduccion",
+    "funcionamiento",
+    "objetivos"
+   ]
+  },
+  {
+   "id": "cada_sesion",
+   "instrumentos": [
+    "A-TDA-SEM"
+   ]
+  },
+  {
+   "id": "C1",
+   "sesion": 6,
+   "instrumentos": [
+    "lo_de_C0",
+    "dosis_real"
+   ]
+  },
+  {
+   "id": "C2",
+   "instrumentos": [
+    "entrevista",
+    "asrs-v1.1-6",
+    "PHQ-9",
+    "gad-7",
+    "objetivos",
+    "funcionamiento"
+   ]
+  },
+  {
+   "id": "C3",
+   "instrumentos": [
+    "medida_de_la_ficha"
+   ]
+  },
+  {
+   "id": "C4_C6",
+   "cuando_meses": [
+    1,
+    3,
+    6
+   ],
+   "instrumentos": [
+    "A-TDA-SEM",
+    "asrs-v1.1-6",
+    "funcionamiento"
+   ]
+  }
+ ],
+ "grafico_paciente": [
+  "tareas_hechas",
+  "dias_con_agenda",
+  "retrasos"
+ ],
+ "publicacion_paciente": "tras_revision_clinico",
+ "alertas": [
+  {
+   "si": "PHQ-9.item9 > 0",
+   "accion": "valoracion_misma_sesion",
+   "circuito": "comun_TLP_v3.1",
+   "estado": "desactivada_hasta_simulaciones"
+  }
+ ],
+ "portal_no_vigilado_visible": true,
+ "derivaciones": [
+  {
+   "id": "psiquiatria",
+   "si": [
+    "evaluacion_compatible",
+    "deterioro_que_sigue",
+    "sin_respuesta_sesion_6",
+    "sospecha_bipolar_o_psicosis"
+   ],
+   "informe": [
+    "hallazgos",
+    "puntuaciones",
+    "objetivos"
+   ]
+  },
+  {
+   "id": "prescriptor",
+   "si": [
+    "efectos_referidos",
+    "embarazo",
+    "sospecha_de_uso_indebido",
+    "empeoramiento_del_animo"
+   ]
+  },
+  {
+   "id": "atencion_primaria",
+   "si": [
+    "ronquido_o_pausas",
+    "causa_medica",
+    "consumo"
+   ]
+  },
+  {
+   "id": "recursos_de_adicciones",
+   "si": [
+    "consumo_que_domina"
+   ]
+  },
+  {
+   "id": "centro_de_estudios_o_prevencion",
+   "si": [
+    "ajustes"
+   ],
+   "condicion": "iniciativa_del_paciente"
+  },
+  {
+   "id": "asociaciones_ADAHI_Region_de_Murcia",
+   "si": [
+    "apoyo_entre_iguales_o_familia"
+   ],
+   "nota": "no_sustituye_tratamiento"
+  },
+  {
+   "id": "otros_protocolos",
+   "si": [
+    "depresion",
+    "TAG",
+    "insomnio",
+    "TLP",
+    "TEPT",
+    "burnout"
+   ]
+  }
+ ],
+ "fuera_del_protocolo": [
+  "diagnosticar_solo_con_escala_autoinformada",
+  "informar_como_TDAH_sin_criterios",
+  "pautar_ajustar_retirar_o_desaconsejar_medicacion",
+  "presentar_terapia_como_equivalente_a_medicacion",
+  "EMDR_IFS_somaticos_polivagales_psicodinamica_como_tratamiento",
+  "ACT_como_nucleo",
+  "relajacion_como_tratamiento",
+  "neurofeedback_estimulacion_entrenamiento_cognitivo",
+  "coaching_sin_estructura",
+  "dietas_y_suplementos_no_investigados",
+  "valorar_aptitud_para_conducir_o_decidir_bajas"
+ ],
+ "piezas": {
+  "informacion": "D-TDA-01",
+  "organizacion": "D-TDA-02",
+  "distraccion": "D-TDA-03",
+  "pensamiento": "D-TDA-04",
+  "registro_semanal": "A-TDA-SEM",
+  "partir_en_pasos": "A-TDA-PASOS",
+  "foco": "A-TDA-FOCO",
+  "pensamientos": "A-TDA-PENS",
+  "plan_final": "A-TDA-PLAN",
+  "laboral": "A-TDA-LAB",
+  "estado": "por_crear_en_la_segunda_tanda"
+ }
+}

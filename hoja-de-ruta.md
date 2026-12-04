@@ -67,6 +67,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
 ## Tanda 3 · Menos frecuentes
 
 - [ ] TDAH adulto
+  - [x] Investigación avanzada hecha el 4 de diciembre
+  - [x] Protocolo v1 y Kit (TCC específica para TDAH individual como núcleo, con derivación para confirmar el diagnóstico y valorar medicación), pendiente de la revisión de Manus
+  - [ ] Aplicar la revisión, workflow y manual del protocolo
 - [ ] Dismórfico corporal
 - [ ] Tricotilomanía
 - [ ] Excoriación
