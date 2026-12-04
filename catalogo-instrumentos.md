@@ -328,10 +328,10 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| Mi semana con la preocupación (A-TDC-SEM: espejo, comprobaciones, camuflaje, reafirmación, evitación y convicción) | Medida propia; principal | Propia | Privado (Trazo) |
+| Mi semana con la preocupación (A-TDC-SEM: horas al día, comprobaciones, camuflaje, reafirmación, evitación y convicción) | Medida propia; principal | Propia | Privado (Trazo) |
 | PHQ-9 y GAD-7 | C0, revisión y alta | Libres | Global |
-| BDD-YBOCS (entrevista del clínico, 12 ítems) | Gravedad, opcional; sin validación española localizada | De pago: permiso y tasas del titular (OCD Scales); software con licencia; no traducir sin autorización | Papel solo con permiso y versión autorizada |
-| DCQ (7 ítems) | Cribado; validación española en población no clínica | Licencia sin verificar | No se carga hasta verificarla |
+| BDD-YBOCS (entrevista del clínico, 12 ítems) | Gravedad, opcional; sin validación española localizada. Las definiciones de respuesta (reducción del 30 % o más) y de remisión (16 o menos) son de investigación, no criterio individual | Autorización previa del titular (OCD Scales) y del codesarrollador; software y traducción exigen licencia propia | Papel solo con permiso y versión autorizada |
+| DCQ (7 ítems) | Cribado; estudio español con 920 universitarios y personas de población general, sin muestra clínica | Licencia sin verificar | No se carga hasta verificarla |
 | AAI, COPS, BDDQ, BABS, BSQ y similares, MASS, MDDI | — | Sin versión española, sin licencia verificada o no miden TDC | No se usan |
 | M-PROC · Procedimiento previsto | Informar, proponer aplazar y coordinar; no se prohíbe | — | Módulo |
 | M-FAM · Familia o pareja | Reafirmación, ayuda en rituales o pago de procedimientos | — | Módulo |

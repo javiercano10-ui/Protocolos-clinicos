@@ -1,12 +1,12 @@
 {
  "trastorno": "trastorno_dismorfico_corporal",
- "version": "1",
+ "version": "1.1",
  "nombre": "Trastorno dismórfico corporal",
  "codigo": [
   "6B21 (CIE-11)",
   "F45.22 (CIE-10-ES, pendiente de verificar)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_de_ensayos_proceden_de_tablas_de_revisiones_no_del_original",
+ "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_de_ensayos_proceden_de_tablas_de_revisiones_no_del_original; revision_33_de_Manus_aplicada_H01_a_H06",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
@@ -22,8 +22,8 @@
    "riesgo_u_otro_problema_manda",
    "completo",
    "presentacion_con_interferencia_sin_criterios",
-   "preocupacion_limitada_a_peso_y_figura",
-   "defecto_visible_para_los_demas",
+   "preocupacion_que_se_explica_mejor_por_un_trastorno_alimentario",
+   "rasgo_objetivamente_marcado",
    "pendiente_de_aclarar"
   ],
   "registrar": [
@@ -57,8 +57,6 @@
    ],
    "respaldo": "Veale_2014_resultado_similar_con_creencias_delirantes"
   },
-  "peso_y_figura": "protocolo_de_trastorno_alimentario",
-  "defecto_visible": "no_es_TDC_trabajar_adaptacion_y_ansiedad_social_sin_tratar_la_preocupacion_como_desproporcionada",
   "criterios": {
    "referencia": "DSM-5-TR_o_CIE-11_cotejar_con_el_manual_antes_de_informar",
    "verificados_en_fuente": false
@@ -66,7 +64,18 @@
   "cribado": "preguntas_NICE_CG31_el_TDC_se_oculta_por_verguenza",
   "comorbilidad": "primero_el_cuadro_mas_grave_e_incapacitante_Castle_2021",
   "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "subumbral_no_convierte_criterios_en_cumplidos": true
+  "subumbral_no_convierte_criterios_en_cumplidos": true,
+  "trastorno_alimentario": {
+   "regla": "si_tras_evaluarlo_explica_mejor_la_preocupacion_va_a_su_protocolo",
+   "la_zona_peso_o_figura_no_lo_decide_por_si_sola": true,
+   "pueden_coexistir": true
+  },
+  "rasgo_objetivamente_marcado": {
+   "hacer": "trabajar_adaptacion_y_ansiedad_social_sin_tratar_la_preocupacion_como_desproporcionada",
+   "no_excluye_TDC_por_otra_zona": true,
+   "rasgo_levemente_perceptible": "compatible_con_TDC",
+   "quien_juzga": "clinico_sin_comunicar_valoracion_del_aspecto"
+  }
  },
  "precedencia": {
   "sobre": "catalogo_instrumentos",
@@ -221,9 +230,11 @@
   "respaldo": {
    "NICE_CG31": "TCC_con_EPR_2005_en_actualizacion",
    "Veale_2014": "46_adultos_21_y_25_12_sesiones_mas_4_opcionales_vs_manejo_de_la_ansiedad_evaluador_ciego_respuesta_10_de_21_vs_3_de_25_seguimiento_1_mes",
-   "Wilhelm_2019": "120_adultos_61_y_59_24_sesiones_vs_terapia_de_apoyo_con_psicoeducacion_ventaja_en_un_centro_y_ninguna_en_otro_tasas_de_respuesta_en_completadores",
-   "Liu_2024": "15_ECA_905_efecto_grande_al_final_menor_en_seguimiento",
-   "fuentes": "resumenes_y_tablas_de_revisiones"
+   "Wilhelm_2019": "120_adultos_61_y_59_22_sesiones_en_24_semanas_vs_terapia_de_apoyo_con_psicoeducacion_analisis_por_intencion_de_tratar_ventaja_clara_en_un_centro_y_pequena_en_el_otro",
+   "Liu_2024": "15_ECA_905_efecto_mayor_frente_a_espera_que_frente_a_control_activo_menor_en_seguimiento_enlace_verificado",
+   "fuentes": "resumenes_y_tablas_de_revisiones",
+   "Willson_2016_rescripcion": "linea_base_multiple_6_personas_4_respondieron_sin_ensayo_aleatorizado",
+   "ACT": "sin_ensayo_aleatorizado_en_TDC_solo_proceso_dentro_de_la_exposicion"
   },
   "es": "diseno_operativo_no_manual_validado"
  },
@@ -241,7 +252,7 @@
   "incluye_cierre": true,
   "minutos": 60,
   "sesiones_largas": "algunas_de_90_para_exposicion_fuera_de_consulta",
-  "nota": "ensayos_12_a_24_sesiones; Wilhelm_2019_muchas_respuestas_pasada_la_semana_11; no_cuotas",
+  "nota": "ensayos_12_a_24_sesiones; Wilhelm_2019_22_sesiones_en_24_semanas; no_cuotas",
   "fases_orientativas_no_cuotas": {
    "evaluacion": [
     1,
@@ -278,8 +289,15 @@
  },
  "farmaco": {
   "decide": "medico",
-  "ISRS": "opcion_con_ensayos_NICE_la_ofrece_si_deterioro_moderado_o_grave_o_combinada",
-  "psicologo": "informa_y_deriva"
+  "psicologo": "informa_ofrece_la_valoracion_y_deriva_no_decide",
+  "NICE_CG31": {
+   "deterioro_moderado": "elegir_entre_ISRS_o_TCC_individual_mas_intensiva",
+   "deterioro_grave": "ISRS_y_TCC_combinados_desde_el_inicio",
+   "mas_de_10_horas_de_terapeuta_no_equivale_a_diez_sesiones": true,
+   "en_actualizacion": "publicacion_prevista_febrero_2027"
+  },
+  "oferta": "desde_la_fase_0_si_deterioro_grave_anotar_decision",
+  "revision_sesion_12_no_es_puerta_a_medicacion": true
  },
  "instrumentos": {
   "principal": {
@@ -315,14 +333,14 @@
    "ventana": "semana_previa",
    "aplica": "clinico",
    "validacion_espanola": "no_localizada",
-   "licencia": "OCD_Scales_permiso_y_tasas_software_con_licencia_no_traducir_sin_autorizacion",
+   "licencia": "autorizacion_previa_del_titular_OCD_Scales_y_del_codesarrollador_software_y_traduccion_con_licencia_propia",
    "modalidad": "papel_solo_con_permiso_y_version_autorizada_fuera_de_Trazo",
-   "referencias_de_ensayos": "30_por_ciento_y_16_no_son_criterio_individual"
+   "referencias_de_ensayos": "respuesta_reduccion_de_30_por_ciento_o_mas_y_remision_parcial_o_total_16_o_menos_Fernandez_de_la_Cruz_n153_no_son_criterio_individual"
   },
   "cribado_opcional": {
    "id": "DCQ",
    "items": 7,
-   "validacion_espanola": "Senin-Calderon_2017_n920_no_clinica",
+   "validacion_espanola": "Senin-Calderon_2017_920_universitarios_y_poblacion_general_sin_muestra_clinica_ni_de_centros_esteticos",
    "uso": "cribado_no_cambio",
    "licencia": "sin_verificar",
    "cargar": false
@@ -457,7 +475,8 @@
    "insercion": [
     "M-IMG",
     "M-EMDR",
-    "M-AC"
+    "M-AC",
+    "M-AUTOC"
    ],
    "progresion": "situaciones_principales_recuperadas_y_rituales_reducidos_o_encaminados"
   },
@@ -465,7 +484,7 @@
    "n": "C1",
    "nombre": "revision",
    "sesion": 12,
-   "regla": "revision_no_examen; sin_avance_revision_estructurada_y_volver_a_ofrecer_valoracion_medica"
+   "regla": "revision_no_examen_ni_puerta_a_medicacion; sin_avance_revision_estructurada_y_volver_a_ofrecer_valoracion_medica"
   },
   {
    "n": 3,
@@ -486,7 +505,7 @@
     3
    ],
    "insercion": [
-    "M-AUTOC"
+    "M-AUTOC_si_no_se_uso_antes"
    ],
    "progresion": "otras_fuentes_de_valor_en_marcha"
   },
@@ -512,10 +531,10 @@
   "insight_ausente": "mismo_nucleo_mas_tiempo_en_fase_0_psiquiatria",
   "procedimiento_previsto": "M-PROC_desde_inicio",
   "rascado": "M-HAB_y_dermatologia",
-  "dismorfia_muscular": "M-MUSC",
+  "dismorfia_muscular": "M-MUSC_tras_valorar_restriccion_TCA_ejercicio_compulsivo_sintomas_medicos_y_sustancias",
   "depresion": "grave_primero_o_a_la_vez_M-AC",
-  "TCA_con_riesgo_medico": "primero_ese_protocolo",
-  "por_poderes_genital_autismo_TLP": "sin_datos"
+  "por_poderes_genital_autismo_TLP": "sin_datos",
+  "TCA": "si_explica_mejor_la_preocupacion_o_hay_riesgo_medico_primero_ese_protocolo"
  },
  "regla_inicio_modulos": {
   "desde_inicio_sin_revision_de_dosis": [
@@ -523,10 +542,11 @@
    "M-PROC_si_hay_procedimiento_previsto",
    "M-FAM_si_reafirmacion_o_pago",
    "M-HAB_si_lesiones",
-   "M-MUSC_si_sustancias"
+   "M-MUSC_tras_valoracion_de_restriccion_y_sustancias"
   ],
   "resto": "cuando_aparece_su_indicacion",
-  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal"
+  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal",
+  "M-AUTOC": "cualquier_fase"
  },
  "max_modulos_activos": {
   "n": 2,
@@ -817,6 +837,8 @@
   "tratar_peso_y_figura_o_defecto_visible_con_este_protocolo"
  ],
  "piezas": {
+  "workflow": "workflows/20-trastorno-dismorfico-corporal.json",
+  "manual": "manuales/20-trastorno-dismorfico-corporal.md",
   "informacion": "D-TDC-01",
   "exposicion": "D-TDC-02",
   "espejo_y_atencion": "D-TDC-03",
@@ -825,6 +847,60 @@
   "espejo_registro": "A-TDC-ESP",
   "valor": "A-TDC-VAL",
   "plan_final": "A-TDC-PLAN",
-  "estado": "por_crear_en_la_segunda_tanda"
+  "M-PROC": [
+   "D-TDC-PROC",
+   "A-TDC-PROC"
+  ],
+  "M-FAM": [
+   "D-TDC-FAM",
+   "A-TDC-FAM"
+  ],
+  "M-HAB": [
+   "A-TDC-HAB"
+  ],
+  "M-MUSC": [
+   "A-TDC-MUSC"
+  ],
+  "M-EMDR": [
+   "D-MOD-EMDR",
+   "A-MOD-EMDR"
+  ],
+  "M-AC": [
+   "A-MOD-PLAN"
+  ],
+  "M-AUTOC": [
+   "D-MOD-AC",
+   "A-MOD-AC"
+  ],
+  "sin_pieza": [
+   "M-IMG",
+   "M-MED"
+  ],
+  "estado": "creadas"
+ },
+ "modulo_M-MUSC": {
+  "antes": [
+   "restriccion",
+   "trastorno_alimentario",
+   "ejercicio_compulsivo",
+   "sintomas_medicos",
+   "sustancias"
+  ],
+  "exposiciones_seguras": [
+   "descansar_un_dia",
+   "variar_horario_alimentos_o_lugar_con_ingesta_suficiente",
+   "ropa_ajustada"
+  ],
+  "nunca": [
+   "omitir_comidas",
+   "compensar_despues",
+   "contradecir_pautas_sanitarias"
+  ],
+  "sustancias": "valoracion_medica_no_retirar_por_cuenta_propia"
+ },
+ "modulo_M-AUTOC": {
+  "cuando": "cualquier_fase_si_la_verguenza_dificulta_enganche_o_experimentos",
+  "formato": "breve_y_vuelta_a_la_tarea",
+  "no_es_preparacion_obligatoria": true
  }
 }

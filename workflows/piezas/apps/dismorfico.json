@@ -1,0 +1,644 @@
+{
+ "A-TDC-SEM": {
+  "titulo": "Mi semana con la preocupación",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No te quedes a solas con esto",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si has intentado arreglar el defecto por tu cuenta o tienes una herida: ve a que te la vean.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa en un día normal de estos últimos siete. Contesta con lo que pasó, no con lo que te habría gustado. Cuenta como comprobación lo que acordamos en sesión; arreglarte lo normal no cuenta. No es un examen: sirve para ver juntos cómo va cambiando.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana del",
+    "tipo": "fecha"
+   },
+   {
+    "id": "horas",
+    "etiqueta": "Horas al día que mi aspecto ha estado en mi cabeza",
+    "corta": "Horas al día",
+    "tipo": "opcion",
+    "opciones": [
+     "Menos de 1",
+     "De 1 a 3",
+     "De 3 a 8",
+     "Más de 8"
+    ]
+   },
+   {
+    "id": "espejo",
+    "etiqueta": "Cuánto me he mirado o comprobado (espejos, cristales, fotos, tocar la zona)",
+    "corta": "Comprobar",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Constantemente"
+    ]
+   },
+   {
+    "id": "tapar",
+    "etiqueta": "Cuánto he tapado o arreglado la zona",
+    "corta": "Tapar",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Todo el tiempo"
+    ]
+   },
+   {
+    "id": "preguntar",
+    "etiqueta": "Cuánto he preguntado a otros o me he comparado",
+    "corta": "Preguntar y comparar",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Constantemente"
+    ]
+   },
+   {
+    "id": "evitar",
+    "etiqueta": "Cuánto he evitado situaciones por mi aspecto",
+    "corta": "Evitar",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10,
+    "extremos": [
+     "Nada",
+     "Casi todo"
+    ]
+   },
+   {
+    "id": "conviccion",
+    "etiqueta": "Cuánto creo ahora mismo que los demás lo ven como yo",
+    "corta": "Convicción",
+    "tipo": "escala",
+    "min": 0,
+    "max": 100,
+    "paso": 10
+   },
+   {
+    "id": "vida",
+    "etiqueta": "Algo que he hecho esta semana y que antes evitaba",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "estetico",
+    "etiqueta": "¿He buscado, pedido cita o dado algún paso hacia un tratamiento estético?",
+    "corta": "Tratamiento estético",
+    "tipo": "si_no"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "corta": "Pensamientos",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas registradas"
+   },
+   {
+    "metrica": "espejo_media",
+    "etiqueta": "Comprobar (media)"
+   },
+   {
+    "metrica": "evitar_media",
+    "etiqueta": "Evitar (media)"
+   },
+   {
+    "metrica": "conviccion_media",
+    "etiqueta": "Convicción (media)"
+   }
+  ]
+ },
+ "A-TDC-EXP": {
+  "titulo": "Mis experimentos",
+  "subtitulo": "Uno por cada paso.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Haz el paso que acordamos, sin la comprobación que acordamos dejar fuera y con la atención puesta en lo de fuera. Antes, escribe qué predices. Después, qué pasó de verdad. No hace falta estar tranquilo para hacerlo. Puedes parar cuando quieras; si paras, apúntalo.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Qué hice",
+    "corta": "Paso",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "sin",
+    "etiqueta": "Qué comprobación o tapado dejé fuera",
+    "tipo": "texto"
+   },
+   {
+    "id": "prediccion",
+    "etiqueta": "Qué predecía que iba a pasar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "creo_antes",
+    "etiqueta": "Cuánto me lo creía",
+    "corta": "Antes",
+    "tipo": "escala",
+    "min": 0,
+    "max": 100,
+    "paso": 10
+   },
+   {
+    "id": "malestar",
+    "etiqueta": "Malestar en el peor momento",
+    "corta": "Malestar",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "que_paso",
+    "etiqueta": "Qué pasó de verdad",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "creo_despues",
+    "etiqueta": "Cuánto me lo creo ahora",
+    "corta": "Después",
+    "tipo": "escala",
+    "min": 0,
+    "max": 100,
+    "paso": 10
+   },
+   {
+    "id": "despues",
+    "etiqueta": "¿Comprobé o pregunté después?",
+    "corta": "Comprobé después",
+    "tipo": "si_no"
+   },
+   {
+    "id": "aprendo",
+    "etiqueta": "Qué me llevo",
+    "tipo": "texto_largo"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_despues",
+    "tipo": "proporcion_si",
+    "campo": "despues"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Experimentos"
+   },
+   {
+    "metrica": "creo_antes_media",
+    "etiqueta": "Me lo creía (media)"
+   },
+   {
+    "metrica": "creo_despues_media",
+    "etiqueta": "Me lo creo después (media)"
+   },
+   {
+    "metrica": "pct_despues",
+    "etiqueta": "Con comprobación después"
+   }
+  ]
+ },
+ "A-TDC-ESP": {
+  "titulo": "Mi uso del espejo",
+  "subtitulo": "Un apunte al final del día.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "El espejo, para algo concreto, a distancia normal, de cuerpo o cara entera y el tiempo justo. El ejercicio de describir, solo como lo ensayamos en sesión y el tiempo acordado: no lo alargues ni lo repitas para ver si ahora lo ves mejor. Si sales peor y con ganas de volver a mirar, para y haz otra cosa.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "funcional",
+    "etiqueta": "Hoy he usado el espejo solo para algo concreto",
+    "corta": "Uso normal",
+    "tipo": "opcion",
+    "opciones": [
+     "Casi siempre",
+     "A ratos",
+     "Casi nunca"
+    ]
+   },
+   {
+    "id": "cerca",
+    "etiqueta": "¿Me he acercado a mirar la zona?",
+    "corta": "De cerca",
+    "tipo": "si_no"
+   },
+   {
+    "id": "ejercicio",
+    "etiqueta": "¿He hecho el ejercicio de describir como acordamos?",
+    "corta": "Ejercicio",
+    "tipo": "opcion",
+    "opciones": [
+     "No tocaba",
+     "Sí, el tiempo acordado",
+     "Sí, pero lo alargué o lo repetí",
+     "No pude"
+    ]
+   },
+   {
+    "id": "como",
+    "etiqueta": "Cómo salí del espejo",
+    "corta": "Cómo salí",
+    "tipo": "opcion",
+    "opciones": [
+     "Igual o mejor",
+     "Peor, pero no volví a mirar",
+     "Peor y volví a mirar"
+    ]
+   },
+   {
+    "id": "atencion",
+    "etiqueta": "Con gente, ¿he podido llevar la atención fuera?",
+    "corta": "Atención fuera",
+    "tipo": "opcion",
+    "opciones": [
+     "No lo intenté",
+     "Alguna vez",
+     "Bastantes veces"
+    ]
+   },
+   {
+    "id": "note",
+    "etiqueta": "Qué he notado",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Días registrados"
+   }
+  ]
+ },
+ "A-TDC-VAL": {
+  "titulo": "En qué más se apoya lo que valgo",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "Ahora mismo casi todo tu valor está puesto en una sola casilla: el aspecto. No se trata de convencerte de que el aspecto no importa, sino de mirar las demás casillas y darles sitio.",
+  "campos": [
+   {
+    "id": "aprecio",
+    "etiqueta": "Qué aprecio de las personas que quiero",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "tengo",
+    "etiqueta": "Qué de eso tengo yo, aunque me cueste verlo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "regla",
+    "etiqueta": "La regla que me aplico («si no soy…, entonces…»)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "regla_justa",
+    "etiqueta": "Una regla más justa, la que le aplicaría a alguien que quiero",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "areas",
+    "etiqueta": "Áreas de mi vida que he dejado de lado y quiero recuperar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Un paso de esta semana en una de ellas",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-TDC-PLAN": {
+  "titulo": "Mi plan para que no vuelva a ocuparlo todo",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "La preocupación puede volver a apretar: tras un comentario, una foto, una ruptura o una mala racha. No es volver a empezar. Este es tu resumen para reaccionar pronto. Nos vemos al mes y a los tres meses, y hablamos a los seis.",
+  "campos": [
+   {
+    "id": "me_sirve",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "vuelven",
+    "etiqueta": "Las comprobaciones que antes tienden a volver",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (más espejo, vuelvo a tapar, busco clínicas, dejo de salir)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "hare",
+    "etiqueta": "Qué haré cuando las note",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "momentos",
+    "etiqueta": "Momentos difíciles que veo venir y cómo los prepararé",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "seguire",
+    "etiqueta": "Lo que voy a seguir haciendo aunque cueste",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "estetico",
+    "etiqueta": "Si vuelvo a pensar en un tratamiento estético, qué haré antes de decidir",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cuando_pedir_sesion",
+    "etiqueta": "Cuándo pediré una sesión sin esperar",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-TDC-PROC": {
+  "titulo": "Mi decisión sobre el tratamiento estético",
+  "subtitulo": "Lo rellenamos juntos en sesión.",
+  "modo": "ficha",
+  "intro": "La decisión es tuya. Esta hoja sirve para tomarla con calma y con toda la información. No hay respuestas correctas.",
+  "campos": [
+   {
+    "id": "cual",
+    "etiqueta": "Qué tratamiento estoy pensando y en qué punto está (idea, presupuesto, cita)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "espero",
+    "etiqueta": "Qué espero que cambie en mi vida después",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Qué pasó con lo que ya he probado",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "si_no",
+    "etiqueta": "Qué haría si no quedo conforme con el resultado",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "decido",
+    "etiqueta": "Lo que decido por ahora",
+    "tipo": "opcion",
+    "opciones": [
+     "Aplazarlo y volver a hablarlo",
+     "Seguir pensándolo",
+     "Hacérmelo"
+    ]
+   },
+   {
+    "id": "hasta",
+    "etiqueta": "Si lo aplazo, hasta cuándo, y cuándo lo volvemos a hablar",
+    "tipo": "texto"
+   },
+   {
+    "id": "permiso",
+    "etiqueta": "¿Doy permiso para hablar con el profesional que me lo haría?",
+    "tipo": "opcion",
+    "opciones": [
+     "Sí",
+     "No",
+     "Lo pensaré"
+    ]
+   }
+  ]
+ },
+ "A-TDC-FAM": {
+  "titulo": "Nuestros acuerdos sobre las preguntas",
+  "subtitulo": "Lo rellenamos en la sesión conjunta.",
+  "modo": "ficha",
+  "intro": "Pocos acuerdos, concretos y pactados entre los tres. Se cambia poco a poco y nunca por sorpresa. Se retira la respuesta a la pregunta, no el cariño.",
+  "campos": [
+   {
+    "id": "preguntas",
+    "etiqueta": "Las preguntas y peticiones que más se repiten",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "frase",
+    "etiqueta": "La frase que acordamos para responder",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "dejar",
+    "etiqueta": "Lo que acordamos dejar de hacer (mirar de cerca, hacer fotos, buscar tratamientos)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "si",
+    "etiqueta": "Lo que sí vamos a hacer juntos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dificil",
+    "etiqueta": "Qué haremos si un día es muy difícil",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "revisar",
+    "etiqueta": "Cuándo lo revisamos",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-TDC-HAB": {
+  "titulo": "Registro de tocar o rascar la piel",
+  "subtitulo": "Un apunte por episodio o al final del día.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Apunta cuándo te ha pasado, qué estabas haciendo y qué hiciste con las manos en su lugar. Darse cuenta antes es ya la mitad del trabajo. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "veces",
+    "etiqueta": "Veces que me ha pasado hoy",
+    "corta": "Veces",
+    "tipo": "opcion",
+    "opciones": [
+     "Ninguna",
+     "Una o dos",
+     "De tres a cinco",
+     "Más de cinco"
+    ]
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde estaba y qué hacía (espejo, sofá, móvil, estudiando)",
+    "tipo": "texto"
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Qué noté justo antes (tensión, aburrimiento, ver o tocar algo en la piel)",
+    "tipo": "texto"
+   },
+   {
+    "id": "cuenta",
+    "etiqueta": "¿Me di cuenta antes de empezar o al principio?",
+    "corta": "Me di cuenta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "otra",
+    "etiqueta": "¿Hice la otra cosa con las manos que acordamos?",
+    "corta": "Otra respuesta",
+    "tipo": "si_no"
+   },
+   {
+    "id": "herida",
+    "etiqueta": "¿Me he hecho herida?",
+    "corta": "Herida",
+    "tipo": "si_no"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_cuenta",
+    "tipo": "proporcion_si",
+    "campo": "cuenta"
+   },
+   {
+    "id": "pct_otra",
+    "tipo": "proporcion_si",
+    "campo": "otra"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Días registrados"
+   },
+   {
+    "metrica": "pct_cuenta",
+    "etiqueta": "Días en que me di cuenta a tiempo"
+   },
+   {
+    "metrica": "pct_otra",
+    "etiqueta": "Días con la otra respuesta"
+   }
+  ]
+ },
+ "A-TDC-MUSC": {
+  "titulo": "Entrenar y comer con más margen",
+  "subtitulo": "Una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Los cambios que probamos son siempre seguros: descansar un día, cambiar la hora, el sitio o el tipo de comida comiendo lo suficiente, vestir distinto. No te pido saltarte comidas ni compensar después con más ejercicio o menos comida. Si un médico o un nutricionista te ha puesto una pauta por salud, esa se mantiene. Lo que tomes (suplementos u otros productos) háblalo con un médico; no lo dejes de golpe por tu cuenta.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana del",
+    "tipo": "fecha"
+   },
+   {
+    "id": "cambio",
+    "etiqueta": "El cambio que acordamos probar",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "hecho",
+    "etiqueta": "¿Lo hice?",
+    "corta": "Hecho",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "A medias",
+     "Sí"
+    ]
+   },
+   {
+    "id": "prediccion",
+    "etiqueta": "Qué temía que pasara",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "que_paso",
+    "etiqueta": "Qué pasó de verdad",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "compense",
+    "etiqueta": "¿Compensé después (más ejercicio o menos comida)?",
+    "corta": "Compensé",
+    "tipo": "si_no"
+   },
+   {
+    "id": "lesion",
+    "etiqueta": "¿He entrenado con dolor o lesión?",
+    "corta": "Con lesión",
+    "tipo": "si_no"
+   },
+   {
+    "id": "cuerpo",
+    "etiqueta": "¿He notado algo en el cuerpo que me preocupe (mareos, palpitaciones, cambios de ánimo fuertes)?",
+    "tipo": "texto"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pct_compense",
+    "tipo": "proporcion_si",
+    "campo": "compense"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas registradas"
+   },
+   {
+    "metrica": "pct_compense",
+    "etiqueta": "Semanas con compensación"
+   }
+  ]
+ }
+}

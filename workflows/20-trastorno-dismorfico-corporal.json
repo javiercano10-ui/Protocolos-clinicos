@@ -1,0 +1,553 @@
+{
+ "protocolo": "20-trastorno-dismorfico-corporal",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno dismórfico corporal",
+ "protocolo_ref": "protocolos/20-trastorno-dismorfico-corporal.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal con inicio, cuatro bloques, cierre y seguimiento de 6 meses; el registro semanal va en paralelo y es la medida principal. Ninguna pieza opina sobre el aspecto ni pide fotos. Los ejercicios de espejo se ensayan en sesión antes de asignarse. M-IMG (rescripción de imágenes) y M-MED (coordinación) se hacen en sesión, sin pieza. Cada módulo conserva su indicación, medida, revisión y salida de la tabla del protocolo. Limitación de Trazo: las fases avanzan al completar, así que el solapamiento de las fases 2 y 3 lo lleva el terapeuta (para adelantar el espejo se asigna A-TDC-ESP suelta); el seguimiento cuenta desde el alta y espera a que el paciente complete cada control. La BDD-YBOCS y el DCQ quedan fuera de Trazo.",
+ "workflows_trazo": [
+  {
+   "nombre": "TDC · 0 · Inicio",
+   "descripcion": "Antes de la primera sesión: cómo funcionan las tareas, PHQ-9, GAD-7 e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · 1 · Entender el círculo",
+   "descripcion": "Fases 0-1: formulación sin discutir el aspecto, opciones (terapia, valoración médica, procedimientos) y primer registro.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cuando el aspecto ocupa demasiado: qué pasa y cómo vamos a trabajar",
+     "pieza": "D-TDC-01",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · 2 · Experimentos",
+   "descripcion": "Fase 2: exposición a lo evitado y retirada pactada de comprobaciones, con predicción y resultado (la repetición es la dosis).",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Acercarte a lo que evitas y soltar las comprobaciones",
+     "pieza": "D-TDC-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis experimentos",
+     "pieza": "A-TDC-EXP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis experimentos",
+     "pieza": "A-TDC-EXP",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis experimentos",
+     "pieza": "A-TDC-EXP",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis experimentos",
+     "pieza": "A-TDC-EXP",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis experimentos",
+     "pieza": "A-TDC-EXP",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis experimentos",
+     "pieza": "A-TDC-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · 3 · Atención y espejo",
+   "descripcion": "Fase 3, solapada con la 2: atención hacia fuera y uso pautado del espejo. Los ejercicios se ensayan antes en sesión. Puede adelantarse.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La atención y el espejo",
+     "pieza": "D-TDC-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi uso del espejo",
+     "pieza": "A-TDC-ESP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi uso del espejo",
+     "pieza": "A-TDC-ESP",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi uso del espejo",
+     "pieza": "A-TDC-ESP",
+     "delay_dias": 2
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi uso del espejo",
+     "pieza": "A-TDC-ESP",
+     "delay_dias": 3
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · 4 · Valor personal y cierre",
+   "descripcion": "Fase 4 y cierre: otras fuentes de valor y plan de mantenimiento.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "En qué más se apoya lo que valgo",
+     "pieza": "A-TDC-VAL",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para que no vuelva a ocuparlo todo",
+     "pieza": "A-TDC-PLAN",
+     "delay_dias": 14
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · Seguimiento 6 meses",
+   "descripcion": "Refuerzos al mes y a los 3 meses y control a los 6: registro semanal y señales de aviso.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · Mi semana con la preocupación (20 semanas)",
+   "descripcion": "Registro semanal en paralelo: horas al día, comprobar, tapar, preguntar, evitar y convicción. Es la medida principal.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la preocupación",
+     "pieza": "A-TDC-SEM",
+     "delay_dias": 7
+    }
+   ],
+   "rol": "paralelo"
+  },
+  {
+   "nombre": "TDC · M-PROC · Tratamiento estético previsto",
+   "descripcion": "Cita, presupuesto o intención firme. Informar, proponer aplazar y coordinar; no se prohíbe. No aplica al cuidado médico necesario.",
+   "cuando_asignar": "al_activar_M-PROC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Antes de decidir un tratamiento estético",
+     "pieza": "D-TDC-PROC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi decisión sobre el tratamiento estético",
+     "pieza": "A-TDC-PROC",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · M-FAM · Familia o pareja",
+   "descripcion": "Tranquilizan a diario, ayudan en comprobaciones o pagan procedimientos. Una o dos sesiones conjuntas; retirada gradual y pactada.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para la familia o la pareja",
+     "pieza": "D-TDC-FAM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos sobre las preguntas",
+     "pieza": "A-TDC-FAM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · M-HAB · Rascado o arrancado",
+   "descripcion": "Manipula piel o pelo para «arreglar». Inversión del hábito junto a los experimentos; dermatología si hay lesión.",
+   "cuando_asignar": "al_activar_M-HAB",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Registro de tocar o rascar la piel",
+     "pieza": "A-TDC-HAB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de tocar o rascar la piel",
+     "pieza": "A-TDC-HAB",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de tocar o rascar la piel",
+     "pieza": "A-TDC-HAB",
+     "delay_dias": 4
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de tocar o rascar la piel",
+     "pieza": "A-TDC-HAB",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · M-MUSC · Dismorfia muscular",
+   "descripcion": "Ejercicio y dieta que dominan, o sustancias. Antes se valoran restricción, trastorno alimentario y sustancias. Cambios seguros con ingesta suficiente; nunca omitir comidas ni contradecir pautas sanitarias.",
+   "cuando_asignar": "al_activar_M-MUSC",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Entrenar y comer con más margen",
+     "pieza": "A-TDC-MUSC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entrenar y comer con más margen",
+     "pieza": "A-TDC-MUSC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entrenar y comer con más margen",
+     "pieza": "A-TDC-MUSC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · M-EMDR · Recuerdo de burla o trauma",
+   "descripcion": "Recuerdo activo, con preferencia expresa o cuando la rescripción no encaja o no sirvió. No trata el TDC por sí solo; después se propone, sin imponerla, la comprobación con experimentos.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · M-AC · Activación",
+   "descripcion": "Ánimo bajo o encierro que impiden exponerse.",
+   "cuando_asignar": "al_activar_M-AC",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TDC · M-AUTOC · Vergüenza",
+   "descripcion": "Vergüenza o autocrítica que dificultan el enganche o los experimentos, en cualquier fase. Trabajo breve y vuelta a la tarea; no es preparación obligatoria.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 en la revisión de la sesión 12 y al alta."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 en la revisión de la sesión 12 y al alta."
+  },
+  {
+   "id": "espejo",
+   "tipo": "app",
+   "pieza": "A-TDC-ESP",
+   "descripcion": "Mi uso del espejo, suelta, para adelantar la fase 3."
+  },
+  {
+   "id": "experimento",
+   "tipo": "app",
+   "pieza": "A-TDC-EXP",
+   "descripcion": "Experimento suelto para exposiciones adicionales."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "BDD-YBOCS",
+   "motivo": "Autorización previa del titular (OCD Scales) y del codesarrollador; software y traducción exigen licencia propia; sin versión española autorizada identificada",
+   "uso": "Papel, solo con permiso y versión autorizada"
+  },
+  {
+   "id": "DCQ",
+   "motivo": "Licencia del instrumento sin verificar; estudio español sin muestra clínica",
+   "uso": "No se carga"
+  },
+  {
+   "id": "AAI, COPS, BDDQ, BABS, MASS, MDDI",
+   "motivo": "Sin versión española localizada o licencia sin verificar",
+   "uso": "No se usan"
+  },
+  {
+   "id": "Fotos o vídeos del paciente",
+   "motivo": "No se toman ni se guardan sin acuerdo expreso",
+   "uso": "No se usan en Trazo"
+  }
+ ]
+}
