@@ -21,7 +21,7 @@ La ansiedad por enfermedad es una preocupación intensa y duradera por tener o l
 
 La consecuencia práctica es que **la reafirmación es el problema, no la solución**: ni la del médico, ni la de la familia, ni la del terapeuta. El tratamiento ofrece una explicación alternativa (teoría B: «tengo un problema de preocupación que se mantiene por lo que hago para calmarlo») y la pone a prueba con experimentos, prevención de respuesta y exposición.
 
-**Qué dice la evidencia.** La TCC específica es la opción con más respaldo: respuesta en torno a dos tercios y remisión en torno a la mitad (19 ECA), beneficio mantenido a 5 años en CHAMP con unas 6 sesiones, y no inferioridad de la versión por internet guiada. La exposición sola y la terapia cognitiva sola funcionan de forma parecida (Weck 2015). La ACT tiene ensayos de un solo grupo con controles pasivos; los ISRS tienen ensayos con respuestas modestas. Una advertencia: un metaanálisis de 2022 encontró alto riesgo de sesgo de lealtad del investigador en 11 de 13 ensayos.
+**Qué dice la evidencia.** La TCC específica es la opción con más respaldo: respuesta en torno a dos tercios y remisión en torno a la mitad (19 ECA), beneficio mantenido a 5 años en CHAMP con unas 6 sesiones, y no inferioridad de la versión por internet guiada. La exposición sola y la terapia cognitiva sola funcionan de forma parecida (Weck 2015). La ACT tiene ensayos de un mismo grupo de investigación: en grupo frente a lista de espera y por internet frente a un foro de discusión activo e inespecífico; aquí se usa adaptada a formato individual, sin comparación directa con la TCC; los ISRS tienen ensayos con respuestas modestas. Una advertencia: un metaanálisis de 2022 encontró alto riesgo de sesgo de lealtad del investigador en 11 de 13 ensayos.
 
 ## 3. Mapa del tratamiento
 
@@ -92,7 +92,7 @@ Los módulos (familia, sensaciones, EMDR, autocompasión, depresión) se inserta
 ### 4.5 Coordinación con atención primaria (M-AP)
 
 - **De dónde viene:** recomendaciones de la guía S3 alemana de síntomas corporales funcionales (2018, consta como vencida) y práctica de CHAMP en clínicas médicas.
-- **Por qué funciona:** las consultas ligadas a síntomas son reafirmación; las visitas fijas cortan ese circuito sin dejar de cuidar. Nivel: consenso de guía.
+- **Por qué funciona:** las consultas sin indicación cuyo único fin es obtener certeza funcionan como reafirmación; no todas las consultas por síntomas lo son. Las visitas fijas, junto con la consulta inicial y el seguimiento que el médico indique, cortan ese circuito sin dejar de cuidar. Nivel: consenso de guía.
 - **Cómo se hace:** carta breve al médico de referencia, con permiso: diagnóstico, plan, regla de síntomas nuevos y la petición de visitas programadas, pruebas y reevaluaciones según su criterio clínico (evitando las que solo buscan certeza) y comunicar los resultados con claridad.
 - **Frase al paciente:** «Tu médico sigue siendo quien decide sobre tu salud. Lo que cambiamos es cuándo vas: con cita, no con miedo».
 - **Pieza:** D-SAL-04 (sin pieza para el clínico).
@@ -142,7 +142,7 @@ Exposición interoceptiva (M-INT) remite al manual de pánico (pendiente); autoc
 - **Diagnóstico real tras el alta.** No es un fracaso. Se sigue el plan médico y, si reaparecen conductas desproporcionadas, se ofrece una sesión de refuerzo.
 - **Convicción fija.** Si tras varios experimentos la certeza sigue en 100 y no admite ninguna otra explicación, se coordina con psiquiatría un diferencial con trastorno delirante de tipo somático.
 - **Ideación suicida.** Puerta transversal de seguridad: pregunta directa, sin estratificar con escalas, plan de seguridad y 112 o 024.
-- **Carta al médico (modelo breve).** «Atiendo a [paciente] por ansiedad por la salud, con su permiso para escribirle. Trabajamos reduciendo comprobaciones y consultas no programadas. Nos ayudaría: un médico de referencia, visitas programadas cada [plazo], pruebas y reevaluaciones según su criterio, evitando las que solo buscan certeza, y comunicar los resultados con claridad. Hemos pactado que consulte siempre ante [banderas rojas] y ante síntomas nuevos que duren más de [plazo], que vuelva cuando usted lo indique y que llame al 112 ante signos de ictus u otra urgencia».
+- **Carta al médico (modelo breve).** «Atiendo a [paciente] por ansiedad por la salud, con su permiso para escribirle. Trabajamos reduciendo comprobaciones y las consultas sin indicación cuyo único fin es obtener certeza. Nos ayudaría: un médico de referencia, visitas programadas cada [plazo], pruebas y reevaluaciones según su criterio, evitando las que solo buscan certeza, y comunicar los resultados con claridad. Hemos pactado que consulte siempre ante [banderas rojas] y ante síntomas nuevos que duren más de [plazo], que vuelva cuando usted lo indique y que llame al 112 ante signos de ictus u otra urgencia».
 
 ## 7. Glosario y lecturas
 

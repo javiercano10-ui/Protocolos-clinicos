@@ -486,8 +486,8 @@
  "fuera_de_trazo": [
   {
    "id": "SHAI-18",
-   "motivo": "Sin licencia pública; hace falta permiso escrito de los autores (original y versión española) para papel y para software",
-   "uso": "Papel en C0, C1, C2 y refuerzos, solo con permiso"
+   "motivo": "El suplemento original permite usarlo sin modificaciones; la cobertura de la traducción española y de su uso en software no está documentada",
+   "uso": "Fuera de Trazo hasta tener esa cobertura documentada; papel en C0, C1, C2 y refuerzos solo con ella"
   },
   {
    "id": "Whiteley-7/8, CSS-12, SSD-12, SSS-8, HAPYS",

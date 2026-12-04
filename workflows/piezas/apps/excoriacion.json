@@ -6,7 +6,7 @@
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No esperes a la sesión",
   "aviso_riesgo": "- Si una herida se pone roja y el rojo se extiende, está caliente, duele cada vez más, supura mucho o tienes fiebre: **médico hoy** (centro de salud o tu médico).\n- Con fiebre alta, mal estado general o un sangrado que no para: **urgencias**.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. No hace falta contar heridas ni hacer fotos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Si guardas dos veces la misma semana, se queda la última; para quitar una respuesta, vuelve a pulsarla. No hace falta contar heridas ni hacer fotos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Este registro no lo revisa nadie entre sesiones.",
   "campos": [
    {
     "id": "fecha",
@@ -126,33 +126,34 @@
   ],
   "mostrar": [
    {
-    "metrica": "entradas",
-    "etiqueta": "Semanas con respuesta"
+    "metrica": "dias_registrados",
+    "etiqueta": "Semanas registradas (fechas distintas)"
    },
    {
     "metrica": "conocidos_media",
-    "etiqueta": "Días con dato por semana (media)"
+    "etiqueta": "Días con dato por semana (media de las semanas que lo responden)"
    },
    {
     "metrica": "dias_media",
-    "etiqueta": "Días con rascado por semana (media de las semanas con respuesta)"
+    "etiqueta": "Días con rascado por semana (media de las semanas que lo responden)"
    },
    {
     "metrica": "impulso_media",
-    "etiqueta": "Impulso más fuerte (media)"
+    "etiqueta": "Impulso más fuerte (media de las semanas que lo responden)"
    },
    {
     "metrica": "instrumentos_media",
-    "etiqueta": "Días con objetos por semana (media de las semanas con respuesta)"
+    "etiqueta": "Días con objetos por semana (media de las semanas que lo responden)"
    }
-  ]
+  ],
+  "una_por_fecha": true
  },
  "A-EXC-REG": {
   "titulo": "Registro de episodios",
   "subtitulo": "Un apunte al final de cada día.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Un apunte por día, al final del día, también los días sin episodio. Si hubo varios, apunta siempre **el primero que notaste**. Si no hubo episodio, marca «Sin episodio» y deja en blanco el resto. Si no te acuerdas, marca «No lo recuerdo»: no es lo mismo que no haber tenido episodio. No hace falta contar heridas. Si un día no apuntas, no pasa nada: sigue al siguiente. Los porcentajes de abajo se refieren a los días apuntados con episodio, no a todos los episodios.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Un apunte por día, al final del día, también los días sin episodio. Si hubo varios, apunta siempre **el primero que notaste**. Si no hubo episodio, marca «Sin episodio» y deja en blanco el resto. Si no te acuerdas, marca «No lo recuerdo»: no es lo mismo que no haber tenido episodio. Si te equivocas, vuelve a pulsar una respuesta para quitarla; si guardas dos apuntes con la misma fecha, se queda el último. No hace falta contar heridas. Si un día no apuntas, no pasa nada: sigue al siguiente. El resumen de abajo cuenta solo los días con impulso o rascado y dice cuántos tenían respuesta; no habla de todos los episodios.\n- Este registro no lo revisa nadie entre sesiones.",
   "campos": [
    {
     "id": "fecha",
@@ -228,30 +229,82 @@
   ],
   "metricas_extra": [
    {
+    "id": "dias_con_episodio",
+    "tipo": "cuenta_fechas",
+    "por_fecha": true,
+    "solo_si": {
+     "campo": "resultado",
+     "valores": [
+      "Hubo impulso y no me rasqué",
+      "Me rasqué menos de lo habitual",
+      "Me rasqué como siempre"
+     ]
+    }
+   },
+   {
+    "id": "dias_con_rascado",
+    "tipo": "cuenta_fechas",
+    "por_fecha": true,
+    "solo_si": {
+     "campo": "resultado",
+     "valores": [
+      "Me rasqué menos de lo habitual",
+      "Me rasqué como siempre"
+     ]
+    }
+   },
+   {
     "id": "pct_cuenta",
     "tipo": "proporcion_si",
-    "campo": "cuenta"
+    "campo": "cuenta",
+    "por_fecha": true,
+    "solo_si": {
+     "campo": "resultado",
+     "valores": [
+      "Hubo impulso y no me rasqué",
+      "Me rasqué menos de lo habitual",
+      "Me rasqué como siempre"
+     ]
+    }
    },
    {
     "id": "pct_respuesta",
     "tipo": "proporcion_si",
-    "campo": "respuesta"
+    "campo": "respuesta",
+    "por_fecha": true,
+    "solo_si": {
+     "campo": "resultado",
+     "valores": [
+      "Hubo impulso y no me rasqué",
+      "Me rasqué menos de lo habitual",
+      "Me rasqué como siempre"
+     ]
+    }
    }
   ],
   "mostrar": [
    {
-    "metrica": "entradas",
-    "etiqueta": "Días apuntados"
+    "metrica": "dias_registrados",
+    "etiqueta": "Días apuntados (fechas distintas)"
    },
    {
-    "metrica": "pct_cuenta",
-    "etiqueta": "Días apuntados con episodio en que me di cuenta a tiempo"
+    "metrica": "dias_con_episodio",
+    "etiqueta": "Días con impulso o rascado"
    },
    {
-    "metrica": "pct_respuesta",
-    "etiqueta": "Días apuntados con episodio en que hice la otra respuesta"
+    "metrica": "dias_con_rascado",
+    "etiqueta": "Días con rascado"
+   },
+   {
+    "metrica": "pct_cuenta_texto",
+    "etiqueta": "Me di cuenta a tiempo: días con impulso o rascado que lo responden"
+   },
+   {
+    "metrica": "pct_respuesta_texto",
+    "etiqueta": "Hice la otra respuesta: días con impulso o rascado que lo responden"
    }
-  ]
+  ],
+  "una_por_fecha": true
  },
  "A-EXC-HAB": {
   "titulo": "Mi plan de hábito",
@@ -539,19 +592,21 @@
    {
     "id": "pct_manana",
     "tipo": "proporcion_si",
-    "campo": "manana"
+    "campo": "manana",
+    "por_fecha": true
    }
   ],
   "mostrar": [
    {
-    "metrica": "entradas",
-    "etiqueta": "Noches registradas"
+    "metrica": "dias_registrados",
+    "etiqueta": "Noches registradas (fechas distintas)"
    },
    {
-    "metrica": "pct_manana",
-    "etiqueta": "Mañanas con lesiones nuevas (de las noches registradas)"
+    "metrica": "pct_manana_texto",
+    "etiqueta": "Mañanas con lesiones nuevas, de las noches que lo responden"
    }
-  ]
+  ],
+  "una_por_fecha": true
  },
  "A-EXC-EMO": {
   "titulo": "Emoción y rascado",

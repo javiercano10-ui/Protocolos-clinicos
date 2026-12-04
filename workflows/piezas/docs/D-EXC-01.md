@@ -24,7 +24,7 @@ Serán entre 8 y 12 sesiones, más algunas de repaso después. Lo que se practic
 
 ## Lo que conviene que sepas
 
-- **Es el tratamiento psicológico con más estudios para este problema, y aun así son pocos y pequeños.** En el estudio más reciente, hecho por internet con un terapeuta, al terminar habían mejorado de forma clara 15 de cada 35 personas, frente a ninguna en lista de espera. A los seis meses, ya sin grupo con el que comparar, seguían de media mejor que al principio, aunque algo peor que al terminar.
+- **Es el tratamiento psicológico con más estudios para este problema, y aun así son pocos y pequeños.** En un estudio de 2025, hecho por internet con un terapeuta, al terminar habían mejorado de forma clara 15 de cada 35 personas, frente a ninguna en lista de espera. A los seis meses, ya sin grupo con el que comparar, seguían de media mejor que al principio, aunque algo peor que al terminar.
 - **El objetivo es que te rasques menos, te hagas menos daño y vivas más,** no una piel perfecta ni no volver a tocarte nunca.
 - **Las recaídas son habituales.** Un mal día no borra lo aprendido. Lo prepararemos desde el principio.
 - **Medicación:** lo que se sabe es limitado y no permite prometer nada. Algunos estudios han visto beneficio con algún medicamento o complemento. Si te interesa, lo valora un médico; yo no receto ni recomiendo complementos.

@@ -17,7 +17,7 @@ Algunas técnicas, como ajustar el tiempo que pasas en la cama, se pautan **solo
 
 ## Si tienes mucho sueño de día
 
-Al principio es normal notar más sueño. Si te cuesta mantenerte despierto, **no conduzcas ni hagas tareas peligrosas** y no acortes más tu horario. Apúntalo en el diario y, si se repite o sigue, no esperes a la próxima sesión: pide adelantar la cita o consulta a tu médico. En una emergencia, **112**.
+Al principio es normal notar más sueño. Si te cuesta mantenerte despierto, **no conduzcas ni hagas tareas peligrosas** y no acortes más tu horario. Si te adormilas conduciendo o en una tarea peligrosa, o el sueño de día va a más, amplía o pausa lo pautado como acordamos, apúntalo en el diario y no esperes a la próxima sesión ni a que se repita: pide adelantar la cita o consulta a tu médico. En una emergencia, **112**.
 
 ## Paciencia
 

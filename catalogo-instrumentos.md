@@ -67,7 +67,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Adaptativo | Medidas propias, PHQ-9 y GAD-7; ADNM-20 en español solo en papel con permiso de sus autores | ADNM-20: el documento original no indica licencia; formulario español en el material adicional de Quero 2024 | Parcial (muestra no clínica) | No, hasta tener permiso | Con permiso |
 | Ansiedad por enfermedad | Índice de Whiteley o SHAI | Libre probable | Verificar | Verificar | Verificar |
 | Juego | PGSI | Libre probable | Verificar | Verificar | Verificar |
-| Insomnio | ISI (o diario de sueño propio) | Con licencia (Mapi; uso clínico individual gratis con permiso) | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
+| Insomnio | ISI (o diario de sueño propio) | © Charles M. Morin, distribuido por Mapi Research Trust; gratuidad, tarifa y versión española autorizada sin verificar; confirmar permiso para papel y para digital por separado | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
 | Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Conversión | Sin instrumento específico; PHQ-15 como apoyo | Hueco | — | — | — |
 | Pesadillas | Nightmare Disorder Index (con licencia) | Hueco | Comprobado | — | — |
@@ -268,7 +268,7 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| ISI (Morin) | Principal: C0, C1, alta y refuerzos | Mapi Research Trust: gratis para el clínico individual (verificar); licencia y tarifa para software comercial | Papel en sesión; fuera de Trazo hasta licencia |
+| ISI (Morin) | Principal: C0, C1, alta y refuerzos | © Charles M. Morin, distribuido por Mapi Research Trust. Gratuidad, tarifa y versión española autorizada sin verificar; confirmar el permiso para papel y para digital por separado. Sin ISI autorizado, entrevista y diario | Papel en sesión; fuera de Trazo hasta licencia |
 | Diario de sueño propio (A-MOD-INS), ampliado con somnolencia, aviso de seguridad y fármacos | Conducta y síntomas noche a noche | Propio; no copia el Consensus Sleep Diary (uso comercial con permiso de Carney) | Privado (Trazo) |
 | Epworth | Somnolencia durante la ventana | Mapi; siempre con licencia | Papel con licencia; mientras tanto, ítems del diario |
 | AIS, PSQI, DBAS-16, PSAS, GSES, FIRST | Opcionales | PSQI con licencia comercial de Pittsburgh; resto sin titular verificado | Papel solo con permiso |

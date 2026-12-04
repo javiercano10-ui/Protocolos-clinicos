@@ -6,7 +6,7 @@
   "6B25.1 (CIE-11)",
   "F42.4 (DSM-5-TR / CIE-10-MC, pendiente de verificar)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_revisiones_no_del_original; parte_del_como_se_extrapola_de_tricotilomania; auditoria_inicial_37_aplicada_2026-12-04",
+ "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_revisiones_no_del_original; parte_del_como_se_extrapola_de_tricotilomania; auditoria_inicial_37_aplicada_2026-12-04; reevaluacion_38_aplicada",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
@@ -376,7 +376,8 @@
     "5": "se_nota_y_cuesta_no_hacerle_caso",
     "10": "el_mas_fuerte_que_recuerda"
    },
-   "papel": "la_misma_hoja_sirve_en_papel"
+   "papel": "la_misma_hoja_sirve_en_papel",
+   "resumen_digital": "un_apunte_por_fecha_el_ultimo_sustituye; fechas_distintas; proporciones_como_X_de_Y_dias_con_impulso_o_rascado_que_responden_con_sin_respuesta_aparte; sin_episodio_y_sin_dato_excluidos; ante_duda_revisar_apuntes_o_papel"
   },
   "sintomas_generales": {
    "id": [
@@ -749,7 +750,7 @@
   "abstinencia_o_piel_sin_marcas_es_criterio": false,
   "desliz_no_es_recaida": true,
   "alta": "objetivos_acordados_autonomia_y_plan",
-  "escala": "definiciones_de_ensayos_no_verificadas_no_criterio_individual_sin_RCI",
+  "escala": "definiciones_de_Asplund_2025_verificadas_en_el_ensayo_no_adoptadas_como_criterio_individual_del_seguimiento_local_sin_RCI",
   "deterioro": "atender_sin_esperar_umbral"
  },
  "revision_sin_cambio": {

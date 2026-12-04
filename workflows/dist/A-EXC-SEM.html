@@ -67,7 +67,7 @@ textarea{min-height:70px;resize:vertical}
   <div class="foot">Lo que escribes se guarda en este dispositivo y se envía a tu psicólogo cuando pulses «Enviar a mi psicólogo», debajo. Este espacio no es un canal de crisis: si estás en peligro ahora, llama al 112; si necesitas hablar con alguien, al 024.</div>
 </div>
 <script>
-const SPEC = {"titulo": "Mi semana con el rascado", "subtitulo": "Dos minutos, una vez por semana.", "modo": "entradas", "campo_fecha": "fecha", "aviso_riesgo_titulo": "No esperes a la sesión", "aviso_riesgo": "- Si una herida se pone roja y el rojo se extiende, está caliente, duele cada vez más, supura mucho o tienes fiebre: **médico hoy** (centro de salud o tu médico).\n- Con fiebre alta, mal estado general o un sangrado que no para: **urgencias**.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.", "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. No hace falta contar heridas ni hacer fotos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Este registro no lo revisa nadie entre sesiones.", "campos": [{"id": "fecha", "etiqueta": "Semana que termina el", "tipo": "fecha"}, {"id": "conocidos", "etiqueta": "De cuántos de estos siete días me acuerdo bien", "corta": "Días con dato", "tipo": "escala", "min": 0, "max": 7}, {"id": "dias", "etiqueta": "Días de esta semana en que me he rascado, pellizcado o apretado la piel", "corta": "Días con rascado", "tipo": "escala", "min": 0, "max": 7}, {"id": "tiempo", "etiqueta": "En un día normal de los que me he rascado, cuánto tiempo en total", "corta": "Tiempo al día", "tipo": "opcion", "opciones": ["Nada", "Menos de 15 minutos", "De 15 minutos a 1 hora", "De 1 a 3 horas", "Más de 3 horas"]}, {"id": "impulso", "etiqueta": "Fuerza del impulso más fuerte de la semana", "ayuda": "0: nada. 5: se nota y cuesta no hacerle caso. 10: el más fuerte que recuerdo.", "corta": "Impulso", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Nada", "El más fuerte"]}, {"id": "respuesta", "etiqueta": "Con qué frecuencia he usado la otra respuesta cuando llegaba la señal o el impulso", "corta": "Otra respuesta", "tipo": "opcion", "opciones": ["Aún no la tengo", "Casi nunca", "Algunas veces", "Bastantes veces", "Casi siempre"]}, {"id": "instrumentos", "etiqueta": "Días en que he usado pinzas, agujas u otro objeto", "corta": "Días con objetos", "tipo": "escala", "min": 0, "max": 7}, {"id": "heridas", "etiqueta": "¿Tengo ahora heridas abiertas?", "corta": "Heridas abiertas", "tipo": "si_no"}, {"id": "infeccion", "etiqueta": "¿Alguna herida está roja y el rojo se extiende, caliente, con más dolor, con pus, o tengo fiebre?", "corta": "Signos de infección", "tipo": "si_no", "riesgo": {}}, {"id": "objetivo", "etiqueta": "Mi objetivo de vida de esta semana (el que acordamos en sesión): ¿lo he hecho?", "corta": "Objetivo", "tipo": "opcion", "opciones": ["Sí", "En parte", "No", "No tenía uno acordado"]}, {"id": "vida", "etiqueta": "Algo que he hecho esta semana y que antes evitaba por la piel", "tipo": "texto_largo"}, {"id": "pensamientos", "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?", "corta": "Pensamientos", "tipo": "opcion", "opciones": ["No", "Sí, de pasada", "Sí, con fuerza o con una idea de cómo"], "riesgo": {"opciones": ["Sí, de pasada", "Sí, con fuerza o con una idea de cómo"]}}], "mostrar": [{"metrica": "entradas", "etiqueta": "Semanas con respuesta"}, {"metrica": "conocidos_media", "etiqueta": "Días con dato por semana (media)"}, {"metrica": "dias_media", "etiqueta": "Días con rascado por semana (media de las semanas con respuesta)"}, {"metrica": "impulso_media", "etiqueta": "Impulso más fuerte (media)"}, {"metrica": "instrumentos_media", "etiqueta": "Días con objetos por semana (media de las semanas con respuesta)"}], "id": "A-EXC-SEM"};
+const SPEC = {"titulo": "Mi semana con el rascado", "subtitulo": "Dos minutos, una vez por semana.", "modo": "entradas", "campo_fecha": "fecha", "aviso_riesgo_titulo": "No esperes a la sesión", "aviso_riesgo": "- Si una herida se pone roja y el rojo se extiende, está caliente, duele cada vez más, supura mucho o tienes fiebre: **médico hoy** (centro de salud o tu médico).\n- Con fiebre alta, mal estado general o un sangrado que no para: **urgencias**.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.", "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Si guardas dos veces la misma semana, se queda la última; para quitar una respuesta, vuelve a pulsarla. No hace falta contar heridas ni hacer fotos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Este registro no lo revisa nadie entre sesiones.", "campos": [{"id": "fecha", "etiqueta": "Semana que termina el", "tipo": "fecha"}, {"id": "conocidos", "etiqueta": "De cuántos de estos siete días me acuerdo bien", "corta": "Días con dato", "tipo": "escala", "min": 0, "max": 7}, {"id": "dias", "etiqueta": "Días de esta semana en que me he rascado, pellizcado o apretado la piel", "corta": "Días con rascado", "tipo": "escala", "min": 0, "max": 7}, {"id": "tiempo", "etiqueta": "En un día normal de los que me he rascado, cuánto tiempo en total", "corta": "Tiempo al día", "tipo": "opcion", "opciones": ["Nada", "Menos de 15 minutos", "De 15 minutos a 1 hora", "De 1 a 3 horas", "Más de 3 horas"]}, {"id": "impulso", "etiqueta": "Fuerza del impulso más fuerte de la semana", "ayuda": "0: nada. 5: se nota y cuesta no hacerle caso. 10: el más fuerte que recuerdo.", "corta": "Impulso", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Nada", "El más fuerte"]}, {"id": "respuesta", "etiqueta": "Con qué frecuencia he usado la otra respuesta cuando llegaba la señal o el impulso", "corta": "Otra respuesta", "tipo": "opcion", "opciones": ["Aún no la tengo", "Casi nunca", "Algunas veces", "Bastantes veces", "Casi siempre"]}, {"id": "instrumentos", "etiqueta": "Días en que he usado pinzas, agujas u otro objeto", "corta": "Días con objetos", "tipo": "escala", "min": 0, "max": 7}, {"id": "heridas", "etiqueta": "¿Tengo ahora heridas abiertas?", "corta": "Heridas abiertas", "tipo": "si_no"}, {"id": "infeccion", "etiqueta": "¿Alguna herida está roja y el rojo se extiende, caliente, con más dolor, con pus, o tengo fiebre?", "corta": "Signos de infección", "tipo": "si_no", "riesgo": {}}, {"id": "objetivo", "etiqueta": "Mi objetivo de vida de esta semana (el que acordamos en sesión): ¿lo he hecho?", "corta": "Objetivo", "tipo": "opcion", "opciones": ["Sí", "En parte", "No", "No tenía uno acordado"]}, {"id": "vida", "etiqueta": "Algo que he hecho esta semana y que antes evitaba por la piel", "tipo": "texto_largo"}, {"id": "pensamientos", "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?", "corta": "Pensamientos", "tipo": "opcion", "opciones": ["No", "Sí, de pasada", "Sí, con fuerza o con una idea de cómo"], "riesgo": {"opciones": ["Sí, de pasada", "Sí, con fuerza o con una idea de cómo"]}}], "mostrar": [{"metrica": "dias_registrados", "etiqueta": "Semanas registradas (fechas distintas)"}, {"metrica": "conocidos_media", "etiqueta": "Días con dato por semana (media de las semanas que lo responden)"}, {"metrica": "dias_media", "etiqueta": "Días con rascado por semana (media de las semanas que lo responden)"}, {"metrica": "impulso_media", "etiqueta": "Impulso más fuerte (media de las semanas que lo responden)"}, {"metrica": "instrumentos_media", "etiqueta": "Días con objetos por semana (media de las semanas que lo responden)"}], "una_por_fecha": true, "id": "A-EXC-SEM"};
 const KEY = "pieza_" + SPEC.id;
 const ENTRADAS = SPEC.modo === "entradas";
 let st = { entradas: [], ficha: {} };
@@ -113,7 +113,7 @@ function pintarForm(){
     } else if(c.tipo==="escala"){
       el=document.createElement("div"); const box=document.createElement("div"); box.className="scale";
       for(let v=c.min;v<=c.max;v+=(c.paso||1)){ const b=document.createElement("button"); b.type="button"; b.textContent=v; if(src[c.id]===v) b.className="on";
-        b.onclick=()=>{src[c.id]=v; [...box.children].forEach(x=>x.className=""); b.className="on"; cambio(c);}; box.appendChild(b); }
+        b.onclick=()=>{const quitar=src[c.id]===v; src[c.id]=quitar?"":v; [...box.children].forEach(x=>x.className=""); if(!quitar) b.className="on"; cambio(c);}; box.appendChild(b); }
       el.appendChild(box);
       if(c.extremos){const e=document.createElement("div"); e.className="ends"; e.innerHTML=`<span>${esc(c.extremos[0])}</span><span>${esc(c.extremos[1])}</span>`; el.appendChild(e);}
     } else if(c.tipo==="si_no"||c.tipo==="opcion"||c.tipo==="multiple"){
@@ -123,7 +123,7 @@ function pintarForm(){
         const on=()=>c.tipo==="multiple"?(src[c.id]||[]).includes(o):src[c.id]===val;
         if(on()) b.className="on";
         b.onclick=()=>{ if(c.tipo==="multiple"){ const a=src[c.id]||[]; src[c.id]=a.includes(o)?a.filter(x=>x!==o):a.concat([o]); }
-          else src[c.id]=val; [...el.children].forEach((x,i)=>{const oo=opciones[i]; const vv=c.tipo==="si_no"?(oo==="Sí"):oo;
+          else src[c.id]=(src[c.id]===val?"":val); [...el.children].forEach((x,i)=>{const oo=opciones[i]; const vv=c.tipo==="si_no"?(oo==="Sí"):oo;
             x.className=(c.tipo==="multiple"?(src[c.id]||[]).includes(oo):src[c.id]===vv)?"on":"";}); cambio(c); };
         el.appendChild(b); });
     }
@@ -152,9 +152,14 @@ function guardar(manual){
   if(ENTRADAS && manual){
     const falta=SPEC.campos.find(c=>c.requerido && (borrador[c.id]===""||borrador[c.id]==null||(Array.isArray(borrador[c.id])&&!borrador[c.id].length)));
     if(falta){ alert("Falta: "+falta.etiqueta); return; }
+    const conDato=SPEC.campos.some(c=>c.tipo!=="fecha" && !(borrador[c.id]===""||borrador[c.id]==null||(Array.isArray(borrador[c.id])&&!borrador[c.id].length)));
+    if(!conDato){ avisar("No hay nada que guardar: rellena al menos un dato."); return; }
     if(SPEC.campos.some(c=>enRiesgo(c,borrador[c.id]))) riesgoFijo=true;
+    let sustituida=false;
+    if(SPEC.una_por_fecha && SPEC.campo_fecha){ const f=borrador[SPEC.campo_fecha]; const antes=st.entradas.length;
+      st.entradas=st.entradas.filter(e=>e[SPEC.campo_fecha]!==f); sustituida=st.entradas.length<antes; }
     st.entradas.unshift(Object.assign({_creada:new Date().toISOString()}, borrador));
-    borrador={}; pintarForm(); avisar("Entrada guardada.");
+    borrador={}; pintarForm(); avisar(sustituida?"Entrada guardada. Sustituye a la que había con esa fecha.":"Entrada guardada.");
   } else if(manual) avisar("Guardado.");
   try{ localStorage.setItem(KEY, JSON.stringify(st)); }catch(e){}
   pintarLista(); enviarProgreso();
@@ -175,8 +180,19 @@ function metricas(){
   (SPEC.metricas_extra||[]).forEach(x=>{ try{ m[x.id]=calc(x,filas,m); }catch(e){} });
   return m;
 }
-function calc(x,filas,m){ // tipos: proporcion_si, eficiencia_sueno
-  if(x.tipo==="proporcion_si"){ const v=filas.map(r=>r[x.campo]).filter(v=>v===true||v===false); return v.length?Math.round(v.filter(Boolean).length/v.length*100):null; }
+function calc(x,filas,m){ // tipos: proporcion_si, cuenta_fechas, eficiencia_sueno
+  // Filtro opcional «solo_si» {campo, valores}: solo cuentan las filas cuyo campo tiene uno de esos valores.
+  // Con «por_fecha», una fila por fecha (la más reciente). Se exponen numerador, denominador y sin respuesta.
+  const fechaDe=r=>(SPEC.campo_fecha&&r[SPEC.campo_fecha])||String(r._creada||"").slice(0,10);
+  const base=()=>{ let fs=filas; if(x.por_fecha){ const u={}; fs.forEach(r=>{const f=fechaDe(r); if(!(f in u)) u[f]=r;}); fs=Object.values(u); }
+    if(x.solo_si) fs=fs.filter(r=>(x.solo_si.valores||[]).includes(r[x.solo_si.campo])); return fs; };
+  if(x.tipo==="cuenta_fechas"){ return base().length; }
+  if(x.tipo==="proporcion_si"){
+    if(!x.solo_si&&!x.por_fecha){ const v=filas.map(r=>r[x.campo]).filter(v=>v===true||v===false); return v.length?Math.round(v.filter(Boolean).length/v.length*100):null; }
+    const fs=base(); const v=fs.map(r=>r[x.campo]).filter(v=>v===true||v===false); const si=v.filter(Boolean).length;
+    if(m){ m[x.id+"_si"]=si; m[x.id+"_validos"]=v.length; m[x.id+"_sin_respuesta"]=fs.length-v.length;
+      m[x.id+"_texto"]=si+" de "+v.length+(fs.length-v.length?" ("+(fs.length-v.length)+" sin respuesta)":""); }
+    return v.length?Math.round(si/v.length*100):null; }
   if(x.tipo==="eficiencia_sueno"){
     // Solo noches completas y coherentes (los campos vacíos no cuentan como cero), una entrada por noche
     // (la más reciente), las últimas 7 noches; eficiencia = sueño total / tiempo total en cama. Mínimo 4 noches.
@@ -185,10 +201,13 @@ function calc(x,filas,m){ // tipos: proporcion_si, eficiencia_sueno
     const validas=filas.map(r=>({f:fecha(r),c:num(r.minutos_en_cama),d:num(r.minutos_dormido)}))
       .filter(o=>isFinite(o.c)&&isFinite(o.d)&&o.c>0&&o.c<=1440&&o.d>=0&&o.d<=o.c);
     const porNoche={}; validas.forEach(o=>{ if(!(o.f in porNoche)) porNoche[o.f]=o; });
-    const noches=Object.values(porNoche).sort((a,b)=>a.f<b.f?1:a.f>b.f?-1:0).slice(0,7);
+    let noches=Object.values(porNoche).sort((a,b)=>a.f<b.f?1:a.f>b.f?-1:0);
+    if(noches.length){ const fin=new Date(noches[0].f+"T12:00:00"); const ini=new Date(fin); ini.setDate(ini.getDate()-6);
+      const iniS=ini.toISOString().slice(0,10); if(!isNaN(fin)) noches=noches.filter(o=>o.f>=iniS); }
+    noches=noches.slice(0,7);
     if(m){ m.eficiencia_noches_validas=noches.length; m.eficiencia_noches_descartadas=filas.length-validas.length;
       if(noches.length){ m.eficiencia_periodo=noches[noches.length-1].f+" a "+noches[0].f; } }
-    if(noches.length<4){ if(m) m.eficiencia_estado="datos insuficientes (menos de 4 noches completas)"; return null; }
+    if(noches.length<4){ if(m) m.eficiencia_estado="datos insuficientes (menos de 4 noches completas en los 7 días que terminan en la última noche registrada)"; return null; }
     const d=noches.reduce((a,o)=>a+o.d,0), c=noches.reduce((a,o)=>a+o.c,0);
     return Math.round(d/c*100);
   }
@@ -198,7 +217,7 @@ function etiquetaValor(c,v){ if(v===true) return "sí"; if(v===false) return "no
 function resumen(){
   const m=metricas(); const out=[SPEC.titulo+"."];
   if(ENTRADAS) out.push(st.entradas.length+" entradas"+(m.dias_registrados!=null?" en "+m.dias_registrados+" días":"")+".");
-  Object.keys(m).filter(k=>/_media$|^pct_|^eficiencia/.test(k)&&m[k]!=null).forEach(k=>out.push(k.replace(/_/g," ")+": "+m[k]+"."));
+  Object.keys(m).filter(k=>/_media$|^pct_|^eficiencia|^dias_con_/.test(k)&&!/^pct_.*_(si|validos|sin_respuesta)$/.test(k)&&m[k]!=null).forEach(k=>out.push(k.replace(/_/g," ")+": "+m[k]+"."));
   if(m.riesgo_marcado) out.push("ATENCIÓN: hay al menos un registro con dato de riesgo; revisar al empezar la sesión.");
   const filas=ENTRADAS?st.entradas.slice(0,3):[st.ficha];
   filas.forEach(r=>{ const t=SPEC.campos.filter(c=>r[c.id]!==""&&r[c.id]!=null&&!(Array.isArray(r[c.id])&&!r[c.id].length)).map(c=>c.etiqueta+": "+etiquetaValor(c,r[c.id])).join(" · "); if(t) out.push("— "+t); });

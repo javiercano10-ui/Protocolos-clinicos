@@ -19,7 +19,12 @@ Cuando alguien que quieres te pregunta una y otra vez si está bien, lo natural 
 
 ## Lo que no cambia
 
-Si aparece una señal que acordamos llevar al médico, o algo grave (pérdida brusca de fuerza, del habla o de la visión, dolor intenso en el pecho, mucha dificultad para respirar, pérdida de conciencia), se actúa como siempre: médico o **112**. Reducir la reafirmación no es dejar de cuidar.
+Hay dos casos distintos:
+
+- **Algo grave** (pérdida brusca de fuerza, del habla o de la visión, dolor intenso en el pecho, mucha dificultad para respirar, pérdida de conciencia): **112 ahora, sin esperar** y sin consultarlo antes con nadie.
+- **Una señal que acordamos llevar al médico:** se pide cita o se consulta, como está pactado.
+
+Reducir la reafirmación no es dejar de cuidar.
 
 ## Cuidarse también
 

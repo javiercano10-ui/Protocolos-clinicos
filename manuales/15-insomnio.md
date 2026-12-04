@@ -102,7 +102,7 @@ Preocupación nocturna (M-PREOC) remite al módulo de rumiación; depresión (M-
 
 ## 6. Seguridad y coordinación, con ejemplos
 
-- **Adormilarse al volante.** Un paciente marca en el diario que se adormiló conduciendo. El aviso le indica dejar de conducir, no acortar más su horario, ampliar media hora o pausar según lo acordado, y pedir valoración antes de la siguiente sesión si se repite. En la sesión se revisa; si persiste, se pasa a compresión o ACT-I.
+- **Adormilarse al volante.** Un paciente marca en el diario que se adormiló conduciendo. El aviso le indica dejar de conducir, no acortar más su horario, ampliar media hora o pausar según lo acordado, y pedir valoración antes de la siguiente sesión desde ese primer episodio, sin esperar a que se repita (su médico si la cita no puede adelantarse). En la sesión se revisa; si persiste, se pasa a compresión o ACT-I.
 - **Viraje en bipolar.** Un paciente con trastorno bipolar no hace restricción estándar: regularidad, compresión muy suave y coordinación con psiquiatría. Si duerme menos sin cansancio, habla más rápido o tiene muchos planes, se avisa a psiquiatría.
 - **Hipnóticos.** No se retiran desde la consulta. Carta al médico (modelo breve): «Atiendo a [paciente] con TCC para el insomnio, con su permiso para escribirle. Cuando el horario de sueño esté estable, nos ayudaría que valorase una reducción gradual de [fármaco], con la pauta que considere. Seguiremos registrando las noches en su diario».
 - **Otro trastorno del sueño.** Ronquido con pausas, piernas inquietas, somnolencia con cataplejía o conductas durante el sueño: médico de familia o unidad de sueño antes de restringir.

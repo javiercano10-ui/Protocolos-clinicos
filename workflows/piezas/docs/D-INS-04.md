@@ -17,4 +17,4 @@ Si llevas tres o más noches malas seguidas, sigue esta guía con más cuidado. 
 
 ## Si tienes mucho sueño de día
 
-No conduzcas ni hagas tareas peligrosas con sueño y no acortes tu horario. Si se repite o sigue, pide adelantar la cita o consulta a tu médico. Tu seguridad va primero.
+No conduzcas ni hagas tareas peligrosas con sueño y no acortes tu horario. Pide adelantar la cita desde la primera vez, sin esperar a que se repita; si no se puede adelantar, consulta a tu médico. En una emergencia, 112. Tu seguridad va primero.

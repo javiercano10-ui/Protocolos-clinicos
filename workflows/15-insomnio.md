@@ -35,7 +35,7 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 
 | Medida | Motivo | Uso |
 | --- | --- | --- |
-| ISI | Licencia de Mapi Research Trust para software comercial; gratis para el clínico individual (verificar) | Papel en C0, C1, C2 y refuerzos |
+| ISI | © Charles M. Morin, distribuido por Mapi Research Trust; gratuidad, tarifa y versión española autorizada sin verificar; permiso para papel y para digital por confirmar | Papel en C0, C1, C2 y refuerzos solo con el permiso correspondiente; sin él, entrevista y diario |
 | Epworth | Mapi, siempre con licencia | Papel solo con licencia; mientras tanto, ítems de somnolencia del diario |
 | AIS, PSQI, DBAS-16, PSAS, GSES, FIRST | PSQI con licencia comercial de Pittsburgh; el resto sin titular verificado | Papel, opcional, solo con permiso |
 | STOP-Bang | Licencia de University Health Network para software | Cribado con preguntas propias en sesión |

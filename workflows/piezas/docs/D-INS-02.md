@@ -20,7 +20,7 @@ Las primeras una o dos semanas es normal tener **más sueño de día** y algo de
 - Si te adormilas conduciendo o en una tarea de riesgo, o el sueño de día va a más:
   1. **Deja de conducir y de hacer tareas peligrosas** desde ese momento.
   2. **No acortes más tu horario.** Amplía tu tiempo en la cama media hora, o deja el horario en pausa, como hayamos acordado.
-  3. Márcalo en el diario y **no esperes a la próxima sesión** si se repite o sigue: pide adelantar la cita o consulta a tu médico.
+  3. Márcalo en el diario y **no esperes a la próxima sesión ni a que se repita:** pide adelantar la cita desde la primera vez; si no se puede adelantar, consulta a tu médico.
   4. Si hay un accidente o una emergencia: **112**.
 - Este portal no lo revisa nadie entre sesiones.
 - Puedes parar cuando quieras. Si el horario te resulta imposible, lo hablamos y lo ajustamos.

@@ -212,7 +212,7 @@
     "dejar_de_inmediato_conducir_y_tareas_peligrosas",
     "no_seguir_estrechando",
     "ampliar_o_pausar_segun_lo_acordado",
-    "valoracion_antes_de_la_siguiente_sesion_si_aparece_o_persiste",
+    "valoracion_antes_de_la_siguiente_sesion_desde_que_aparece_sin_esperar_otro_episodio",
     "112_emergencia"
    ],
    "tambien_en_reentrada": true,
@@ -319,11 +319,12 @@
   "solo_se_pauta_en_sesion": true,
   "wearables": "no_necesarios_diario_manda",
   "eficiencia_semanal": {
-   "calculo": "tts_total/tiempo_en_cama_total_ultimas_7_noches_completas",
+   "calculo": "tts_total/tiempo_en_cama_total_noches_completas_de_los_7_dias_que_terminan_en_la_ultima_noche_apuntada",
    "minimo_noches": 4,
    "ausentes_no_cuentan_como_cero": true,
    "una_entrada_por_noche": "la_mas_reciente",
-   "coherencia": "dormido<=en_cama"
+   "coherencia": "dormido<=en_cama",
+   "antes_de_ajustar": "comprobar_fechas_fase_y_representatividad; si_no_son_de_la_semana_actual_calcular_a_mano_o_no_ajustar"
   }
  },
  "dosis": {
@@ -620,12 +621,12 @@
     ]
    },
    "revision": "segun_TEPT",
-   "evidencia": "foco_en_sueno_mas_efecto_EMDR_sin_ensayos_insomnio"
+   "evidencia": "foco_en_sueno_mas_efecto; sin_ensayo_verificado_de_EMDR_con_insomnio_como_objetivo"
   },
   {
    "id": "M-CIRC",
    "indicacion": "fase_retrasada_o_turnos",
-   "procedimiento": "regularidad_luz_manana_derivar_melatonina",
+   "procedimiento": "regularidad_luz_segun_el_caso_manana_en_fase_retrasada_individualizar_o_derivar_en_turnos_derivar_melatonina",
    "medida": {
     "id": [
      "diario"

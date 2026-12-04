@@ -4,7 +4,7 @@ Documento editable: https://claude.ai/artifact/9TfY3fL5FFPKweLQmz5gja
 
 ## 1. Para qué sirve y cómo leerlo
 
-Este manual explica el porqué y el cómo de cada técnica del [protocolo de trastorno de excoriación](https://claude.ai/artifact/2t4VAqhBdFyzVibPWhrA9k) (v1.1, con la auditoría #37 aplicada) y dice qué pieza del workflow 22 sale de cada una. El protocolo manda: si algo no coincide, vale el protocolo. No sustituye a la formación acreditada ni a la supervisión.
+Este manual explica el porqué y el cómo de cada técnica del [protocolo de trastorno de excoriación](https://claude.ai/artifact/2t4VAqhBdFyzVibPWhrA9k) (v1.1, con las auditorías #37 y #38 aplicadas) y dice qué pieza del workflow 22 sale de cada una. El protocolo manda: si algo no coincide, vale el protocolo. No sustituye a la formación acreditada ni a la supervisión.
 
 Los ensayos respaldan paquetes concretos, casi siempre frente a lista de espera. No demuestran la eficacia de este reparto local de fases, del cuidado de la piel como componente, de los módulos ni de los refuerzos. Buena parte del «cómo» se extrapola de la tricotilomanía, y el manual lo dice donde ocurre.
 
@@ -56,7 +56,7 @@ Horizonte de 8 a 12 sesiones de 50 a 60 minutos; los números no son cuotas. Los
 
 **Por qué puede funcionar.** Buena parte del rascado empieza sin que la persona lo note. Detectar las señales tempranas abre un hueco para hacer otra cosa. Es hipótesis: no hay estudios que lo aíslen.
 
-**Cómo se hace.** El paciente describe la cadena con detalle, desde que los dedos empiezan a buscar o se acerca al espejo. En sesión avisa cuando la mano va a la piel; al principio el terapeuta se lo señala, con permiso. Se buscan las situaciones de riesgo (baño, espejo, luz fuerte, pantalla, coche, cama). El registro de episodios es un apunte al día sobre el primer episodio, con «sin episodio» y «no lo recuerdo» separados. No se cuentan heridas.
+**Cómo se hace.** El paciente describe la cadena con detalle, desde que los dedos empiezan a buscar o se acerca al espejo. En sesión avisa cuando la mano va a la piel; al principio el terapeuta se lo señala, con permiso. Se buscan las situaciones de riesgo (baño, espejo, luz fuerte, pantalla, coche, cama). El registro de episodios es un apunte al día sobre el primer episodio, con «sin episodio» y «no lo recuerdo» separados; un segundo apunte con la misma fecha sustituye al primero. El resumen da «X de Y» días con impulso o rascado que responden a cada pregunta. No se cuentan heridas.
 
 **Piezas.** D-EXC-01, A-EXC-REG y, en paralelo, A-EXC-SEM.
 

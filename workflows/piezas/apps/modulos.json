@@ -441,7 +441,7 @@
     "subtitulo": "Rellénalo por la mañana, en dos minutos.",
     "modo": "entradas",
     "campo_fecha": "fecha",
-    "intro": "Cada mañana, apunta cómo fue la noche. Las cifras son aproximadas: no mires el reloj por la noche para rellenarlo.\n- **Minutos en la cama:** desde que te acostaste hasta que te levantaste.\n- **Minutos dormido:** tu estimación del sueño real (no puede ser mayor que los minutos en la cama).\n- Una entrada por noche. La eficiencia se calcula con las últimas 7 noches completas; con menos de 4, no se calcula.\n- Si de día tienes tanto sueño que te cuesta mantenerte despierto, **no conduzcas** y coméntalo en la próxima sesión: ajustaremos lo pautado.",
+    "intro": "Cada mañana, apunta cómo fue la noche. Las cifras son aproximadas: no mires el reloj por la noche para rellenarlo.\n- **Minutos en la cama:** desde que te acostaste hasta que te levantaste.\n- **Minutos dormido:** tu estimación del sueño real (no puede ser mayor que los minutos en la cama).\n- Una entrada por noche. La eficiencia se calcula con las noches completas de los 7 días que terminan en la última noche apuntada, y debajo verás de qué fechas sale; con menos de 4 noches, no se calcula.\n- Si de día te adormilas conduciendo o en una tarea peligrosa, o el sueño de día va a más: **deja de conducir y de hacer tareas peligrosas**, no acortes más tu horario, amplía o pausa lo pautado como acordamos y **pide adelantar la cita o consulta a tu médico desde la primera vez**, sin esperar a que se repita.",
     "campos": [
       {
         "id": "fecha",
@@ -543,8 +543,12 @@
     "mostrar": [
       {
         "metrica": "eficiencia_sueno",
-        "etiqueta": "Eficiencia del sueño",
+        "etiqueta": "Eficiencia del sueño (7 días hasta la última noche apuntada)",
         "sufijo": " %"
+      },
+      {
+        "metrica": "eficiencia_periodo",
+        "etiqueta": "Fechas de las noches del cálculo"
       },
       {
         "metrica": "minutos_dormirse_media",
@@ -564,7 +568,7 @@
       }
     ],
     "aviso_riesgo_titulo": "Tu seguridad va primero",
-    "aviso_riesgo": "- **Deja de conducir y de hacer tareas peligrosas** desde ya.\n- **No acortes más tu horario de sueño.** Amplía tu tiempo en la cama media hora, o deja el horario en pausa, como hayamos acordado.\n- **No esperes a la próxima sesión** si se repite o sigue: pide adelantar la cita o consulta a tu médico.\n- Si hay un accidente o una emergencia: **112**. Si piensas en hacerte daño: **024**.\nEste registro no lo revisa nadie entre sesiones."
+    "aviso_riesgo": "- **Deja de conducir y de hacer tareas peligrosas** desde ya.\n- **No acortes más tu horario de sueño.** Amplía tu tiempo en la cama media hora, o deja el horario en pausa, como hayamos acordado.\n- **No esperes a la próxima sesión ni a que se repita:** pide adelantar la cita desde hoy. Si no se puede adelantar, consulta a tu médico.\n- Si hay un accidente o una emergencia: **112**. Si piensas en hacerte daño: **024**.\nEste registro no lo revisa nadie entre sesiones."
   },
   "A-MOD-AC": {
     "titulo": "Responder como a un amigo",

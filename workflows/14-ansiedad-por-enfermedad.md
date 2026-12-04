@@ -37,7 +37,7 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 
 | Medida | Motivo | Uso |
 | --- | --- | --- |
-| SHAI-18 | Sin licencia pública; hace falta permiso escrito de los autores (original y versión española) para papel y para software | Papel en C0, C1, C2 y refuerzos, solo con permiso |
+| SHAI-18 | El suplemento original permite usarlo sin modificaciones; la cobertura de la traducción española y de su uso en software no está documentada | Fuera de Trazo hasta tener esa cobertura documentada; papel en C0, C1, C2 y refuerzos solo con ella |
 | Whiteley-7/8, CSS-12, SSD-12, SSS-8, HAPYS | Licencias sin verificar; «descarga libre» no es permiso para software comercial | Papel, opcional, solo con permiso |
 | WSAS | Copyright de Isaac Marks; permiso pendiente | Papel solo con permiso |
 | Lista propia de criterios | Diagnóstico en entrevista | Kit, en sesión |
