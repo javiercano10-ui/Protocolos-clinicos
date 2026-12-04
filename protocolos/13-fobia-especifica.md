@@ -69,7 +69,7 @@ Tres cosas separadas:
 | Gravedad, C0, C1, alta y seguimientos (si está habilitada) | Medida APA de gravedad de la fobia específica (10 ítems, últimos 7 días) | Un estudio en 67 adultos con síntomas autoinformados: α 0,93 y discriminación entre quienes cumplían y no cumplían el diagnóstico (2022); sin puntos de corte clínicos validados ni sensibilidad al cambio estudiada. Existe un estudio español de una versión modificada (últimos 6 meses, administración online, varias situaciones temidas) en 567 universitarios (Vidal-Arenas 2021), con limitaciones estructurales: dos facetas (ansiedad y evitación, fiabilidad en torno a 0,88 y 0,82) y funcionamiento diferencial por sexo en un ítem; los autores excluyen esta escala de su conclusión favorable. **No se ha verificado validación clínica española del formulario original de siete días** | La APA permite su reproducción por clínicos para sus pacientes y ciertos usos en el sistema propio, pero pide autorización para traducirla, modificarla o integrarla en una aplicación comercial | **Papel solo con una versión española autorizada identificada; acreditarla antes de administrarla en español.** Fuera de Trazo hasta documentar si su uso encaja en el uso propio permitido o en integración comercial. Si no está habilitada: BAT, objetivos y entrevista, sin paralizar la atención |
 | Específicos (opcionales) | Cuestionarios por tipo: FSQ o SPQ (arañas), cuestionarios de ansiedad dental, de vómito (EmetQ-13) o de sangre-inyección | Varían por tipo; versiones españolas y licencias sin verificar | Sin verificar | Papel solo con permiso |
 | Depresión y seguridad | PHQ-9 | C0 y si hay comorbilidad | Libre total | Global |
-| Proceso | Mi semana con el miedo (A-FOB-SEM) y registro de exposición (A-PAN-EXP) | Encuentros con el estímulo, evitaciones, miedo, desmayo | Propios | Privado (Trazo) |
+| Proceso | Mi semana con el miedo (A-FOB-SEM) y registro de exposición (A-FOB-EXP, pieza propia que distingue los apoyos que se mantienen de los que se retiran) | Encuentros con el estímulo, evitaciones, miedo, desmayo | Propios | Privado (Trazo) |
 
 Reglas de puntuación: las de cada instrumento, con versión, idioma y denominador registrados; lo ausente no es cero; instrumentos distintos no se empalman. Medida APA (instrucciones oficiales): ventana de 7 días; suma 0-40 y media 0-4; con 3 o más ítems sin responder no se calcula total; con 1 o 2, se prorratea (suma respondida × 10 / ítems respondidos), se redondea al entero más próximo y se divide entre 10 para la media. Se registran omisiones, prorrateo, versión, ventana y foco fóbico. Los anclajes descriptivos de la hoja no son puntos de corte españoles. Este perfil manda sobre el catálogo general.
 
@@ -151,7 +151,7 @@ Modelo de trabajo: la persona espera que, ante el estímulo, ocurra algo terribl
 
 ### Fase 2b · Varias sesiones (alternativa)
 
-- Mismos principios, en sesiones de 60-90 minutos, con autoexposición entre sesiones (A-PAN-EXP).
+- Mismos principios, en sesiones de 60-90 minutos, con autoexposición entre sesiones (D-FOB-EXP y A-FOB-EXP).
 - Para estímulos no disponibles en la consulta (volar, tormentas, conducir por un puente): pasos previos con vídeos o imaginación, y salida al estímulo real en cuanto sea posible. La realidad virtual no está disponible.
 
 ### Fase 3 · Mantenimiento y autoexposición (1-2 sesiones)

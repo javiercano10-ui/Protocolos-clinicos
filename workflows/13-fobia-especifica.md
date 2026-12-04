@@ -4,7 +4,7 @@ Versión 1 · Protocolo: `protocolos/13-fobia-especifica.md` · Archivo generado
 
 Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
 
-Reutiliza D-PAN-EXP y A-PAN-EXP. La sesión única prolongada se hace en consulta y no tiene pieza propia; lo importante va después (D-FOB-03). Menos es más: una tarea nueva por semana más el registro; la tensión aplicada es de seguridad y no cuenta en el límite. M-MED es coordinación en sesión, sin pieza.
+La autoexposición usa piezas propias (D-FOB-EXP y A-FOB-EXP), que distinguen los apoyos que se mantienen (tensión aplicada indicada, protección física, medicación prescrita) de las neutralizaciones que se retiran por acuerdo. La sesión única prolongada se hace en consulta y no tiene pieza propia; lo importante va después (D-FOB-03). Menos es más: una tarea nueva por semana más el registro; la tensión aplicada es de seguridad y no cuenta en el límite. M-MED es coordinación en sesión, sin pieza.
 
 ## Workflow único: «Protocolo · Fobia específica»
 
@@ -14,8 +14,8 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 | --- | --- | --- |
 | Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9; Antes de empezar: tu historia en breve (A-COM-07) |
 | Fase 1 · Entender la fobia | Secuencia principal (al completar el anterior) | Qué es una fobia y cómo se trata (D-FOB-01) |
-| Fase 2 · Exposición por sesiones | Secuencia principal (al completar el anterior) | Exposición: aprender que lo temido no pasa (D-PAN-EXP); Registro de exposición (A-PAN-EXP); Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7 |
-| Fase 3 · Después de la sesión larga | Secuencia principal (al completar el anterior) | Después de la sesión de exposición: cómo no perder lo ganado (D-FOB-03); Registro de exposición (A-PAN-EXP); Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Registro de exposición (A-PAN-EXP) +7; Mi plan para no perder lo ganado (A-FOB-PREV) +7 |
+| Fase 2 · Exposición por sesiones | Secuencia principal (al completar el anterior) | Practicar por tu cuenta: acercarte a lo que temes (D-FOB-EXP); Registro de exposición (A-FOB-EXP); Registro de exposición (A-FOB-EXP) +7; Registro de exposición (A-FOB-EXP) +7; Registro de exposición (A-FOB-EXP) +7; Registro de exposición (A-FOB-EXP) +7 |
+| Fase 3 · Después de la sesión larga | Secuencia principal (al completar el anterior) | Después de la sesión de exposición: cómo no perder lo ganado (D-FOB-03); Registro de exposición (A-FOB-EXP); Registro de exposición (A-FOB-EXP) +7; Registro de exposición (A-FOB-EXP) +7; Registro de exposición (A-FOB-EXP) +7; Mi plan para no perder lo ganado (A-FOB-PREV) +7 |
 | Seguimiento 6 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); Mi semana con el miedo (A-FOB-SEM) +30; Revisión de mis señales de aviso (A-COM-05); Mi semana con el miedo (A-FOB-SEM) +150; Revisión de mis señales de aviso (A-COM-05) |
 | Mi semana con el miedo (12 semanas) | En paralelo, por tiempo (empieza con la primera fase) | Mi semana con el miedo (A-FOB-SEM); Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7; Mi semana con el miedo (A-FOB-SEM) +7 |
 | M-TA · Tensión aplicada | Módulo: llega apagado; se activa por paciente | Tensión aplicada: para no desmayarte con la sangre o las agujas (D-FOB-02); Práctica de tensión aplicada (A-FOB-TA); Práctica de tensión aplicada (A-FOB-TA) +7; Práctica de tensión aplicada (A-FOB-TA) +7 |
@@ -44,8 +44,8 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 | A-COM-07 | Antes de empezar: tu historia en breve | App (ficha) | motivo, desde_cuando, que_cambio, como_afecta, tratamientos_previos, medicacion, salud_fisica, consumo, convivencia, apoyos, que_espero |
 | A-FOB-SEM | Mi semana con el miedo | App (entradas) | fecha, me_acerque, evite, lo_mas_cerca, miedo, seguridad, desmayo |
 | D-FOB-01 | Qué es una fobia y cómo se trata | Documento | — |
-| D-PAN-EXP | Exposición: aprender que lo temido no pasa | Documento | — |
-| A-PAN-EXP | Registro de exposición | App (entradas) | fecha, ejercicio, tipo, disposicion, prediccion, probabilidad, duracion_min, seguridad_usada, cual, que_paso, probabilidad_despues, aprendizaje |
+| D-FOB-EXP | Practicar por tu cuenta: acercarte a lo que temes | Documento | — |
+| A-FOB-EXP | Registro de exposición | App (entradas) | fecha, paso, prediccion, probabilidad, duracion_min, apoyos, apoyo_funcion, que_paso, probabilidad_despues, aprendizaje |
 | D-FOB-03 | Después de la sesión de exposición: cómo no perder lo ganado | Documento | — |
 | A-FOB-PREV | Mi plan para no perder lo ganado | App (ficha) | lo_conseguido, lo_aprendido, practica, proximo, si_vuelve, como_volver |
 | D-COM-04 | Tu seguimiento: qué recibirás y cuándo | Documento | — |

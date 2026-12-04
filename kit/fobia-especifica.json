@@ -396,7 +396,7 @@
   "proceso": {
    "id": [
     "A-FOB-SEM",
-    "A-PAN-EXP",
+    "A-FOB-EXP",
     "A-FOB-TA"
    ]
   },
@@ -495,8 +495,10 @@
  "regla_inicio_modulos": {
   "excepciones_desde_inicio": [
    "M-TA_si_desmayo",
-   "M-MED"
+   "M-MED",
+   "M-EMDR_si_es_eleccion_inicial_informada"
   ],
+  "M-EMDR_adjunto": "tras_revisar_dosis_fidelidad_diseno_de_la_exposicion",
   "resto": "tras_revisar_dosis_fidelidad_diseno"
  },
  "max_modulos_activos": {

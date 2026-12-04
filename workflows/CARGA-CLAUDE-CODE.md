@@ -1,6 +1,6 @@
 # Carga en Trazo (instrucciones para Claude Code)
 
-> **Actualización del 3 de diciembre de 2026:** Javier ha decidido cargar todos los tests como tests privados de su cuenta, solo para su uso clínico propio. Donde este documento dice que un test no se carga por su licencia, manda el procedimiento de `CARGA-TRAZO-PASO-A-PASO.md`.
+> **Actualización del 3 de diciembre de 2026:** Javier ha decidido cargar todos los tests como tests privados de su cuenta, solo para su uso clínico propio. Donde este documento dice que un test no se carga por su licencia, manda el procedimiento de `CARGA-TRAZO-PASO-A-PASO.md`, que conserva las condiciones específicas de cada ficha (por ejemplo, versión española autorizada identificada para las medidas de la APA).
 
 Encargo de Javier: cargar en **su cuenta** de Trazo los workflows de los protocolos y los tests que puede usar como clínico. Los tests libres del todo van a la biblioteca común de todos los usuarios. Los workflows son para su uso clínico propio: **no se publican ni se venden** como parte de Trazo.
 

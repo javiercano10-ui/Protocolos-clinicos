@@ -4,7 +4,7 @@
  "destino": "cuenta_privada_javier_publicado_false",
  "nombre": "Fobia específica",
  "protocolo_ref": "protocolos/13-fobia-especifica.md",
- "notas": "Reutiliza D-PAN-EXP y A-PAN-EXP. La sesión única prolongada se hace en consulta y no tiene pieza propia; lo importante va después (D-FOB-03). Menos es más: una tarea nueva por semana más el registro; la tensión aplicada es de seguridad y no cuenta en el límite. M-MED es coordinación en sesión, sin pieza.",
+ "notas": "La autoexposición usa piezas propias (D-FOB-EXP y A-FOB-EXP), que distinguen los apoyos que se mantienen (tensión aplicada indicada, protección física, medicación prescrita) de las neutralizaciones que se retiran por acuerdo. La sesión única prolongada se hace en consulta y no tiene pieza propia; lo importante va después (D-FOB-03). Menos es más: una tarea nueva por semana más el registro; la tensión aplicada es de seguridad y no cuenta en el límite. M-MED es coordinación en sesión, sin pieza.",
  "workflows_trazo": [
   {
    "nombre": "FOB · 0 · Inicio",
@@ -131,37 +131,37 @@
     {
      "tipo": "documento",
      "delay_dias": 0,
-     "pieza": "D-PAN-EXP",
-     "titulo": "Exposición: aprender que lo temido no pasa"
+     "pieza": "D-FOB-EXP",
+     "titulo": "Practicar por tu cuenta: acercarte a lo que temes"
     },
     {
      "tipo": "app",
      "delay_dias": 0,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     },
     {
      "tipo": "app",
      "delay_dias": 7,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     },
     {
      "tipo": "app",
      "delay_dias": 7,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     },
     {
      "tipo": "app",
      "delay_dias": 7,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     },
     {
      "tipo": "app",
      "delay_dias": 7,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     }
    ]
@@ -180,25 +180,25 @@
     {
      "tipo": "app",
      "delay_dias": 0,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     },
     {
      "tipo": "app",
      "delay_dias": 7,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     },
     {
      "tipo": "app",
      "delay_dias": 7,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     },
     {
      "tipo": "app",
      "delay_dias": 7,
-     "pieza": "A-PAN-EXP",
+     "pieza": "A-FOB-EXP",
      "titulo": "Registro de exposición"
     },
     {
@@ -279,7 +279,7 @@
   },
   {
    "nombre": "FOB · M-EMDR · Recuerdo de origen",
-   "descripcion": "Fobia que empezó con un suceso concreto cuyo recuerdo sigue activo. Siempre seguido de exposición in vivo.",
+   "descripcion": "Recuerdo de origen que sigue activo. Puede ser elección inicial informada (menor respaldo) o adjunto tras revisar la dosis de exposición. Después se propone, con consentimiento renovado, una comprobación real con el estímulo; si la rechaza, se revisan las alternativas. No es obligatoria.",
    "cuando_asignar": "al_activar_M-EMDR",
    "pasos": [
     {
@@ -344,7 +344,7 @@
   {
    "id": "experimento",
    "tipo": "app",
-   "pieza": "A-PAN-EXP",
+   "pieza": "A-FOB-EXP",
    "descripcion": "Registro de exposición suelto para la autoexposición."
   }
  ],

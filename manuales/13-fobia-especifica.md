@@ -24,8 +24,8 @@ Una fobia específica es un miedo intenso, persistente y desproporcionado a un o
 | --- | --- | --- | --- |
 | 1. Evaluación y preparación | Medir y planificar | Entrevista, historia de desmayos, BAT, jerarquía, predicciones, logística | D-FOB-01; A-FOB-SEM |
 | 2a. Sesión única (hasta 3 h) | Recorrer la jerarquía | Modelado participante, experimentos | — (en consulta) |
-| 2b. Varias sesiones | Lo mismo, repartido | Exposición y autoexposición | D-PAN-EXP; A-PAN-EXP |
-| 3. Mantenimiento | Generalizar | Autoexposición en contextos distintos; plan | D-FOB-03; A-PAN-EXP; A-FOB-PREV |
+| 2b. Varias sesiones | Lo mismo, repartido | Exposición y autoexposición | D-FOB-EXP; A-FOB-EXP |
+| 3. Mantenimiento | Generalizar | Autoexposición en contextos distintos; plan | D-FOB-03; A-FOB-EXP; A-FOB-PREV |
 
 ## 4. Fichas de técnicas
 
@@ -44,7 +44,7 @@ Una fobia específica es un miedo intenso, persistente y desproporcionado a un o
 - «Antes de tocar el tarro, ¿qué crees que hará la araña?»
 - «Has aguantado la mirada en la jeringuilla un minuto. ¿Qué dice eso de que te ibas a desmayar?»
 
-**Pieza.** D-FOB-01 y, después, A-PAN-EXP.
+**Pieza.** D-FOB-01 y, después, D-FOB-EXP y A-FOB-EXP.
 
 **Errores.** Subir de paso cuando baja el miedo en lugar de cuando se contrasta la expectativa; dejar neutralizaciones sutiles (mirar de reojo, distraerse); retirar apoyos necesarios (tensión aplicada indicada, protección física, medicación pautada) o no contar como logrado un paso hecho con ellos; exponer a un peligro real.
 

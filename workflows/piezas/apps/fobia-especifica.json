@@ -8,19 +8,84 @@
   "aviso_riesgo": "- Si te has desmayado y te has golpeado la cabeza, te cuesta despertar del todo o notas dolor en el pecho: **112** o urgencias ahora.\n- Si fue un desmayo breve sin golpe: **avisa a tu médico** y cuéntamelo en la próxima sesión.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
   "intro": "Piensa en tu semana y en aquello a lo que tienes miedo. Nos sirve para ver juntos cómo cambia; no es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
   "campos": [
-   {"id": "fecha", "etiqueta": "Semana del", "tipo": "fecha"},
-   {"id": "me_acerque", "etiqueta": "Veces que me acerqué a lo que temo a propósito", "corta": "Me acerqué", "tipo": "numero", "min": 0},
-   {"id": "evite", "etiqueta": "Veces que lo evité o me fui", "corta": "Evité", "tipo": "numero", "min": 0},
-   {"id": "lo_mas_cerca", "etiqueta": "Lo más cerca que llegué", "corta": "Lo más cerca", "tipo": "texto"},
-   {"id": "miedo", "etiqueta": "Miedo en el peor momento", "corta": "Miedo", "tipo": "escala", "min": 0, "max": 10},
-   {"id": "seguridad", "etiqueta": "¿Usé alguna de las protecciones que acordamos ir dejando (no mirar, distraerme, ir acompañado sin necesidad…)? La tensión aplicada, las protecciones físicas y la medicación pautada no cuentan.", "corta": "Protecciones", "tipo": "si_no"},
-   {"id": "desmayo", "etiqueta": "¿Me he desmayado o casi desmayado esta semana?", "corta": "Desmayo", "tipo": "opcion", "opciones": ["No", "Casi me desmayo", "Me desmayé sin golpearme", "Me desmayé y me golpeé"], "riesgo": {"opciones": ["Me desmayé sin golpearme", "Me desmayé y me golpeé"]}}
+   {
+    "id": "fecha",
+    "etiqueta": "Semana del",
+    "tipo": "fecha"
+   },
+   {
+    "id": "me_acerque",
+    "etiqueta": "Veces que me acerqué a lo que temo a propósito",
+    "corta": "Me acerqué",
+    "tipo": "numero",
+    "min": 0
+   },
+   {
+    "id": "evite",
+    "etiqueta": "Veces que lo evité o me fui",
+    "corta": "Evité",
+    "tipo": "numero",
+    "min": 0
+   },
+   {
+    "id": "lo_mas_cerca",
+    "etiqueta": "Lo más cerca que llegué",
+    "corta": "Lo más cerca",
+    "tipo": "texto"
+   },
+   {
+    "id": "miedo",
+    "etiqueta": "Miedo en el peor momento",
+    "corta": "Miedo",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "seguridad",
+    "etiqueta": "¿Usé alguna de las protecciones que acordamos ir dejando (no mirar, distraerme, ir acompañado sin necesidad…)? La tensión aplicada, las protecciones físicas y la medicación pautada no cuentan.",
+    "corta": "Protecciones",
+    "tipo": "si_no"
+   },
+   {
+    "id": "desmayo",
+    "etiqueta": "¿Me he desmayado o casi desmayado esta semana?",
+    "corta": "Desmayo",
+    "tipo": "opcion",
+    "opciones": [
+     "No",
+     "Casi me desmayo",
+     "Me desmayé sin golpearme",
+     "Me desmayé y me golpeé"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Me desmayé sin golpearme",
+      "Me desmayé y me golpeé"
+     ]
+    }
+   }
   ],
-  "metricas_extra": [{"id": "pct_protecciones", "tipo": "proporcion_si", "campo": "seguridad"}],
+  "metricas_extra": [
+   {
+    "id": "pct_protecciones",
+    "tipo": "proporcion_si",
+    "campo": "seguridad"
+   }
+  ],
   "mostrar": [
-   {"metrica": "entradas", "etiqueta": "Semanas registradas"},
-   {"metrica": "me_acerque_media", "etiqueta": "Veces que me acerqué por semana"},
-   {"metrica": "evite_media", "etiqueta": "Veces que evité por semana"}
+   {
+    "metrica": "entradas",
+    "etiqueta": "Semanas registradas"
+   },
+   {
+    "metrica": "me_acerque_media",
+    "etiqueta": "Veces que me acerqué por semana"
+   },
+   {
+    "metrica": "evite_media",
+    "etiqueta": "Veces que evité por semana"
+   }
   ]
  },
  "A-FOB-TA": {
@@ -30,15 +95,51 @@
   "campo_fecha": "fecha",
   "intro": "Practica cada día como te enseñé: tensa brazos, piernas y tronco unos 10-15 segundos, hasta notar calor en la cara, y suelta sin relajarte del todo. Repite varias veces. Puede ayudarte a no desmayarte, aunque no lo garantiza: si el mareo va a más pese a tensar, para y túmbate si puedes. Si tienes un problema de corazón o tensión alta, pregúntalo antes a tu médico.",
   "campos": [
-   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
-   {"id": "repeticiones", "etiqueta": "Repeticiones", "tipo": "numero", "min": 0},
-   {"id": "donde", "etiqueta": "Dónde la practiqué", "corta": "Dónde", "tipo": "opcion", "opciones": ["En casa, sin nada delante", "Mirando fotos o vídeos", "Ante algo real (análisis, herida, aguja)"]},
-   {"id": "mareo", "etiqueta": "Mareo máximo", "corta": "Mareo", "tipo": "escala", "min": 0, "max": 10},
-   {"id": "nota", "etiqueta": "Qué noté", "tipo": "texto"}
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "repeticiones",
+    "etiqueta": "Repeticiones",
+    "tipo": "numero",
+    "min": 0
+   },
+   {
+    "id": "donde",
+    "etiqueta": "Dónde la practiqué",
+    "corta": "Dónde",
+    "tipo": "opcion",
+    "opciones": [
+     "En casa, sin nada delante",
+     "Mirando fotos o vídeos",
+     "Ante algo real (análisis, herida, aguja)"
+    ]
+   },
+   {
+    "id": "mareo",
+    "etiqueta": "Mareo máximo",
+    "corta": "Mareo",
+    "tipo": "escala",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "nota",
+    "etiqueta": "Qué noté",
+    "tipo": "texto"
+   }
   ],
   "mostrar": [
-   {"metrica": "dias_registrados", "etiqueta": "Días de práctica"},
-   {"metrica": "mareo_media", "etiqueta": "Mareo medio"}
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Días de práctica"
+   },
+   {
+    "metrica": "mareo_media",
+    "etiqueta": "Mareo medio"
+   }
   ]
  },
  "A-FOB-PREV": {
@@ -47,12 +148,124 @@
   "modo": "ficha",
   "intro": "Después de un tiempo sin contacto, el miedo puede volver un poco. Es normal y no significa empezar de cero. Este plan te ayuda a seguir practicando.",
   "campos": [
-   {"id": "lo_conseguido", "etiqueta": "Lo que he conseguido", "tipo": "texto_largo"},
-   {"id": "lo_aprendido", "etiqueta": "Lo que he aprendido sobre mi miedo", "tipo": "texto_largo"},
-   {"id": "practica", "etiqueta": "Cómo seguiré practicando (qué, cada cuánto, en qué sitios distintos)", "tipo": "texto_largo"},
-   {"id": "proximo", "etiqueta": "Mi próximo objetivo (vacuna, dentista, vuelo, excursión…)", "tipo": "texto_largo"},
-   {"id": "si_vuelve", "etiqueta": "Qué haré si vuelve el miedo", "tipo": "texto_largo"},
-   {"id": "como_volver", "etiqueta": "Cuándo pediré una sesión de refuerzo", "tipo": "texto_largo"}
+   {
+    "id": "lo_conseguido",
+    "etiqueta": "Lo que he conseguido",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "lo_aprendido",
+    "etiqueta": "Lo que he aprendido sobre mi miedo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "practica",
+    "etiqueta": "Cómo seguiré practicando (qué, cada cuánto, en qué sitios distintos)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "proximo",
+    "etiqueta": "Mi próximo objetivo (vacuna, dentista, vuelo, excursión…)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "si_vuelve",
+    "etiqueta": "Qué haré si vuelve el miedo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "como_volver",
+    "etiqueta": "Cuándo pediré una sesión de refuerzo",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-FOB-EXP": {
+  "titulo": "Registro de exposición",
+  "subtitulo": "Predicción, práctica y lo que aprendes.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Antes de cada práctica, escribe qué temes que pase y cuánto te lo crees. Haz el paso que acordamos, el tiempo acordado. Después apunta qué pasó de verdad. Lo que cuenta es lo que aprendes, no que el miedo baje.\n- Mantén los apoyos que acordamos mantener: la tensión aplicada si te la indiqué, las protecciones físicas y tu medicación recetada. Un paso hecho con ellos cuenta.\n- Si con sangre, agujas o heridas el mareo aumenta pese a tensar, para y túmbate.\n- Puedes parar cuando quieras.\n- Este registro no lo revisa nadie entre sesiones.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Qué hice (estímulo o situación)",
+    "corta": "Paso",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "prediccion",
+    "etiqueta": "¿Qué temo que pase?",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "probabilidad",
+    "etiqueta": "Probabilidad que le doy",
+    "tipo": "escala",
+    "min": 0,
+    "max": 100,
+    "paso": 10
+   },
+   {
+    "id": "duracion_min",
+    "etiqueta": "Minutos de práctica",
+    "tipo": "numero",
+    "min": 0
+   },
+   {
+    "id": "apoyos",
+    "etiqueta": "Apoyos que usé",
+    "corta": "Apoyos",
+    "tipo": "opcion",
+    "opciones": [
+     "Ninguno",
+     "Solo los que acordamos mantener",
+     "Alguno de los que estamos quitando"
+    ]
+   },
+   {
+    "id": "apoyo_funcion",
+    "etiqueta": "Cuál fue y para qué me sirvió",
+    "tipo": "texto"
+   },
+   {
+    "id": "que_paso",
+    "etiqueta": "¿Qué pasó de verdad?",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "probabilidad_despues",
+    "etiqueta": "Probabilidad que le doy ahora",
+    "tipo": "escala",
+    "min": 0,
+    "max": 100,
+    "paso": 10
+   },
+   {
+    "id": "aprendizaje",
+    "etiqueta": "¿Qué aprendo?",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Prácticas"
+   },
+   {
+    "metrica": "probabilidad_media",
+    "etiqueta": "Probabilidad antes"
+   },
+   {
+    "metrica": "probabilidad_despues_media",
+    "etiqueta": "Probabilidad después"
+   }
   ]
  }
 }
