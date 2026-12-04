@@ -6,12 +6,20 @@
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No te quedes a solas con esto",
   "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa siempre en los últimos siete días y calcula el tiempo de la misma manera cada semana. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. No hace falta contar pelos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Si tragas pelo y notas dolor o un bulto en el estómago, vómitos, que te llenas enseguida o que pierdes peso: médico el mismo día. Con dolor fuerte o vómitos que no paran: urgencias.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. No hace falta contar pelos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Si tragas pelo y notas dolor o un bulto en el estómago, vómitos, que te llenas enseguida o que pierdes peso: médico el mismo día. Con dolor fuerte o vómitos que no paran: urgencias.\n- Este registro no lo revisa nadie entre sesiones.",
   "campos": [
    {
     "id": "fecha",
-    "etiqueta": "Semana del",
+    "etiqueta": "Semana que termina el",
     "tipo": "fecha"
+   },
+   {
+    "id": "conocidos",
+    "etiqueta": "De cuántos de estos siete días me acuerdo bien",
+    "corta": "Días con dato",
+    "tipo": "escala",
+    "min": 0,
+    "max": 7
    },
    {
     "id": "dias",
@@ -48,7 +56,7 @@
    },
    {
     "id": "respuesta",
-    "etiqueta": "He usado la otra respuesta cuando llegaba la señal o el impulso",
+    "etiqueta": "Con qué frecuencia he usado la otra respuesta cuando llegaba la señal o el impulso",
     "corta": "Otra respuesta",
     "tipo": "opcion",
     "opciones": [
@@ -67,9 +75,11 @@
    },
    {
     "id": "tragar",
-    "etiqueta": "¿He tragado pelo?",
-    "corta": "Tragar",
-    "tipo": "si_no"
+    "etiqueta": "Días de esta semana en que he tragado pelo",
+    "corta": "Días tragando",
+    "tipo": "escala",
+    "min": 0,
+    "max": 7
    },
    {
     "id": "heridas",
@@ -100,38 +110,35 @@
     }
    }
   ],
-  "metricas_extra": [
-   {
-    "id": "pct_tragar",
-    "tipo": "proporcion_si",
-    "campo": "tragar"
-   }
-  ],
   "mostrar": [
    {
     "metrica": "entradas",
-    "etiqueta": "Semanas registradas"
+    "etiqueta": "Semanas con respuesta"
+   },
+   {
+    "metrica": "conocidos_media",
+    "etiqueta": "Días con dato por semana (media)"
    },
    {
     "metrica": "dias_media",
-    "etiqueta": "Días con arrancado (media)"
+    "etiqueta": "Días con arrancado por semana (media)"
    },
    {
     "metrica": "impulso_media",
     "etiqueta": "Impulso (media)"
    },
    {
-    "metrica": "pct_tragar",
-    "etiqueta": "Semanas con pelo tragado"
+    "metrica": "tragar_media",
+    "etiqueta": "Días tragando pelo por semana (media de las semanas con respuesta)"
    }
   ]
  },
  "A-TRI-REG": {
   "titulo": "Registro de episodios",
-  "subtitulo": "Un apunte por episodio, o uno al final del día.",
+  "subtitulo": "Un apunte al final de cada día.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Apunta los episodios que puedas, también los que has conseguido parar. No hace falta contar pelos. Lo que más nos sirve es dónde estabas, qué notaste justo antes y qué hiciste. Si un día no apuntas, no pasa nada: sigue al siguiente.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Un apunte por día, al final del día, también los días sin arrancado o en que conseguiste parar. Si hubo varios episodios, piensa en el más importante. No hace falta contar pelos. Si un día no apuntas, no pasa nada: sigue al siguiente. Los porcentajes de abajo se refieren a los días que has apuntado, no a todos los episodios.\n- Este registro no lo revisa nadie entre sesiones.",
   "campos": [
    {
     "id": "fecha",
@@ -139,11 +146,22 @@
     "tipo": "fecha"
    },
    {
+    "id": "resultado",
+    "etiqueta": "Hoy",
+    "corta": "Hoy",
+    "tipo": "opcion",
+    "opciones": [
+     "No hubo impulso",
+     "Hubo impulso y no arranqué",
+     "Arranqué menos de lo habitual",
+     "Arranqué como siempre"
+    ]
+   },
+   {
     "id": "donde",
-    "etiqueta": "Dónde estaba y qué hacía",
+    "etiqueta": "Dónde estaba y qué hacía en el momento más difícil",
     "corta": "Situación",
-    "tipo": "texto",
-    "requerido": true
+    "tipo": "texto"
    },
    {
     "id": "senal",
@@ -156,6 +174,7 @@
     "corta": "Cómo fue",
     "tipo": "opcion",
     "opciones": [
+     "No aplica",
      "Sin darme cuenta",
      "A propósito, para calmar algo",
      "Las dos cosas"
@@ -163,7 +182,7 @@
    },
    {
     "id": "impulso",
-    "etiqueta": "Fuerza del impulso",
+    "etiqueta": "Fuerza del impulso más fuerte del día",
     "corta": "Impulso",
     "tipo": "escala",
     "min": 0,
@@ -186,17 +205,6 @@
     "tipo": "si_no"
    },
    {
-    "id": "resultado",
-    "etiqueta": "Qué pasó",
-    "corta": "Resultado",
-    "tipo": "opcion",
-    "opciones": [
-     "No arranqué",
-     "Arranqué menos de lo habitual",
-     "Arranqué como siempre"
-    ]
-   },
-   {
     "id": "note",
     "etiqueta": "Qué me llevo",
     "tipo": "texto_largo"
@@ -217,15 +225,15 @@
   "mostrar": [
    {
     "metrica": "entradas",
-    "etiqueta": "Apuntes"
+    "etiqueta": "Días apuntados"
    },
    {
     "metrica": "pct_cuenta",
-    "etiqueta": "Me di cuenta a tiempo"
+    "etiqueta": "Días apuntados en que me di cuenta a tiempo"
    },
    {
     "metrica": "pct_respuesta",
-    "etiqueta": "Hice la otra respuesta"
+    "etiqueta": "Días apuntados en que hice la otra respuesta"
    }
   ]
  },

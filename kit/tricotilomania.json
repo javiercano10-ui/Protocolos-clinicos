@@ -1,19 +1,19 @@
 {
  "trastorno": "tricotilomania",
- "version": "1.1",
+ "version": "1.2",
  "nombre": "Tricotilomanía",
  "codigo": [
   "6B25.0 (CIE-11)",
   "F63.3 (DSM-5-TR / CIE-10-ES, pendiente de verificar)"
  ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_revisiones_no_del_original; revision_35_de_Manus_aplicada_H01_a_H06",
+ "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_revisiones_no_del_original; revision_35_de_Manus_aplicada_H01_a_H06; reevaluacion_36_residuos_sincronizados",
  "poblacion": {
   "edad": "adultos",
   "ambito": "ambulatorio_privado",
   "terapeutas": 1,
   "menores": "derivar_a_salud_mental_infanto_juvenil"
  },
- "evidencia_global": "terapia_conductual_con_inversion_del_habito_supera_a_lista_de_espera_y_atencion_minima; frente_a_control_activo_Woods_2022_respuesta_estimada_64.2_vs_37.7_por_ciento_al_final; a_6_meses_no_se_demostro_diferencia_lo_que_no_prueba_equivalencia_ambos_grupos_mejor_que_al_inicio; no_demostrada_superioridad_de_AEBT_sobre_HRT_con_control_de_estimulos; Slikboer_2017_eficacia_similar_frente_a_controles_activos; recaida_frecuente; evidencia_farmacologica_limitada_no_permite_prometer_respuesta_algunos_estudios_en_adultos_con_beneficio_de_NAC_y_memantina_lo_valora_un_medico; decirlo_al_paciente",
+ "evidencia_global": "terapia_conductual_con_inversion_del_habito_supera_a_lista_de_espera_y_atencion_minima; frente_a_control_activo_Woods_2022_respuesta_estimada_64.2_vs_37.7_por_ciento_al_final; a_6_meses_no_se_demostro_diferencia_lo_que_no_prueba_equivalencia_ambos_grupos_mantenian_mejoria_media_respecto_al_inicio_aunque_algunas_personas_dejaron_de_cumplir_el_criterio_de_respuesta; mayor_respaldo_es_de_la_familia_conductual_con_HRT_no_superioridad_de_AEBT; no_demostrada_superioridad_de_AEBT_sobre_HRT_con_control_de_estimulos; Slikboer_2017_eficacia_similar_frente_a_controles_activos; recaida_frecuente; evidencia_farmacologica_limitada_no_permite_prometer_respuesta_algunos_estudios_en_adultos_con_beneficio_de_NAC_y_memantina_lo_valora_un_medico; decirlo_al_paciente",
  "asignacion": {
   "decide": "clinico",
   "por": "encaje_clinico",
@@ -291,7 +291,7 @@
    3
   ],
   "control_meses": 6,
-  "refuerzos_evidencia": "decision_asistencial_no_beneficio_demostrado",
+  "refuerzos_evidencia": "decision_local_sin_beneficio_anadido_demostrado",
   "progresion": "por_objetivos_orden_orientativo",
   "ampliar_o_espaciar": "anotar_motivo",
   "modulos": "anaden_sesiones_acordarlo_no_ocultarlo_en_la_cifra_del_nucleo"
@@ -331,7 +331,12 @@
     "ingesta",
     "lesiones",
     "objetivo_funcional"
-   ]
+   ],
+   "dias_con_dato": "se_anotan",
+   "ingesta": "dias_en_que_trago_resumen_X_de_Y_semanas_con_respuesta_ausentes_aparte",
+   "registro_de_episodios_unidad": "un_apunte_por_dia_proporciones_sobre_dias_apuntados",
+   "uso_de_la_otra_respuesta": "categorias_ordinales_no_recuento",
+   "C0_alta_y_semanas_adicionales": "a_mano_si_el_workflow_no_las_entrega"
   },
   "sintomas_generales": {
    "id": [
@@ -355,7 +360,7 @@
    "ventana": "7_dias",
    "validacion_espanola": "no_localizada",
    "corte_oficial": null,
-   "licencia": "copyright_de_Karger_Publishers_1995_el_aviso_de_NCT03797521_cede_derechos_no_exclusivos_solo_para_ese_estudio_otros_usos_requieren_consultar_al_titular_tarifa_no_consta",
+   "licencia": "copyright_de_Karger_Publishers_1995; el_aviso_de_NCT03797521_cede_derechos_no_exclusivos_solo_para_ese_estudio; otros_usos_requieren_consultar_al_titular; tarifa_no_consta",
    "modalidad": "no_se_carga_en_Trazo_papel_solo_con_permiso_y_version_espanola_autorizada_no_localizada"
   },
   "valoracion_global": "juicio_clinico_anotado_no_se_presenta_como_escala",

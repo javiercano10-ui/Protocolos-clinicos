@@ -1,6 +1,6 @@
 # Workflow del paciente · Tricotilomanía
 
-Versión 1.1 · Protocolo: `protocolos/21-tricotilomania.md` · Archivo generado desde `21-tricotilomania.json` por `_motor/construir.py`. No editar a mano.
+Versión 1.2 · Protocolo: `protocolos/21-tricotilomania.md` · Archivo generado desde `21-tricotilomania.json` por `_motor/construir.py`. No editar a mano.
 
 Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
 
@@ -40,7 +40,7 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 
 | Medida | Motivo | Uso |
 | --- | --- | --- |
-| MGH-HPS | Derechos de Karger Publishers (1995); otros usos requieren consultar a la editorial; sin versión española autorizada localizada | No se carga; papel solo con permiso y versión autorizada |
+| MGH-HPS | Derechos de Karger Publishers (1995); otros usos requieren consultar al titular; sin versión española autorizada localizada | No se carga; papel solo con permiso y versión autorizada |
 | MIST-A, NIMH-TSS, NIMH-TIS, PITS, TDI-R, AAQ-TTM, CGI | Sin versión española localizada o titularidad sin verificar | No se usan |
 | Fotos de las zonas | No se toman ni se guardan sin acuerdo expreso | No se usan en Trazo |
 
@@ -51,14 +51,14 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 | D-COM-01 | Cómo funcionan las tareas entre sesiones | Documento | — |
 | A-COM-07 | Antes de empezar: tu historia en breve | App (ficha) | motivo, desde_cuando, que_cambio, como_afecta, tratamientos_previos, medicacion, salud_fisica, consumo, convivencia, apoyos, que_espero |
 | D-TRI-01 | Arrancarse el pelo: qué pasa y cómo vamos a trabajar | Documento | — |
-| A-TRI-REG | Registro de episodios | App (entradas) | fecha, donde, senal, estilo, impulso, cuenta, respuesta, resultado, note |
+| A-TRI-REG | Registro de episodios | App (entradas) | fecha, resultado, donde, senal, estilo, impulso, cuenta, respuesta, note |
 | D-TRI-02 | Otra respuesta para las manos y cambios en el entorno | Documento | — |
 | A-TRI-HAB | Mi plan de hábito | App (ficha) | situaciones, senales, respuesta, quitar, cambios, barreras, si_arranco, apoyo |
 | D-TRI-03 | Tener el impulso sin obedecerlo | Documento | — |
 | A-TRI-IMP | Practicar con el impulso | App (entradas) | fecha, donde, antes, note, permiso, hice, despues, paso |
 | A-TRI-PLAN | Mi plan para los días difíciles | App (ficha) | me_sirve, mantener, riesgo, senales, desliz, me_digo, vida, cuando_pedir_sesion |
 | D-COM-04 | Tu seguimiento: qué recibirás y cuándo | Documento | — |
-| A-TRI-SEM | Mi semana con el arrancado | App (entradas) | fecha, dias, tiempo, impulso, respuesta, boca, tragar, heridas, vida, pensamientos |
+| A-TRI-SEM | Mi semana con el arrancado | App (entradas) | fecha, conocidos, dias, tiempo, impulso, respuesta, boca, tragar, heridas, vida, pensamientos |
 | A-COM-05 | Revisión de mis señales de aviso | App (ficha) | como_estoy, senales_presentes, cuales, plan_usado, pensar_hacerme_dano, quiero_cita |
 | D-TRI-ING | Si muerdes, chupas o tragas el pelo | Documento | — |
 | A-TRI-PIEL | Registro de la otra conducta | App (entradas) | fecha, conducta, veces, donde, cuenta, otra, herida |

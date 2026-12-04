@@ -76,6 +76,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
   - [x] Investigación avanzada hecha el 4 de diciembre
   - [x] Protocolo v1.1 (terapia conductual con inversión del hábito, control de estímulos y aceptación como núcleo; regulación emocional y trabajo cognitivo solo como módulos; ingesta de pelo como puerta de seguridad), con la revisión #35 de Manus aplicada, workflow y manual del protocolo
 - [ ] Excoriación
+  - [x] Investigación avanzada hecha el 4 de diciembre
+  - [x] Protocolo v1 y Kit (terapia conductual con inversión del hábito, control de estímulos, aceptación integrada y cuidado de la piel como núcleo; coordinación con dermatología), pendiente de la revisión de Manus
+  - [ ] Aplicar la revisión, workflow y manual del protocolo
 - [ ] Atracones
 - [ ] Síntomas somáticos
 - [ ] Conversión (síntomas neurológicos funcionales)

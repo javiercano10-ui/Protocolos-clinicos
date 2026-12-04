@@ -11,7 +11,7 @@ Muchas personas que se arrancan el pelo hacen después algo con él: lo miran, l
 
 - **Si tragas pelo, cuéntaselo a tu médico,** aunque te encuentres bien. Puedo ayudarte a preparar qué decir o hacerte un informe, si quieres.
 - Lo incluimos en el plan: qué haces con el pelo si llegas a arrancar (tirarlo enseguida a un sitio acordado) y qué haces con la boca y las manos en su lugar.
-- Cada semana apuntas, por separado, si lo has mordido o chupado y si lo has tragado.
+- Cada semana apuntas, por separado, si lo has mordido o chupado y cuántos días lo has tragado.
 
 ## Ve al médico el mismo día si notas
 
@@ -25,7 +25,7 @@ Muchas personas que se arrancan el pelo hacen después algo con él: lo miran, l
 
 ## Lo que conviene saber
 
-- Dejar de tragarlo suele ser más fácil que dejar de arrancar, porque es un paso concreto de la cadena.
+- Podemos trabajar ese paso de la cadena aunque el arrancado no haya cesado.
 - Aunque ya te esté viendo un médico, seguiremos preguntando por ello mientras continúe.
 
 Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

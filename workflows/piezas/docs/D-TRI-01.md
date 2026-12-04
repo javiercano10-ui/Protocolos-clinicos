@@ -23,7 +23,7 @@ Serán entre 10 y 12 sesiones. Lo que se practica entre sesiones es lo que cuent
 
 ## Lo que conviene que sepas
 
-- **Es el tratamiento con más estudios.** En el estudio más grande, al terminar habían mejorado mucho unas dos de cada tres personas. Seis meses después, la ventaja frente a una terapia de apoyo ya no se pudo demostrar, aunque la mayoría seguía mejor que al principio.
+- **Es la familia de tratamientos con más estudios.** En el estudio más grande, al terminar habían mejorado mucho unas dos de cada tres personas. A los seis meses no se pudo demostrar una diferencia con una terapia de apoyo: los dos grupos seguían, de media, mejor que al principio, aunque algunas personas habían perdido parte de la mejoría.
 - **El objetivo es que arranques menos y vivas más,** no la perfección. Dejarlo del todo es menos frecuente que reducirlo.
 - **Las recaídas son habituales.** Un mal día no borra lo aprendido. Lo prepararemos desde el principio.
 - **Medicación:** lo que se sabe es limitado y no permite prometer nada. Algunos estudios han visto beneficio con algún medicamento. Si te interesa, lo valora un médico; yo no receto ni recomiendo suplementos.

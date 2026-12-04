@@ -1,6 +1,6 @@
 {
  "protocolo": "21-tricotilomania",
- "version": "1.1",
+ "version": "1.2",
  "destino": "cuenta_privada_javier_publicado_false",
  "nombre": "Tricotilomanía",
  "protocolo_ref": "protocolos/21-tricotilomania.md",
@@ -169,7 +169,7 @@
   },
   {
    "nombre": "TRI · Seguimiento 6 meses",
-   "descripcion": "Refuerzos al mes y a los 3 meses y control a los 6 (decisión asistencial; ningún ensayo los ha puesto a prueba).",
+   "descripcion": "Refuerzos al mes y a los 3 meses y control a los 6 (decisión asistencial, sin beneficio añadido demostrado).",
    "cuando_asignar": "al_alta",
    "pasos": [
     {
@@ -218,7 +218,7 @@
   },
   {
    "nombre": "TRI · Mi semana con el arrancado (12 semanas)",
-   "descripcion": "Registro semanal en paralelo, siempre con la ventana de siete días: días con arrancado, tiempo, impulso, uso de la otra respuesta, ingesta (morder o chupar y tragar, por separado), heridas y un objetivo de vida. Es la medida principal.",
+   "descripcion": "Registro semanal en paralelo, siempre con la ventana de siete días y anotando de cuántos días hay dato: días con arrancado, tiempo, impulso, frecuencia de uso de la otra respuesta, morder o chupar, días en que tragó pelo, heridas y un objetivo de vida. La línea base, el alta y las semanas adicionales se asignan a mano si hacen falta. Es la medida principal.",
    "cuando_asignar": "tras_C0",
    "pasos": [
     {
@@ -520,7 +520,7 @@
  "fuera_de_trazo": [
   {
    "id": "MGH-HPS",
-   "motivo": "Derechos de Karger Publishers (1995); otros usos requieren consultar a la editorial; sin versión española autorizada localizada",
+   "motivo": "Derechos de Karger Publishers (1995); otros usos requieren consultar al titular; sin versión española autorizada localizada",
    "uso": "No se carga; papel solo con permiso y versión autorizada"
   },
   {
