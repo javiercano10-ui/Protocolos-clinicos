@@ -102,6 +102,7 @@ Ejemplo de bloque (de `10-tag.json`):
 - Cada paso apunta a una **pieza** existente (`piezas/apps/*.json` o `piezas/docs/*.md`)
   por su id, o a un **test** por `test_id`.
 - `construir.py` falla si la pieza no existe o si el `tipo` no cuadra (app frente a documento).
+- **Piezas externas:** un HTML hecho fuera (por ejemplo, una app de «Procesar» de Trazo) se guarda en `piezas/externas/<ID>.html` y se incrusta tal cual, sin pasar por el motor. Ver `piezas/externas/LEEME.md`. El repositorio es público: solo piezas genéricas o con datos ficticios.
 - Conviene **reutilizar piezas** entre protocolos cuando el contenido es el mismo
   (autocompasión, rumiación, insomnio, EMDR, vuelta al trabajo…).
 - Solo se pueden usar tests del catálogo (`tests/catalogo-tests.json`) con ámbito `global`

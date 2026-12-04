@@ -4,6 +4,10 @@
 Entradas
   workflows/piezas/apps/*.json   especificaciones de apps (diccionario id -> spec)
   workflows/piezas/docs/*.md     documentos (la primera línea «# Título»)
+  workflows/piezas/externas/*.html  piezas hechas fuera (p. ej. apps de «Procesar» de Trazo):
+                                 el HTML se incrusta tal cual, sin pasar por el motor.
+                                 Opcional, al lado, <ID>.json con {"tipo": "app"|"documento",
+                                 "titulo": "...", "sin_progreso": true|false}
   workflows/NN-*.json            workflows de cada protocolo
   tests/catalogo-tests.json      tests disponibles (biblioteca de Trazo + privados)
 
@@ -61,6 +65,50 @@ def cargar_docs():
             sys.exit(f"{f.name}: falta el título «# …»")
         docs[f.stem] = {"titulo": m.group(1).strip(), "md": t}
     return docs
+
+
+ID_EXTERNA = re.compile(r"[A-Z]-[A-Z0-9]+(?:-[A-Z0-9]+)+")
+
+
+def cargar_externas():
+    """Piezas hechas fuera del repositorio. El HTML se usa tal cual, byte a byte.
+
+    Por defecto son apps y deben hablar con el portal igual que las del motor:
+    responder a {type:"trazo_request"} con {type:"trazo_progress", ...}. Las apps
+    de «Procesar» de Trazo ya lo hacen. Si una pieza no lo hace a propósito, se
+    declara "sin_progreso": true en su <ID>.json.
+    """
+    externas = {}
+    carpeta = WF / "piezas" / "externas"
+    if not carpeta.is_dir():
+        return externas
+    for f in sorted(carpeta.glob("*.html")):
+        pid = f.stem
+        if not ID_EXTERNA.fullmatch(pid):
+            sys.exit(f"externas/{f.name}: el nombre debe ser un id como A-EXT-NOMBRE")
+        h = f.read_text(encoding="utf-8")
+        meta = {}
+        fm = f.with_suffix(".json")
+        if fm.exists():
+            meta = json.loads(fm.read_text(encoding="utf-8"))
+        tipo = meta.get("tipo", "app")
+        if tipo not in ("app", "documento"):
+            sys.exit(f"externas/{fm.name}: «tipo» debe ser app o documento")
+        m = re.search(r"<title[^>]*>(.*?)</title>", h, re.I | re.S)
+        titulo = meta.get("titulo") or (html.unescape(m.group(1)).strip() if m else "")
+        if not titulo:
+            sys.exit(f"externas/{f.name}: falta el título (<title> en el HTML o «titulo» en {fm.name})")
+        if not re.search(r"<html|<!doctype", h, re.I):
+            sys.exit(f"externas/{f.name}: no parece una página HTML completa")
+        if "__APP_DATA__" in h or "__SPEC__" in h:
+            sys.exit(f"externas/{f.name}: es una plantilla sin rellenar (queda un marcador de datos)")
+        if "$wf$" in h:
+            sys.exit(f"externas/{f.name}: contiene «$wf$», que no puede ir en el SQL de carga")
+        if tipo == "app" and not meta.get("sin_progreso") and not ("trazo_request" in h and "trazo_progress" in h):
+            sys.exit(f"externas/{f.name}: la app no responde al portal (trazo_request / trazo_progress). "
+                     f"Si es a propósito, pon \"sin_progreso\": true en {fm.name}")
+        externas[pid] = {"titulo": titulo, "tipo": tipo, "html": h}
+    return externas
 
 
 def validar_app(a):
@@ -182,10 +230,10 @@ def unificar(p, pasos_de):
 
 
 def main():
-    apps, docs = cargar_apps(), cargar_docs()
-    solapados = set(apps) & set(docs)
+    apps, docs, externas = cargar_apps(), cargar_docs(), cargar_externas()
+    solapados = (set(apps) & set(docs)) | (set(externas) & (set(apps) | set(docs)))
     if solapados:
-        sys.exit(f"Ids repetidos entre apps y documentos: {solapados}")
+        sys.exit(f"Ids repetidos entre apps, documentos y piezas externas: {solapados}")
     for a in apps.values():
         validar_app(a)
     tests = json.loads((RAIZ / "tests" / "catalogo-tests.json").read_text(encoding="utf-8"))
@@ -197,6 +245,8 @@ def main():
         paginas[k] = html_app(a)
     for k, d in docs.items():
         paginas[k] = html_doc(d)
+    for k, e in externas.items():
+        paginas[k] = e["html"]  # tal cual, sin motor ni plantilla
     for k, h in paginas.items():
         (dist / f"{k}.html").write_text(h, encoding="utf-8")
 
@@ -220,7 +270,7 @@ def main():
                     pid = s["pieza"]
                     if pid not in paginas:
                         sys.exit(f"{f.name} · {w['nombre']}: falta la pieza {pid}")
-                    esperado = "app" if pid in apps else "documento"
+                    esperado = externas[pid]["tipo"] if pid in externas else ("app" if pid in apps else "documento")
                     if s["tipo"] != esperado:
                         sys.exit(f"{f.name} · {w['nombre']}: {pid} es {esperado}, no {s['tipo']}")
                     paso["html"] = paginas[pid]
@@ -249,15 +299,17 @@ def main():
                        "from auth.users u where u.email = '__EMAIL_CLINICO__';")
         sql.append("commit;")
         (carga / f"{f.stem}.sql").write_text("\n".join(sql) + "\n", encoding="utf-8")
-        escribir_md(f, p, apps, docs, resumen)
+        escribir_md(f, p, apps, docs, resumen, externas)
         print(f"{f.stem}: {len(a_cargar)} workflow(s), {sum(len(w['pasos']) for w in a_cargar)} pasos")
     sin_uso = set(paginas) - usadas
     if sin_uso:
         print("Piezas sin usar en ningún workflow:", ", ".join(sorted(sin_uso)))
-    print(f"{len(apps)} apps y {len(docs)} documentos construidos en workflows/dist/")
+    print(f"{len(apps)} apps y {len(docs)} documentos construidos en workflows/dist/"
+          + (f"; {len(externas)} pieza(s) externa(s) incrustada(s) tal cual" if externas else ""))
 
 
-def escribir_md(f, p, apps, docs, resumen=None):
+def escribir_md(f, p, apps, docs, resumen=None, externas=None):
+    externas = externas or {}
     def titulo(pid):
         return apps[pid]["titulo"] if pid in apps else docs[pid]["titulo"]
 
@@ -303,7 +355,10 @@ def escribir_md(f, p, apps, docs, resumen=None):
                 ids.append(s["pieza"])
     out += ["", "## Piezas que usa", "", "| Id | Pieza | Tipo | Lo que guarda para el Kit |", "| --- | --- | --- | --- |"]
     for pid in ids:
-        if pid in apps:
+        if pid in externas:
+            e = externas[pid]
+            out.append(f"| {pid} | {e['titulo']} | {'App' if e['tipo'] == 'app' else 'Documento'} externa (HTML incrustado tal cual) | El resumen que envíe la propia pieza |")
+        elif pid in apps:
             a = apps[pid]
             campos = ", ".join(c["id"] for c in a["campos"])
             out.append(f"| {pid} | {a['titulo']} | App ({a['modo']}) | {campos} |")

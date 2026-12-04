@@ -36,3 +36,5 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 Nota: la auditoría inicial de ansiedad social (#18) se hizo sobre `9bfdcc1`, cuando este archivo lo marcaba «En construcción». Sus hallazgos se han aplicado igualmente. **Recordatorio: comprobar este archivo antes de abrir cualquier revisión.** La auditoría inicial de agorafobia (#20) también se hizo sobre un corte «En construcción» (`1f59337`).
 
 Nota (4 de diciembre de 2026): el commit `050a5d0` cambia el motor común de las apps (`workflows/_motor/registro.html`) y, con él, `workflows/dist/` y `workflows/carga/` de todos los protocolos. Es un cambio técnico para cerrar residuos de #25 y #38; **no abre revisión de ningún protocolo**.
+
+Nota (4 de diciembre de 2026, segunda): `construir.py` acepta piezas externas (`workflows/piezas/externas/`, HTML incrustado tal cual). Cambio técnico del generador; ningún protocolo cambia y **no abre revisión**.
