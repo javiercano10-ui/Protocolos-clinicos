@@ -28,4 +28,4 @@ Muchas personas que se arrancan el pelo hacen después algo con él: lo miran, l
 - Podemos trabajar ese paso de la cadena aunque el arrancado no haya cesado.
 - Aunque ya te esté viendo un médico, seguiremos preguntando por ello mientras continúe.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

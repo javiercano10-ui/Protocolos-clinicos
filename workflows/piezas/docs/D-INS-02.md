@@ -22,7 +22,7 @@ Las primeras una o dos semanas es normal tener **más sueño de día** y algo de
   2. **No acortes más tu horario.** Amplía tu tiempo en la cama media hora, o deja el horario en pausa, como hayamos acordado.
   3. Márcalo en el diario y **no esperes a la próxima sesión ni a que se repita:** pide adelantar la cita desde la primera vez; si no se puede adelantar, consulta a tu médico.
   4. Si hay un accidente o una emergencia: **112**.
-- Este portal no lo revisa nadie entre sesiones.
+- Tu psicólogo verá lo que envíes por el portal, pero no en tiempo real.
 - Puedes parar cuando quieras. Si el horario te resulta imposible, lo hablamos y lo ajustamos.
 
 ## Lo que no se hace por tu cuenta

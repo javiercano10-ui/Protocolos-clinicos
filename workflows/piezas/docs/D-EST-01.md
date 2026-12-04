@@ -44,4 +44,4 @@ Si la persona o la situación que te hizo daño sigue cerca, lo primero es tu se
 
 Si has sufrido una agresión sexual o tienes una lesión que nadie ha visto, lo primero es que te atiendan en urgencias. No necesitas denunciar para que te atiendan.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

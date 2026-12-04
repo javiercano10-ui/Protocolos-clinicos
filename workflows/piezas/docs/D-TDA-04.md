@@ -39,4 +39,4 @@ Llevas años sin un sistema que te ayudara y oyendo que era cuestión de querer.
 - Apuntar en **Pensamientos que frenan** uno cada vez que te pille delante de una tarea.
 - Lo que cuenta no es encontrar la respuesta perfecta: es **qué hiciste después**.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

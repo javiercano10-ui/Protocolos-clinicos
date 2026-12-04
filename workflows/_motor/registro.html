@@ -143,7 +143,7 @@ function enRiesgo(c,v){
 function comprobarRiesgo(){
   const src=fuente(); const a=document.getElementById("alerta");
   const hit=SPEC.campos.find(c=>enRiesgo(c,src[c.id]));
-  if(hit||riesgoFijo){ a.innerHTML="<span class=\"tit\">"+esc(SPEC.aviso_riesgo_titulo||"Si estás en peligro ahora, no esperes a la sesión")+"</span>"+md(SPEC.aviso_riesgo||"- Si tu vida corre peligro o temes hacerte daño ahora: **112**.\n- Si necesitas hablar con alguien: **024** (línea de atención a la conducta suicida, gratuita y disponible siempre).\n- Usa tu plan de seguridad.\nTu psicólogo verá este registro en la próxima sesión; este espacio no lo vigila nadie entre sesiones."); a.className="alert show"; }
+  if(hit||riesgoFijo){ a.innerHTML="<span class=\"tit\">"+esc(SPEC.aviso_riesgo_titulo||"Si estás en peligro ahora, no esperes a la sesión")+"</span>"+md(SPEC.aviso_riesgo||"- Si tu vida corre peligro o temes hacerte daño ahora: **112**.\n- Si necesitas hablar con alguien: **024** (línea de atención a la conducta suicida, gratuita y disponible siempre).\n- Usa tu plan de seguridad.\nTu psicólogo verá este registro cuando lo envíes, pero no en tiempo real: este espacio no es un canal de crisis."); a.className="alert show"; }
   else a.className="alert";
 }
 function cambio(c){ if(!ENTRADAS) guardar(false); comprobarRiesgo(); }

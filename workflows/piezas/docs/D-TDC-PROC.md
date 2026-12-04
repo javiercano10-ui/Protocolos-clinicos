@@ -25,4 +25,4 @@ Esto se refiere a tratamientos estéticos que puedes elegir. **Lo que un médico
 
 Sigo siendo tu psicólogo. Te pediré que me lo cuentes, y prepararemos juntos el antes y el después.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

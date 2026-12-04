@@ -22,4 +22,4 @@ Después de algo así es normal esquivar lo que te lo recuerda: el sitio, conduc
 - Apuntar cada vez en **Volver a lo que evito**.
 - Avisarme si algo de la lista resulta ser un riesgo real, o si se acerca un juicio, un careo o una fecha difícil.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

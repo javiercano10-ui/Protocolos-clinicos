@@ -53,4 +53,4 @@ Una tarea que abruma no es una tarea: son varias. Pártela hasta que **el primer
 - Traer la agenda y la lista **reales** a cada sesión: empezamos mirándolas.
 - Usar **Partir una tarea en pasos** con la que más se te atraganta.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

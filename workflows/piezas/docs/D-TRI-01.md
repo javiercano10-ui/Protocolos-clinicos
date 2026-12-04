@@ -39,4 +39,4 @@ Serán entre 10 y 12 sesiones. Lo que se practica entre sesiones es lo que cuent
 
 Tragas pelo y notas dolor o un bulto en la boca del estómago, náuseas o vómitos, que te llenas enseguida al comer o que pierdes peso. Con dolor fuerte o vómitos que no paran, a urgencias.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

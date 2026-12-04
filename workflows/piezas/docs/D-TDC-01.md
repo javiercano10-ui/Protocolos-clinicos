@@ -37,4 +37,4 @@ Serán entre 16 y 24 sesiones semanales. Al principio el malestar puede subir; s
 - Decirme si tienes una cita o un presupuesto para un tratamiento estético.
 - Decirme si alguna vez has intentado arreglarlo por tu cuenta, si te haces heridas, o si has pensado en hacerte daño o en no seguir viviendo. Pasa más de lo que se cuenta y se puede trabajar.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

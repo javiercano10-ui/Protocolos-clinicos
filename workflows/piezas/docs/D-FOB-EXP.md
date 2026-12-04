@@ -41,4 +41,4 @@ Si con sangre, agujas o heridas notas que el mareo aumenta aunque estés tensand
 
 > Apunta cada práctica en el registro de exposición. Es lo que usamos para planificar la siguiente.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

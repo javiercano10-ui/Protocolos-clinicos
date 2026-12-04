@@ -32,4 +32,4 @@ El objetivo no es olvidar ni «pasar página». Es que puedas echar de menos y, 
 - Pensar en algo que te gustaría recuperar y apuntarlo en **Lo que quiero para mi vida**.
 - Contarme si bebes más, si tomas algo para dormir o si has pensado en no seguir viviendo. Son cosas frecuentes en el duelo y es importante que las sepa.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

@@ -5,8 +5,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No te quedes a solas con esto",
-  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa en estos últimos siete días. Contesta con lo que pasó de verdad, no con lo que te habría gustado: una semana floja nos sirve tanto como una buena para ajustar el plan. No es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Piensa en estos últimos siete días. Contesta con lo que pasó de verdad, no con lo que te habría gustado: una semana floja nos sirve tanto como una buena para ajustar el plan. No es un examen.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -126,7 +126,7 @@
   "subtitulo": "Una entrada por cada tarea que se atraganta.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Elige una tarea que te abruma o que llevas tiempo aplazando. Pártela hasta que el primer paso quepa en diez minutos y sepas exactamente qué es. Luego ponle día y hora en tu agenda. No hace falta tener ganas para empezar.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Elige una tarea que te abruma o que llevas tiempo aplazando. Pártela hasta que el primer paso quepa en diez minutos y sepas exactamente qué es. Luego ponle día y hora en tu agenda. No hace falta tener ganas para empezar.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -196,7 +196,7 @@
   "subtitulo": "Un registro por cada rato de práctica.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Pon la alarma con tu tramo, deja a mano un papel para apuntar lo que se te ocurra y empieza. Cuando te distraigas, apúntalo y vuelve. No buscamos que no te distraigas: buscamos que vuelvas antes.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Pon la alarma con tu tramo, deja a mano un papel para apuntar lo que se te ocurra y empieza. Cuando te distraigas, apúntalo y vuelve. No buscamos que no te distraigas: buscamos que vuelvas antes.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -261,7 +261,7 @@
   "subtitulo": "Uno cada vez que te pille delante de una tarea.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Justo antes de una tarea que cuesta suele pasar un pensamiento: «luego lo hago», «me da tiempo», «para qué, si lo voy a hacer mal». Apúntalo tal cual. Lo que más cuenta no es la respuesta perfecta, sino qué hiciste después.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Justo antes de una tarea que cuesta suele pasar un pensamiento: «luego lo hago», «me da tiempo», «para qué, si lo voy a hacer mal». Apúntalo tal cual. Lo que más cuenta no es la respuesta perfecta, sino qué hiciste después.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -451,7 +451,7 @@
   "subtitulo": "Corta y a diario, mejor que larga y un día.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Elige una de las prácticas que ensayamos (la respiración, los sonidos o caminar atento) y hazla los minutos que acordamos. Distraerte no es hacerlo mal: darte cuenta y volver es justo el ejercicio. Si un día no puedes sentarte, hazla de pie o andando.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Elige una de las prácticas que ensayamos (la respiración, los sonidos o caminar atento) y hazla los minutos que acordamos. Distraerte no es hacerlo mal: darte cuenta y volver es justo el ejercicio. Si un día no puedes sentarte, hazla de pie o andando.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",

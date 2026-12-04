@@ -41,4 +41,4 @@ Si la emoción viene de un problema concreto (una discusión, un examen, demasia
 
 - Apuntar en **Emoción y arrancado** qué sentías, qué probaste y cómo fue.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

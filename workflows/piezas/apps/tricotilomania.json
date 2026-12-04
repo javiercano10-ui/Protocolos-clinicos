@@ -5,8 +5,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No te quedes a solas con esto",
-  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. No hace falta contar pelos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Si tragas pelo y notas dolor o un bulto en el estómago, vómitos, que te llenas enseguida o que pierdes peso: médico el mismo día. Con dolor fuerte o vómitos que no paran: urgencias.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. No hace falta contar pelos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Si tragas pelo y notas dolor o un bulto en el estómago, vómitos, que te llenas enseguida o que pierdes peso: médico el mismo día. Con dolor fuerte o vómitos que no paran: urgencias.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -138,7 +138,7 @@
   "subtitulo": "Un apunte al final de cada día.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Un apunte por día, al final del día, también los días sin arrancado o en que conseguiste parar. Si hubo varios episodios, piensa en el más importante. No hace falta contar pelos. Si un día no apuntas, no pasa nada: sigue al siguiente. Los porcentajes de abajo se refieren a los días que has apuntado, no a todos los episodios.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Un apunte por día, al final del día, también los días sin arrancado o en que conseguiste parar. Si hubo varios episodios, piensa en el más importante. No hace falta contar pelos. Si un día no apuntas, no pasa nada: sigue al siguiente. Los porcentajes de abajo se refieren a los días que has apuntado, no a todos los episodios.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -292,7 +292,7 @@
   "subtitulo": "Un apunte cada vez que lo intentes.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Cuando llegue el impulso: nótalo, ponle nombre, déjalo estar y vuelve a lo que estabas haciendo. Usa la otra respuesta si la necesitas. No se trata de que el impulso desaparezca, sino de que deje de mandar. Apunta también las veces que no salió.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Cuando llegue el impulso: nótalo, ponle nombre, déjalo estar y vuelve a lo que estabas haciendo. Usa la otra respuesta si la necesitas. No se trata de que el impulso desaparezca, sino de que deje de mandar. Apunta también las veces que no salió.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -465,7 +465,7 @@
   "subtitulo": "Un apunte al despertar.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Apunta por la mañana cómo ha ido la noche. Las barreras (gorro, guantes finos, tiritas) son una ayuda pactada, no un castigo: si molestan o no te dejan dormir, las cambiamos.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Apunta por la mañana cómo ha ido la noche. Las barreras (gorro, guantes finos, tiritas) son una ayuda pactada, no un castigo: si molestan o no te dejan dormir, las cambiamos.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -531,7 +531,7 @@
   "subtitulo": "Un apunte cuando la emoción apriete.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Cuando notes una emoción fuerte y ganas de arrancar: ponle nombre, prueba una de las formas de bajarla y apunta cómo fue. Si arrancas igual, apúntalo sin castigarte: es información.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Cuando notes una emoción fuerte y ganas de arrancar: ponle nombre, prueba una de las formas de bajarla y apunta cómo fue. Si arrancas igual, apúntalo sin castigarte: es información.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -665,7 +665,7 @@
   "subtitulo": "Rascar la piel, morderse las uñas o las mejillas.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "El método es el mismo que con el pelo: darte cuenta, otra respuesta y cambios en el entorno. Apunta una conducta cada vez. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "El método es el mismo que con el pelo: darte cuenta, otra respuesta y cambios en el entorno. Apunta una conducta cada vez. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",

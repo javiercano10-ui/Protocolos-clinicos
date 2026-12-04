@@ -31,4 +31,4 @@ El tratamiento con más estudios a favor es la terapia cognitivo-conductual para
 - Contarme qué medicación o alcohol tomas para dormir, **sin cambiarla por tu cuenta**.
 - Avisarme si roncas mucho con pausas, si te mueves o actúas dormido, o si tienes mucho sueño de día.
 
-> Este portal no lo revisa nadie entre sesiones. Ante una urgencia: **112**; si piensas en hacerte daño y necesitas hablar con alguien: **024**.
+> Tu psicólogo verá lo que envíes por el portal, pero no en tiempo real. Ante una urgencia: **112**; si piensas en hacerte daño y necesitas hablar con alguien: **024**.

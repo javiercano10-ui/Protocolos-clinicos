@@ -5,8 +5,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No te quedes a solas con esto",
-  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si has intentado arreglar el defecto por tu cuenta o tienes una herida: ve a que te la vean.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa en un día normal de estos últimos siete. Contesta con lo que pasó, no con lo que te habría gustado. Cuenta como comprobación lo que acordamos en sesión; arreglarte lo normal no cuenta. No es un examen: sirve para ver juntos cómo va cambiando.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si has intentado arreglar el defecto por tu cuenta o tienes una herida: ve a que te la vean.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Piensa en un día normal de estos últimos siete. Contesta con lo que pasó, no con lo que te habría gustado. Cuenta como comprobación lo que acordamos en sesión; arreglarte lo normal no cuenta. No es un examen: sirve para ver juntos cómo va cambiando.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -135,7 +135,7 @@
   "subtitulo": "Uno por cada paso.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Haz el paso que acordamos, sin la comprobación que acordamos dejar fuera y con la atención puesta en lo de fuera. Antes, escribe qué predices. Después, qué pasó de verdad. No hace falta estar tranquilo para hacerlo. Puedes parar cuando quieras; si paras, apúntalo.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Haz el paso que acordamos, sin la comprobación que acordamos dejar fuera y con la atención puesta en lo de fuera. Antes, escribe qué predices. Después, qué pasó de verdad. No hace falta estar tranquilo para hacerlo. Puedes parar cuando quieras; si paras, apúntalo.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -233,7 +233,7 @@
   "subtitulo": "Un apunte al final del día.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "El espejo, para algo concreto, a distancia normal, de cuerpo o cara entera y el tiempo justo. El ejercicio de describir, solo como lo ensayamos en sesión y el tiempo acordado: no lo alargues ni lo repitas para ver si ahora lo ves mejor. Si sales peor y con ganas de volver a mirar, para y haz otra cosa.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "El espejo, para algo concreto, a distancia normal, de cuerpo o cara entera y el tiempo justo. El ejercicio de describir, solo como lo ensayamos en sesión y el tiempo acordado: no lo alargues ni lo repitas para ver si ahora lo ves mejor. Si sales peor y con ganas de volver a mirar, para y haz otra cosa.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -491,7 +491,7 @@
   "subtitulo": "Un apunte por episodio o al final del día.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Apunta cuándo te ha pasado, qué estabas haciendo y qué hiciste con las manos en su lugar. Darse cuenta antes es ya la mitad del trabajo. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Apunta cuándo te ha pasado, qué estabas haciendo y qué hiciste con las manos en su lugar. Darse cuenta antes es ya la mitad del trabajo. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -571,7 +571,7 @@
   "subtitulo": "Una vez por semana.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Los cambios que probamos son siempre seguros: descansar un día, cambiar la hora, el sitio o el tipo de comida comiendo lo suficiente, vestir distinto. No te pido saltarte comidas ni compensar después con más ejercicio o menos comida. Si un médico o un nutricionista te ha puesto una pauta por salud, esa se mantiene. Lo que tomes (suplementos u otros productos) háblalo con un médico; no lo dejes de golpe por tu cuenta.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Los cambios que probamos son siempre seguros: descansar un día, cambiar la hora, el sitio o el tipo de comida comiendo lo suficiente, vestir distinto. No te pido saltarte comidas ni compensar después con más ejercicio o menos comida. Si un médico o un nutricionista te ha puesto una pauta por salud, esa se mantiene. Lo que tomes (suplementos u otros productos) háblalo con un médico; no lo dejes de golpe por tu cuenta.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",

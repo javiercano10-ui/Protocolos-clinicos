@@ -47,4 +47,4 @@ Lo que tapa (maquillaje, gorra, ropa, postura) se reduce por pasos, no todo a la
 - Apuntar cada paso en **Mis experimentos**.
 - No pedirme que te diga cómo te veo. Si te sale, dímelo: es una comprobación más y la trabajamos.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

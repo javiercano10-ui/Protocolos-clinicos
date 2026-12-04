@@ -28,4 +28,4 @@ Seguiremos ampliando lo que apuntaste en **Lo que quiero para mi vida**: gente, 
 - Cuando aparezca la culpa, apuntarla en el **Registro de pensamientos**.
 - Probar un paso de los que acordemos y apuntarlo.
 
-Si estás en peligro, **112**; si necesitas hablar, **024**. Esta aplicación no la revisa nadie entre sesiones.
+Si estás en peligro, **112**; si necesitas hablar, **024**. Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real.

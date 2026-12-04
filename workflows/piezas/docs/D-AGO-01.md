@@ -27,4 +27,4 @@ Lo importante no es que la ansiedad baje en cada salida, sino **comprobar qué p
 - Avisarme si tomas medicación «por si acaso»: lo hablaremos con tu médico, sin hacer cambios por tu cuenta.
 - Decirme si algo no te encaja. Puedes pausar o dejar la terapia cuando quieras, y parar cualquier práctica.
 
-> Este portal no lo revisa nadie entre sesiones. Ante una urgencia médica o si piensas en hacerte daño: **112**; si necesitas hablar con alguien: **024**.
+> Tu psicólogo verá lo que envíes por el portal, pero no en tiempo real. Ante una urgencia médica o si piensas en hacerte daño: **112**; si necesitas hablar con alguien: **024**.

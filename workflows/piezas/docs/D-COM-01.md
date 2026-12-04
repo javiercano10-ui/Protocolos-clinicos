@@ -18,7 +18,7 @@ Las tareas se van abriendo poco a poco. Cuando completes una, la siguiente apare
 
 ## Lo que este espacio no es
 
-> Este espacio **no es un canal de crisis**. Nadie revisa lo que escribes entre sesiones. Si estás en peligro ahora, llama al **112**. Si necesitas hablar con alguien, llama al **024** (gratuito, siempre disponible). Si tienes un plan de seguridad, úsalo.
+> Este espacio **no es un canal de crisis**. Tu psicólogo verá lo que envíes, pero no en tiempo real. Si estás en peligro ahora, llama al **112**. Si necesitas hablar con alguien, llama al **024** (gratuito, siempre disponible). Si tienes un plan de seguridad, úsalo.
 
 ## Tus decisiones
 

@@ -5,8 +5,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "Esto necesita atención",
-  "aviso_riesgo": "- Si te has desmayado y te has golpeado la cabeza, te cuesta despertar del todo o notas dolor en el pecho: **112** o urgencias ahora.\n- Si fue un desmayo breve sin golpe: **avisa a tu médico** y cuéntamelo en la próxima sesión.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa en tu semana y en aquello a lo que tienes miedo. Nos sirve para ver juntos cómo cambia; no es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si te has desmayado y te has golpeado la cabeza, te cuesta despertar del todo o notas dolor en el pecho: **112** o urgencias ahora.\n- Si fue un desmayo breve sin golpe: **avisa a tu médico** y cuéntamelo en la próxima sesión.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Piensa en tu semana y en aquello a lo que tienes miedo. Nos sirve para ver juntos cómo cambia; no es un examen.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -185,7 +185,7 @@
   "subtitulo": "Predicción, práctica y lo que aprendes.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Antes de cada práctica, escribe qué temes que pase y cuánto te lo crees. Haz el paso que acordamos, el tiempo acordado. Después apunta qué pasó de verdad. Lo que cuenta es lo que aprendes, no que el miedo baje.\n- Mantén los apoyos que acordamos mantener: la tensión aplicada si te la indiqué, las protecciones físicas y tu medicación recetada. Un paso hecho con ellos cuenta.\n- Si con sangre, agujas o heridas el mareo aumenta pese a tensar, para y túmbate.\n- Puedes parar cuando quieras.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Antes de cada práctica, escribe qué temes que pase y cuánto te lo crees. Haz el paso que acordamos, el tiempo acordado. Después apunta qué pasó de verdad. Lo que cuenta es lo que aprendes, no que el miedo baje.\n- Mantén los apoyos que acordamos mantener: la tensión aplicada si te la indiqué, las protecciones físicas y tu medicación recetada. Un paso hecho con ellos cuenta.\n- Si con sangre, agujas o heridas el mareo aumenta pese a tensar, para y túmbate.\n- Puedes parar cuando quieras.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",

@@ -5,8 +5,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No te quedes a solas con esto",
-  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si alguien te amenaza o te hace daño: **112**; si eres mujer y sufres violencia, también el **016**.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa en estos últimos siete días. En las tres primeras preguntas, 0 es «nada» y 10 es «muchísimo». Nos sirve para ver juntos cómo va cambiando; no es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si alguien te amenaza o te hace daño: **112**; si eres mujer y sufres violencia, también el **016**.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Piensa en estos últimos siete días. En las tres primeras preguntas, 0 es «nada» y 10 es «muchísimo». Nos sirve para ver juntos cómo va cambiando; no es un examen.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -120,8 +120,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No te quedes a solas con esto",
-  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si alguien te amenaza o te hace daño: **112**; si eres mujer y sufres violencia, también el **016**.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Escucha la grabación (o lee lo que escribiste) solo en los días, el sitio y el momento que acordamos: en privado, con auriculares, nunca conduciendo ni haciendo algo que pida atención, y no justo antes de dormir. Ten pensado qué harás después. Puedes parar cuando quieras, y decidir no hacerlo: me lo cuentas y lo ajustamos. No hacerlo no es hacerlo mal.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si alguien te amenaza o te hace daño: **112**; si eres mujer y sufres violencia, también el **016**.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Escucha la grabación (o lee lo que escribiste) solo en los días, el sitio y el momento que acordamos: en privado, con auriculares, nunca conduciendo ni haciendo algo que pida atención, y no justo antes de dormir. Ten pensado qué harás después. Puedes parar cuando quieras, y decidir no hacerlo: me lo cuentas y lo ajustamos. No hacerlo no es hacerlo mal.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -201,7 +201,7 @@
   "subtitulo": "Un registro por cada vez.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Haz solo el paso que acordamos en sesión, y solo si es seguro. No se trata de exponerte a un peligro real ni de acercarte a quien te hizo daño. Quédate el tiempo suficiente para ver qué pasa. Puedes parar cuando quieras: parar también da información y lo vemos juntos.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Haz solo el paso que acordamos en sesión, y solo si es seguro. No se trata de exponerte a un peligro real ni de acercarte a quien te hizo daño. Quédate el tiempo suficiente para ver qué pasa. Puedes parar cuando quieras: parar también da información y lo vemos juntos.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -362,7 +362,7 @@
   "subtitulo": "Una entrada cada vez que te pille una conclusión dura.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Apunta la conclusión tal como te viene («fue culpa mía», «ningún sitio es seguro»). No hace falta contar el suceso aquí. Si no encuentras otra forma de verlo, déjalo en blanco y lo miramos en sesión.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Apunta la conclusión tal como te viene («fue culpa mía», «ningún sitio es seguro»). No hace falta contar el suceso aquí. Si no encuentras otra forma de verlo, déjalo en blanco y lo miramos en sesión.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",

@@ -43,4 +43,4 @@ Vamos a usarlo como lo usa quien solo necesita arreglarse.
 
 - Apuntar en **Mi uso del espejo** cómo ha ido cada día.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

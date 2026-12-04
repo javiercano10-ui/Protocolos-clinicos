@@ -28,4 +28,4 @@ A algunas personas les baja la tensión ante la sangre o las agujas. Si te ha pa
 - Rellenar una vez por semana **Mi semana con el miedo**.
 - Contarme si tomas alguna medicación, también si es para afrontar lo que temes. Sigue tomando la que te hayan pautado y no la cambies sin hablar con quien te la recetó.
 
-> Este portal no lo revisa nadie entre sesiones. Ante una urgencia: **112**; si piensas en hacerte daño y necesitas hablar con alguien: **024**.
+> Tu psicólogo verá lo que envíes por el portal, pero no en tiempo real. Ante una urgencia: **112**; si piensas en hacerte daño y necesitas hablar con alguien: **024**.

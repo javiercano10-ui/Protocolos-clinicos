@@ -5,8 +5,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No te quedes a solas con esto",
-  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Cada noche, apunta cómo ha sido el día con tu duelo. No hay días buenos ni malos que apuntar «bien»: nos sirve para ver juntos cuándo pesa más y cuándo menos.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Cada noche, apunta cómo ha sido el día con tu duelo. No hay días buenos ni malos que apuntar «bien»: nos sirve para ver juntos cuándo pesa más y cuándo menos.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -163,7 +163,7 @@
   "subtitulo": "Un registro por cada vez.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Haz solo el paso que acordamos en sesión, las veces que acordamos. Puedes parar cuando quieras: parar también da información y lo vemos juntos. No tienes que dejar tus ritos ni lo que te da consuelo. Llorar o echar de menos mientras lo haces no es hacerlo mal.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Haz solo el paso que acordamos en sesión, las veces que acordamos. Puedes parar cuando quieras: parar también da información y lo vemos juntos. No tienes que dejar tus ritos ni lo que te da consuelo. Llorar o echar de menos mientras lo haces no es hacerlo mal.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -232,8 +232,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No te quedes a solas con esto",
-  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Escucha la grabación solo en los días, el momento y el lugar que acordamos, una vez como máximo. No lo hagas antes de dormir ni la víspera de una fecha señalada. Ten pensado algo que te reconforte para después. Puedes parar cuando quieras, y decidir no hacerlo: me lo cuentas y lo ajustamos.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora.\n- Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Escucha la grabación solo en los días, el momento y el lugar que acordamos, una vez como máximo. No lo hagas antes de dormir ni la víspera de una fecha señalada. Ten pensado algo que te reconforte para después. Puedes parar cuando quieras, y decidir no hacerlo: me lo cuentas y lo ajustamos.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",

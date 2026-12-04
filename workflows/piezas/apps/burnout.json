@@ -4,7 +4,7 @@
     "subtitulo": "Un minuto al final del día.",
     "modo": "entradas",
     "campo_fecha": "fecha",
-    "intro": "Rellénalo cada noche, también los días buenos y los de descanso. Sirve para ver cómo se mueve tu energía y qué te ayuda a recuperarla.\n- **Energía:** 0 es sin nada de energía; 10, con toda la energía que sueles tener cuando estás bien.\n- **Recuperación:** cualquier cosa que te haya dejado algo mejor que antes (pasear, descansar sin pantallas, quedar con alguien, una afición).\n- **Desconexión:** cuánto has conseguido no pensar en el trabajo fuera de él.\n- Si un día no lo rellenas, no pasa nada: sigue al día siguiente. Nadie lo revisa entre sesiones.",
+    "intro": "Rellénalo cada noche, también los días buenos y los de descanso. Sirve para ver cómo se mueve tu energía y qué te ayuda a recuperarla.\n- **Energía:** 0 es sin nada de energía; 10, con toda la energía que sueles tener cuando estás bien.\n- **Recuperación:** cualquier cosa que te haya dejado algo mejor que antes (pasear, descansar sin pantallas, quedar con alguien, una afición).\n- **Desconexión:** cuánto has conseguido no pensar en el trabajo fuera de él.\n- Si un día no lo rellenas, no pasa nada: sigue al día siguiente. Tu psicólogo lo verá cuando lo envíes, pero no en tiempo real.",
     "campos": [
       {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
       {"id": "situacion", "etiqueta": "Hoy he estado…", "corta": "Situación", "tipo": "opcion", "opciones": ["Trabajando jornada completa", "Trabajando jornada parcial", "De baja", "De vacaciones o día libre", "Sin trabajo"]},

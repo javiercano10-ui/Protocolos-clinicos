@@ -58,4 +58,4 @@ Después, tres revisiones: al mes, a los tres y a los seis meses.
 - Decirme si conduces con sueño o has tenido sustos al volante, si bebes o consumes, y si has pensado en hacerte daño.
 - Si tomas medicación, guardarla en sitio seguro y no compartirla. Lo que notes con ella, se lo cuentas a quien te la receta.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

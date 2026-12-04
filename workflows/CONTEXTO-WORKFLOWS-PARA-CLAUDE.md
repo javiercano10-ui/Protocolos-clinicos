@@ -117,6 +117,7 @@ Ejemplo de bloque (de `10-tag.json`):
 - Los workflows se cargan con `publicado = false`. Son de uso clínico propio y no se venden
   como parte de Trazo.
 - El portal **no es un canal de crisis**, y el paciente lo sabe desde el primer documento.
+- **No digas que nadie lee lo que el paciente escribe** («no lo revisa nadie entre sesiones», «nadie lo verá»…): es falso, porque lo que envía le llega al clínico. La frase correcta, igual que el aviso del portal de Trazo, es: «Tu psicólogo verá lo que envíes, pero no en tiempo real». Si hace falta, añade «este espacio no es un canal de crisis» y el 112 / 024.
   Las apps con datos de riesgo muestran el 112 y el 024 en el momento.
 - Las alertas al clínico siguen **desactivadas**. No hay que activarlas.
 - Nada de pautas de riesgo por workflow: restricción del tiempo en cama, exposición con el

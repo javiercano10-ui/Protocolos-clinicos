@@ -28,4 +28,4 @@ El tratamiento que vamos a usar es una terapia cognitiva diseñada para la ansie
 - Probar las tareas que acordemos, aunque te den respeto. Es normal que al principio los nervios suban un poco.
 - Decirme si algo no te encaja. Puedes pausar o dejar la terapia cuando quieras.
 
-> Este portal no lo revisa nadie entre sesiones. Si te encuentras muy mal o piensas en hacerte daño: **112** si es una urgencia; **024** si necesitas hablar con alguien.
+> Tu psicólogo verá lo que envíes por el portal, pero no en tiempo real. Si te encuentras muy mal o piensas en hacerte daño: **112** si es una urgencia; **024** si necesitas hablar con alguien.

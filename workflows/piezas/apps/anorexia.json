@@ -6,7 +6,7 @@
     "campo_fecha": "fecha",
     "intro": "Apunta cada comida y tentempié justo después de hacerlo, no al final del día. No hace falta pesar ni contar calorías: describe lo que comiste con palabras normales.\n- Apunta también los pensamientos y emociones de ese momento.\n- Marca si hubo restricción, atracón, vómito, laxantes o ejercicio para compensar. Registrarlo no es un fracaso: es lo que necesitamos para ayudarte.\n- No te peses en casa: el peso lo miramos juntos en sesión.",
     "aviso_riesgo_titulo": "Esto necesita atención hoy",
-    "aviso_riesgo": "- Si te has desmayado, tienes dolor en el pecho, palpitaciones, confusión o vómitos que no paran: **112** o urgencias ahora.\n- Si te has mareado o has vomitado: **avisa hoy a tu médico**.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
+    "aviso_riesgo": "- Si te has desmayado, tienes dolor en el pecho, palpitaciones, confusión o vómitos que no paran: **112** o urgencias ahora.\n- Si te has mareado o has vomitado: **avisa hoy a tu médico**.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
     "campos": [
       {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
       {"id": "hora", "etiqueta": "Hora", "tipo": "hora"},

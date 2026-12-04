@@ -35,4 +35,4 @@ Desde esta primera semana te propondré **un paso pequeño**. No hace falta que 
 - Dar el **primer paso** que acordemos y contarme qué pasó.
 - Decirme si bebes más, si tomas algo para dormir o si has pensado en hacerte daño.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

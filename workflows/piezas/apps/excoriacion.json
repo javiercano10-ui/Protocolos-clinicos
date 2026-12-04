@@ -5,8 +5,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "No esperes a la sesión",
-  "aviso_riesgo": "- Si una herida se pone roja y el rojo se extiende, está caliente, duele cada vez más, supura mucho o tienes fiebre: **médico hoy** (centro de salud o tu médico).\n- Con fiebre alta, mal estado general o un sangrado que no para: **urgencias**.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Si guardas dos veces la misma semana, se queda la última; para quitar una respuesta, vuelve a pulsarla. No hace falta contar heridas ni hacer fotos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si una herida se pone roja y el rojo se extiende, está caliente, duele cada vez más, supura mucho o tienes fiebre: **médico hoy** (centro de salud o tu médico).\n- Con fiebre alta, mal estado general o un sangrado que no para: **urgencias**.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Cuéntamelo en la próxima sesión, o pide una antes.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones y calcula el tiempo de la misma manera cada semana. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Si guardas dos veces la misma semana, se queda la última; para quitar una respuesta, vuelve a pulsarla. No hace falta contar heridas ni hacer fotos. No es un examen: sirve para ver juntos cómo va cambiando.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -153,7 +153,7 @@
   "subtitulo": "Un apunte al final de cada día.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Un apunte por día, al final del día, también los días sin episodio. Si hubo varios, apunta siempre **el primero que notaste**. Si no hubo episodio, marca «Sin episodio» y deja en blanco el resto. Si no te acuerdas, marca «No lo recuerdo»: no es lo mismo que no haber tenido episodio. Si te equivocas, vuelve a pulsar una respuesta para quitarla; si guardas dos apuntes con la misma fecha, se queda el último. No hace falta contar heridas. Si un día no apuntas, no pasa nada: sigue al siguiente. El resumen de abajo cuenta solo los días con impulso o rascado y dice cuántos tenían respuesta; no habla de todos los episodios.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Un apunte por día, al final del día, también los días sin episodio. Si hubo varios, apunta siempre **el primero que notaste**. Si no hubo episodio, marca «Sin episodio» y deja en blanco el resto. Si no te acuerdas, marca «No lo recuerdo»: no es lo mismo que no haber tenido episodio. Si te equivocas, vuelve a pulsar una respuesta para quitarla; si guardas dos apuntes con la misma fecha, se queda el último. No hace falta contar heridas. Si un día no apuntas, no pasa nada: sigue al siguiente. El resumen de abajo cuenta solo los días con impulso o rascado y dice cuántos tenían respuesta; no habla de todos los episodios.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -366,7 +366,7 @@
   "subtitulo": "Un apunte cada vez que lo intentes.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Cuando llegue el impulso: nótalo, ponle nombre, déjalo estar y vuelve a lo que estabas haciendo. Usa la otra respuesta si la necesitas. Notar no es buscar: no explores la piel con los dedos ni toques costras o heridas para practicar. Usa solo las situaciones que acordamos en sesión. Si hay dolor, sangrado o una herida, para y sigue tu pauta de curas. Apunta también las veces que no salió.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Cuando llegue el impulso: nótalo, ponle nombre, déjalo estar y vuelve a lo que estabas haciendo. Usa la otra respuesta si la necesitas. Notar no es buscar: no explores la piel con los dedos ni toques costras o heridas para practicar. Usa solo las situaciones que acordamos en sesión. Si hay dolor, sangrado o una herida, para y sigue tu pauta de curas. Apunta también las veces que no salió.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -539,7 +539,7 @@
   "subtitulo": "Un apunte al despertar.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Apunta por la mañana cómo ha ido la noche. Las barreras (guantes de algodón, apósitos, uñas cortas) son una ayuda pactada, no un castigo: si molestan o no te dejan dormir, las cambiamos. Si te pica la piel por la noche, cuéntaselo a tu médico: no todo lo que aparece por la mañana tiene por qué ser del hábito.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Apunta por la mañana cómo ha ido la noche. Las barreras (guantes de algodón, apósitos, uñas cortas) son una ayuda pactada, no un castigo: si molestan o no te dejan dormir, las cambiamos. Si te pica la piel por la noche, cuéntaselo a tu médico: no todo lo que aparece por la mañana tiene por qué ser del hábito.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -613,7 +613,7 @@
   "subtitulo": "Un apunte cuando la emoción apriete.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Cuando notes una emoción fuerte y ganas de rascarte: ponle nombre, prueba una de las formas de bajarla y vuelve a lo que estabas haciendo. Apunta cómo fue. Si te rascas igual, apúntalo sin castigarte: es información.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Cuando notes una emoción fuerte y ganas de rascarte: ponle nombre, prueba una de las formas de bajarla y vuelve a lo que estabas haciendo. Apunta cómo fue. Si te rascas igual, apúntalo sin castigarte: es información.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",
@@ -764,7 +764,7 @@
   "subtitulo": "Arrancarse el pelo, morderse las uñas o las mejillas.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "El método es el mismo que con la piel: darte cuenta, otra respuesta y cambios en el entorno. Apunta una conducta cada vez, una vez al día. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "El método es el mismo que con la piel: darte cuenta, otra respuesta y cambios en el entorno. Apunta una conducta cada vez, una vez al día. Si tienes una herida que no cierra, que supura o que duele, ve a que te la vean.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
     "id": "fecha",

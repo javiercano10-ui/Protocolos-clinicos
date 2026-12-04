@@ -42,4 +42,4 @@ Si en casa no tienes intimidad, o no te ves haciéndolo, **no pasa nada**: traba
 - Hacer la tarea que acordemos y contarme qué pasó, también si no la hiciste.
 - Decirme si bebes más, si tomas algo para dormir o si has pensado en hacerte daño.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

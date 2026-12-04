@@ -41,4 +41,4 @@ Serán entre 8 y 12 sesiones, más algunas de repaso después. Lo que se practic
 
 Una herida se pone roja y el rojo se extiende, está caliente, duele cada vez más, tiene pus o líneas rojas alrededor; tienes fiebre o escalofríos; una herida es profunda o sangra sin parar; o tienes heridas infectadas cerca de los ojos o en el centro de la cara. Ve ese mismo día. Con fiebre alta, mal estado general o un sangrado que no para, a urgencias.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

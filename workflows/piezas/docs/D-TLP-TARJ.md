@@ -11,6 +11,6 @@ La tarjeta diaria es la herramienta central del tratamiento. Con ella decidimos 
 ## Qué pasa con lo que apuntas
 
 - Al empezar la sesión miramos la tarjeta. Si hubo una conducta de riesgo, empezamos por ahí, sin castigo.
-- **Nadie la revisa entre sesiones.** Si marcas un dato de riesgo, la propia tarjeta te recordará qué hacer en ese momento.
+- **Tu psicólogo la verá cuando la envíes, pero no en tiempo real.** Si marcas un dato de riesgo, la propia tarjeta te recordará qué hacer en ese momento.
 
 > Si estás en peligro ahora, llama al **112**. Si necesitas hablar con alguien, al **024**. Usa tu plan de seguridad.

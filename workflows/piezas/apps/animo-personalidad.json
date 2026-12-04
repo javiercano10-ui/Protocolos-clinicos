@@ -87,7 +87,7 @@
     "subtitulo": "Un minuto al día. Una entrada por día.",
     "modo": "entradas",
     "campo_fecha": "fecha",
-    "intro": "Rellénala cada noche, también los días buenos. Es la herramienta con la que decidimos de qué hablamos en sesión. Registrar algo difícil no es un fracaso: es información para cortar la cadena.\n- Si marcas algún dato de riesgo, verás qué hacer en ese momento.\n- Nadie revisa la tarjeta entre sesiones: no es un canal de crisis.",
+    "intro": "Rellénala cada noche, también los días buenos. Es la herramienta con la que decidimos de qué hablamos en sesión. Registrar algo difícil no es un fracaso: es información para cortar la cadena.\n- Si marcas algún dato de riesgo, verás qué hacer en ese momento.\n- Tu psicólogo verá la tarjeta cuando la envíes, pero no en tiempo real: no es un canal de crisis.",
     "campos": [
       {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
       {"id": "ideacion", "etiqueta": "Pensamientos de morir", "tipo": "escala", "min": 0, "max": 10, "riesgo": {"desde": 1}},

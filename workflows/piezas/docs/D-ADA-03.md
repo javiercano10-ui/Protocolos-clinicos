@@ -30,4 +30,4 @@ Preparar la vuelta (recuperar horarios, pensar qué tareas te preocupan, qué qu
 - Planificar tu semana con **Plan y registro de la semana**.
 - Seguir con **Mi semana**.
 
-Si estás en peligro, **112**; si necesitas hablar, **024**. Esta aplicación no la revisa nadie entre sesiones.
+Si estás en peligro, **112**; si necesitas hablar, **024**. Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real.

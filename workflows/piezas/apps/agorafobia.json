@@ -5,8 +5,8 @@
   "modo": "entradas",
   "campo_fecha": "fecha",
   "aviso_riesgo_titulo": "Esto necesita atención",
-  "aviso_riesgo": "- Si tienes dolor en el pecho, te has desmayado, te has hecho daño al caer o notas un síntoma físico nuevo e intenso: **112** o urgencias ahora.\n- Si fue algo leve o ya pasó: **avisa a tu médico** y cuéntamelo en la próxima sesión.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nEste registro no lo revisa nadie entre sesiones.",
-  "intro": "Piensa en tu semana. Nos sirve para ver juntos cómo cambia tu movilidad con el tiempo; no es un examen.\n- Este registro no lo revisa nadie entre sesiones.",
+  "aviso_riesgo": "- Si tienes dolor en el pecho, te has desmayado, te has hecho daño al caer o notas un síntoma físico nuevo e intenso: **112** o urgencias ahora.\n- Si fue algo leve o ya pasó: **avisa a tu médico** y cuéntamelo en la próxima sesión.\n- Si piensas en hacerte daño: **112** si es ahora; **024** si necesitas hablar con alguien.\nTu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Piensa en tu semana. Nos sirve para ver juntos cómo cambia tu movilidad con el tiempo; no es un examen.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {"id": "fecha", "etiqueta": "Semana del", "tipo": "fecha"},
    {"id": "salidas_solo", "etiqueta": "Salidas que hice yo solo esta semana", "corta": "Salidas solo", "tipo": "numero", "min": 0},

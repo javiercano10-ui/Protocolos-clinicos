@@ -48,4 +48,4 @@ Puede ayudarte alguien de confianza. Tú decides quién y cómo.
 - Practicar la otra respuesta cada día, también cuando no haya impulso, para que salga sola.
 - Apuntar los episodios en el **Registro de episodios**.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

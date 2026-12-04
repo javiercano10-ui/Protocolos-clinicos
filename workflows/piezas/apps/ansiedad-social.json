@@ -4,7 +4,7 @@
   "subtitulo": "Dos o tres minutos, una vez por semana.",
   "modo": "entradas",
   "campo_fecha": "fecha",
-  "intro": "Piensa en la situación social que más te costó esta semana. No es un examen: nos sirve para ver juntos cómo cambia tu miedo con el tiempo.\n- Puntúa de 0 (nada) a 10 (muchísimo), o de 0 a 100 cuánto te lo crees.\n- Este registro no lo revisa nadie entre sesiones.",
+  "intro": "Piensa en la situación social que más te costó esta semana. No es un examen: nos sirve para ver juntos cómo cambia tu miedo con el tiempo.\n- Puntúa de 0 (nada) a 10 (muchísimo), o de 0 a 100 cuánto te lo crees.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {"id": "fecha", "etiqueta": "Semana del", "tipo": "fecha"},
    {"id": "situacion", "etiqueta": "La situación social que más me costó", "corta": "Situación", "tipo": "texto", "requerido": true},

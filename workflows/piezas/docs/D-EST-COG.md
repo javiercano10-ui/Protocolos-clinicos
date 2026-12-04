@@ -28,4 +28,4 @@ Algunas costumbres mantienen la conclusión: comprobarlo todo, no salir, no cont
 - Apuntar en **Lo que me digo sobre lo que pasó** una conclusión cada vez que te pille.
 - Traerla a sesión aunque no hayas encontrado otra forma de verla: eso lo hacemos juntos.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.

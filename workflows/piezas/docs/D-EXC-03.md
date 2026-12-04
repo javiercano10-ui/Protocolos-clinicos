@@ -52,4 +52,4 @@ Aguantar un impulso por aguantar cuesta mucho. Cuesta menos si sabes para qué q
 
 - Apuntar en **Practicar con el impulso** cada vez que lo intentes, salga como salga.
 
-Esta aplicación no la revisa nadie entre sesiones. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
+Tu psicólogo verá lo que envíes desde la aplicación, pero no en tiempo real. Si estás en peligro, llama al **112**; si necesitas hablar con alguien, al **024**.
