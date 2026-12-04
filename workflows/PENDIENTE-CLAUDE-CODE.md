@@ -10,6 +10,7 @@ Encargo de Javier. Léelo junto con `CARGA-TRAZO-PASO-A-PASO.md`, que manda sobr
 | `49e5ebb` | Protocolo nuevo: trastorno por atracón (workflow 23) | `carga/23-atracones.sql` es nuevo |
 | `d491569` | Protocolo nuevo: síntomas somáticos (workflow 24); avisos de compensación de atracones (A-ATR-SEM, A-ATR-REG) y `D-COM-04` corregidos por la reevaluación #40 | `carga/24-sintomas-somaticos.sql` es nuevo; `D-COM-04` es común a todos los protocolos con seguimiento, así que conviene recargarlos todos |
 | `455103e` | Protocolo nuevo: trastorno neurológico funcional (workflow 25); `D-SOM-05`, `A-SOM-SEM` y `A-SOM-PLAN` corregidos por la reevaluación #42 | `carga/25-trastorno-neurologico-funcional.sql` es nuevo; recargar también `24-sintomas-somaticos.sql` |
+| `fe5104f` | Protocolo nuevo: despersonalización / desrealización (workflow 26); etiquetas de los resúmenes de `A-TNF-CRI` y `A-TNF-SEM` corregidas por la reevaluación #44 | `carga/26-despersonalizacion-desrealizacion.sql` es nuevo; recargar también `25-trastorno-neurologico-funcional.sql` |
 | `2d17348` | Motor común de las apps (`_motor/registro.html`) | **Todos** los `carga/NN-*.sql` y `dist/*.html` se han regenerado |
 | `2d17348` | Textos de piezas de insomnio, ansiedad por enfermedad y excoriación | `A-MOD-INS`, `D-INS-02`, `D-INS-04`, `D-MOD-INS`, `D-SAL-FAM`, `A-EXC-REG`, `A-EXC-SEM`, `A-EXC-NOCHE`, `D-EXC-01` |
 | `3ee3f67` | `construir.py` acepta piezas externas (`piezas/externas/`) | Nada que cargar: hoy no hay ninguna |
