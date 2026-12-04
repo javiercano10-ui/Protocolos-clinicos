@@ -42,10 +42,11 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `21-tricotilomania` | Tricotilomanía (inversión del hábito, control de estímulos y aceptación; registro semanal en paralelo; MGH-HPS fuera de Trazo) | 15 | 62 |
 | `22-excoriacion` | Trastorno de excoriación (inversión del hábito, control de estímulos, aceptación y cuidado de la piel; registro semanal en paralelo; SPS-R y SPIS fuera de Trazo) | 15 | 62 |
 | `23-atracones` | Trastorno por atracón (TCC centrada en la alimentación; registro semanal en paralelo; diagnóstico solo en el módulo M-DX; EDE-Q y CIA como asignación suelta con licencia acreditada) | 15 | 70 |
+| `24-sintomas-somaticos` | Trastorno de síntomas somáticos (TCC orientada al funcionamiento, coordinada con el médico; hoja semanal en paralelo; diagnóstico solo en el módulo M-DX; PHQ-15 descriptivo) | 16 | 82 |
 
-Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 23 workflows de protocolo, 3 comunes y 3 tests de sesión.
+Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 24 workflows de protocolo, 3 comunes y 3 tests de sesión.
 
-Piezas: 138 apps y 107 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
+Piezas: 146 apps y 116 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 
 ## Cómo está organizado cada protocolo
 

@@ -16,7 +16,7 @@ Hay tres niveles de «libre», y para los workflows importa la diferencia:
 
 Qué implica para Trazo:
 
-- **Para tus propios pacientes:** la APA permite expresamente que el clínico suba sus medidas a su propio sistema electrónico si es solo para uso con sus pacientes. Con ese criterio, los instrumentos de libre uso clínico se pueden enviar por workflow en tu consulta.
+- **Para tus propios pacientes:** la APA permite expresamente que el clínico suba sus medidas a su propio sistema electrónico si es solo para uso con sus pacientes. Con ese criterio, los instrumentos de libre uso clínico se pueden enviar por workflow en tu consulta, siempre que las condiciones de su titular lo cubran: el permiso de la APA no se extiende a instrumentos de otros titulares. **Excepción expresa: EDE-Q y CIA.** Sus condiciones (CBT-E/CREDO) no cubren servicios o productos comerciales o de pago; que el test sea privado no lo autoriza. No se asignan hasta documentar que la licencia cubre el uso real en Trazo y hasta identificar el formulario español 6.0; el papel tampoco es una exención automática. Mientras tanto, hoja propia y entrevista.
 - **Para Trazo como producto vendido a centros:** los de libre uso clínico requieren permiso de cada titular. Hay dos vías: pedir licencias (la APA tiene un formulario para EHR y aplicaciones comerciales) o que Trazo incluya solo la estructura y la puntuación, y que cada centro cargue el texto del instrumento que tenga licenciado. Así funciona, por ejemplo, CamCOPS.
 - **Traducciones:** la traducción de las medidas APA también requiere permiso. Hay que comprobar los derechos de cada validación española, que no siempre coinciden con los del original.
 
@@ -29,7 +29,7 @@ Decidido: los instrumentos libres del todo van a la biblioteca común de Trazo; 
 | Ámbito | Instrumentos | Condición |
 | --- | --- | --- |
 | Biblioteca común (todos los clínicos) | PHQ-9, GAD-7, PHQ-15, PCL-5, DES-B, ASRS v1.1 (6 preguntas) | Texto sin modificar, con la autoría y el aviso de copyright que pide cada titular |
-| Solo tu cuenta | Medidas APA (nivel 1; gravedad de pánico, agorafobia, ansiedad social, fobia específica y estrés agudo), PDSS, DOCS, DES-II, EDE-Q, PG-13-R (tras solicitarlo) | Invisibles para otros clínicos y centros; sin modificar el texto |
+| Solo tu cuenta | Medidas APA (nivel 1; gravedad de pánico, agorafobia, ansiedad social, fobia específica y estrés agudo), PDSS, DOCS, DES-II, PG-13-R (tras solicitarlo). EDE-Q y CIA solo cuando su cobertura esté acreditada | Invisibles para otros clínicos y centros; sin modificar el texto |
 | Pendientes de confirmar con el autor | ASI-3, AAQ-II, FSCRS, DERS-16, BSL-23, PNI, MGH-HPS, SPS-R, ADNM, Whiteley/SHAI, PGSI, AUDIT | No se cargan hasta tener respuesta; después, al ámbito que corresponda |
 | Fuera de Trazo | Y-BOCS, ISI, Nightmare Disorder Index, LSAS | En papel con licencia, o se sustituyen por la alternativa libre |
 
@@ -48,7 +48,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Fobia específica | BAT idiográfico + medida APA (papel, solo con versión española autorizada identificada) | Propio / APA con permiso para Trazo | — | Papel y sesión | No |
 | Agorafobia | Mobility Inventory (solo) | Libre para investigación; no para venta | Comprobado en la página de la autora | Papel | No (uso en software por confirmar) |
 | Ansiedad social | SPIN o LSAS-SR | Con licencia (permiso del autor) | Comprobado el aviso de copyright | Papel, solo con permiso | No |
-| Síntomas somáticos | Hoja semanal propia (A-SOM-SEM, pendiente) y PHQ-15 descriptivo | PHQ-15: libre (Pfizer); el uso comercial no se menciona de forma expresa | Versión española estudiada en pacientes de psiquiatría con depresión o ansiedad, no en este trastorno | Sí | Sí |
+| Síntomas somáticos | Hoja semanal propia (A-SOM-SEM) y PHQ-15 descriptivo | PHQ-15: libre (PHQ Screeners); sin bloqueo identificado por el carácter comercial | Versión española estudiada en pacientes de psiquiatría con depresión o ansiedad, no en este trastorno | Sí | Sí |
 | TDAH adulto | ASRS v1.1 (cribado de 6 preguntas) + DIVA-5 (entrevista) | Libre total / libre clínico | Comprobado | Sí (ASRS); DIVA-5 en sesión | ASRS sí; DIVA-5 no |
 | Despersonalización / desrealización | DES-B (medida APA de síntomas disociativos) + DES-II | Libre total / libre clínico | Comprobado | Sí | DES-B sí; DES-II con permiso |
 | Amnesia disociativa | DES-II + entrevista | Libre clínico | Comprobado | Sí | Con permiso |
@@ -374,11 +374,11 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| Hoja semanal de síntomas físicos (A-SOM-SEM, pendiente de crear) | Medida propia; principal. Intensidad e interferencia de 0 a 10, actividad, comprobaciones, consultas no programadas, objetivo, síntoma nuevo | Propia | Privado (Trazo) |
-| PHQ-15 (15 ítems, 4 semanas) | Carga de síntomas en C0, mitad, alta y seguimientos; uso descriptivo, sin cortes para decidir. Versión española de Ros Montalbán 2010, en pacientes de psiquiatría con depresión o ansiedad | Pfizer: sin permiso para reproducir, traducir, mostrar o distribuir | Global (ya en Trazo) |
+| Hoja semanal de síntomas físicos (A-SOM-SEM) | Medida propia; principal. Intensidad e interferencia de 0 a 10, actividad, comprobaciones, consultas no programadas, objetivo, síntoma nuevo | Propia | Privado (Trazo) |
+| PHQ-15 (15 ítems, 4 semanas) | Carga de síntomas en C0, mitad, alta y seguimientos; uso descriptivo, sin cortes para decidir: en este protocolo mandan sus checkpoints sobre las reglas generales de este catálogo (sin clasificación automática, cambio fiable, remisión ni propuesta de alta). 15 ítems, cuatro semanas, 0 a 2, suma de 0 a 30; lo ausente no se imputa. Versión española de Ros Montalbán 2010, en pacientes de psiquiatría con depresión o ansiedad | PHQ Screeners: sin permiso para reproducir, traducir, mostrar o distribuir; exceptuado de las restricciones generales de copyright de Pfizer | Global (ya en Trazo) |
 | PHQ-9 y GAD-7 | C0, mitad y alta | Libres | Global |
 | SSD-12, SSS-8, Whiteley, WSAS, WHODAS 2.0, PCS, SF-36, SF-12, EQ-5D | — | Sin validación española localizada, sin condiciones publicadas, con permiso pendiente o de pago para uso comercial | No se usan |
-| Módulos M-MED, M-ANALG (analgésicos y sedantes), M-ENERG (manejo de la energía, sin incrementos fijos), M-SALUD, M-DOLOR | Propios del protocolo 24; el resto son módulos compartidos | — | Módulo |
+| Módulos M-DX (D-SOM-DX), M-MED (A-SOM-MED), M-ENERG (D-SOM-ENERG, A-SOM-ENERG), M-DOLOR (D-SOM-DOLOR), M-FAM (D-SOM-FAM, A-SOM-FAM), M-SALUD, M-ANALG | Piezas propias del workflow 24; el diagnóstico solo se nombra en M-DX; M-ENERG manda sobre las demás tareas | Propias | Privado (Trazo) |
 
 ## Huecos y cómo cubrirlos
 

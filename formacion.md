@@ -60,6 +60,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de tricotilomanía ([enlace](https://claude.ai/artifact/2Z6qxHTjETCVuV6YfRDkVz); en el repositorio, `manuales/21-tricotilomania.md`)
 - [x] Manual del protocolo de trastorno de excoriación ([enlace](https://claude.ai/artifact/9TfY3fL5FFPKweLQmz5gja); en el repositorio, `manuales/22-excoriacion.md`)
 - [x] Manual del protocolo de trastorno por atracón ([enlace](https://claude.ai/artifact/7fR9zptGd652iLg488Jtbk); en el repositorio, `manuales/23-atracones.md`)
+- [x] Manual del protocolo de trastorno de síntomas somáticos ([enlace](https://claude.ai/artifact/SzULorb6EWzKYJGvSD8yVe); en el repositorio, `manuales/24-sintomas-somaticos.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -267,6 +268,16 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] NICE NG69 y guía de la APA de 2023, apartados de trastorno por atracón
 - [ ] Formación en línea de TCC-E de CREDO (existencia y requisitos por verificar); ninguna guía revisada exige acreditación para aplicar la TCC
 - [ ] Safer, Telch y Chen, *Dialectical Behavior Therapy for Binge Eating and Bulimia* (Guilford, 2009), para el módulo M-REG (traducción por verificar)
+
+### Trastorno de síntomas somáticos
+
+- [x] Manual del protocolo de trastorno de síntomas somáticos (formación propia)
+- [ ] Roenneberg y colaboradores, «Functional Somatic Symptoms» (2019): recomendaciones de los autores de la guía alemana, en inglés
+- [ ] Woolfolk y Allen, *Treating Somatization: A Cognitive-Behavioral Approach* (Guilford, 2007) (no leído; edición española por verificar)
+- [ ] NICE NG206 (2021), apartados de manejo de la energía, para el módulo M-ENERG
+- [ ] NICE NG193 (2021), dolor crónico primario, para el módulo M-DOLOR
+- [ ] Chalder y colaboradores, ensayo PRINCE Secondary (2021): descripción del programa individual
+- [ ] Formación acreditada específica en España: no verificada; ninguna guía revisada la exige para aplicar la TCC
 
 ## Formación transversal de los módulos compartidos
 

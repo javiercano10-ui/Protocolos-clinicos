@@ -1,0 +1,161 @@
+{
+ "A-SOM-SEM": {
+  "titulo": "Mi semana con los síntomas",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Dolor en el pecho, dificultad para respirar, pérdida de fuerza o de habla, o un desmayo: **urgencias o 112 ahora**.\n- Un síntoma nuevo o distinto de los de siempre, o uno conocido que se ha vuelto mucho más fuerte: **cuéntaselo a tu médico**, sin esperar a nuestra sesión. Si es grave, urgencias. Nuestro plan nunca te impide pedir atención médica.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Para quitar una respuesta, vuelve a pulsarla; si guardas dos veces la misma semana, se queda la última. No es un examen: sirve para ver juntos cómo va cambiando tu vida, no solo el síntoma.\n- **Síntoma principal:** el que elegimos al empezar. Pon siempre el mismo.\n- Ir menos al médico solo es buena señal si no dejas de ir cuando hace falta. Hacer más solo es buena señal si puedes sostenerlo.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Semana que termina el", "tipo": "fecha"},
+   {"id": "sintoma", "etiqueta": "Mi síntoma principal", "tipo": "texto", "corta": "Síntoma"},
+   {"id": "intensidad", "etiqueta": "Intensidad media de esta semana (0 = nada, 10 = lo peor que he tenido)", "tipo": "escala", "corta": "Intensidad", "min": 0, "max": 10},
+   {"id": "interferencia", "etiqueta": "Cuánto me ha impedido hacer mi vida esta semana (0 = nada, 10 = del todo)", "tipo": "escala", "corta": "Interferencia", "min": 0, "max": 10},
+   {"id": "actividad", "etiqueta": "Días en que hice la actividad que acordamos", "tipo": "escala", "corta": "Días de actividad", "min": 0, "max": 7},
+   {"id": "despues", "etiqueta": "Después de hacer cosas, ¿he estado mucho peor durante horas o días?", "tipo": "opcion", "corta": "Tras el esfuerzo", "opciones": ["No", "Alguna vez", "Casi siempre"]},
+   {"id": "comprobar", "etiqueta": "Días en que me revisé el cuerpo, busqué en internet o pedí que me tranquilizaran más de lo acordado", "tipo": "escala", "corta": "Días comprobando", "min": 0, "max": 7},
+   {"id": "consultas", "etiqueta": "Veces que fui a urgencias o al médico fuera de las citas previstas", "tipo": "numero", "corta": "Consultas no previstas", "min": 0, "max": 99},
+   {"id": "objetivo", "etiqueta": "Mi objetivo de vida de esta semana (el que acordamos en sesión): ¿lo he hecho?", "tipo": "opcion", "corta": "Objetivo", "opciones": ["Sí", "En parte", "No", "No tenía uno acordado"]},
+   {"id": "vida", "etiqueta": "Algo que he hecho esta semana y que había dejado por los síntomas", "tipo": "texto_largo"},
+   {"id": "nuevo", "etiqueta": "¿Ha aparecido un síntoma nuevo o distinto, o uno conocido se ha vuelto mucho más fuerte?", "tipo": "si_no", "corta": "Síntoma nuevo", "riesgo": {}},
+   {"id": "pensamientos", "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?", "tipo": "opcion", "corta": "Pensamientos", "opciones": ["No", "Sí, de pasada", "Sí, con fuerza o con una idea de cómo"], "riesgo": {"opciones": ["Sí, de pasada", "Sí, con fuerza o con una idea de cómo"]}}
+  ],
+  "mostrar": [
+   {"metrica": "dias_registrados", "etiqueta": "Semanas registradas (fechas distintas)"},
+   {"metrica": "interferencia_ultimo", "etiqueta": "Interferencia en la última semana apuntada"},
+   {"metrica": "interferencia_media", "etiqueta": "Interferencia por semana (media de las semanas que lo responden)"},
+   {"metrica": "intensidad_media", "etiqueta": "Intensidad por semana (media de las semanas que lo responden)"},
+   {"metrica": "actividad_media", "etiqueta": "Días de actividad por semana (media de las semanas que lo responden)"}
+  ]
+ },
+ "A-SOM-MAPA": {
+  "titulo": "Qué mantiene mis síntomas",
+  "subtitulo": "Mi mapa, con mis palabras.",
+  "modo": "ficha",
+  "intro": "Tus síntomas son reales. Aquí no buscamos de dónde vienen, sino qué hace que sigan o que pesen más, porque ahí es donde podemos hacer algo. No hay respuestas buenas ni malas, y puedes cambiarlo cuando quieras. Lo miraremos juntos en sesión.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "sintomas", "etiqueta": "Mis síntomas principales y desde cuándo", "tipo": "texto_largo", "requerido": true},
+   {"id": "medicos", "etiqueta": "Lo que me han dicho los médicos, tal como yo lo he entendido", "tipo": "texto_largo"},
+   {"id": "temo", "etiqueta": "Lo que más me preocupa de ellos", "tipo": "texto_largo"},
+   {"id": "empeora", "etiqueta": "Lo que los empeora (situaciones, épocas, esfuerzos, descanso de más, dormir mal, estrés)", "tipo": "texto_largo"},
+   {"id": "hago", "etiqueta": "Lo que hago cuando aparecen (parar, tumbarme, revisarme, buscar, preguntar, ir al médico, tomar algo)", "tipo": "texto_largo"},
+   {"id": "dejado", "etiqueta": "Lo que he dejado de hacer por ellos", "tipo": "texto_largo"},
+   {"id": "entorno", "etiqueta": "Cómo reacciona la gente de mi alrededor", "tipo": "texto_largo"},
+   {"id": "alivia", "etiqueta": "Lo que me alivia o me ayuda, aunque sea un poco", "tipo": "texto_largo"},
+   {"id": "recuperar", "etiqueta": "Dos o tres cosas de mi vida que me gustaría recuperar", "tipo": "texto_largo", "requerido": true}
+  ]
+ },
+ "A-SOM-ACT": {
+  "titulo": "Mi actividad, día a día",
+  "subtitulo": "Lo acordado, ni más ni menos.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "intro": "Apunta cada día si hiciste la actividad que acordamos y cómo estuviste después. La idea es hacer una cantidad parecida los días buenos y los malos: ni parar del todo, ni aprovechar un día bueno para hacerlo todo. Si guardas dos veces el mismo día, se queda el último apunte.\n- Si después de la actividad estás **mucho peor durante horas o días**, no insistas ni subas: apúntalo y lo revisamos. Un límite de energía no es pereza.\n- Si tu médico te ha puesto algún límite, ese límite manda.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+   {"id": "actividad", "etiqueta": "La actividad acordada y cuánto (por ejemplo: caminar 10 minutos)", "tipo": "texto", "corta": "Actividad"},
+   {"id": "hecho", "etiqueta": "¿La he hecho?", "tipo": "opcion", "corta": "Hecho", "opciones": ["Sí, lo acordado", "Menos de lo acordado", "Más de lo acordado", "No"]},
+   {"id": "dia", "etiqueta": "Cómo era el día antes de empezar", "tipo": "opcion", "corta": "Día", "opciones": ["Bueno", "Regular", "Malo"]},
+   {"id": "rato", "etiqueta": "Cómo estuve en las horas siguientes", "tipo": "opcion", "corta": "Después", "opciones": ["Igual o mejor", "Algo peor", "Mucho peor"]},
+   {"id": "ayer", "etiqueta": "¿Hoy noto que la actividad de ayer o de anteayer me ha pasado factura?", "tipo": "opcion", "corta": "Factura", "opciones": ["No", "Un poco", "Mucho"]},
+   {"id": "nota", "etiqueta": "Algo que quiera anotar", "tipo": "texto_largo"}
+  ],
+  "mostrar": [
+   {"metrica": "dias_registrados", "etiqueta": "Días apuntados"}
+  ]
+ },
+ "A-SOM-COMP": {
+  "titulo": "Antes de revisarme, buscar o preguntar",
+  "subtitulo": "Un apunte cuando llega el impulso.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Cuando te entren ganas de revisarte el cuerpo, medirte algo, buscar en internet o preguntar a alguien si será grave, prueba a esperar un rato y apunta qué pasa con la preocupación. No se trata de aguantar a la fuerza: es un experimento para ver qué ocurre.\n- Esto **no** va con los cuidados que tu médico te haya indicado (medirte algo pautado, tomar tu medicación, ir a tus citas): esos se hacen.\n- Si aparece un síntoma nuevo o distinto, o uno conocido se vuelve mucho más fuerte, no es momento de esperar: consulta.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+   {"id": "impulso", "etiqueta": "Qué iba a hacer", "tipo": "multiple", "corta": "Impulso", "opciones": ["Revisarme o palparme", "Medirme algo", "Buscar en internet", "Preguntar a alguien", "Pedir cita o ir a urgencias", "Otra cosa"]},
+   {"id": "antes", "etiqueta": "Preocupación en ese momento (0-10)", "tipo": "escala", "corta": "Antes", "min": 0, "max": 10},
+   {"id": "espere", "etiqueta": "¿He podido esperar?", "tipo": "opcion", "corta": "Esperé", "opciones": ["Sí, no lo hice", "Lo aplacé y luego lo hice", "No, lo hice enseguida"]},
+   {"id": "despues", "etiqueta": "Preocupación una hora después (0-10)", "tipo": "escala", "corta": "Después", "min": 0, "max": 10},
+   {"id": "aprendi", "etiqueta": "Qué he visto", "tipo": "texto_largo"}
+  ],
+  "mostrar": [
+   {"metrica": "entradas", "etiqueta": "Apuntes"},
+   {"metrica": "dias_registrados", "etiqueta": "Días con algún apunte"}
+  ]
+ },
+ "A-SOM-PLAN": {
+  "titulo": "Mi plan para los brotes",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Los síntomas pueden volver a subir en épocas de estrés, de poco sueño o después de una enfermedad. Un brote no es una recaída y no borra lo aprendido. Este es tu resumen para reaccionar pronto. Nos vemos a los tres, a los seis y a los doce meses.\n- **Este plan nunca te impide pedir atención médica.** Un síntoma nuevo o distinto, o uno conocido que se vuelve grave, va al médico o a urgencias.",
+  "campos": [
+   {"id": "me_sirve", "etiqueta": "Lo que más me ha servido", "tipo": "texto_largo", "requerido": true},
+   {"id": "mantener", "etiqueta": "Lo que voy a seguir haciendo (mi actividad, mis citas previstas, lo que he recuperado)", "tipo": "texto_largo"},
+   {"id": "senales", "etiqueta": "Mis señales de que empieza un brote (dejo de hacer cosas, vuelvo a revisarme o a buscar, duermo peor)", "tipo": "texto_largo"},
+   {"id": "brote", "etiqueta": "Si empeora lo de siempre: qué haré los primeros días (mantener una actividad mínima, no buscar, apuntar unos días)", "tipo": "texto_largo", "requerido": true},
+   {"id": "medico", "etiqueta": "Cuándo iré al médico o a urgencias (síntoma nuevo o distinto, empeoramiento grave, lo que mi médico me haya dicho)", "tipo": "texto_largo", "requerido": true},
+   {"id": "me_digo", "etiqueta": "Lo que me diré, en lugar de asustarme o castigarme", "tipo": "texto_largo"},
+   {"id": "sesion", "etiqueta": "Cuándo pediré una sesión sin esperar a la revisión", "tipo": "texto_largo"}
+  ]
+ },
+ "A-SOM-MED": {
+  "titulo": "Preparar mi cita médica",
+  "subtitulo": "Para aprovechar la consulta.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Rellénalo antes de una cita con tu médico y complétalo al salir. Sirve para contar lo importante, hacer tus preguntas y volver con las ideas claras. Qué pruebas o tratamientos hacen falta lo decide tu médico; tu psicólogo no opina sobre eso.\n- Si ha aparecido un síntoma nuevo o distinto, ponlo lo primero.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Fecha de la cita", "tipo": "fecha"},
+   {"id": "con", "etiqueta": "Con quién (médico de familia, especialista)", "tipo": "texto", "corta": "Con"},
+   {"id": "contar", "etiqueta": "Lo que quiero contar: qué ha cambiado desde la última vez", "tipo": "texto_largo"},
+   {"id": "tomo", "etiqueta": "Lo que tomo ahora (medicación, cuánto y quién me la mandó)", "tipo": "texto_largo"},
+   {"id": "preguntas", "etiqueta": "Mis tres preguntas", "tipo": "texto_largo"},
+   {"id": "dijeron", "etiqueta": "Al salir: lo que me han dicho, con mis palabras", "tipo": "texto_largo"},
+   {"id": "siguiente", "etiqueta": "Al salir: el siguiente paso y cuándo es la próxima cita", "tipo": "texto_largo"}
+  ],
+  "mostrar": [
+   {"metrica": "entradas", "etiqueta": "Citas preparadas"}
+  ]
+ },
+ "A-SOM-ENERG": {
+  "titulo": "Mi energía, día a día",
+  "subtitulo": "Para encontrar mis límites y no pasarme.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "intro": "Si después de un esfuerzo, aunque sea pequeño, empeoras mucho durante horas o días, aquí no se trata de hacer cada vez más. Se trata de conocer tus límites, repartir lo que haces y descansar antes de quedarte sin fuerzas. El empeoramiento puede llegar uno o dos días después, así que apunta también cómo estás hoy por lo de ayer. Si guardas dos veces el mismo día, se queda el último apunte.\n- Cuenta todo lo que gasta: lo físico, lo mental (pantallas, papeleo, conversaciones largas) y lo emocional.\n- Descansa y duerme lo que necesites.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+   {"id": "energia", "etiqueta": "Energía de hoy (0 = ninguna, 10 = la de mis mejores días)", "tipo": "escala", "corta": "Energía", "min": 0, "max": 10},
+   {"id": "gasto", "etiqueta": "Lo que he hecho hoy, comparado con lo que puedo sostener", "tipo": "opcion", "corta": "Gasto", "opciones": ["Menos", "Más o menos lo que puedo", "Más de lo que puedo"]},
+   {"id": "descansos", "etiqueta": "¿He parado a descansar antes de agotarme?", "tipo": "si_no", "corta": "Descansos"},
+   {"id": "factura", "etiqueta": "¿Hoy estoy peor por algo que hice ayer o anteayer?", "tipo": "opcion", "corta": "Factura", "opciones": ["No", "Un poco", "Mucho"]},
+   {"id": "que", "etiqueta": "Si estoy peor: qué creo que lo provocó", "tipo": "texto_largo"}
+  ],
+  "metricas_extra": [
+   {"id": "descansos_si", "tipo": "proporcion_si", "campo": "descansos", "por_fecha": true}
+  ],
+  "mostrar": [
+   {"metrica": "dias_registrados", "etiqueta": "Días apuntados"},
+   {"metrica": "energia_media", "etiqueta": "Energía media de los días apuntados"},
+   {"metrica": "descansos_si_texto", "etiqueta": "Días en que paré a descansar a tiempo"}
+  ]
+ },
+ "A-SOM-FAM": {
+  "titulo": "Nuestros acuerdos en casa",
+  "subtitulo": "Para rellenar juntos, después de la sesión.",
+  "modo": "ficha",
+  "intro": "Esto se rellena entre la persona que tiene los síntomas y quien convive con ella, después de hablarlo en sesión. Son acuerdos, no normas: se pueden cambiar. Los síntomas son reales; lo que acordamos es cómo ayudar sin que la vida de todos gire alrededor de ellos.\n- Nada de esto vale ante un síntoma nuevo o una urgencia: ahí se pide atención médica.\n- El psicólogo verá lo que enviéis, pero no en tiempo real.",
+  "campos": [
+   {"id": "ayuda", "etiqueta": "Lo que me ayuda de ti (que me preguntes por mi día y no solo por los síntomas, que me acompañes en mi actividad)", "tipo": "texto_largo", "requerido": true},
+   {"id": "no_ayuda", "etiqueta": "Lo que, con buena intención, no me ayuda (hacerlo todo por mí, preguntarme a todas horas, decirme que no es nada)", "tipo": "texto_largo"},
+   {"id": "tareas", "etiqueta": "Una tarea de casa o un plan que voy a retomar, y cómo", "tipo": "texto_largo"},
+   {"id": "tranquilizar", "etiqueta": "Qué haremos cuando pida que me tranquilicen sobre un síntoma de siempre", "tipo": "texto_largo"},
+   {"id": "cuidador", "etiqueta": "Algo que va a hacer para sí misma la persona que acompaña", "tipo": "texto_largo"},
+   {"id": "revisar", "etiqueta": "Cuándo revisamos estos acuerdos", "tipo": "texto"}
+  ]
+ }
+}

@@ -1,0 +1,663 @@
+{
+ "protocolo": "24-sintomas-somaticos",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno de síntomas somáticos",
+ "protocolo_ref": "protocolos/24-sintomas-somaticos.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal con inicio, tres fases y seguimiento de 12 meses; la hoja semanal va en paralelo 16 semanas y es la medida principal. Diagnóstico sensible: con el paciente se habla de «síntomas físicos persistentes»; ninguna pieza de la secuencia principal, de la hoja en paralelo ni del seguimiento nombra el diagnóstico, y el documento que lo nombra va en el módulo M-DX, que se activa solo después de hablarlo en sesión y si el paciente lo acepta. Mandan los checkpoints del protocolo sobre el catálogo: el PHQ-15 y la hoja propia son descriptivos, sin cortes, índice de cambio, remisión ni escalada automática (auditoría #41, H02). No hay alertas asistenciales activas: los avisos de las apps son información para el paciente, no vigilancia. Malestar tras el esfuerzo: si se sospecha, se activa M-ENERG, que sustituye a la actividad pautada de la fase 2 y manda sobre las tareas de M-ACTIV, M-ACEPT y M-SUENO; en ese caso el clínico quita o adapta a mano los pasos de «Mi actividad, día a día» y no activa M-SUENO con horarios rígidos (H03). Ninguna pieza limita pedir atención médica: los síntomas nuevos, los cambios de patrón y los empeoramientos graves van al médico o a urgencias (H01). M-MED, M-ANALG y M-ENERG son seguridad y coordinación: no esperan por el límite de dos módulos. M-ANALG y M-EMDR se hacen en sesión y por coordinación, sin pieza. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar (se asigna el bloque siguiente a mano); el seguimiento cuenta desde el alta y espera a que se complete cada control.",
+ "workflows_trazo": [
+  {
+   "nombre": "SOM · 0 · Inicio",
+   "descripcion": "Bienvenida, línea base (PHQ-15, PHQ-9, GAD-7) e historia breve.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-01",
+     "titulo": "Cómo funcionan las tareas entre sesiones"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-15",
+     "titulo": "PHQ-15"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-9",
+     "titulo": "PHQ-9"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "gad-7",
+     "titulo": "GAD-7"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-07",
+     "titulo": "Antes de empezar: tu historia en breve"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · 1 · Entender lo que pasa",
+   "descripcion": "Fase 1: alianza y explicación. Cómo vamos a trabajar, el mapa de lo que mantiene los síntomas y lo que el problema ha quitado.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOM-01",
+     "titulo": "Síntomas físicos que no se van: cómo vamos a trabajar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-MAPA",
+     "titulo": "Qué mantiene mis síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-COM-VAL",
+     "titulo": "Lo que el problema me quitó"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · 2 · Cambiar lo que mantiene los síntomas",
+   "descripcion": "Fase 2: actividad pautada, comprobaciones y búsquedas, atención y experimentos. Una cosa nueva por semana. Con malestar tras el esfuerzo, quitar la actividad pautada y activar M-ENERG.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOM-02",
+     "titulo": "Actividad a tu medida: ni parar del todo ni todo en un día"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-ACT",
+     "titulo": "Mi actividad, día a día"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-ACT",
+     "titulo": "Mi actividad, día a día"
+    },
+    {
+     "tipo": "documento",
+     "delay_dias": 7,
+     "pieza": "D-SOM-03",
+     "titulo": "Revisarse, buscar y preguntar: por qué alivian solo un rato"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-COMP",
+     "titulo": "Antes de revisarme, buscar o preguntar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-ACT",
+     "titulo": "Mi actividad, día a día"
+    },
+    {
+     "tipo": "documento",
+     "delay_dias": 7,
+     "pieza": "D-SOM-04",
+     "titulo": "La atención y los pensamientos de alarma"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EXP",
+     "titulo": "Experimento conductual"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EXP",
+     "titulo": "Experimento conductual"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-ACT",
+     "titulo": "Mi actividad, día a día"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · 3 · Cierre",
+   "descripcion": "Fase 3: qué mantener, brote frente a síntoma nuevo y plan escrito.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOM-05",
+     "titulo": "Mantener lo conseguido: brotes y síntomas nuevos"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-PLAN",
+     "titulo": "Mi plan para los brotes"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · Seguimiento 12 meses",
+   "descripcion": "Controles a los 3, 6 y 12 meses: hoja semanal, PHQ-15 y señales de aviso.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-COM-04",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 90,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-15",
+     "titulo": "PHQ-15"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 90,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-15",
+     "titulo": "PHQ-15"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 180,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "test",
+     "delay_dias": 0,
+     "test_id": "phq-15",
+     "titulo": "PHQ-15"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-COM-05",
+     "titulo": "Revisión de mis señales de aviso"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · Mi semana con los síntomas (16 semanas)",
+   "descripcion": "Hoja semanal en paralelo, por calendario. Es la medida principal.",
+   "cuando_asignar": "tras_C0",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-SEM",
+     "titulo": "Mi semana con los síntomas"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-DX · Psicoeducación del diagnóstico",
+   "descripcion": "Activar solo después de hablar del diagnóstico en sesión y si el paciente acepta recibirlo por escrito. Es el único documento que lo nombra.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOM-DX",
+     "titulo": "El trastorno de síntomas somáticos: qué significa el nombre"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-MED · Coordinación médica",
+   "descripcion": "Activar al inicio o cuando haya una cita médica que preparar: valoración inicial, citas previstas, síntoma nuevo. Seguridad y coordinación: no espera por el límite de módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-MED",
+     "titulo": "Preparar mi cita médica"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-ENERG · Manejo de la energía",
+   "descripcion": "Activar si un esfuerzo pequeño empeora mucho los síntomas durante horas o días, o hay diagnóstico de encefalomielitis miálgica o síndrome de fatiga crónica. Sustituye a la actividad pautada y manda sobre las demás tareas. Sin incrementos fijos. Coordinar con su médico.",
+   "cuando_asignar": "al_activar_M-ENERG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOM-ENERG",
+     "titulo": "Cuando el esfuerzo se paga después: cuidar la energía"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-ENERG",
+     "titulo": "Mi energía, día a día"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-SOM-ENERG",
+     "titulo": "Mi energía, día a día"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-SOM-ENERG",
+     "titulo": "Mi energía, día a día"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-SOM-ENERG",
+     "titulo": "Mi energía, día a día"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-SOM-ENERG",
+     "titulo": "Mi energía, día a día"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-SOM-ENERG",
+     "titulo": "Mi energía, día a día"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-SOM-ENERG",
+     "titulo": "Mi energía, día a día"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-SALUD · Miedo a la enfermedad",
+   "descripcion": "Activar si el miedo a tener una enfermedad concreta pesa tanto como el síntoma, con el núcleo en marcha.",
+   "cuando_asignar": "al_activar_M-SALUD",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SAL-02",
+     "titulo": "Revisarse, preguntar y buscar: por qué alivian y luego atrapan"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-COMP",
+     "titulo": "Antes de revisarme, buscar o preguntar"
+    },
+    {
+     "tipo": "documento",
+     "delay_dias": 7,
+     "pieza": "D-SAL-03",
+     "titulo": "Vivir con la incertidumbre sobre la salud"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-SOM-COMP",
+     "titulo": "Antes de revisarme, buscar o preguntar"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-DOLOR · Dolor persistente",
+   "descripcion": "Activar si predomina el dolor y el médico ya lo ha valorado sin indicar restricción de movimiento. No con malestar tras el esfuerzo sin adaptar.",
+   "cuando_asignar": "al_activar_M-DOLOR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOM-DOLOR",
+     "titulo": "Dolor que dura: qué sabemos y cómo volver a moverte"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EXP",
+     "titulo": "Experimento conductual"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EXP",
+     "titulo": "Experimento conductual"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-SUENO · Insomnio",
+   "descripcion": "Activar si el insomnio mantiene el cansancio o el dolor. Con malestar tras el esfuerzo no se usan las pautas rígidas de horario: descanso y sueño según necesidad.",
+   "cuando_asignar": "al_activar_M-SUENO",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-INS",
+     "titulo": "Pautas para la cama y el sueño"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 1,
+     "pieza": "A-MOD-INS",
+     "titulo": "Diario de sueño"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-ACTIV · Activación",
+   "descripcion": "Activar si el ánimo bajo o el aislamiento quitan fuerza al trabajo. Con malestar tras el esfuerzo, dentro de los límites de energía.",
+   "cuando_asignar": "al_activar_M-ACTIV",
+   "pasos": [
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-PLAN",
+     "titulo": "Plan y registro de la semana"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-PLAN",
+     "titulo": "Plan y registro de la semana"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-ACEPT · Aceptación y valores",
+   "descripcion": "Activar si la lucha contra el síntoma no cede con el núcleo bien aplicado. Con malestar tras el esfuerzo, «hacer con el malestar» no incluye pasar los límites de energía.",
+   "cuando_asignar": "al_activar_M-ACEPT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EE",
+     "titulo": "Hacer lo que importa aunque haya malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-MOD-EE",
+     "titulo": "Hacer lo que importa, con el malestar"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-REG · Regulación emocional",
+   "descripcion": "Activar si emociones intensas impiden hacer las tareas del núcleo. Sirve para poder trabajar, no para bajar los síntomas.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-MOD-DBT",
+     "titulo": "Habilidades para los momentos de crisis"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 0,
+     "pieza": "A-MOD-DBT",
+     "titulo": "Registro de conductas y habilidades"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 3,
+     "pieza": "A-MOD-DBT",
+     "titulo": "Registro de conductas y habilidades"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 4,
+     "pieza": "A-MOD-DBT",
+     "titulo": "Registro de conductas y habilidades"
+    }
+   ]
+  },
+  {
+   "nombre": "SOM · M-FAM · Familia o pareja",
+   "descripcion": "Activar tras la sesión conjunta, si la familia hace las tareas del paciente, vigila, descree o empuja a más consultas.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "delay_dias": 0,
+     "pieza": "D-SOM-FAM",
+     "titulo": "Para quien convive: cómo ayudar"
+    },
+    {
+     "tipo": "app",
+     "delay_dias": 7,
+     "pieza": "A-SOM-FAM",
+     "titulo": "Nuestros acuerdos en casa"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "phq15",
+   "tipo": "test",
+   "test_id": "phq-15",
+   "descripcion": "PHQ-15 a mitad (C2) y al alta (C3). Descriptivo: sin cortes ni cambio fiable."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 a mitad y al alta."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 a mitad y al alta."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "SSD-12, SSS-8, Whiteley",
+   "motivo": "Sin validación española localizada y sin condiciones de uso publicadas",
+   "uso": "No se usan; la carga psicológica se valora en entrevista"
+  },
+  {
+   "id": "WSAS, WHODAS 2.0, PCS, SF-36, SF-12, EQ-5D",
+   "motivo": "Permiso pendiente o de pago para uso comercial",
+   "uso": "No se usan; el funcionamiento se sigue con objetivos de vida"
+  },
+  {
+   "id": "M-ANALG y M-EMDR",
+   "motivo": "Coordinación con quien prescribe y protocolo de TEPT",
+   "uso": "En sesión, sin pieza"
+  },
+  {
+   "id": "Hoja semanal en papel",
+   "motivo": "Alternativa si el paciente no usa el portal",
+   "uso": "Mismos campos que A-SOM-SEM"
+  }
+ ]
+}

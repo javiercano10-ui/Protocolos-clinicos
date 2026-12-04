@@ -6,7 +6,7 @@
   "campo_fecha": "fecha",
   "una_por_fecha": true,
   "aviso_riesgo_titulo": "No esperes a la sesión",
-  "aviso_riesgo": "- Dolor de barriga muy fuerte con hinchazón, sin poder vomitar, después de comer mucho: **urgencias ahora**.\n- Vómitos repetidos, debilidad, palpitaciones, mareo o desmayo: **médico hoy**.\n- Si has vomitado, tomado laxantes o ayunado para compensar: cuéntamelo en la próxima sesión, o pide una antes. No es un fallo: necesito saberlo para cuidarte bien.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "aviso_riesgo": "- Dolor de barriga muy fuerte con hinchazón, sin poder vomitar, después de comer mucho: **urgencias ahora**.\n- Vómitos repetidos, debilidad, palpitaciones, mareo o desmayo: **médico hoy**.\n- Si has vomitado, tomado laxantes o diuréticos, ayunado o hecho ejercicio para compensar, aunque te encuentres bien: ponte en contacto conmigo estos días para organizar una valoración médica; no lo dejes sin más para la próxima sesión. No es un fallo: necesito saberlo para cuidarte bien.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
   "intro": "Piensa siempre en los siete días que terminan en la fecha que pones. Di de cuántos de esos días te acuerdas bien. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Para quitar una respuesta, vuelve a pulsarla; si guardas dos veces la misma semana, se queda la última. Aquí no se apunta el peso. No es un examen: sirve para ver juntos cómo va cambiando.\n- **Atracón:** un rato en el que comes sintiendo que no puedes parar. «Grande» si fue mucha más comida de la que comería la mayoría en ese rato; «pequeño» si la cantidad no fue grande pero perdiste el control igual.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {
@@ -204,7 +204,7 @@
    }
   ],
   "aviso_riesgo_titulo": "Cuéntamelo",
-  "aviso_riesgo": "- Compensar no controla el peso y puede hacerte daño. No es un fallo: necesito saberlo para cuidarte bien. Cuéntamelo en la próxima sesión, o pide una antes.\n- Si te encuentras mal (vómitos repetidos, debilidad, palpitaciones, mareo): **médico hoy**.\n- Si estás en peligro: **112**. Si necesitas hablar con alguien: **024**.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "aviso_riesgo": "- Compensar no controla el peso y puede hacerte daño. No es un fallo: necesito saberlo para cuidarte bien. Aunque te encuentres bien, ponte en contacto conmigo estos días para organizar una valoración médica; no lo dejes sin más para la próxima sesión.\n- Si te encuentras mal (vómitos repetidos, debilidad, palpitaciones, mareo): **médico hoy**.\n- Si estás en peligro: **112**. Si necesitas hablar con alguien: **024**.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
   "mostrar": [
    {
     "metrica": "entradas",
