@@ -136,20 +136,14 @@
   },
   {
    "nombre": "TLP · 1 · Psicoeducación y contrato",
-   "descripcion": "Fase 2: qué es el TLP, cómo usar la tarjeta y el análisis en cadena.",
+   "descripcion": "Fase 2: cómo usar la tarjeta y el análisis en cadena. La psicoeducación del diagnóstico va aparte, en el módulo M-DX.",
    "cuando_asignar": "inicio_fase2",
    "pasos": [
     {
      "tipo": "documento",
-     "titulo": "El trastorno límite: qué es y qué sabemos de su tratamiento",
-     "pieza": "D-TLP-PSI",
-     "delay_dias": 0
-    },
-    {
-     "tipo": "documento",
      "titulo": "Cómo usar la tarjeta diaria",
      "pieza": "D-TLP-TARJ",
-     "delay_dias": 1
+     "delay_dias": 0
     },
     {
      "tipo": "documento",
@@ -303,6 +297,19 @@
      "tipo": "app",
      "titulo": "Revisión de mis señales de aviso · 12 meses",
      "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TLP · M-DX · Psicoeducación del diagnóstico",
+   "descripcion": "Módulo M-DX: documento que nombra el diagnóstico. Llega apagado. Actívalo desde la ficha solo después de haber hablado del diagnóstico en sesión (fase 2) y si el paciente acepta la etiqueta; si no la acepta, no se activa.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El trastorno límite: qué es y qué sabemos de su tratamiento",
+     "pieza": "D-TLP-PSI",
      "delay_dias": 0
     }
    ]
