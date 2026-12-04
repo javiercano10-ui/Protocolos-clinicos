@@ -1,0 +1,653 @@
+{
+ "protocolo": "25-trastorno-neurologico-funcional",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno neurológico funcional (conversión)",
+ "protocolo_ref": "protocolos/25-trastorno-neurologico-funcional.md",
+ "notas": "Un solo workflow en Trazo. Solo se asigna con el diagnóstico hecho por neurología. Secuencia principal común a todas las presentaciones (inicio, tres fases y seguimiento de 12 meses), con la hoja semanal en paralelo 14 semanas. La ruta de crisis (diario, avisos, precauciones) va en el módulo M-CRISIS, que se activa desde el inicio cuando la presentación son crisis; la de síntomas motores, del habla o mareo va en M-REHAB, donde el psicólogo es complemento de la rehabilitación. Diagnóstico sensible: ninguna pieza de la secuencia principal, de la hoja en paralelo ni del seguimiento nombra el diagnóstico; el documento que lo nombra va en el módulo M-DX, que se activa solo después de hablarlo en sesión y si el paciente lo quiere por escrito. El plan de crisis lo redacta neurología: A-TNF-NEURO solo sirve para copiarlo y practicarlo, y con epilepsia coexistente manda la pauta de rescate prescrita (auditoría #43, H02). Conducción: D-TNF-SEG recomienda no conducir si los episodios pueden comprometer el control del vehículo, hasta la valoración de neurología y del centro de reconocimiento; el psicólogo no retira ni autoriza (H01). Registros: un día sin apunte es «sin dato», no día sin crisis; se comparan ventanas equivalentes con la cobertura a la vista y, con dos tipos de crisis, el tipo es el que identificó neurología o «no lo sé» (H03). Mandan los checkpoints del protocolo sobre el catálogo: sin cortes, cambio fiable, remisión ni escalada automática. No hay alertas asistenciales activas. Módulos compartidos: los ajustes de seguridad y de energía mandan sobre todas las tareas; M-PANICO se hace en sesión, revisando cada ejercicio, sin trasladar la hiperventilación provocada ni provocar crisis; con malestar tras el esfuerzo, M-ENERG manda también sobre sueño y aceptación (H04). M-EMDR no exige estar sin crisis: pide TEPT diagnosticado y condiciones para participar (H05). M-NEURO y M-REHAB son seguridad y coordinación: no esperan por el límite de dos módulos. M-MOTIV y M-PANICO se hacen en sesión, sin pieza. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar; el seguimiento cuenta desde el alta y espera a que se complete cada control.",
+ "workflows_trazo": [
+  {
+   "nombre": "TNF · 0 · Inicio",
+   "descripcion": "Bienvenida, línea base (PHQ-9, GAD-7) e historia breve. Asignar solo con el diagnóstico de neurología.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · 1 · Entender lo que pasa",
+   "descripcion": "Fase 1: comprensión y compromiso. Cómo vamos a trabajar, el mapa de lo que mantiene los síntomas y lo que el problema ha quitado.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-TNF-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Qué me pasa y qué hace que siga",
+     "pieza": "A-TNF-MAPA",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Lo que el problema me quitó",
+     "pieza": "A-COM-VAL",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · 2 · Recuperar lo que evito",
+   "descripcion": "Fase 2, parte común: vuelta gradual a lo evitado, separando miedo y precaución médica, y experimentos. Con crisis, activar además M-CRISIS; con síntomas motores o del habla, M-REHAB.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver a lo que evitas: miedo y precaución no son lo mismo",
+     "pieza": "D-TNF-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-TNF-VUELTA",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-TNF-VUELTA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento conductual",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-TNF-VUELTA",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · 3 · Cierre",
+   "descripcion": "Fase 3: qué mantener, qué hacer si vuelven los síntomas o aparece algo nuevo, y plan escrito.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mantener lo conseguido",
+     "pieza": "D-TNF-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para mantenerme",
+     "pieza": "A-TNF-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · Seguimiento 12 meses",
+   "descripcion": "Controles a los 3, 6 y 12 meses: hoja semanal y señales de aviso.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · Mi semana (14 semanas)",
+   "descripcion": "Hoja semanal en paralelo, por calendario.",
+   "cuando_asignar": "tras_C0",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-TNF-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-DX · Psicoeducación del diagnóstico",
+   "descripcion": "Activar solo después de hablar del diagnóstico en sesión y si el paciente quiere tenerlo por escrito. Es el único documento que lo nombra.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El trastorno neurológico funcional: qué significa el nombre",
+     "pieza": "D-TNF-DX",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-CRISIS · Ruta de crisis",
+   "descripcion": "Activar desde el inicio si la presentación son crisis: precauciones (conducir, agua, alturas), diario de crisis, avisos y cómo volver al presente. El diario se rellena durante cuatro semanas y se repite cuando haga falta.",
+   "cuando_asignar": "al_activar_M-CRISIS",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Conducir, agua, alturas y máquinas mientras hay crisis",
+     "pieza": "D-TNF-SEG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de crisis",
+     "pieza": "A-TNF-CRI",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Los avisos y cómo volver al presente",
+     "pieza": "D-TNF-PRES",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de crisis",
+     "pieza": "A-TNF-CRI",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de crisis",
+     "pieza": "A-TNF-CRI",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de crisis",
+     "pieza": "A-TNF-CRI",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-NEURO · Coordinación con neurología",
+   "descripcion": "Activar al inicio o cuando falte el plan de crisis, haya una cita con neurología que preparar, un síntoma nuevo o dudas sobre medicación o conducción. Seguridad y coordinación: no espera por el límite de módulos.",
+   "cuando_asignar": "al_activar_M-NEURO",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi plan de crisis, tal como me lo dio neurología",
+     "pieza": "A-TNF-NEURO",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "pieza": "A-SOM-MED",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-REHAB · Fisioterapia, logopedia y rehabilitación vestibular",
+   "descripcion": "Activar si hay síntomas motores, del habla o de la voz, o mareo persistente. La rehabilitación es el tratamiento principal; aquí, objetivos comunes y lo que frena. Seguridad y coordinación: no espera por el límite de módulos.",
+   "cuando_asignar": "al_activar_M-REHAB",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu rehabilitación y este espacio: cada uno su parte",
+     "pieza": "D-TNF-REHAB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Objetivos comunes con mi rehabilitación",
+     "pieza": "A-TNF-OBJ",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-FAM · Familia o pareja",
+   "descripcion": "Activar tras la sesión conjunta, con permiso del paciente: alarma ante cada crisis, sobreprotección o descreimiento.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para quien convive: cómo ayudar",
+     "pieza": "D-TNF-FAM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos en casa",
+     "pieza": "A-SOM-FAM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-DISOC · Desconexión",
+   "descripcion": "Activar si hay episodios frecuentes de desconexión o lagunas que interfieren con el trabajo.",
+   "cuando_asignar": "al_activar_M-DISOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Los avisos y cómo volver al presente",
+     "pieza": "D-TNF-PRES",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-EMDR · Trauma",
+   "descripcion": "Activar con TEPT diagnosticado y condiciones para participar (consentimiento, riesgo manejable, plan de crisis, orientación y señal de parada). No exige estar sin crisis. No se dirige al síntoma neurológico.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-ACTIV · Activación",
+   "descripcion": "Activar si el ánimo bajo o el aislamiento quitan fuerza al trabajo. Con malestar tras el esfuerzo, dentro de los límites de energía.",
+   "cuando_asignar": "al_activar_M-ACTIV",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-ENERG · Dolor y fatiga",
+   "descripcion": "Activar si el dolor o el cansancio limitan, o si un esfuerzo pequeño empeora mucho los síntomas horas o días después. Sin incrementos fijos. Manda sobre las demás tareas. Coordinar con su médico.",
+   "cuando_asignar": "al_activar_M-ENERG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cuando el esfuerzo se paga después: cuidar la energía",
+     "pieza": "D-SOM-ENERG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi energía, día a día",
+     "pieza": "A-SOM-ENERG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi energía, día a día",
+     "pieza": "A-SOM-ENERG",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi energía, día a día",
+     "pieza": "A-SOM-ENERG",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi energía, día a día",
+     "pieza": "A-SOM-ENERG",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi energía, día a día",
+     "pieza": "A-SOM-ENERG",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi energía, día a día",
+     "pieza": "A-SOM-ENERG",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi energía, día a día",
+     "pieza": "A-SOM-ENERG",
+     "delay_dias": 1
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-SUENO · Insomnio",
+   "descripcion": "Activar si hay insomnio. Con malestar tras el esfuerzo no se usan las pautas rígidas de horario: descanso y sueño según necesidad.",
+   "cuando_asignar": "al_activar_M-SUENO",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-REG · Regulación emocional",
+   "descripcion": "Activar si emociones intensas impiden hacer las tareas del núcleo.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "pieza": "D-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 3
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "pieza": "A-MOD-DBT",
+     "delay_dias": 4
+    }
+   ]
+  },
+  {
+   "nombre": "TNF · M-ACEPT · Aceptación y valores",
+   "descripcion": "Activar si la vida sigue aplazada con el núcleo bien aplicado. Respetar siempre las precauciones de seguridad y los límites de energía.",
+   "cuando_asignar": "al_activar_M-ACEPT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Hacer lo que importa aunque haya malestar",
+     "pieza": "D-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Hacer lo que importa, con el malestar",
+     "pieza": "A-MOD-EE",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 a mitad y al alta. No mide este cuadro."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 a mitad y al alta. No mide este cuadro."
+  },
+  {
+   "id": "desb",
+   "tipo": "test",
+   "test_id": "des-b",
+   "descripcion": "DES-B solo con M-DISOC. 8 ítems, siete días; no se calcula con tres o más respuestas en blanco. Sin adaptación española validada acreditada."
+  },
+  {
+   "id": "pcl5",
+   "tipo": "test",
+   "test_id": "pcl-5",
+   "descripcion": "PCL-5 solo con M-EMDR, según el protocolo de TEPT. Anotar archivo, idioma y periodo."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "WSAS, CORE-10, EQ-5D, SF-36, DES-II, SDQ-20, B-IPQ, CGI-I, S-FMDRS, QOLIE-31",
+   "motivo": "Permiso sin acreditar, licencia no comercial, de pago o condiciones no publicadas",
+   "uso": "No se usan; el funcionamiento se sigue con objetivos de vida"
+  },
+  {
+   "id": "M-MOTIV y M-PANICO",
+   "motivo": "Entrevista motivacional y técnicas de pánico revisadas una a una",
+   "uso": "En sesión, sin pieza"
+  },
+  {
+   "id": "Reentrenamiento motor, terapia del habla, rehabilitación vestibular",
+   "motivo": "Corresponden a fisioterapia y logopedia",
+   "uso": "Derivación"
+  },
+  {
+   "id": "Diario de crisis y hoja semanal en papel",
+   "motivo": "Alternativa si el paciente no usa el portal",
+   "uso": "Mismos campos que A-TNF-CRI y A-TNF-SEM"
+  }
+ ]
+}

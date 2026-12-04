@@ -13,7 +13,7 @@ Los síntomas pueden subir en épocas de estrés, de poco sueño o después de u
 
 **Si empeora lo de siempre:**
 
-1. **Mantén una actividad mínima.** Menos, si hace falta, pero no cero.
+1. **Mantén lo que puedas sostener** dentro del plan que acordamos. Si el esfuerzo te deja peor después, reduce según tus límites y descansa lo que necesites: no hay un mínimo obligatorio.
 2. **No vuelvas a comprobar ni a buscar** más de lo acordado.
 3. **Cuida el sueño y los descansos.**
 4. **Vuelve unos días a tu hoja semanal.**

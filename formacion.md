@@ -61,6 +61,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno de excoriación ([enlace](https://claude.ai/artifact/9TfY3fL5FFPKweLQmz5gja); en el repositorio, `manuales/22-excoriacion.md`)
 - [x] Manual del protocolo de trastorno por atracón ([enlace](https://claude.ai/artifact/7fR9zptGd652iLg488Jtbk); en el repositorio, `manuales/23-atracones.md`)
 - [x] Manual del protocolo de trastorno de síntomas somáticos ([enlace](https://claude.ai/artifact/SzULorb6EWzKYJGvSD8yVe); en el repositorio, `manuales/24-sintomas-somaticos.md`)
+- [x] Manual del protocolo de trastorno neurológico funcional ([enlace](https://claude.ai/artifact/TDck13bJVK7zDTSh94xSrV); en el repositorio, `manuales/25-trastorno-neurologico-funcional.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -278,6 +279,17 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] NICE NG193 (2021), dolor crónico primario, para el módulo M-DOLOR
 - [ ] Chalder y colaboradores, ensayo PRINCE Secondary (2021): descripción del programa individual
 - [ ] Formación acreditada específica en España: no verificada; ninguna guía revisada la exige para aplicar la TCC
+
+### Trastorno neurológico funcional (conversión)
+
+- [x] Manual del protocolo de trastorno neurológico funcional (formación propia)
+- [ ] Manual del paquete de TCC del ensayo CODES, o el cuaderno de la terapia neuroconductual («Taking Control of Your Seizures»): conseguir uno antes de usar la ruta de crisis (no leídos; edición española por verificar)
+- [ ] AAN, guía de manejo de las crisis funcionales (2025), resumen para clínicos
+- [ ] Goldstein y colaboradores, ensayo CODES (2020): descripción del paquete
+- [ ] Sociedad Española de Neurología, recomendaciones para los trastornos del movimiento funcionales (2021)
+- [ ] Nielsen y colaboradores, Physio4FMD (2024), para coordinarse con fisioterapia
+- [ ] Reglamento General de Conductores, artículo 44 y anexo IV
+- [ ] Formación acreditada específica en España: no verificada
 
 ## Formación transversal de los módulos compartidos
 

@@ -1,6 +1,6 @@
 {
   "trastorno": "trastorno-neurologico-funcional",
-  "version": "1",
+  "version": "1.1",
   "nombre": "Trastorno neurológico funcional (conversión)",
   "codigo": [
     "6B60 (CIE-11)",
@@ -31,7 +31,8 @@
     "sintomas_reales_e_involuntarios": true,
     "no_presuponer_trauma_ni_estresor": true,
     "diagnostico_sensible": true,
-    "preferencia_de_terminos": "no_verificada"
+    "preferencia_de_terminos": "no_verificada",
+    "epilepsia_coexistente": "decir_que_los_episodios_diagnosticados_como_funcionales_pueden_coexistir_con_epilepsia_no_decir_no_es_epilepsia"
   },
   "asignacion": {
     "decide": "clinico",
@@ -55,7 +56,8 @@
     "cognitivo_funcional": "otra_presentacion_respaldo_bajo",
     "mareo_postural_perceptivo_persistente": "solo_con_rehabilitacion_vestibular_evidencia_sin_verificar",
     "comorbilidad": "primero_el_cuadro_mas_grave",
-    "kit_propone_salida_por_criterios_no_cumplidos": false
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "criterios_fuente": "resumen_propio; CIE-11_codificacion_y_requisitos_esenciales_cotejados_con_CDDR_OMS_2024_en_ingles_segun_auditoria_43; DSM-5-TR_no_cotejado"
   },
   "decisiones": {
     "modo": "propuesta_pendiente_aprobacion_clinica",
@@ -116,7 +118,9 @@
       "hablar_con_calma",
       "mirar_el_reloj",
       "nada_en_la_boca",
-      "ningun_farmaco",
+      "ningun_farmaco_para_cortar_una_crisis_funcional_sin_otra_indicacion",
+      "si_el_plan_medico_incluye_rescate_para_epilepsia_manda_ese_plan_que_dice_quien_lo_aplica_y_como_se_pide_ayuda",
+      "el_psicologo_no_administra_medicacion_ni_decide_el_tipo_de_episodio",
       "despues_reorientar_y_registrar",
       "emergencias_segun_plan_y_siempre_ante_lesion_dificultad_respiratoria_o_crisis_distinta"
     ],
@@ -144,7 +148,19 @@
     "item9_negativo_no_descarta_riesgo": true,
     "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
     "violencia_o_abuso_actuales": "preguntar_a_solas_seguridad_primero_activar_recursos",
-    "conduccion_trabajo_y_riesgo": "preguntar_AAN; la_aptitud_la_valoran_neurologia_y_centro_de_reconocimiento; reglamento_espanol_no_verificado; hablar_de_conducir_alturas_agua_y_maquinas_y_remitir",
+    "conduccion_trabajo_y_riesgo": {
+      "preguntar": "AAN_4F",
+      "norma": "RD_818_2009_art_44_y_anexo_IV_valora_perdidas_de_conciencia_no_epilepticas_por_recurrencia_y_riesgo_sin_plazo_propio_para_crisis_funcionales_no_trasladar_plazos_de_epilepsia",
+      "recomendacion": "ante_episodios_que_puedan_comprometer_el_control_del_vehiculo_no_conducir_tampoco_entre_episodios_hasta_valoracion_individual_de_neurologia_y_centro_de_reconocimiento",
+      "registrar": [
+        "recomendacion",
+        "derivacion"
+      ],
+      "psicologo": "no_retira_el_permiso_ni_autoriza_reanudar",
+      "no_es_prohibicion_para_todo_el_trastorno": true,
+      "agua_alturas_maquinas": "individualizar_igual",
+      "pieza": "D-TNF-SEG"
+    },
     "ayudas_tecnicas": "no_recomendar_ni_retirar_decide_rehabilitacion",
     "baja_incapacidad_o_litigio": "no_excluye_separar_tratamiento_y_peritaje_informes_pendientes_de_revisar_con_el_Colegio",
     "no_es_este_protocolo": [
@@ -170,13 +186,19 @@
       "accion",
       "evolucion"
     ],
-    "efectos_no_deseados_evidencia": "CODES_6_frente_a_5_eventos_relacionados_con_crisis_no_prueba_seguridad_del_paquete",
+    "efectos_no_deseados_evidencia": "CODES_eventos_adversos_31_por_ciento_57_de_186_frente_a_29_por_ciento_53_de_182_sin_atribucion; graves_relacionados_con_crisis_6_frente_a_5; Cochrane_2020_sin_estudios_que_informen_efectos_adversos; no_prueba_seguridad_del_paquete",
     "alertas_asistenciales": {
       "activas": false,
       "aviso_de_la_app": "informacion_para_el_paciente_no_vigilancia",
       "mientras_tanto": "revision_en_sesion"
     },
-    "sin_consentimiento_para_contactar": "no_se_deja_de_atender_acordar_limites_usar_informes_posponer_lo_no_seguro"
+    "sin_consentimiento_para_contactar": "no_se_deja_de_atender_acordar_limites_usar_informes_posponer_lo_no_seguro",
+    "ajustes_de_seguridad_y_energia": {
+      "no_esperan": "ni_revision_de_fidelidad_ni_cupo_de_modulos",
+      "alcance": "todas_las_tareas_fisicas_mentales_y_emocionales_tambien_sueno_y_aceptacion",
+      "malestar_tras_el_esfuerzo": "limites_fluctuantes_descanso_y_adaptacion",
+      "registro": "una_linea_por_ajuste_y_respuesta_diferida"
+    }
   },
   "nucleo": {
     "por_presentacion": {
@@ -192,7 +214,7 @@
           "prevencion_de_recaidas"
         ],
         "precauciones_de_seguridad_no_son_evitacion": true,
-        "respaldo": "AAN_2025_nivel_B; CODES_2020_n_368_principal_negativo_secundarios_a_favor; LaFrance_2014_piloto_n_38"
+        "respaldo": "AAN_2025_nivel_B_es_fuerza_de_recomendacion_no_certeza_moderada; CODES_2020_n_368_principal_negativo_secundarios_a_favor; LaFrance_2014_piloto_n_38"
       },
       "motor": {
         "tratamiento_principal": "fisioterapia_especializada",
@@ -209,11 +231,12 @@
     },
     "limites": [
       "dos_ensayos_grandes_negativos_en_su_principal",
+      "CODES_no_incluyo_crisis_epilepticas_en_los_12_meses_previos_con_epilepsia_activa_es_adaptacion_individual",
+      "secundarios_de_CODES_sin_ajuste_por_multiplicidad",
       "paquete_CODES_aplicado_por_terapeutas_formados",
       "manuales_no_leidos_adaptacion_local",
       "sin_evidencia_para_numero_de_sesiones",
-      "sin_datos_mas_alla_de_12_meses",
-      "sin_comparaciones_entre_psicoterapias"
+      "en_las_fuentes_revisadas_sin_datos_de_psicoterapia_individual_mas_alla_de_12_meses_ni_comparaciones_directas"
     ],
     "desmantelamiento": "ningun_estudio_localizado",
     "objetivo": "funcionamiento_ademas_de_frecuencia_de_crisis",
@@ -235,9 +258,9 @@
     "EMDR_hipnosis_o_estimulacion_dirigidos_al_sintoma": "sin_ensayos_de_eficacia_verificados",
     "IFS_TFP_somatico_polivagal_como_tratamiento": "sin_evidencia",
     "psicodinamica_y_psicoeducacion_grupal": "tienen_estudios_no_se_ofrecen",
-    "web_o_folleto_solo": "SHIFT_negativo_en_motor; Higson_2026_autoguiado_positivo_en_crisis_es_otro_programa_un_estudio",
+    "web_o_folleto_solo": "SHIFT_negativo_en_motor; Higson_2026_autoguiado_RR_0.35_frente_a_atencion_habitual_guiado_no_significativo_sin_diferencia_entre_brazos_activos_no_prueba_que_sea_mejor_sin_terapeuta_otro_programa",
     "provocar_crisis_en_sesion": "no",
-    "trauma_sin_TEPT_o_antes_de_estabilizar": "no"
+    "trauma_sin_TEPT_o_sin_condiciones_para_participar": "no"
   },
   "dosis": {
     "tipo": "horizonte",
@@ -306,22 +329,23 @@
       {
         "id": "A-TNF-CRI",
         "nombre": "diario_de_crisis_propio",
-        "estado": "pendiente_de_crear_en_el_workflow",
         "campos": [
-          "fecha_y_hora",
+          "fecha",
+          "tipo_de_apunte_crisis_habitual_distinta_o_dia_sin_crisis",
+          "tipo_segun_neurologia_o_no_lo_se",
+          "hora",
           "duracion_min",
           "que_pasaba_antes",
           "senal_de_aviso",
           "que_hice",
-          "lesion_o_algo_distinto_con_aviso",
-          "dia_sin_crisis"
+          "lesion_con_aviso",
+          "nota"
         ],
         "dia_sin_apunte": "sin_dato_no_dia_sin_crisis"
       },
       {
         "id": "A-TNF-SEM",
         "nombre": "hoja_semanal_propia",
-        "estado": "pendiente_de_crear_en_el_workflow",
         "campos": [
           "ventana_7_dias",
           "crisis_de_la_semana_y_dias_con_dato",
@@ -347,11 +371,31 @@
         "C2",
         "C3"
       ],
-      "ambito": "global"
+      "ambito": "global",
+      "nota": "miden_depresion_y_ansiedad_no_este_cuadro"
     },
     "segun_modulo": {
-      "M-DISOC": "des-b",
-      "M-EMDR": "pcl-5"
+      "M-DISOC": {
+        "id": "des-b",
+        "no_es": "DES-II",
+        "items": 8,
+        "ventana": "7_dias",
+        "respuestas": "0_a_4",
+        "no_calcular_con_3_o_mas_omitidos": true,
+        "licencia": "APA_reproduccion_con_atribucion",
+        "espanol": "sin_adaptacion_validada_acreditada"
+      },
+      "M-EMDR": {
+        "id": "pcl-5",
+        "licencia": "dominio_publico_VA",
+        "espanol": "traduccion_sin_validacion_publicada",
+        "registrar": [
+          "archivo",
+          "idioma",
+          "periodo"
+        ],
+        "corte_o_10_puntos": "no_son_remision_ni_cambio_fiable"
+      }
     },
     "funcionamiento": "objetivos_de_vida_acordados_sin_escala; valoracion_global_del_paciente_con_sus_palabras",
     "no_usar": {
@@ -366,7 +410,19 @@
       "ausente_no_es_cero",
       "no_empalmar_instrumentos",
       "no_hablar_de_cambio_fiable"
-    ]
+    ],
+    "cobertura": {
+      "registrar": [
+        "fechas",
+        "episodios",
+        "dias_observados"
+      ],
+      "comparar": "ventanas_equivalentes_o_frecuencia_por_dia_documentado_con_la_cobertura_a_la_vista",
+      "no_extrapolar_dias_sin_dato": true,
+      "periodo_incompleto": "sin_episodios_registrados_cobertura_incompleta",
+      "epilepsia_coexistente": "tipo_identificado_antes_por_neurologia_o_no_identificado_sin_inferencia_del_psicologo",
+      "papel": "hoja_breve_con_los_mismos_campos"
+    }
   },
   "sintomas_probables": [
     {
@@ -470,7 +526,7 @@
         "M-MOTIV",
         "M-FAM"
       ],
-      "progresion": "cuenta_con_sus_palabras_que_le_pasa_y_acepta_probar"
+      "progresion": "cuenta_con_sus_palabras_que_le_pasa_aunque_no_acepte_toda_la_explicacion_y_quiere_probar"
     },
     {
       "n": "C1",
@@ -496,7 +552,8 @@
         "M-ENERG",
         "M-SUENO",
         "M-REG",
-        "M-ACEPT"
+        "M-ACEPT",
+        "M-EMDR"
       ],
       "progresion": "mas_vida_recuperada_y_en_crisis_menos_evitacion_y_mejor_manejo",
       "una_cosa_nueva_por_semana": true
@@ -508,9 +565,7 @@
         2,
         2
       ],
-      "insercion": [
-        "M-EMDR"
-      ],
+      "insercion": [],
       "progresion": "plan_escrito"
     },
     {
@@ -573,7 +628,7 @@
     "crisis_con_epilepsia": "mismo_nucleo_con_plan_de_neurologia_sin_clasificar_cada_episodio",
     "crisis_sin_aviso": "mas_peso_en_vuelta_a_lo_evitado_y_familia",
     "crisis_con_panico": "M-PANICO",
-    "TEPT": "estabilizar_primero_despues_M-EMDR_o_protocolo_TEPT",
+    "TEPT": "M-EMDR_o_protocolo_TEPT_cuando_se_den_las_condiciones_para_participar_sin_exigir_cero_crisis_ni_esperar_al_cierre",
     "motor_con_fisioterapia": "complemento_4_a_8_sesiones",
     "dolor_o_fatiga": "M-ENERG_sin_incrementos_fijos_si_malestar_tras_el_esfuerzo",
     "depresion": "psiquiatria_si_grave_M-ACTIV",
@@ -593,7 +648,8 @@
     "n": 2,
     "no_cuentan_ni_esperan": [
       "M-NEURO",
-      "M-REHAB"
+      "M-REHAB",
+      "M-CRISIS"
     ]
   },
   "complementos": [
@@ -605,7 +661,11 @@
       "revision": "no_aplica",
       "salida": "via_abierta",
       "evidencia": "AAN_2025",
-      "seguridad_no_espera_por_el_limite": true
+      "seguridad_no_espera_por_el_limite": true,
+      "piezas": [
+        "A-TNF-NEURO",
+        "A-SOM-MED"
+      ]
     },
     {
       "id": "M-REHAB",
@@ -615,7 +675,26 @@
       "revision": "cada_4_sesiones",
       "salida": "plan_compartido_en_marcha",
       "evidencia": "Physio4FMD_fisioterapia; logopedia_y_vestibular_sin_verificar",
-      "seguridad_no_espera_por_el_limite": true
+      "seguridad_no_espera_por_el_limite": true,
+      "piezas": [
+        "D-TNF-REHAB",
+        "A-TNF-OBJ"
+      ]
+    },
+    {
+      "id": "M-CRISIS",
+      "indicacion": "la_presentacion_son_crisis",
+      "procedimiento": "ruta_de_crisis_del_nucleo_precauciones_diario_avisos_y_volver_al_presente",
+      "medida": "diario_de_crisis_con_cobertura",
+      "revision": "cada_sesion",
+      "salida": "no_aplica_es_parte_del_nucleo",
+      "evidencia": "componentes_de_paquetes_ensayados",
+      "piezas": [
+        "D-TNF-SEG",
+        "A-TNF-CRI",
+        "D-TNF-PRES"
+      ],
+      "es_ruta_del_nucleo_no_cuenta_como_modulo": true
     },
     {
       "id": "M-MOTIV",
@@ -628,7 +707,8 @@
       "sesiones": [
         1,
         2
-      ]
+      ],
+      "piezas": "en_sesion"
     },
     {
       "id": "M-FAM",
@@ -641,12 +721,16 @@
       "sesiones": [
         1,
         1
+      ],
+      "piezas": [
+        "D-TNF-FAM",
+        "A-SOM-FAM"
       ]
     },
     {
       "id": "M-PANICO",
       "indicacion": "crisis_de_panico_o_hiperventilacion_antes_de_las_crisis",
-      "procedimiento": "tecnicas_del_protocolo_de_panico_con_las_precauciones_de_este",
+      "procedimiento": "tecnicas_del_protocolo_de_panico_revisadas_una_a_una; anotar_finalidad_intensidad_criterio_medico_cuando_proceda_y_senal_de_parada; no_trasladar_hiperventilacion_provocada_ni_provocacion_como_rutina; nunca_provocar_una_crisis",
       "medida": "crisis_de_panico_y_evitacion",
       "revision": "3_sesiones",
       "salida": "el_miedo_a_las_sensaciones_no_dirige_la_conducta",
@@ -654,7 +738,8 @@
       "sesiones": [
         4,
         6
-      ]
+      ],
+      "piezas": "en_sesion"
     },
     {
       "id": "M-DISOC",
@@ -667,16 +752,24 @@
       "sesiones": [
         2,
         4
+      ],
+      "piezas": [
+        "D-TNF-PRES"
       ]
     },
     {
       "id": "M-EMDR",
-      "indicacion": "TEPT_diagnosticado_con_crisis_y_funcionamiento_estabilizados",
-      "procedimiento": "protocolo_de_TEPT_no_se_dirige_al_sintoma_neurologico",
+      "indicacion": "TEPT_diagnosticado_y_condiciones_para_participar_consentimiento_riesgo_manejable_plan_de_crisis_orientacion_en_sesion_y_senal_de_parada; no_exige_cero_crisis_ni_esperar_al_cierre",
+      "procedimiento": "protocolo_de_TEPT_coordinando_prioridades_y_dosis_con_el_nucleo; pausar_si_no_puede_participar_o_necesita_otro_nivel; no_se_dirige_al_sintoma_neurologico_ni_se_ofrece_a_todos",
       "medida": "PCL-5_segun_su_protocolo",
       "revision": "segun_TEPT",
       "salida": "TEPT_tratado",
-      "evidencia": "eficaz_para_TEPT; en_este_trastorno_solo_casos_y_viabilidad_MODIFI_2025_n_50; ninguna_guia_en_primera_linea"
+      "evidencia": "eficaz_para_TEPT; en_este_trastorno_solo_casos_y_viabilidad_MODIFI_2025_n_50; ninguna_guia_en_primera_linea",
+      "piezas": [
+        "D-MOD-EMDR",
+        "A-MOD-EMDR"
+      ],
+      "fuente_del_criterio": "NICE_NG116_guia_de_TEPT_no_de_este_trastorno"
     },
     {
       "id": "M-ACTIV",
@@ -689,6 +782,9 @@
       "sesiones": [
         2,
         3
+      ],
+      "piezas": [
+        "A-MOD-PLAN"
       ]
     },
     {
@@ -698,7 +794,12 @@
       "medida": "dias_con_empeoramiento_tras_esfuerzo",
       "revision": "cada_3_sesiones",
       "salida": "rutina_estable",
-      "evidencia": "extrapolacion_guia_de_otro_cuadro"
+      "evidencia": "extrapolacion_guia_de_otro_cuadro",
+      "piezas": [
+        "D-SOM-ENERG",
+        "A-SOM-ENERG"
+      ],
+      "nota": "manda_sobre_todas_las_tareas_tambien_sueno_y_aceptacion"
     },
     {
       "id": "M-SUENO",
@@ -711,6 +812,10 @@
       "sesiones": [
         2,
         4
+      ],
+      "piezas": [
+        "D-MOD-INS",
+        "A-MOD-INS"
       ]
     },
     {
@@ -724,6 +829,10 @@
       "sesiones": [
         3,
         4
+      ],
+      "piezas": [
+        "D-MOD-DBT",
+        "A-MOD-DBT"
       ]
     },
     {
@@ -737,16 +846,36 @@
       "sesiones": [
         3,
         4
+      ],
+      "piezas": [
+        "D-MOD-EE",
+        "A-MOD-EE"
       ]
     }
   ],
   "workflow": {
-    "estado": "pendiente_tramo_B",
-    "piezas_previstas": [
+    "archivo": "workflows/25-trastorno-neurologico-funcional.json",
+    "version": "1.1",
+    "piezas_propias": [
       "A-TNF-CRI",
-      "A-TNF-SEM"
+      "A-TNF-SEM",
+      "A-TNF-MAPA",
+      "A-TNF-VUELTA",
+      "A-TNF-PLAN",
+      "A-TNF-NEURO",
+      "A-TNF-OBJ",
+      "D-TNF-01",
+      "D-TNF-02",
+      "D-TNF-03",
+      "D-TNF-PRES",
+      "D-TNF-SEG",
+      "D-TNF-REHAB",
+      "D-TNF-FAM",
+      "D-TNF-DX"
     ],
-    "M-DX": "modulo_apagado_para_el_nombre_del_diagnostico"
+    "M-DX": "modulo_apagado_unico_que_nombra_el_diagnostico",
+    "paralelo": "A-TNF-SEM_14_semanas",
+    "ruta_de_crisis": "modulo_M-CRISIS_activo_desde_el_inicio_si_hay_crisis"
   },
   "lenguaje_formulacion": {
     "IFS": "solo_lenguaje_sin_horas_propias",
@@ -780,7 +909,7 @@
     "tipo": "convenciones_locales_sin_consenso",
     "cortes_numericos_que_decidan": false,
     "respuesta": "mejoria_clara_valoracion_clinica_y_del_paciente_mas_funcionamiento_y_en_crisis_menos_evitacion; las_crisis_pueden_seguir",
-    "sin_crisis": "tres_meses_seguidos_por_diario_dias_sin_apunte_son_sin_dato_se_anota_aparte_no_es_condicion_de_alta",
+    "sin_crisis": "tres_meses_seguidos_por_diario; con_dias_sin_dato_se_anota_sin_episodios_registrados_cobertura_incompleta; se_anota_aparte_no_es_condicion_de_alta",
     "resultado_mixto": true,
     "frecuencia_de_crisis_es_unico_criterio": false,
     "deterioro": "atender_sin_esperar_umbral",
@@ -804,7 +933,7 @@
   "reentrada": {
     "primero": "reevaluar_riesgo_y_diagnostico_tres_salidas",
     "crisis_distintas_sintomas_nuevos_o_lesiones": "neurologia_antes_de_refuerzos",
-    "condicion": "cuatro_semanas_con_crisis_a_la_frecuencia_del_inicio_o_vuelta_a_evitar_lo_recuperado",
+    "condicion": "cuatro_semanas_con_crisis_a_frecuencia_parecida_a_la_del_inicio_comparando_ventanas_equivalentes_con_cobertura_a_la_vista_o_vuelta_a_evitar_lo_recuperado",
     "refuerzo_sesiones": [
       2,
       4
@@ -831,13 +960,14 @@
     "recursos_Murcia": "por_localizar"
   },
   "pendiente": [
-    "cotejar_DSM-5-TR_y_CIE-11",
+    "cotejar_DSM-5-TR",
     "manuales_de_CODES_y_NBT_y_ediciones_espanolas",
-    "reglamento_de_conductores",
     "licencias_WSAS_CORE-10_DES-II_SDQ-20_B-IPQ_CGI-I",
     "marco_legal_informes_bajas_mutuas_con_el_Colegio",
     "recursos_Region_de_Murcia_video-EEG_fisioterapia_logopedia",
     "modelo_de_plan_de_crisis_acordado_con_neurologia",
-    "circuito_de_alertas_comun"
-  ]
+    "circuito_de_alertas_comun",
+    "formulario_espanol_de_DES-B_y_PCL-5"
+  ],
+  "auditoria": "inicial_43_aplicada_H01_a_H06"
 }

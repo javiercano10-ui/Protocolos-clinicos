@@ -7,7 +7,7 @@
   "una_por_fecha": true,
   "aviso_riesgo_titulo": "No esperes a la sesión",
   "aviso_riesgo": "- Dolor en el pecho, dificultad para respirar, pérdida de fuerza o de habla, o un desmayo: **urgencias o 112 ahora**.\n- Un síntoma nuevo o distinto de los de siempre, o uno conocido que se ha vuelto mucho más fuerte: **cuéntaselo a tu médico**, sin esperar a nuestra sesión. Si es grave, urgencias. Nuestro plan nunca te impide pedir atención médica.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
-  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Para quitar una respuesta, vuelve a pulsarla; si guardas dos veces la misma semana, se queda la última. No es un examen: sirve para ver juntos cómo va cambiando tu vida, no solo el síntoma.\n- **Síntoma principal:** el que elegimos al empezar. Pon siempre el mismo.\n- Ir menos al médico solo es buena señal si no dejas de ir cuando hace falta. Hacer más solo es buena señal si puedes sostenerlo.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Para quitar una respuesta, vuelve a pulsarla; si guardas dos veces con la misma fecha de cierre, se queda el último apunte. Usa siempre el mismo día de la semana como cierre. No es un examen: sirve para ver juntos cómo va cambiando tu vida, no solo el síntoma.\n- **Síntoma principal:** el que elegimos al empezar. Pon siempre el mismo.\n- Ir menos al médico solo es buena señal si no dejas de ir cuando hace falta. Hacer más solo es buena señal si puedes sostenerlo.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
   "campos": [
    {"id": "fecha", "etiqueta": "Semana que termina el", "tipo": "fecha"},
    {"id": "sintoma", "etiqueta": "Mi síntoma principal", "tipo": "texto", "corta": "Síntoma"},
@@ -23,7 +23,7 @@
    {"id": "pensamientos", "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?", "tipo": "opcion", "corta": "Pensamientos", "opciones": ["No", "Sí, de pasada", "Sí, con fuerza o con una idea de cómo"], "riesgo": {"opciones": ["Sí, de pasada", "Sí, con fuerza o con una idea de cómo"]}}
   ],
   "mostrar": [
-   {"metrica": "dias_registrados", "etiqueta": "Semanas registradas (fechas distintas)"},
+   {"metrica": "dias_registrados", "etiqueta": "Apuntes semanales (fechas de cierre distintas)"},
    {"metrica": "interferencia_ultimo", "etiqueta": "Interferencia en la última semana apuntada"},
    {"metrica": "interferencia_media", "etiqueta": "Interferencia por semana (media de las semanas que lo responden)"},
    {"metrica": "intensidad_media", "etiqueta": "Intensidad por semana (media de las semanas que lo responden)"},
@@ -95,7 +95,7 @@
    {"id": "me_sirve", "etiqueta": "Lo que más me ha servido", "tipo": "texto_largo", "requerido": true},
    {"id": "mantener", "etiqueta": "Lo que voy a seguir haciendo (mi actividad, mis citas previstas, lo que he recuperado)", "tipo": "texto_largo"},
    {"id": "senales", "etiqueta": "Mis señales de que empieza un brote (dejo de hacer cosas, vuelvo a revisarme o a buscar, duermo peor)", "tipo": "texto_largo"},
-   {"id": "brote", "etiqueta": "Si empeora lo de siempre: qué haré los primeros días (mantener una actividad mínima, no buscar, apuntar unos días)", "tipo": "texto_largo", "requerido": true},
+   {"id": "brote", "etiqueta": "Si empeora lo de siempre: qué haré los primeros días (mantener lo que pueda sostener, o reducir y descansar si el esfuerzo me deja peor después; no buscar; apuntar unos días)", "tipo": "texto_largo", "requerido": true},
    {"id": "medico", "etiqueta": "Cuándo iré al médico o a urgencias (síntoma nuevo o distinto, empeoramiento grave, lo que mi médico me haya dicho)", "tipo": "texto_largo", "requerido": true},
    {"id": "me_digo", "etiqueta": "Lo que me diré, en lugar de asustarme o castigarme", "tipo": "texto_largo"},
    {"id": "sesion", "etiqueta": "Cuándo pediré una sesión sin esperar a la revisión", "tipo": "texto_largo"}

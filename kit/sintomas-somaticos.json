@@ -131,7 +131,8 @@
       "preguntar": "respuesta_inmediata_y_diferida_12_a_48_horas",
       "no_subir_automaticamente_tras_semana_estable": true,
       "descanso_y_sueno": "segun_necesidad_sin_horarios_rigidos_del_modulo_comun",
-      "limite_de_energia_no_es_evitacion": true
+      "limite_de_energia_no_es_evitacion": true,
+      "al_activar_M-ENERG": "revisar_D-SOM-02_cierre_sueno_aceptacion_y_tareas_mentales_retirar_o_adaptar_lo_que_contradiga_los_limites_y_escribir_la_excepcion_en_el_plan_individual"
     },
     "embarazo": "sintomas_nuevos_con_obstetricia",
     "baja_incapacidad_o_litigio": "no_excluye_encuadre_explicito_en_fase_0; alcance_de_informes_pendiente_de_revisar_con_el_Colegio",

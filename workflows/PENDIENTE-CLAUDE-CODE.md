@@ -9,6 +9,7 @@ Encargo de Javier. Léelo junto con `CARGA-TRAZO-PASO-A-PASO.md`, que manda sobr
 | `c9f142f` | Protocolo nuevo: trastorno de excoriación (workflow 22) | `carga/22-excoriacion.sql` es nuevo |
 | `49e5ebb` | Protocolo nuevo: trastorno por atracón (workflow 23) | `carga/23-atracones.sql` es nuevo |
 | `d491569` | Protocolo nuevo: síntomas somáticos (workflow 24); avisos de compensación de atracones (A-ATR-SEM, A-ATR-REG) y `D-COM-04` corregidos por la reevaluación #40 | `carga/24-sintomas-somaticos.sql` es nuevo; `D-COM-04` es común a todos los protocolos con seguimiento, así que conviene recargarlos todos |
+| (este commit) | Protocolo nuevo: trastorno neurológico funcional (workflow 25); `D-SOM-05`, `A-SOM-SEM` y `A-SOM-PLAN` corregidos por la reevaluación #42 | `carga/25-trastorno-neurologico-funcional.sql` es nuevo; recargar también `24-sintomas-somaticos.sql` |
 | `2d17348` | Motor común de las apps (`_motor/registro.html`) | **Todos** los `carga/NN-*.sql` y `dist/*.html` se han regenerado |
 | `2d17348` | Textos de piezas de insomnio, ansiedad por enfermedad y excoriación | `A-MOD-INS`, `D-INS-02`, `D-INS-04`, `D-MOD-INS`, `D-SAL-FAM`, `A-EXC-REG`, `A-EXC-SEM`, `A-EXC-NOCHE`, `D-EXC-01` |
 | `3ee3f67` | `construir.py` acepta piezas externas (`piezas/externas/`) | Nada que cargar: hoy no hay ninguna |
@@ -27,13 +28,13 @@ Qué hace el motor nuevo: volver a pulsar una respuesta la quita; no guarda entr
    order by w.nombre;
    ```
    Enséñale la lista a Javier.
-2. **Si no hay ninguno cargado:** no hay nada que recargar. Sigue la carga normal de `CARGA-TRAZO-PASO-A-PASO.md`, que ya incluye el 22, el 23 y el 24 (25 archivos, 30 workflows).
-3. **Si ya hay workflows cargados:** vuelve a ejecutar el SQL de cada protocolo que esté cargado, más `00-comunes.sql`, `22-excoriacion.sql`, `23-atracones.sql` y `24-sintomas-somaticos.sql`. Cada SQL es una transacción que borra los workflows con el mismo nombre y los crea de nuevo, así que se puede repetir sin duplicar. Usa una copia temporal fuera del repositorio con el correo sustituido, como dice el paso a paso.
-4. **Comprobar** con la consulta del punto 1: ningún workflow publicado (`publicado = false`), ningún paso vacío y, si se cargan todos, 30 workflows de la carga (24 «Protocolo · …», 3 comunes y 3 tests de sesión).
+2. **Si no hay ninguno cargado:** no hay nada que recargar. Sigue la carga normal de `CARGA-TRAZO-PASO-A-PASO.md`, que ya incluye del 22 al 25 (26 archivos, 31 workflows).
+3. **Si ya hay workflows cargados:** vuelve a ejecutar el SQL de cada protocolo que esté cargado, más `00-comunes.sql`, `22-excoriacion.sql`, `23-atracones.sql`, `24-sintomas-somaticos.sql` y `25-trastorno-neurologico-funcional.sql`. Cada SQL es una transacción que borra los workflows con el mismo nombre y los crea de nuevo, así que se puede repetir sin duplicar. Usa una copia temporal fuera del repositorio con el correo sustituido, como dice el paso a paso.
+4. **Comprobar** con la consulta del punto 1: ningún workflow publicado (`publicado = false`), ningún paso vacío y, si se cargan todos, 31 workflows de la carga (25 «Protocolo · …», 3 comunes y 3 tests de sesión).
 5. **Probar en el portal con un paciente ficticio:** abre «Registro de episodios» del protocolo de excoriación, guarda dos apuntes con la misma fecha y comprueba que queda uno; abre el diario de sueño y comprueba que bajo la eficiencia salen las fechas de las noches usadas.
 
 ## Avisos para Javier
 
 - **Pacientes que ya tienen un workflow asignado:** recargar la plantilla no cambia lo que ya tienen asignado; siguen con las piezas antiguas. Si Javier quiere que un paciente use las nuevas, hay que reasignarle el workflow o la pieza suelta. Pregúntale antes; no lo hagas por tu cuenta.
-- **Tests:** esta recarga no cambia ningún test. Los workflows 22 y 23 solo citan `phq-9` y `gad-7`, que ya están en Trazo; el 24 cita además `phq-15`, también ya en Trazo. En el 23, `ede-q` y `cia` no van en el workflow: son asignaciones sueltas y solo cuando la licencia de ese uso esté acreditada.
+- **Tests:** esta recarga no cambia ningún test. Los workflows 22 y 23 solo citan `phq-9` y `gad-7`, que ya están en Trazo; el 24 cita además `phq-15`, también ya en Trazo; el 25 solo cita `phq-9` y `gad-7` (`des-b` y `pcl-5` van como asignación suelta). En el 23, `ede-q` y `cia` no van en el workflow: son asignaciones sueltas y solo cuando la licencia de ese uso esté acreditada.
 - Si el borrado por nombre fuera a tocar un workflow que Javier haya editado a mano en Trazo, avísale antes: la recarga lo sustituye por el del repositorio.

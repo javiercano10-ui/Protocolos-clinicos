@@ -1,0 +1,143 @@
+{
+ "A-TNF-CRI": {
+  "titulo": "Diario de crisis",
+  "subtitulo": "Un apunte por cada crisis, y también los días sin ninguna.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "Sigue tu plan de crisis",
+  "aviso_riesgo": "- Si ha habido una lesión, un golpe en la cabeza, dificultad para respirar o una crisis distinta de las de siempre: haz lo que dice **el plan que te dio tu neurólogo o neuróloga**. Si no lo tienes a mano o dudas, **112**.\n- Una crisis distinta de las habituales, o un síntoma nuevo, se cuenta a neurología sin esperar a nuestra sesión.\n- Nada de lo que trabajamos aquí te impide pedir atención urgente.\n- Si piensas en hacerte daño: **112** si estás en peligro; **024** si necesitas hablar con alguien.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Apunta cada crisis cuando puedas, con lo que recuerdes. **Apunta también los días sin crisis:** un día sin apunte no cuenta como día sin crisis, cuenta como día sin dato. No hace falta acertar con los detalles; si algo no lo sabes, déjalo en blanco. Puede rellenarlo contigo alguien que estuviera presente.\n- Si tienes más de un tipo de crisis, marca cuál fue **según lo que te haya explicado tu neurólogo o neuróloga**. Si no lo sabes, marca «No lo sé»: no pasa nada, y aquí nadie lo va a adivinar.\n- Para quitar una respuesta, vuelve a pulsarla.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+   {"id": "tipo", "etiqueta": "Qué apunto", "tipo": "opcion", "corta": "Apunte", "opciones": ["Una crisis de las de siempre", "Una crisis distinta de las habituales", "Día sin crisis"], "riesgo": {"opciones": ["Una crisis distinta de las habituales"]}},
+   {"id": "cual", "etiqueta": "Si tienes más de un tipo de crisis: cuál fue, según te explicó neurología", "tipo": "opcion", "corta": "Tipo", "opciones": ["Solo tengo un tipo", "Del tipo que trabajamos aquí", "Del otro tipo", "No lo sé"]},
+   {"id": "hora", "etiqueta": "Hora aproximada", "tipo": "hora"},
+   {"id": "duracion", "etiqueta": "Duración aproximada (minutos)", "tipo": "numero", "corta": "Minutos", "min": 0, "max": 600},
+   {"id": "antes", "etiqueta": "Qué estaba pasando antes (dónde estaba, con quién, qué sentía o notaba)", "tipo": "texto_largo"},
+   {"id": "aviso", "etiqueta": "¿Noté algún aviso antes?", "tipo": "si_no", "corta": "Aviso"},
+   {"id": "aviso_cual", "etiqueta": "Qué aviso fue", "tipo": "texto"},
+   {"id": "hice", "etiqueta": "Qué hice al notar el aviso", "tipo": "multiple", "corta": "Hice", "opciones": ["Llevé la atención a lo que veía, oía o tocaba", "Cambié de postura o me moví", "Respiré despacio", "Avisé a alguien", "Me puse en un sitio seguro", "No me dio tiempo", "Nada"]},
+   {"id": "lesion", "etiqueta": "¿Hubo una lesión, un golpe en la cabeza o dificultad para respirar?", "tipo": "si_no", "corta": "Lesión", "riesgo": {}},
+   {"id": "nota", "etiqueta": "Algo más que quiera anotar", "tipo": "texto_largo"}
+  ],
+  "metricas_extra": [
+   {"id": "crisis_apuntadas", "tipo": "cuenta_fechas", "solo_si": {"campo": "tipo", "valores": ["Una crisis de las de siempre", "Una crisis distinta de las habituales"]}},
+   {"id": "pct_aviso", "tipo": "proporcion_si", "campo": "aviso", "solo_si": {"campo": "tipo", "valores": ["Una crisis de las de siempre", "Una crisis distinta de las habituales"]}}
+  ],
+  "mostrar": [
+   {"metrica": "dias_registrados", "etiqueta": "Días con algún apunte (los demás son días sin dato)"},
+   {"metrica": "crisis_apuntadas", "etiqueta": "Crisis apuntadas"},
+   {"metrica": "pct_aviso_texto", "etiqueta": "Crisis con aviso"}
+  ]
+ },
+ "A-TNF-SEM": {
+  "titulo": "Mi semana",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Pérdida brusca de fuerza, de habla o de visión, un dolor de cabeza muy fuerte y repentino, o una crisis con dificultad para respirar o con lesión: **urgencias o 112 ahora**.\n- Un síntoma nuevo o distinto, o una crisis diferente de las habituales: **cuéntaselo a tu neurólogo o neuróloga**, sin esperar a nuestra sesión. Lo que trabajamos aquí nunca te impide pedir atención médica.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones, y usa el mismo día de la semana como cierre. Si guardas dos veces con la misma fecha, se queda el último apunte. Si un dato no lo sabes o no va contigo, déjalo en blanco: en blanco no es cero. No es un examen: sirve para ver juntos cómo va cambiando tu vida, no solo los síntomas.\n- Si tu problema son las crisis, rellena las preguntas de crisis. Si es otro síntoma (fuerza, movimiento, habla, sensibilidad, mareo), rellena intensidad e interferencia.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Semana que termina el", "tipo": "fecha"},
+   {"id": "conocidos", "etiqueta": "De cuántos de estos siete días tengo apuntado o recuerdo bien lo que pasó", "tipo": "escala", "corta": "Días con dato", "min": 0, "max": 7},
+   {"id": "crisis", "etiqueta": "Crisis en esos días (déjalo en blanco si no tienes crisis)", "tipo": "numero", "corta": "Crisis", "min": 0, "max": 999},
+   {"id": "intensidad", "etiqueta": "Si tu síntoma no son crisis: intensidad media de esta semana (0 = nada, 10 = lo peor)", "tipo": "escala", "corta": "Intensidad", "min": 0, "max": 10},
+   {"id": "interferencia", "etiqueta": "Cuánto me han impedido hacer mi vida esta semana (0 = nada, 10 = del todo)", "tipo": "escala", "corta": "Interferencia", "min": 0, "max": 10},
+   {"id": "retomado", "etiqueta": "Algo que he vuelto a hacer esta semana y que había dejado", "tipo": "texto_largo"},
+   {"id": "objetivo", "etiqueta": "Mi objetivo de vida de esta semana (el que acordamos en sesión): ¿lo he hecho?", "tipo": "opcion", "corta": "Objetivo", "opciones": ["Sí", "En parte", "No", "No tenía uno acordado"]},
+   {"id": "despues", "etiqueta": "Después de hacer cosas, ¿he estado mucho peor durante horas o días?", "tipo": "opcion", "corta": "Tras el esfuerzo", "opciones": ["No", "Alguna vez", "Casi siempre"]},
+   {"id": "nuevo", "etiqueta": "¿Ha aparecido un síntoma nuevo o distinto, o una crisis diferente de las habituales?", "tipo": "si_no", "corta": "Algo nuevo", "riesgo": {}},
+   {"id": "pensamientos", "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?", "tipo": "opcion", "corta": "Pensamientos", "opciones": ["No", "Sí, de pasada", "Sí, con fuerza o con una idea de cómo"], "riesgo": {"opciones": ["Sí, de pasada", "Sí, con fuerza o con una idea de cómo"]}}
+  ],
+  "mostrar": [
+   {"metrica": "dias_registrados", "etiqueta": "Apuntes semanales (fechas de cierre distintas)"},
+   {"metrica": "conocidos_media", "etiqueta": "Días con dato por semana (media de las semanas que lo responden)"},
+   {"metrica": "crisis_ultimo", "etiqueta": "Crisis en la última semana apuntada"},
+   {"metrica": "interferencia_ultimo", "etiqueta": "Interferencia en la última semana apuntada"}
+  ]
+ },
+ "A-TNF-MAPA": {
+  "titulo": "Qué me pasa y qué hace que siga",
+  "subtitulo": "Mi mapa, con mis palabras.",
+  "modo": "ficha",
+  "intro": "Lo que te pasa es real y no lo haces a propósito. Aquí no buscamos un culpable ni un motivo oculto: miramos qué rodea a tus síntomas y qué hace que pesen más, porque ahí es donde podemos hacer algo. No hace falta que haya pasado nada grave en tu vida para que esto tenga sentido. Puedes cambiarlo cuando quieras; lo miraremos juntos en sesión.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "que", "etiqueta": "Qué me pasa y desde cuándo", "tipo": "texto_largo", "requerido": true},
+   {"id": "medicos", "etiqueta": "Lo que me ha explicado mi neurólogo o neuróloga, tal como yo lo he entendido", "tipo": "texto_largo"},
+   {"id": "dudas", "etiqueta": "Las dudas que me quedan (las de diagnóstico se las llevaremos a neurología)", "tipo": "texto_largo"},
+   {"id": "temo", "etiqueta": "Lo que más me asusta o me preocupa", "tipo": "texto_largo"},
+   {"id": "antes", "etiqueta": "Situaciones, sensaciones o momentos en que es más fácil que aparezca", "tipo": "texto_largo"},
+   {"id": "hago", "etiqueta": "Lo que hago para que no pase o por si pasa (no salir solo, evitar sitios, estar pendiente del cuerpo)", "tipo": "texto_largo"},
+   {"id": "dejado", "etiqueta": "Lo que he dejado de hacer", "tipo": "texto_largo"},
+   {"id": "entorno", "etiqueta": "Cómo reacciona la gente de mi alrededor", "tipo": "texto_largo"},
+   {"id": "recuperar", "etiqueta": "Dos o tres cosas de mi vida que me gustaría recuperar", "tipo": "texto_largo", "requerido": true}
+  ]
+ },
+ "A-TNF-VUELTA": {
+  "titulo": "Volver a lo que evito",
+  "subtitulo": "Un paso cada vez, y apuntar qué pasa.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Elige con tu psicólogo una situación que evitas por miedo a que te pase algo, y da un paso pequeño hacia ella. Antes, apunta qué crees que va a pasar; después, qué pasó de verdad.\n- **Las precauciones que te haya dado tu neurólogo o neuróloga no son evitación y se respetan:** conducir, bañarte solo, alturas, máquinas. Eso no se trabaja aquí.\n- No se trata de provocar nada ni de aguantar a la fuerza. Si aparece un aviso, usa lo que hemos practicado; si necesitas parar, para.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
+   {"id": "situacion", "etiqueta": "Qué situación he elegido y qué paso voy a dar", "tipo": "texto_largo"},
+   {"id": "clase", "etiqueta": "Esto que evito es…", "tipo": "opcion", "corta": "Clase", "opciones": ["Miedo mío (lo trabajamos)", "Una precaución que me dio neurología (se respeta)", "No lo sé: lo pregunto"]},
+   {"id": "prediccion", "etiqueta": "Qué creo que va a pasar", "tipo": "texto_largo"},
+   {"id": "hecho", "etiqueta": "¿Lo he hecho?", "tipo": "opcion", "corta": "Hecho", "opciones": ["Sí", "En parte", "No"]},
+   {"id": "paso", "etiqueta": "Qué pasó de verdad", "tipo": "texto_largo"},
+   {"id": "aprendi", "etiqueta": "Qué me llevo", "tipo": "texto_largo"}
+  ],
+  "mostrar": [
+   {"metrica": "entradas", "etiqueta": "Pasos apuntados"},
+   {"metrica": "dias_registrados", "etiqueta": "Días con algún paso"}
+  ]
+ },
+ "A-TNF-PLAN": {
+  "titulo": "Mi plan para mantenerme",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Los síntomas pueden volver en épocas de estrés, de poco sueño o después de una enfermedad. Que vuelvan no borra lo aprendido. Este es tu resumen para reaccionar pronto. Nos vemos a los tres, a los seis y a los doce meses.\n- **Este plan nunca te impide pedir atención médica.** Si aparece algo distinto, hay una lesión o lo de siempre se vuelve grave, sigue el plan de crisis de neurología o ve a urgencias.",
+  "campos": [
+   {"id": "me_sirve", "etiqueta": "Lo que más me ha servido", "tipo": "texto_largo", "requerido": true},
+   {"id": "mantener", "etiqueta": "Lo que voy a seguir haciendo (lo que he recuperado, mis citas con neurología)", "tipo": "texto_largo"},
+   {"id": "senales", "etiqueta": "Mis señales de que algo se está torciendo (vuelvo a evitar, duermo peor, estoy más pendiente del cuerpo)", "tipo": "texto_largo"},
+   {"id": "vuelven", "etiqueta": "Si vuelven los síntomas de siempre: qué haré los primeros días", "tipo": "texto_largo", "requerido": true},
+   {"id": "medico", "etiqueta": "Cuándo avisaré a neurología o iré a urgencias (algo nuevo o distinto, una lesión, lo que me indicaron)", "tipo": "texto_largo", "requerido": true},
+   {"id": "me_digo", "etiqueta": "Lo que me diré, en lugar de asustarme o castigarme", "tipo": "texto_largo"},
+   {"id": "sesion", "etiqueta": "Cuándo pediré una sesión sin esperar a la revisión", "tipo": "texto_largo"}
+  ]
+ },
+ "A-TNF-NEURO": {
+  "titulo": "Mi plan de crisis, tal como me lo dio neurología",
+  "subtitulo": "Para tenerlo a mano y compartirlo con los míos.",
+  "modo": "ficha",
+  "intro": "Aquí **copias** lo que te ha indicado tu neurólogo o neuróloga. No lo redactas tú ni tu psicólogo: si falta algo o no lo tienes claro, se le pregunta a neurología. Sirve para practicarlo en sesión y para que quien esté contigo sepa qué hacer.\n- Si tu plan incluye una medicación de rescate, apunta exactamente lo que te indicaron y quién la da. Aquí no se cambia nada de eso.\n- Mientras no tengas este plan, ante la duda se llama al **112**.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "quien", "etiqueta": "Quién me lo ha indicado y en qué fecha", "tipo": "texto", "requerido": true},
+   {"id": "habitual", "etiqueta": "Cómo es una crisis de las mías, para que otros la reconozcan", "tipo": "texto_largo"},
+   {"id": "hacer", "etiqueta": "Qué debe hacer quien esté conmigo", "tipo": "texto_largo", "requerido": true},
+   {"id": "no_hacer", "etiqueta": "Qué no debe hacer", "tipo": "texto_largo"},
+   {"id": "emergencias", "etiqueta": "Cuándo hay que llamar a emergencias", "tipo": "texto_largo", "requerido": true},
+   {"id": "rescate", "etiqueta": "Si tengo medicación de rescate: cuál, cuándo y quién la da (tal como me lo indicaron)", "tipo": "texto_largo"},
+   {"id": "precauciones", "etiqueta": "Precauciones que me han indicado (conducir, agua, alturas, máquinas) y hasta cuándo", "tipo": "texto_largo"},
+   {"id": "preguntar", "etiqueta": "Lo que me falta por preguntar a neurología", "tipo": "texto_largo"}
+  ]
+ },
+ "A-TNF-OBJ": {
+  "titulo": "Objetivos comunes con mi rehabilitación",
+  "subtitulo": "Para que todos empujemos en la misma dirección.",
+  "modo": "ficha",
+  "intro": "Si trabajas con fisioterapia, logopedia u otra rehabilitación, lo que haces allí es la parte principal de tu tratamiento. Aquí apuntamos objetivos compartidos y lo que te frena fuera de esas sesiones (miedo, desánimo, cansancio), que es lo que trabajamos juntos. Los ejercicios, las ayudas y los ritmos los marca quien lleva tu rehabilitación.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {"id": "con", "etiqueta": "Con quién trabajo (profesional y centro)", "tipo": "texto"},
+   {"id": "objetivo", "etiqueta": "El objetivo que hemos acordado (algo de mi vida, no solo el síntoma)", "tipo": "texto_largo", "requerido": true},
+   {"id": "indicado", "etiqueta": "Lo que me han indicado practicar entre sesiones", "tipo": "texto_largo"},
+   {"id": "frena", "etiqueta": "Lo que me frena para hacerlo (miedo a caerme, vergüenza, desánimo, cansancio)", "tipo": "texto_largo"},
+   {"id": "ayuda", "etiqueta": "Lo que me ayuda a hacerlo", "tipo": "texto_largo"},
+   {"id": "contar", "etiqueta": "Lo que quiero contarle a mi fisioterapeuta o logopeda en la próxima cita", "tipo": "texto_largo"}
+  ]
+ }
+}

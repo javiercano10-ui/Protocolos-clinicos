@@ -69,7 +69,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Juego | PGSI | Libre probable | Verificar | Verificar | Verificar |
 | Insomnio | ISI (o diario de sueño propio) | © Charles M. Morin, distribuido por Mapi Research Trust; gratuidad, tarifa y versión española autorizada sin verificar; confirmar permiso para papel y para digital por separado | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
 | Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
-| Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM, pendientes); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
+| Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
 | Pesadillas | Nightmare Disorder Index (con licencia) | Hueco | Comprobado | — | — |
 | Explosivo intermitente | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Evitativo | PID-5 (rasgos) + medida APA de ansiedad social | Hueco específico | Verificar | — | — |
@@ -384,11 +384,11 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| Diario de crisis (A-TNF-CRI) y hoja semanal (A-TNF-SEM), pendientes de crear | Medidas propias; principales. En este protocolo mandan sus checkpoints sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni propuesta de alta | Propias | Privado (Trazo) |
+| Diario de crisis (A-TNF-CRI) y hoja semanal (A-TNF-SEM) | Medidas propias; principales. Un día sin apunte es «sin dato»; se comparan ventanas equivalentes con la cobertura a la vista. En este protocolo mandan sus checkpoints sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni propuesta de alta | Propias | Privado (Trazo) |
 | PHQ-9 y GAD-7 | C0, mitad y alta; no determinan la evolución del cuadro | Libres | Global |
-| DES-B y PCL-5 | Solo con los módulos M-DISOC y M-EMDR | Según este catálogo | Global |
+| DES-B y PCL-5 | Solo con los módulos M-DISOC y M-EMDR. DES-B: 8 ítems, siete días, 0 a 4; no se calcula con tres o más omitidos; sin adaptación española validada acreditada. PCL-5: traducción española sin validación publicada; anotar archivo, idioma y periodo | APA (reproducción con atribución); dominio público (VA) | Global |
 | WSAS, CORE-10, EQ-5D, SF-36, DES-II, SDQ-20, B-IPQ, CGI-I, S-FMDRS, QOLIE-31 | — | Permiso sin acreditar, licencia no comercial (CORE-10: CC BY-NC-ND), de pago o condiciones no publicadas | No se usan |
-| Módulos M-NEURO (coordinación con neurología y plan de crisis), M-REHAB (fisioterapia, logopedia, vestibular), M-MOTIV, M-PANICO, M-DISOC | Propios del protocolo 25; el resto son módulos compartidos | — | Módulo |
+| Módulos M-DX (D-TNF-DX), M-CRISIS (D-TNF-SEG, A-TNF-CRI, D-TNF-PRES), M-NEURO (A-TNF-NEURO), M-REHAB (D-TNF-REHAB, A-TNF-OBJ), M-FAM (D-TNF-FAM), M-DISOC, M-MOTIV, M-PANICO | Piezas propias del workflow 25; el diagnóstico solo se nombra en M-DX; M-CRISIS es la ruta de crisis del núcleo | Propias | Privado (Trazo) |
 
 ## Huecos y cómo cubrirlos
 
@@ -397,7 +397,7 @@ Ocho protocolos no tienen un instrumento libre específico. En todos se puede tr
 | Protocolo | Solución propuesta |
 | --- | --- |
 | Dismórfico corporal | Entrevista clínica + registro propio de comprobaciones (espejo, comparación) y tiempo dedicado al día |
-| Conversión | PHQ-15 + diario propio de síntomas funcionales y disparadores |
+| Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios; mandan los checkpoints de su protocolo (25) |
 | Pesadillas | Diario propio de pesadillas (frecuencia, intensidad 0-10, despertares) |
 | Insomnio | Diario de sueño propio (latencia, despertares, eficiencia). ISI solo si se pide acceso a Mapi |
 | Explosivo intermitente | Registro propio de episodios (disparador, intensidad, conducta, consecuencia) |
@@ -416,7 +416,7 @@ Cómo se construye cada lista:
 3. La parte de presencia y diagnóstico la rellena el clínico en sesión. La intensidad y la frecuencia pueden ir por workflow.
 4. Medida de cambio: número de criterios cumplidos e intensidad media.
 
-Se aplica a dismórfico corporal, conversión, pesadillas, explosivo intermitente y los tres trastornos de personalidad sin escala libre. En insomnio se combina con el diario de sueño.
+Se aplica a dismórfico corporal, pesadillas, explosivo intermitente y los tres trastornos de personalidad sin escala libre. En insomnio se combina con el diario de sueño.
 
 La CIE-11 tiene licencia CC BY-ND 3.0 IGO: permite usarla pero no hacer adaptaciones. Aun así, la lista con palabras propias es la opción más limpia para la biblioteca común.
 
@@ -511,7 +511,7 @@ Cada checkpoint queda clasificado como mejora fiable, sin cambio fiable, empeora
 
 - [APA — Medida transversal de nivel 1 del DSM-5-TR (condiciones de uso)](https://psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-Level1MeasureAdult.pdf)
 - [APA — Medida de gravedad del pánico (condiciones de uso y permiso para EHR comerciales)](https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityMeasureForPanicDisorderAdult.pdf)
-- [APA — Gravedad de síntomas disociativos, DES-B (dominio público)](https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityOfDissociativeSymptomsAdult.pdf)
+- [APA — Gravedad de síntomas disociativos, DES-B (dominio público)](https://www.psychiatry.org/getcontentasset/40a74f7f-d18c-4088-8464-653073c74452/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/apa-dsm5tr-severityofdissociativesymptomsadult?language=en)
 - [PHQ-9 y GAD-7 — sin permiso necesario](https://camcops.readthedocs.io/en/stable/_sources/tasks/phq9.rst.txt)
 - [PCL-5 — National Center for PTSD](https://deploymentpsych.org/sites/default/files/member_resource/COP_Toolkit/Metrics_Series-PTSD_Checklist_PCL.docx)
 - [ASRS v1.1 — Harvard (permisos)](https://www.hcp.med.harvard.edu/ncs/asrs.php)
