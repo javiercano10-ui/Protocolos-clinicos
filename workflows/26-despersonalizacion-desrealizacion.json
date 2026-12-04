@@ -1,0 +1,644 @@
+{
+ "protocolo": "26-despersonalizacion-desrealizacion",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Despersonalización / desrealización",
+ "protocolo_ref": "protocolos/26-despersonalizacion-desrealizacion.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal (inicio, tres fases y seguimiento de 12 meses) con la hoja semanal en paralelo 16 semanas. Diagnóstico sensible: ninguna pieza de la secuencia principal, de la hoja en paralelo ni del seguimiento nombra el diagnóstico; el documento que lo nombra va en M-DX, que se activa después de hablarlo en sesión. Antes de asignar se anotan el estado diagnóstico, el juicio de realidad, el consumo, el riesgo y la valoración médica; con una señal de seguridad abierta solo se da apoyo y psicoeducación, sin ejercicios que interfieran (auditoría #45, H07). Conducción: D-DPR-SEG separa la sensación con el control conservado del episodio que quita atención o control; en el segundo caso no se conduce hasta la valoración médica y conducir no se usa como exposición (H02). Revisión: objetivos y tolerabilidad cada sesión, decisión estructurada cada cuatro o antes; la sesión 8 no es una espera (H03). Registros: A-DPR-SEM usa siempre siete días, intensidad media y minutos al día; una semana sin apunte es «sin dato» y la cobertura queda a la vista; si los apuntes aumentan la vigilancia, se espacian o se dejan (H05). DES-B: solo con un formulario identificado y adecuado en castellano; va como asignación suelta, no en la secuencia (H04). Módulos: al activar se anotan diana, componente, tiempo, revisión y salida; de pánico no se trasladan la provocación de sensaciones ni la mirada fija; M-RUM y M-EMO se retiran si solo repiten el núcleo (H06). M-MED y M-CONS son seguridad y coordinación: no esperan por el límite de dos módulos. M-PAN se hace en sesión, sin pieza. Mandan los checkpoints del protocolo sobre el catálogo: sin cortes, cambio fiable, remisión ni escalada automática. No hay alertas asistenciales activas. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar; el seguimiento cuenta desde el alta y espera a que se complete cada control.",
+ "workflows_trazo": [
+  {
+   "nombre": "DPR · 0 · Inicio",
+   "descripcion": "Bienvenida, línea base (PHQ-9, GAD-7) e historia breve. Antes de asignar: juicio de realidad, consumo, riesgo y valoración médica anotados.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · 1 · Entender lo que pasa",
+   "descripcion": "Fase 1: explicación, cuándo consultar y precaución al conducir, diario breve de una semana (se acorta o se deja si aumenta la vigilancia), mapa de lo que lo mantiene y objetivos.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-DPR-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cuándo consultar al médico, y conducir",
+     "pieza": "D-DPR-SEG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario breve",
+     "pieza": "A-DPR-DIA",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario breve",
+     "pieza": "A-DPR-DIA",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario breve",
+     "pieza": "A-DPR-DIA",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario breve",
+     "pieza": "A-DPR-DIA",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario breve",
+     "pieza": "A-DPR-DIA",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario breve",
+     "pieza": "A-DPR-DIA",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario breve",
+     "pieza": "A-DPR-DIA",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Qué me pasa y qué hace que siga",
+     "pieza": "A-DPR-MAPA",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Lo que el problema me quitó",
+     "pieza": "A-COM-VAL",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · 2 · Cambiar lo que lo mantiene",
+   "descripcion": "Fase 2: experimentos sobre lo que asusta, comprobar y buscar menos, volver a lo evitado y volver al presente. El orden lo marca la formulación: se puede adelantar o saltar una pieza. Conducir no se usa como práctica si hay un riesgo abierto.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Lo que hace que siga, y cómo cambiarlo",
+     "pieza": "D-DPR-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento conductual",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Comprobar y buscar menos",
+     "pieza": "A-DPR-COMP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Volver a lo que estaba haciendo",
+     "pieza": "D-DPR-PRES",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-DPR-VUELTA",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-DPR-VUELTA",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Experimento conductual",
+     "pieza": "A-MOD-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Volver a lo que evito",
+     "pieza": "A-DPR-VUELTA",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · 3 · Mantener",
+   "descripcion": "Fase 3: qué mantener, qué hacer en un repunte, cuándo pedir cita y cuándo ir al médico. Plan escrito.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mantener lo conseguido",
+     "pieza": "D-DPR-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para mantenerme",
+     "pieza": "A-DPR-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · Seguimiento 12 meses",
+   "descripcion": "Controles a los 3, 6 y 12 meses: hoja semanal y señales de aviso. Decisión asistencial; el paciente puede pedir cita antes.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · Mi semana (16 semanas)",
+   "descripcion": "Hoja semanal en paralelo, por calendario. Si aumenta la atención a la sensación, se espacia o se deja.",
+   "cuando_asignar": "tras_C0",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-DPR-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-DX · El nombre de lo que te pasa",
+   "descripcion": "Activar después de hablar del diagnóstico en sesión y si el paciente quiere tenerlo por escrito. Es el único documento que lo nombra.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El nombre de lo que te pasa",
+     "pieza": "D-DPR-DX",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-MED · Coordinación médica y psiquiátrica",
+   "descripcion": "Activar con valoración médica pendiente, medicación, síntoma nuevo o duda sobre conducir. Seguridad y coordinación: no espera por el límite de módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "pieza": "A-SOM-MED",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-CONS · Sustancias",
+   "descripcion": "Activar si empezó con un consumo o hay consumo actual. Registro semanal y prueba acordada de no consumir; coordinar con el médico. Seguridad y coordinación: no espera por el límite de módulos.",
+   "cuando_asignar": "al_activar_M-CONS",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cannabis, alcohol y otras sustancias",
+     "pieza": "D-DPR-CONS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Sustancias y cómo me encuentro",
+     "pieza": "A-DPR-CONS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Sustancias y cómo me encuentro",
+     "pieza": "A-DPR-CONS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Sustancias y cómo me encuentro",
+     "pieza": "A-DPR-CONS",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Sustancias y cómo me encuentro",
+     "pieza": "A-DPR-CONS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-DEP · Ánimo bajo",
+   "descripcion": "Activar si un episodio depresivo limita el trabajo del núcleo. Anotar diana, tiempo, revisión y salida.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-RUM · Rumiación y dudas",
+   "descripcion": "Activar si las dudas sobre la realidad o la existencia, o la comprobación mental, ocupan horas y siguen tras el trabajo de comprobar menos. Retirar si solo repite el núcleo.",
+   "cuando_asignar": "al_activar_M-RUM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Del «¿por qué?» al «¿qué hago ahora?»",
+     "pieza": "D-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de rumiación o preocupación",
+     "pieza": "A-MOD-RUM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-SUE · Sueño",
+   "descripcion": "Activar si hay insomnio o sueño irregular que acompaña a los repuntes. Conserva el cribado y las precauciones del protocolo de insomnio.",
+   "cuando_asignar": "al_activar_M-SUE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-EMO · Apagamiento emocional",
+   "descripcion": "Activar si el embotamiento es la queja principal después del trabajo de volver al presente. Retirar si solo repite el núcleo.",
+   "cuando_asignar": "al_activar_M-EMO",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "pieza": "D-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "pieza": "A-MOD-AC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Saborear y notar lo bueno",
+     "pieza": "A-MOD-ANH",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-EMDR · Trauma",
+   "descripcion": "Activar con TEPT diagnosticado y condiciones para participar (orientado y en contacto, puede parar, vuelve al presente con ayuda, sin señal de seguridad abierta). No exige que la sensación haya desaparecido. Sigue el protocolo de TEPT.",
+   "cuando_asignar": "al_activar_M-EMDR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "DPR · M-FAM · Familia o pareja",
+   "descripcion": "Activar tras la sesión conjunta, con permiso del paciente: reaseguro repetido, vigilancia o incomprensión.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para quien convive: cómo ayudar",
+     "pieza": "D-DPR-FAM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos en casa",
+     "pieza": "A-SOM-FAM",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 cada cuatro sesiones y al alta. No mide este cuadro."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 cada cuatro sesiones y al alta. No mide este cuadro."
+  },
+  {
+   "id": "desb",
+   "tipo": "test",
+   "test_id": "des-b",
+   "descripcion": "DES-B—Modified solo si hay un formulario identificado y adecuado en castellano. 8 ítems, siete días; total 0 a 32 y media; prorrateo oficial con uno o dos en blanco; no se calcula con tres o más. Complemento descriptivo."
+  },
+  {
+   "id": "experimento",
+   "tipo": "app",
+   "pieza": "A-MOD-EXP",
+   "descripcion": "Experimento conductual adicional (predicción, tarea, resultado, aprendizaje)."
+  },
+  {
+   "id": "pensamientos",
+   "tipo": "app",
+   "pieza": "A-MOD-PENS",
+   "descripcion": "Registro de pensamientos, si ayuda al bloque de interpretaciones."
+  },
+  {
+   "id": "pcl5",
+   "tipo": "test",
+   "test_id": "pcl-5",
+   "descripcion": "PCL-5 solo con M-EMDR, según el protocolo de TEPT. Anotar archivo, idioma y periodo."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "CDS (escala de Cambridge)",
+   "motivo": "Sin licencia publicada; versión española previa solicitud a los autores; validada sin casos del trastorno primario",
+   "uso": "Opcional, solo con permiso; privada si se obtiene"
+  },
+  {
+   "id": "WSAS, CDS-2, DES-II",
+   "motivo": "Permiso sin acreditar, sin validación española o licencia no verificada",
+   "uso": "No se usan; el funcionamiento se sigue con objetivos de vida"
+  },
+  {
+   "id": "M-PAN",
+   "motivo": "Componentes de pánico elegidos uno a uno, sin batería de provocación ni mirada fija",
+   "uso": "En sesión, sin pieza"
+  },
+  {
+   "id": "Hoja semanal y diario en papel",
+   "motivo": "Alternativa si el paciente no usa el portal",
+   "uso": "Mismos campos que A-DPR-SEM y A-DPR-DIA"
+  }
+ ]
+}

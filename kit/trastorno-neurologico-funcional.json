@@ -6,7 +6,7 @@
     "6B60 (CIE-11)",
     "trastorno de síntomas neurológicos funcionales o de conversión (DSM-5-TR)"
   ],
-  "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes; criterios_no_cotejados_con_texto_primario; manuales_de_CODES_y_NBT_no_leidos",
+  "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes; CIE-11_cotejado_en_parte_con_CDDR_OMS_2024_en_ingles_DSM-5-TR_pendiente; manuales_de_CODES_y_NBT_no_leidos",
   "poblacion": {
     "edad": "adultos",
     "ambito": "ambulatorio_privado",
@@ -186,7 +186,7 @@
       "accion",
       "evolucion"
     ],
-    "efectos_no_deseados_evidencia": "CODES_eventos_adversos_31_por_ciento_57_de_186_frente_a_29_por_ciento_53_de_182_sin_atribucion; graves_relacionados_con_crisis_6_frente_a_5; Cochrane_2020_sin_estudios_que_informen_efectos_adversos; no_prueba_seguridad_del_paquete",
+    "efectos_no_deseados_evidencia": "CODES_eventos_adversos_31_por_ciento_57_de_186_frente_a_29_por_ciento_53_de_182_sin_atribucion; graves_relacionados_con_crisis_5_en_TCC_mas_atencion_estandarizada_y_6_en_atencion_estandarizada; Cochrane_2020_sin_estudios_que_informen_efectos_adversos; no_prueba_seguridad_del_paquete",
     "alertas_asistenciales": {
       "activas": false,
       "aviso_de_la_app": "informacion_para_el_paciente_no_vigilancia",
@@ -388,7 +388,7 @@
       "M-EMDR": {
         "id": "pcl-5",
         "licencia": "dominio_publico_VA",
-        "espanol": "traduccion_sin_validacion_publicada",
+        "espanol": "traduccion_del_VA_sin_validacion_publicada_formulario_exacto_pendiente_de_acreditar",
         "registrar": [
           "archivo",
           "idioma",
@@ -478,7 +478,7 @@
     {
       "prioridad": 8,
       "sintoma": "TEPT_diagnosticado",
-      "accion": "M-EMDR_tras_estabilizar"
+      "accion": "M-EMDR_con_condiciones_para_participar_sin_exigir_cero_crisis"
     },
     {
       "prioridad": 9,

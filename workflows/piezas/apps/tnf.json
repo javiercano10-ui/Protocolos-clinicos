@@ -25,9 +25,9 @@
    {"id": "pct_aviso", "tipo": "proporcion_si", "campo": "aviso", "solo_si": {"campo": "tipo", "valores": ["Una crisis de las de siempre", "Una crisis distinta de las habituales"]}}
   ],
   "mostrar": [
-   {"metrica": "dias_registrados", "etiqueta": "Días con algún apunte (los demás son días sin dato)"},
-   {"metrica": "crisis_apuntadas", "etiqueta": "Crisis apuntadas"},
-   {"metrica": "pct_aviso_texto", "etiqueta": "Crisis con aviso"}
+   {"metrica": "dias_registrados", "etiqueta": "Días con algún apunte (los demás son días sin dato; no prueba que el registro esté completo)"},
+   {"metrica": "crisis_apuntadas", "etiqueta": "Episodios apuntados, de todos los tipos (no es la frecuencia de un tipo concreto)"},
+   {"metrica": "pct_aviso_texto", "etiqueta": "Episodios con aviso, de todos los tipos"}
   ]
  },
  "A-TNF-SEM": {
@@ -54,7 +54,7 @@
   "mostrar": [
    {"metrica": "dias_registrados", "etiqueta": "Apuntes semanales (fechas de cierre distintas)"},
    {"metrica": "conocidos_media", "etiqueta": "Días con dato por semana (media de las semanas que lo responden)"},
-   {"metrica": "crisis_ultimo", "etiqueta": "Crisis en la última semana apuntada"},
+   {"metrica": "crisis_ultimo", "etiqueta": "Episodios en la última semana apuntada, de todos los tipos"},
    {"metrica": "interferencia_ultimo", "etiqueta": "Interferencia en la última semana apuntada"}
   ]
  },

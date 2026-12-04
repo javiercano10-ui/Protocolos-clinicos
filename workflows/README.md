@@ -44,10 +44,11 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `23-atracones` | Trastorno por atracón (TCC centrada en la alimentación; registro semanal en paralelo; diagnóstico solo en el módulo M-DX; EDE-Q y CIA como asignación suelta con licencia acreditada) | 15 | 70 |
 | `24-sintomas-somaticos` | Trastorno de síntomas somáticos (TCC orientada al funcionamiento, coordinada con el médico; hoja semanal en paralelo; diagnóstico solo en el módulo M-DX; PHQ-15 descriptivo) | 16 | 82 |
 | `25-trastorno-neurologico-funcional` | Trastorno neurológico funcional o de conversión (solo con diagnóstico de neurología; secuencia común, ruta de crisis en el módulo M-CRISIS y rehabilitación en M-REHAB; hoja semanal en paralelo; diagnóstico solo en el módulo M-DX) | 18 | 77 |
+| `26-despersonalizacion-desrealizacion` | Despersonalización / desrealización (TCC específica; hoja semanal en paralelo 16 semanas; precaución de conducción separada de la evitación; diagnóstico solo en el módulo M-DX; DES-B solo como asignación suelta con formulario adecuado) | 15 | 77 |
 
-Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 25 workflows de protocolo, 3 comunes y 3 tests de sesión.
+Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 26 workflows de protocolo, 3 comunes y 3 tests de sesión.
 
-Piezas: 153 apps y 124 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
+Piezas: 160 apps y 132 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 
 ## Cómo está organizado cada protocolo
 

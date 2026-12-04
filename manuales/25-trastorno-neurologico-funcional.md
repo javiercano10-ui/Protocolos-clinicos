@@ -55,7 +55,7 @@ Con el paciente se usa el término que haya usado su neurólogo. Fuera del módu
 **Cómo se leen los registros**
 
 - **Un día sin apunte es «sin dato», no un día sin crisis.** Por eso el diario pide marcar también los días sin crisis.
-- **Se comparan ventanas equivalentes,** o la frecuencia por día documentado, siempre con la cobertura a la vista. Dos semanas con seis días apuntados no se comparan sin más con cuatro semanas completas.
+- **Se comparan ventanas equivalentes,** o la frecuencia por día documentado, siempre con la cobertura a la vista. Los resúmenes de las apps suman episodios de todos los tipos: no son la frecuencia de las crisis funcionales cuando coexiste epilepsia. Para valorar la evolución se revisan las entradas por el tipo que identificó neurología, con los «no lo sé» aparte, en sesión o en papel; «días con algún apunte» no acredita por sí solo un registro completo (reevaluación #44, R01). Dos semanas con seis días apuntados no se comparan sin más con cuatro semanas completas.
 - **«Tres meses sin crisis»** solo se afirma con registro completo. Si faltan días, se escribe «sin episodios registrados; cobertura incompleta».
 - **Con dos tipos de crisis,** el tipo de cada episodio es el que neurología enseñó a distinguir, o «no lo sé». El psicólogo no lo deduce.
 - **La frecuencia no es lo único.** Importan el periodo más largo sin crisis, lo que ha vuelto a hacer y cuánto le interfieren.

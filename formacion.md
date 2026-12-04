@@ -62,6 +62,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno por atracón ([enlace](https://claude.ai/artifact/7fR9zptGd652iLg488Jtbk); en el repositorio, `manuales/23-atracones.md`)
 - [x] Manual del protocolo de trastorno de síntomas somáticos ([enlace](https://claude.ai/artifact/SzULorb6EWzKYJGvSD8yVe); en el repositorio, `manuales/24-sintomas-somaticos.md`)
 - [x] Manual del protocolo de trastorno neurológico funcional ([enlace](https://claude.ai/artifact/TDck13bJVK7zDTSh94xSrV); en el repositorio, `manuales/25-trastorno-neurologico-funcional.md`)
+- [x] Manual del protocolo de trastorno de despersonalización / desrealización ([enlace](https://claude.ai/artifact/CFPM43JxxHzPv9j5vmy1FK); en el repositorio, `manuales/26-despersonalizacion-desrealizacion.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -290,6 +291,16 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Nielsen y colaboradores, Physio4FMD (2024), para coordinarse con fisioterapia
 - [ ] Reglamento General de Conductores, artículo 44 y anexo IV
 - [ ] Formación acreditada específica en España: no verificada
+
+### Despersonalización / desrealización
+
+- [x] Manual del protocolo de trastorno de despersonalización / desrealización (formación propia)
+- [ ] Hunter y colaboradores, modelo cognitivo-conductual (2003) y estudio de 2023, que describe el contenido del tratamiento
+- [ ] Hunter y colaboradores, ensayo de viabilidad (2025/2026), y Wong y colaboradores (2026), estudio cualitativo: leer completos
+- [ ] Baker, Hunter, Lawrence y David, *Overcoming Depersonalisation and Feelings of Unreality* (2.ª ed., en inglés; sin edición española localizada)
+- [ ] OMS, requisitos diagnósticos de la CIE-11 (2024), 6B66 y su diferencial
+- [ ] Reglamento General de Conductores, artículo 44 y anexo IV
+- [ ] Formación acreditada específica en España: no localizada
 
 ## Formación transversal de los módulos compartidos
 

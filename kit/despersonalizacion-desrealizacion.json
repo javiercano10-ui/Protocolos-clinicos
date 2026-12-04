@@ -1,19 +1,19 @@
 {
   "trastorno": "despersonalizacion-desrealizacion",
-  "version": "1",
+  "version": "1.1",
   "nombre": "Trastorno de despersonalización / desrealización",
   "codigo": [
     "6B66 (CIE-11)",
     "F48.1 (CIE-10-MC, DSM-5-TR)"
   ],
-  "investigacion": "investigacion_avanzada_2026-12-05; Hunter_2005_Farrelly_2024_Wang_2023_guia_AWMF_y_CDDR_solo_en_resumen_o_fuente_secundaria; DSM-5-TR_literal_no_verificado",
+  "investigacion": "investigacion_avanzada_2026-12-05; revision_45_aplicada; Hunter_2005_Farrelly_2024_Wang_2023_y_guia_AWMF_solo_en_resumen_o_fuente_secundaria; ensayo_de_viabilidad_2025_2026_desde_resumen_y_revision_45; DSM-5-TR_literal_no_verificado; CDDR_OMS_2024_ingles_cotejado_por_la_revision_45",
   "poblacion": {
     "edad": "adultos",
     "ambito": "ambulatorio_privado",
     "terapeutas": 1,
     "menores": "derivar"
   },
-  "evidencia_global": "baja; trastorno_primario_solo_Hunter_2005_abierto_n21_y_Hunter_2023_autocontrolado_n36_de_50_mismo_equipo_sin_aleatorizar; sin_ensayo_aleatorizado_de_eficacia_localizado; farmacos_sin_eficacia_en_ensayos_validos; guia_AWMF_2014_caducada",
+  "evidencia_global": "baja_preliminar; trastorno_primario: Hunter_2005_abierto_n21; Hunter_2023_autocontrolado_n36_de_50; ensayo_aleatorizado_de_viabilidad_Hunter_2025_2026_n30_13_TCC_17_habitual_retencion_19_de_30_cambio_CDS_9_meses_-16.88_DE_43.57_frente_a_-5.50_DE_24.96_descriptivo_sin_potencia; mismo_grupo; sin_ensayo_de_eficacia; farmacos_sin_eficacia_en_ensayos_validos; guia_AWMF_2014_no_disponible_no_se_invoca_como_vigente",
   "lenguaje_con_el_paciente": {
     "nombrar_el_cuadro": true,
     "vivencia_como_si": "explicar_que_el_juicio_de_realidad_conservado_la_distingue_de_la_psicosis_una_vez_y_bien",
@@ -42,10 +42,10 @@
         "juicio_de_realidad_comprobado",
         "consumo"
       ],
-      "provisional": "puede_empezar_fase_1_no_pasa_a_fase_2_con_senal_de_seguridad_abierta",
+      "provisional": "apoyo_y_psicoeducacion_fase_1; con_senal_de_seguridad_abierta_sin_experimentos_ni_ejercicios_que_interfieran_con_el_diferencial",
       "duracion_minima": "ningun_sistema_la_fija_un_mes_es_convencion_de_Mainz_orientativa"
     },
-    "solo_en_crisis_de_panico": "protocolo_de_panico_reevaluar_si_persiste_entre_crisis",
+    "solo_en_crisis_de_panico": "protocolo_de_panico_cede_con_la_crisis_o_poco_despues_reevaluar_si_persiste_entre_crisis",
     "solo_en_reexperimentacion_TEPT": "protocolo_TEPT_diagnostico_adicional_si_persiste_fuera",
     "otro_trastorno_disociativo": "su_protocolo_no_se_anade_este_diagnostico",
     "solo_durante_episodio_depresivo": "protocolo_de_depresion",
@@ -56,7 +56,7 @@
     "causa_neurologica": "valoracion_medica_o_neurologica",
     "autismo_y_HPPD": "sin_fuentes_primarias_caso_a_caso_con_el_medico",
     "kit_propone_salida_por_criterios_no_cumplidos": false,
-    "criterios_fuente": "resumen_propio; DSM-5-TR_literal_no_verificado; CDDR_OMS_desde_copia_no_oficial"
+    "criterios_fuente": "resumen_propio; DSM-5-TR_literal_no_verificado; CIE-11_requisitos_cotejados_con_CDDR_OMS_2024_en_ingles_segun_auditoria_45; sin_traduccion_espanola_autorizada"
   },
   "decisiones": {
     "modo": "propuesta_pendiente_aprobacion_clinica",
@@ -151,7 +151,15 @@
       "si_aumenta_extraneza": "parar_y_anotar",
       "fuente": "Castillo_1990_cualitativo_no_estima_riesgo"
     },
-    "conduccion": "sin_fuente; individualizar_y_consultar_al_medico; psicologo_no_retira_ni_autoriza",
+    "conduccion": {
+      "compromiso_de_atencion_percepcion_o_control": "no_conducir_ni_tareas_peligrosas_hasta_valoracion_individual",
+      "al_volante": "parar_en_lugar_seguro",
+      "extraneza_con_control_conservado": "no_justifica_prohibicion_general",
+      "valora_aptitud": "medico_y_centro_de_reconocimiento_RD_818_2009_anexo_IV",
+      "psicologo": "no_retira_ni_autoriza",
+      "plazos_de_epilepsia": false,
+      "exposicion_al_volante_con_riesgo_abierto": false
+    },
     "trauma": "no_se_busca_ni_se_presupone",
     "no_es_este_protocolo": [
       "psicosis_o_sospecha",
@@ -173,12 +181,12 @@
       "que_se_hizo",
       "como_siguio"
     ],
-    "efectos_no_deseados_evidencia": "ningun_estudio_de_TCC_en_el_trastorno_los_informa_de_forma_sistematica",
+    "efectos_no_deseados_evidencia": "estudios_antiguos_no_los_informan; ensayo_de_viabilidad_comunico_cero_con_registro_breve_y_perdidas; no_demuestra_seguridad",
     "alertas_asistenciales": {
       "tiempo_real": false,
       "aviso_app": "informacion_para_el_paciente_no_vigilancia"
     },
-    "sin_consentimiento_para_contactar": "no_se_deja_de_atender_acordar_limites_usar_informes",
+    "sin_consentimiento_para_contactar": "no_se_deja_de_atender_acordar_limites_usar_informes; consentimiento_escrito_salvo_riesgo_vital_dentro_de_limites_legales",
     "planes_no_limitan_atencion_urgente": true,
     "ajustes_de_seguridad_y_energia": {
       "transversal": true,
@@ -198,13 +206,11 @@
       "plan_de_mantenimiento"
     ],
     "limites": [
-      "sin_aleatorizar",
-      "un_solo_equipo",
-      "sin_cegamiento",
-      "Hunter_2023_sin_seguimiento_y_solo_completadores_de_8_o_mas",
-      "no_manualizado",
+      "Hunter_2005_y_2023_sin_aleatorizar_sin_cegamiento_no_manualizado_2023_sin_seguimiento_y_solo_completadores_de_8_o_mas",
+      "ensayo_de_viabilidad_n30_sin_pruebas_inferenciales_perdidas_del_37_por_ciento_registro_retrospectivo_excluyo_TEPT_psicosis_y_dependencia",
+      "un_solo_grupo_investigador",
       "depresion_mejoro_tambien_en_espera",
-      "danos_no_informados"
+      "manualizacion_es_del_ensayo_no_del_diseno_local"
     ],
     "desmantelamiento": "ningun_componente_evaluado_por_separado",
     "objetivo": "funcionamiento_y_relacion_con_la_sensacion_ademas_de_intensidad",
@@ -216,7 +222,8 @@
       "aprendizaje"
     ],
     "tecnicas_de_atencion_y_anclaje": "breves_para_seguir_con_la_actividad_no_rituales; si_se_usan_para_comprobar_o_quitar_la_sensacion_se_retiran",
-    "es": "diseno_operativo_no_manual_validado"
+    "es": "diseno_operativo_no_manual_validado",
+    "subestudio_cualitativo": "Wong_2026_7_pacientes_y_7_clinicos_experiencias_mixtas_con_diario_y_anclaje_aceptabilidad_no_eficacia"
   },
   "no_se_ofrecen": {
     "meditacion_prolongada_retiros_recorridos_corporales": "precaucion",
@@ -236,7 +243,7 @@
     ],
     "minutos": 50,
     "cadencia": "semanal_o_quincenal",
-    "nota": "estimacion_desde_medias_13_y_18; sin_evidencia_para_fijar_dosis; no_cuotas",
+    "nota": "estimacion_desde_medias_13_18_y_12.7; sin_evidencia_para_fijar_dosis; rangos_no_son_cuotas_ni_se_suman; sesiones_no_es_tiempo_Hunter_2023_17_meses_de_media",
     "fases_orientativas_no_cuotas": {
       "evaluacion": [
         1,
@@ -255,24 +262,35 @@
         2
       ]
     },
-    "revision_temprana_sesion": [
-      8
-    ],
-    "revision_temprana_nota": "umbral_de_analisis_de_Hunter_2023_no_punto_de_decision_validado",
     "controles_meses": [
       3,
       6,
       12
     ],
-    "controles_evidencia": "decision_asistencial",
+    "controles_evidencia": "decision_asistencial_no_prevencion_de_recaidas_demostrada; acceso_antes_si_hace_falta",
     "modulos": "anaden_sesiones_acordarlo",
-    "progresion": "por_objetivos"
+    "progresion": "por_objetivos",
+    "revision": {
+      "cada_sesion": [
+        "objetivos",
+        "tolerabilidad"
+      ],
+      "estructurada_cada": 4,
+      "antes_si": [
+        "sin_beneficio",
+        "preferencia_del_paciente",
+        "alianza_resentida",
+        "comorbilidad_prioritaria"
+      ],
+      "sesion_8": "revision_anadida_no_espera_minima"
+    }
   },
   "farmaco": {
     "decide": "psiquiatria",
-    "evidencia": "fluoxetina_negativo_Simeon_2004; lamotrigina_sola_negativo_Sierra_2003; lamotrigina_mas_antidepresivo_solo_serie_retrospectiva_Sierra_2006; Aliyev_2011_retractado_no_usar; naltrexona_abierto_n14_via_guia",
+    "evidencia": "fluoxetina_Simeon_2004_54_fase_previa_50_aleatorizados_sin_beneficio_en_medidas_principales; lamotrigina_sola_Sierra_2003_9_analizados_sin_superioridad; lamotrigina_mas_antidepresivo_solo_serie_retrospectiva_Sierra_2006; Aliyev_2011_retractado_no_usar; naltrexona_abierto_n14_via_guia",
     "indicacion_en_fichas_espanolas": "no_verificado",
-    "psicologo": "informa_deriva_no_prescribe_ni_recomienda"
+    "psicologo": "informa_deriva_no_prescribe_ni_recomienda",
+    "comorbilidad": "nada_impide_tratarla_con_farmacos_por_decision_medica"
   },
   "instrumentos": {
     "precedencia": {
@@ -287,15 +305,20 @@
       "des-b"
     ],
     "registro_semanal_propio": {
+      "ventana": "ultimos_7_dias_con_fecha",
       "campos": [
-        "intensidad_0_10",
+        "intensidad_media_0_10",
         "interferencia_0_10",
-        "tiempo_de_comprobacion_y_busqueda",
+        "minutos_al_dia_de_comprobacion",
+        "minutos_al_dia_de_busqueda",
         "evitado_y_recuperado"
       ],
-      "es_test": false
+      "frecuencia": "una_anotacion_semanal_mismas_unidades",
+      "es_test": false,
+      "pieza": "A-DPR-SEM"
     },
     "des-b": {
+      "formulario": "DES-B-Modified_APA",
       "items": 8,
       "ventana": "7_dias",
       "escala": "0-4",
@@ -303,22 +326,32 @@
         0,
         32
       ],
-      "omitidos": "no_se_calcula_con_tres_o_mas",
+      "media": "total_entre_8",
+      "omitidos": "pedir_completar_los_ocho; uno_o_dos_prorrateo_oficial_y_se_anota; tres_o_mas_no_se_calcula; nunca_comparar_total_incompleto",
       "corte": "no_localizado",
       "validacion_espanola": "no_localizada",
-      "licencia": "APA_reproducible_por_clinicos_con_atribucion_no_se_pronuncia_sobre_software",
-      "mide": "disociacion_general_no_solo_despersonalizacion",
-      "catalogo": "por_cargar_verificar_con_formulario",
+      "traduccion_espanola_cotejada": false,
+      "sin_formulario_adecuado": "entrevista_y_registro_sin_puntuacion_equivalente",
+      "licencia": "dominio_publico_con_atribucion_segun_formulario_APA",
+      "anotar": [
+        "archivo",
+        "idioma",
+        "atribucion"
+      ],
+      "mide": "disociacion_general",
+      "papel": "complemento_descriptivo",
       "no_redactar_ni_traducir_items": true
     },
     "cds": {
       "papel": "opcional_inicio_y_alta_solo_con_permiso",
       "items": 29,
       "ventana": "6_meses",
-      "validacion_espanola": "Molina_Castillo_2006_sin_trastorno_primario_test_retest_0.39_corte_71",
+      "validacion_espanola": "Molina_Castillo_2006_n130_sin_trastorno_primario; kappa_ponderada_0.39_de_clasificacion_con_corte_71_en_21_retests_a_7_10_dias_no_fiabilidad_de_la_puntuacion",
       "licencia": "no_publicada_version_espanola_previa_solicitud_a_los_autores",
       "puntuacion": "regla_exacta_no_verificada",
-      "ambito_si_se_obtiene": "test_privado"
+      "ambito_si_se_obtiene": "test_privado",
+      "corte": "no_se_usa_como_diagnostico_ni_alta",
+      "ventana_nota": "seis_meses_se_solapa_entre_inicio_y_alta; acortarla_a_un_mes_como_Hunter_2023_no_conserva_propiedades"
     },
     "normas": false,
     "ausente_no_es_cero": true,
@@ -337,7 +370,7 @@
     "cobertura": {
       "ventanas_equivalentes": true,
       "semana_sin_registro": "sin_dato",
-      "minimo_para_tendencia": "mitad_de_las_semanas"
+      "minimo_para_tendencia": "mitad_de_las_semanas_convencion_local_no_garantia; cobertura_a_la_vista"
     }
   },
   "sintomas_probables": [
@@ -434,7 +467,7 @@
         "M-MED",
         "M-CONS"
       ],
-      "progresion": "estado_diagnostico_anotado_y_sin_senal_abierta"
+      "progresion": "estado_diagnostico_anotado; con_senal_abierta_apoyo_y_psicoeducacion_sin_ejercicios_que_interfieran"
     },
     {
       "n": 1,
@@ -466,7 +499,7 @@
       "bloques": {
         "A": "interpretaciones_catastroficas_con_experimentos",
         "B": "atencion_y_comprobacion",
-        "C": "evitacion",
+        "C": "evitacion; conducir_solo_si_es_miedo_con_capacidad_conservada_y_sin_riesgo_abierto",
         "D": "volver_al_presente_y_regular_la_emocion"
       },
       "orden": "segun_formulacion",
@@ -522,7 +555,11 @@
       "consumo",
       "efectos_no_deseados"
     ],
-    "formulas_automaticas": false
+    "formulas_automaticas": false,
+    "cada_sesion": [
+      "objetivos",
+      "tolerabilidad"
+    ]
   },
   "rutas_por_presentacion": {
     "base": "criterio_clinico_sin_estudios_por_subgrupo; dimensiones_de_Sierra_2005_exploratorias_sirven_para_preguntar",
@@ -538,9 +575,17 @@
       "M-MED",
       "M-CONS"
     ],
-    "resto": "cuando_aparece_su_indicacion_y_tras_revisar_dosis_fidelidad_y_diseno",
+    "resto": "cuando_aparece_su_indicacion_y_tras_revisar_dosis_fidelidad_y_diseno; antes_si_hace_posible_participar_o_si_la_comorbilidad_es_prioritaria",
     "una_intervencion_por_diana": true,
-    "tarea_digital_incompleta_no_bloquea_avance_clinico": true
+    "tarea_digital_incompleta_no_bloquea_avance_clinico": true,
+    "al_activar_anotar": [
+      "diana_distinta_del_nucleo",
+      "componente_elegido",
+      "tiempo",
+      "revision",
+      "salida"
+    ],
+    "no_importar_protocolo_entero": true
   },
   "max_modulos_activos": {
     "n": 2,
@@ -566,7 +611,7 @@
     {
       "id": "M-PAN",
       "indicacion": "crisis_de_panico_o_ansiedad_anticipatoria_que_mantienen_el_miedo",
-      "procedimiento": "tecnicas_del_protocolo_de_panico_exposicion_a_sensaciones_solo_como_experimento",
+      "procedimiento": "componentes_elegidos_uno_a_uno; exposicion_a_sensaciones_solo_como_experimento; sin_bateria_de_provocacion_ni_mirada_fija; en_sesion_sin_pieza",
       "respaldo": "extrapolacion"
     },
     {
@@ -579,24 +624,26 @@
       "id": "M-RUM",
       "indicacion": "dudas_sobre_la_realidad_comprobacion_mental_horas_de_busqueda",
       "procedimiento": "reducir_comprobacion_y_respuesta_mental_aplazar_rumiacion_defusion_como_lenguaje",
-      "respaldo": "sin_estudios_localizados"
+      "respaldo": "sin_estudios_localizados",
+      "salida": "se_retira_si_solo_repite_bloques_B_o_D_o_no_aporta_avance"
     },
     {
       "id": "M-SUE",
       "indicacion": "insomnio_o_sueno_irregular",
-      "procedimiento": "componentes_del_protocolo_de_insomnio",
+      "procedimiento": "componentes_del_protocolo_de_insomnio_conservando_cribado_y_precauciones_de_la_restriccion",
       "respaldo": "sin_datos_especificos"
     },
     {
       "id": "M-EMO",
       "indicacion": "embotamiento_como_queja_principal_tras_bloque_D",
       "procedimiento": "identificacion_y_tolerancia_de_emociones_autocompasion",
-      "respaldo": "sin_estudios_localizados"
+      "respaldo": "sin_estudios_localizados",
+      "salida": "se_retira_si_solo_repite_bloques_B_o_D_o_no_aporta_avance"
     },
     {
       "id": "M-EMDR",
       "indicacion": "TEPT_diagnosticado_y_condiciones_para_participar",
-      "procedimiento": "protocolo_TEPT",
+      "procedimiento": "protocolo_TEPT_con_sus_condiciones_y_tiempos",
       "condiciones": [
         "orientado_y_en_contacto",
         "puede_parar",
@@ -604,7 +651,8 @@
         "sin_senal_de_seguridad_abierta"
       ],
       "no_exige_cero_despersonalizacion": true,
-      "respaldo": "ningun_estudio_en_este_trastorno; en_TEPT_Hoeboer_2020_no_modera_Kleindienst_2025_predictor_negativo_post_hoc_exploratorios"
+      "respaldo": "ningun_estudio_en_este_trastorno; en_TEPT_Hoeboer_2020_no_modera_Kleindienst_2025_predictor_negativo_post_hoc_exploratorios; ensayo_de_viabilidad_del_nucleo_excluyo_TEPT_actual_combinacion_no_estudiada",
+      "si_pierde_contacto": "adaptar_o_parar_y_revisar"
     },
     {
       "id": "M-FAM",
@@ -620,8 +668,28 @@
     }
   ],
   "workflow": {
-    "archivo": "pendiente_tras_la_revision",
-    "version": null
+    "archivo": "workflows/26-despersonalizacion-desrealizacion.json",
+    "version": "1.1",
+    "piezas_propias": [
+      "A-DPR-SEM",
+      "A-DPR-DIA",
+      "A-DPR-MAPA",
+      "A-DPR-COMP",
+      "A-DPR-VUELTA",
+      "A-DPR-PLAN",
+      "A-DPR-CONS",
+      "D-DPR-01",
+      "D-DPR-02",
+      "D-DPR-03",
+      "D-DPR-SEG",
+      "D-DPR-PRES",
+      "D-DPR-CONS",
+      "D-DPR-FAM",
+      "D-DPR-DX"
+    ],
+    "M-DX": "modulo_apagado_unico_que_nombra_el_diagnostico",
+    "paralelo": "A-DPR-SEM_16_semanas",
+    "des-b": "asignacion_suelta_solo_con_formulario_adecuado"
   },
   "lenguaje_formulacion": {
     "IFS": "solo_lenguaje_sin_horas_propias",
@@ -657,9 +725,10 @@
     "tipo": "convenciones_locales_sin_consenso",
     "cortes_numericos_que_decidan": false,
     "avanza": "mejora_funcionamiento_o_bajan_procesos_aunque_la_sensacion_no_haya_cambiado",
-    "sin_cambio_sesion_8": "revision_estructurada_antes_de_anadir",
     "deterioro": "puerta_de_seguridad_no_mas_sesiones",
-    "alta": "objetivos_alcanzados_o_suficientes_procesos_bajo_control_y_plan_escrito_no_exige_desaparicion"
+    "alta": "objetivos_alcanzados_o_suficientes_procesos_bajo_control_y_plan_escrito_no_exige_desaparicion",
+    "sin_cambio_en_checkpoint": "revision_estructurada_antes_de_anadir",
+    "resultado_mixto": true
   },
   "revision_sin_cambio": {
     "orden": [
@@ -700,20 +769,18 @@
     ],
     "neurologia": "via_medico_o_urgencias",
     "adicciones": "dependencia_o_consumo_que_no_cede",
-    "consentimiento": "siempre_salvo_riesgo_vital",
+    "consentimiento": "escrito_salvo_riesgo_vital_dentro_de_limites_legales",
     "Espana": "sin_guia_ni_unidad_especializada_localizadas",
     "recursos_Murcia": "no_localizados"
   },
   "pendiente": [
-    "cotejar_DSM-5-TR_y_CDDR_oficial",
-    "comprobar_si_hay_actualizacion_de_la_guia_AWMF_y_que_pruebas_recomienda",
+    "cotejar_DSM-5-TR",
+    "leer_completos_Hunter_2005_Hunter_2014_y_el_ensayo_de_viabilidad_2025_2026",
     "pedir_permiso_y_condiciones_de_la_CDS_espanola_a_los_autores",
-    "comprobar_texto_y_adaptacion_espanola_de_la_DES-B_y_su_uso_en_software",
-    "leer_Hunter_2005_completo_y_Hunter_2014",
+    "identificar_un_formulario_DES-B_adecuado_en_castellano_o_seguir_sin_el",
     "verificar_cifras_de_suicidio",
     "fichas_AEMPS",
-    "recursos_en_Murcia",
-    "workflow_y_manual_tras_la_revision"
+    "recursos_en_Murcia"
   ],
-  "auditoria": "pendiente_inicial"
+  "auditoria": "inicial_45_aplicada_H01_a_H07"
 }

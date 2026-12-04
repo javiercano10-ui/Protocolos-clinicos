@@ -95,7 +95,8 @@
    "periodo": "últimos 7 días",
    "verificar_con_manual": true,
    "protocolos": [
-    "tlp"
+    "tlp",
+    "26-despersonalizacion-desrealizacion"
    ]
   },
   {

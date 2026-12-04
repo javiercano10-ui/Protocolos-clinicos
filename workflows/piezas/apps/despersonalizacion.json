@@ -1,0 +1,496 @@
+{
+ "A-DPR-SEM": {
+  "titulo": "Mi semana",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si de pronto dejas de tener claro qué es real, oyes o ves cosas que los demás no, o sientes que algo de fuera maneja lo que haces o piensas: **pide atención médica hoy** (tu médico o urgencias).\n- Si la sensación llega de golpe con desmayo, lagunas, movimientos que no controlas, un dolor de cabeza nuevo y fuerte, o pérdida de fuerza, de habla o de visión: **urgencias o 112 ahora**.\n- Un síntoma nuevo o distinto de lo de siempre: **cuéntaselo a tu médico**, sin esperar a nuestra sesión. Lo que trabajamos aquí nunca te impide pedir atención médica.\n- Si un episodio te quita atención o control mientras conduces: **para en un sitio seguro** y no vuelvas a conducir hasta hablarlo con tu médico.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones, y usa el mismo día de la semana como cierre. Si guardas dos veces con la misma fecha, se queda el último apunte. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Rellénalo una vez y ciérralo: no hace falta repasar la semana con lupa. Sirve para ver juntos cómo cambia tu vida, no solo la sensación.\n- Los minutos son un cálculo aproximado, siempre por día.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "conocidos",
+    "etiqueta": "De cuántos de estos siete días recuerdo bien cómo fueron",
+    "tipo": "escala",
+    "corta": "Días con dato",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "intensidad",
+    "etiqueta": "Intensidad media de la sensación de irrealidad o de desconexión esta semana (0 = nada, 10 = lo peor)",
+    "tipo": "escala",
+    "corta": "Intensidad media",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "interferencia",
+    "etiqueta": "Cuánto me ha impedido hacer mi vida esta semana (0 = nada, 10 = del todo)",
+    "tipo": "escala",
+    "corta": "Interferencia",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "comprobar",
+    "etiqueta": "Minutos al día, más o menos, comprobando cómo me siento (mirarme, probar si siento, vigilar la sensación)",
+    "tipo": "numero",
+    "corta": "Comprobar (min/día)",
+    "min": 0,
+    "max": 1440
+   },
+   {
+    "id": "buscar",
+    "etiqueta": "Minutos al día, más o menos, buscando información o pidiendo que me tranquilicen",
+    "tipo": "numero",
+    "corta": "Buscar (min/día)",
+    "min": 0,
+    "max": 1440
+   },
+   {
+    "id": "evitado",
+    "etiqueta": "Algo que he evitado esta semana por la sensación",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "retomado",
+    "etiqueta": "Algo que he vuelto a hacer esta semana y que había dejado",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "objetivo",
+    "etiqueta": "Mi objetivo de vida de esta semana (el que acordamos en sesión): ¿lo he hecho?",
+    "tipo": "opcion",
+    "corta": "Objetivo",
+    "opciones": [
+     "Sí",
+     "En parte",
+     "No",
+     "No tenía uno acordado"
+    ]
+   },
+   {
+    "id": "registro",
+    "etiqueta": "¿Llevar estos apuntes me hace estar más pendiente de la sensación?",
+    "tipo": "opcion",
+    "corta": "Más pendiente",
+    "opciones": [
+     "No",
+     "Un poco",
+     "Bastante"
+    ]
+   },
+   {
+    "id": "nuevo",
+    "etiqueta": "¿Ha aparecido un síntoma nuevo o distinto de lo de siempre?",
+    "tipo": "si_no",
+    "corta": "Algo nuevo",
+    "riesgo": {}
+   },
+   {
+    "id": "control",
+    "etiqueta": "¿Algún episodio me ha quitado atención o control mientras conducía o hacía algo peligroso?",
+    "tipo": "si_no",
+    "corta": "Al volante o con riesgo",
+    "riesgo": {}
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Apuntes semanales (fechas de cierre distintas)"
+   },
+   {
+    "metrica": "conocidos_media",
+    "etiqueta": "Días con dato por semana (media de las semanas que lo responden)"
+   },
+   {
+    "metrica": "interferencia_ultimo",
+    "etiqueta": "Interferencia en la última semana apuntada"
+   },
+   {
+    "metrica": "comprobar_ultimo",
+    "etiqueta": "Minutos al día comprobando, en la última semana apuntada"
+   }
+  ]
+ },
+ "A-DPR-DIA": {
+  "titulo": "Diario breve",
+  "subtitulo": "Un apunte al día, una o dos semanas.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "intro": "Durante una o dos semanas, apunta una vez al día, mejor por la noche y en un par de minutos. Buscamos ver cuándo sube y cuándo baja la sensación y qué hay alrededor. No lo vayas rellenando durante el día: eso sería estar más pendiente, y es justo lo que no queremos. Si notas que apuntar te hace vigilarte más, dilo en la última pregunta y lo acortamos o lo dejamos.\n- Si guardas dos veces con la misma fecha, se queda el último apunte.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "mas",
+    "etiqueta": "El momento en que más la he notado: dónde estaba y qué hacía",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pense",
+    "etiqueta": "Lo que pensé en ese momento",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "hice",
+    "etiqueta": "Lo que hice después (seguir, irme, comprobar, buscar, preguntar a alguien)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "menos",
+    "etiqueta": "El momento en que menos la he notado: dónde estaba y qué hacía",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "media",
+    "etiqueta": "Intensidad media del día (0 = nada, 10 = lo peor)",
+    "tipo": "escala",
+    "corta": "Intensidad",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "pendiente",
+    "etiqueta": "¿Apuntar me ha hecho estar más pendiente hoy?",
+    "tipo": "si_no",
+    "corta": "Más pendiente"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Días con apunte"
+   },
+   {
+    "metrica": "media_media",
+    "etiqueta": "Intensidad media de los días apuntados"
+   }
+  ],
+  "metricas_extra": [
+   {
+    "id": "pend",
+    "tipo": "proporcion_si",
+    "campo": "pendiente"
+   }
+  ]
+ },
+ "A-DPR-MAPA": {
+  "titulo": "Qué me pasa y qué hace que siga",
+  "subtitulo": "Mi mapa, con mis palabras.",
+  "modo": "ficha",
+  "intro": "Lo que sientes es real y tiene explicación. Aquí no buscamos un culpable ni un motivo oculto: miramos qué rodea a la sensación y qué hace que pese más, porque ahí es donde podemos hacer algo. No hace falta que haya pasado nada grave en tu vida para que esto tenga sentido. Puedes cambiarlo cuando quieras; lo miraremos juntos en sesión.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "que",
+    "etiqueta": "Qué noto y desde cuándo",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "empezo",
+    "etiqueta": "Cómo empezó, si lo recuerdo (una época, un susto, un consumo, nada en especial)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "temo",
+    "etiqueta": "Lo que más me asusta que signifique",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "sube",
+    "etiqueta": "Cuándo sube (sitios, cansancio, emociones, momentos del día)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "baja",
+    "etiqueta": "Cuándo baja o se me olvida",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "compruebo",
+    "etiqueta": "Lo que hago para comprobar cómo estoy (mirarme, probar si siento, vigilarme)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "busco",
+    "etiqueta": "Lo que busco o pregunto para quedarme tranquilo, y cuánto me dura la calma",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dejado",
+    "etiqueta": "Lo que he dejado de hacer",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "animo",
+    "etiqueta": "Cómo están mi ánimo, mi ansiedad y mi sueño",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "recuperar",
+    "etiqueta": "Dos o tres cosas de mi vida que me gustaría recuperar",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ]
+ },
+ "A-DPR-COMP": {
+  "titulo": "Comprobar y buscar menos",
+  "subtitulo": "Mi plan, paso a paso.",
+  "modo": "ficha",
+  "intro": "Comprobar cómo te sientes, buscar información y pedir que te tranquilicen calma un rato y, después, hace que estés más pendiente. Aquí eliges por dónde empezar a reducirlo. No hace falta quitarlo todo de golpe: se pacta en sesión y se va bajando. El objetivo no es que la sensación se vaya, sino dejar de girar alrededor de ella.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "lista",
+    "etiqueta": "Mis comprobaciones y búsquedas (qué hago, cuántas veces o cuánto rato al día)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "primera",
+    "etiqueta": "La que voy a reducir primero",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "cuanto",
+    "etiqueta": "De cuánto a cuánto (por ejemplo, de una hora de búsqueda a quince minutos, a una hora fija)",
+    "tipo": "texto"
+   },
+   {
+    "id": "lugar",
+    "etiqueta": "Lo que haré en su lugar cuando me entren ganas (seguir con lo que estaba, llevar la atención a la tarea o a la conversación)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "creo",
+    "etiqueta": "Lo que creo que pasará si no compruebo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Después de una semana: lo que ha pasado de verdad",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "entorno",
+    "etiqueta": "Lo que le pediré a mi gente cuando yo pida que me tranquilicen",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-DPR-VUELTA": {
+  "titulo": "Volver a lo que evito",
+  "subtitulo": "Un paso cada vez, con su predicción.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Elige algo que has dejado de hacer por la sensación y que quieres recuperar. Antes de hacerlo, apunta qué crees que va a pasar. Después, qué pasó de verdad. No se trata de aguantar ni de que la sensación desaparezca: se trata de comprobar si lo que temes ocurre y de recuperar esa parte de tu vida.\n- **Conducir y las tareas peligrosas son otra cosa.** Si un episodio te quita atención o control, eso es una precaución y se habla con tu médico: no lo uses como práctica.\n- Si después de un paso estás mucho peor durante días, cuéntalo: se reduce la carga.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Lo que voy a hacer",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "prediccion",
+    "etiqueta": "Lo que creo que va a pasar",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "creo",
+    "etiqueta": "Cuánto lo creo (0 = nada, 10 = del todo)",
+    "tipo": "escala",
+    "corta": "Lo creo",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "hecho",
+    "etiqueta": "¿Lo he hecho?",
+    "tipo": "opcion",
+    "corta": "Hecho",
+    "opciones": [
+     "Sí",
+     "En parte",
+     "No"
+    ]
+   },
+   {
+    "id": "resultado",
+    "etiqueta": "Lo que pasó de verdad",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "aprendo",
+    "etiqueta": "Lo que aprendo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "siguiente",
+    "etiqueta": "Mi siguiente paso",
+    "tipo": "texto"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Pasos apuntados"
+   },
+   {
+    "metrica": "creo_media",
+    "etiqueta": "Cuánto creía lo que temía (media)"
+   }
+  ]
+ },
+ "A-DPR-PLAN": {
+  "titulo": "Mi plan para mantenerme",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "La sensación puede volver en épocas de estrés, de poco sueño o de mucho cansancio. Que vuelva no borra lo aprendido. Este es tu resumen para reaccionar pronto. Nos vemos a los tres, a los seis y a los doce meses, y puedes pedir cita antes.\n- **Este plan nunca te impide pedir atención médica.** Si aparece algo nuevo o distinto, consulta con tu médico.",
+  "campos": [
+   {
+    "id": "me_sirve",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "mantener",
+    "etiqueta": "Lo que voy a seguir haciendo (lo que he recuperado, mis rutinas)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de que algo se está torciendo (vuelvo a comprobar, a buscar, a evitar; duermo peor)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "repunte",
+    "etiqueta": "Si la sensación vuelve con fuerza: qué haré los primeros días",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "me_digo",
+    "etiqueta": "Lo que me diré, en lugar de asustarme",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "medico",
+    "etiqueta": "Cuándo iré al médico (algo nuevo o distinto, dudas sobre qué es real, un episodio al volante)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "sesion",
+    "etiqueta": "Cuándo pediré una sesión sin esperar a la revisión",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-DPR-CONS": {
+  "titulo": "Sustancias y cómo me encuentro",
+  "subtitulo": "Un apunte a la semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "intro": "Sirve para ver, sin juzgar, si lo que tomas tiene que ver con cómo te encuentras. Una vez por semana, pensando en los siete días que terminan en la fecha que pones. Si quieres dejar o reducir algo que tomas a diario, háblalo antes con tu médico: algunas sustancias no se dejan de golpe.\n- Si guardas dos veces con la misma fecha, se queda el último apunte.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "dias",
+    "etiqueta": "Días de esta semana en que he tomado cannabis u otra sustancia",
+    "tipo": "escala",
+    "corta": "Días de consumo",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "alcohol",
+    "etiqueta": "Días de esta semana en que he bebido alcohol",
+    "tipo": "escala",
+    "corta": "Días de alcohol",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "que",
+    "etiqueta": "Qué he tomado",
+    "tipo": "texto"
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Cómo estuvo la sensación ese día y el siguiente",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "acuerdo",
+    "etiqueta": "Mi acuerdo de esta semana: ¿lo he cumplido?",
+    "tipo": "opcion",
+    "corta": "Acuerdo",
+    "opciones": [
+     "Sí",
+     "En parte",
+     "No",
+     "No tenía uno"
+    ]
+   },
+   {
+    "id": "dificil",
+    "etiqueta": "Lo que me lo ha puesto difícil",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Semanas apuntadas"
+   },
+   {
+    "metrica": "dias_ultimo",
+    "etiqueta": "Días de consumo en la última semana apuntada"
+   }
+  ]
+ }
+}
