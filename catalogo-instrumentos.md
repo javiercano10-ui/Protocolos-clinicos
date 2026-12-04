@@ -48,7 +48,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Fobia específica | BAT idiográfico + medida APA (papel, solo con versión española autorizada identificada) | Propio / APA con permiso para Trazo | — | Papel y sesión | No |
 | Agorafobia | Mobility Inventory (solo) | Libre para investigación; no para venta | Comprobado en la página de la autora | Papel | No (uso en software por confirmar) |
 | Ansiedad social | SPIN o LSAS-SR | Con licencia (permiso del autor) | Comprobado el aviso de copyright | Papel, solo con permiso | No |
-| Síntomas somáticos | PHQ-15 | Libre total | Comprobado | Sí | Sí |
+| Síntomas somáticos | Hoja semanal propia (A-SOM-SEM, pendiente) y PHQ-15 descriptivo | PHQ-15: libre (Pfizer); el uso comercial no se menciona de forma expresa | Versión española estudiada en pacientes de psiquiatría con depresión o ansiedad, no en este trastorno | Sí | Sí |
 | TDAH adulto | ASRS v1.1 (cribado de 6 preguntas) + DIVA-5 (entrevista) | Libre total / libre clínico | Comprobado | Sí (ASRS); DIVA-5 en sesión | ASRS sí; DIVA-5 no |
 | Despersonalización / desrealización | DES-B (medida APA de síntomas disociativos) + DES-II | Libre total / libre clínico | Comprobado | Sí | DES-B sí; DES-II con permiso |
 | Amnesia disociativa | DES-II + entrevista | Libre clínico | Comprobado | Sí | Con permiso |
@@ -369,6 +369,16 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | PHQ-9 y GAD-7 | C0, mitad y alta | Libres | Global |
 | BES, BEDS-7, YFAS 2.0, LOCES, EDE-QS, EDE en entrevista | — | Copyright sin aclarar, de pago para uso comercial, sin validación española o medida de ensayos | No se usan |
 | Módulos M-DX (D-ATR-DX), M-COMP (D-ATR-COMP), M-FARM (A-ATR-FARM), M-FAM (D-ATR-FAM, A-ATR-FAM), M-NUT (en sesión) | Piezas propias del workflow 23; el diagnóstico solo se nombra en M-DX | Propias | Privado (Trazo) |
+
+**Añadidos desde el protocolo de trastorno de síntomas somáticos**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Hoja semanal de síntomas físicos (A-SOM-SEM, pendiente de crear) | Medida propia; principal. Intensidad e interferencia de 0 a 10, actividad, comprobaciones, consultas no programadas, objetivo, síntoma nuevo | Propia | Privado (Trazo) |
+| PHQ-15 (15 ítems, 4 semanas) | Carga de síntomas en C0, mitad, alta y seguimientos; uso descriptivo, sin cortes para decidir. Versión española de Ros Montalbán 2010, en pacientes de psiquiatría con depresión o ansiedad | Pfizer: sin permiso para reproducir, traducir, mostrar o distribuir | Global (ya en Trazo) |
+| PHQ-9 y GAD-7 | C0, mitad y alta | Libres | Global |
+| SSD-12, SSS-8, Whiteley, WSAS, WHODAS 2.0, PCS, SF-36, SF-12, EQ-5D | — | Sin validación española localizada, sin condiciones publicadas, con permiso pendiente o de pago para uso comercial | No se usan |
+| Módulos M-MED, M-ANALG (analgésicos y sedantes), M-ENERG (manejo de la energía, sin incrementos fijos), M-SALUD, M-DOLOR | Propios del protocolo 24; el resto son módulos compartidos | — | Módulo |
 
 ## Huecos y cómo cubrirlos
 
