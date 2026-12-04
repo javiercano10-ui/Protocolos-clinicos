@@ -28,7 +28,7 @@ Este archivo manda sobre la fecha de los commits. **Antes de abrir o terminar un
 | Trastorno adaptativo | 1.1 | — | #29 (SHA `664c1d2`, 7,9/10) | No se pide (una sola revisión) | **Cerrado tras una revisión.** H01–H06 aplicados en `4325fab`, junto con el workflow y el manual |
 | Estrés agudo | 1.1 | — | #30 (SHA `1b54d2e`, 8,0/10) | No se pide (una sola revisión) | **Cerrado tras una revisión.** H01–H06 aplicados en `c34d7e6`, junto con el workflow y el manual |
 | TDAH adulto | 1.1 | — | #31 (SHA `4b45dea`, 7,9/10) | No se pide (una sola revisión) | **Cerrado tras una revisión.** H01–H06 aplicados en `0e68b9f`, junto con el workflow y el manual |
-| Trastorno dismórfico corporal | 1 | `63c8346c78ede952fb89b59557b7e6e205a87585` | Pendiente | No habrá (una sola revisión) | **Listo para auditoría inicial** del protocolo y el Kit, sobre el SHA indicado. Workflow y manual se escribirán después de aplicar la revisión |
+| Trastorno dismórfico corporal | 1.1 | `d4eda409c1f297996b94aed72c968e59a9b0761b` | [#33](https://github.com/javiercano10-ui/Protocolos-clinicos/issues/33) sobre `63c8346` (7,8/10) | No habrá (una sola revisión) | **Cerrado tras una revisión.** Hallazgos H01–H06 aplicados en protocolo y Kit; workflow y manual creados después |
 | Pánico, TOC, distimia, TLP, narcisista y anorexia | — | — | #1–#9 | — | Sin revisión pendiente. No auditar salvo que esta tabla lo pida |
 
 Nota: la auditoría inicial de ansiedad social (#18) se hizo sobre `9bfdcc1`, cuando este archivo lo marcaba «En construcción». Sus hallazgos se han aplicado igualmente. **Recordatorio: comprobar este archivo antes de abrir cualquier revisión.** La auditoría inicial de agorafobia (#20) también se hizo sobre un corte «En construcción» (`1f59337`).
