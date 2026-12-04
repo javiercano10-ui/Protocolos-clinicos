@@ -1,0 +1,719 @@
+{
+  "trastorno": "despersonalizacion-desrealizacion",
+  "version": "1",
+  "nombre": "Trastorno de despersonalización / desrealización",
+  "codigo": [
+    "6B66 (CIE-11)",
+    "F48.1 (CIE-10-MC, DSM-5-TR)"
+  ],
+  "investigacion": "investigacion_avanzada_2026-12-05; Hunter_2005_Farrelly_2024_Wang_2023_guia_AWMF_y_CDDR_solo_en_resumen_o_fuente_secundaria; DSM-5-TR_literal_no_verificado",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar"
+  },
+  "evidencia_global": "baja; trastorno_primario_solo_Hunter_2005_abierto_n21_y_Hunter_2023_autocontrolado_n36_de_50_mismo_equipo_sin_aleatorizar; sin_ensayo_aleatorizado_de_eficacia_localizado; farmacos_sin_eficacia_en_ensayos_validos; guia_AWMF_2014_caducada",
+  "lenguaje_con_el_paciente": {
+    "nombrar_el_cuadro": true,
+    "vivencia_como_si": "explicar_que_el_juicio_de_realidad_conservado_la_distingue_de_la_psicosis_una_vez_y_bien",
+    "no_presuponer_trauma": true,
+    "no_prometer_desaparicion_ni_plazo": true,
+    "modelo": "respuesta_que_amortigua_cuando_algo_desborda_es_modelo_de_trabajo_no_causa_demostrada",
+    "reaseguro": "explicar_una_vez_no_repetir_garantias",
+    "diagnostico_sensible": true
+  },
+  "asignacion": {
+    "decide": "clinico",
+    "por": "presentacion_y_encaje",
+    "estado_diagnostico": {
+      "sistema": [
+        "DSM-5-TR",
+        "CIE-11"
+      ],
+      "estado": [
+        "confirmado",
+        "provisional",
+        "subumbral"
+      ],
+      "registrar": [
+        "quien_y_cuando",
+        "valoracion_medica_y_de_quien",
+        "juicio_de_realidad_comprobado",
+        "consumo"
+      ],
+      "provisional": "puede_empezar_fase_1_no_pasa_a_fase_2_con_senal_de_seguridad_abierta",
+      "duracion_minima": "ningun_sistema_la_fija_un_mes_es_convencion_de_Mainz_orientativa"
+    },
+    "solo_en_crisis_de_panico": "protocolo_de_panico_reevaluar_si_persiste_entre_crisis",
+    "solo_en_reexperimentacion_TEPT": "protocolo_TEPT_diagnostico_adicional_si_persiste_fuera",
+    "otro_trastorno_disociativo": "su_protocolo_no_se_anade_este_diagnostico",
+    "solo_durante_episodio_depresivo": "protocolo_de_depresion",
+    "foco_en_enfermedad_medica_y_pruebas": "protocolo_14_ansiedad_por_enfermedad",
+    "psicosis_o_sospecha": "psiquiatria_no_se_aplica",
+    "TLP": "protocolo_TLP_este_solo_si_persiste_independiente",
+    "sustancias_abstinencia_farmacos": "valoracion_medica_si_persiste_sin_consumo_este_protocolo_con_M-CONS",
+    "causa_neurologica": "valoracion_medica_o_neurologica",
+    "autismo_y_HPPD": "sin_fuentes_primarias_caso_a_caso_con_el_medico",
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "criterios_fuente": "resumen_propio; DSM-5-TR_literal_no_verificado; CDDR_OMS_desde_copia_no_oficial"
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": [
+      "estado_diagnostico",
+      "ruta_de_inicio",
+      "modulos_activos",
+      "revision_sesion_8",
+      "efectos_no_deseados"
+    ],
+    "excepcion_seguridad": true
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "parar_cualquier_ejercicio": true
+  },
+  "seguridad": {
+    "tres_salidas": {
+      "1": "urgencia_112_urgencias_o_mismo_dia_segun_gravedad",
+      "2": "valoracion_medica_psiquiatrica_o_neurologica_antes_de_mas_sesiones",
+      "3": "intensificacion_psicologica_solo_si_el_encaje_sigue_siendo_este",
+      "gravedad_clinica_manda_sobre_listas": true
+    },
+    "juicio_de_realidad": {
+      "preguntar": [
+        "inicio",
+        "cada_checkpoint"
+      ],
+      "senales": [
+        "ideas_delirantes",
+        "alucinaciones",
+        "pensamiento_desorganizado",
+        "vivencias_de_influencia_o_pasividad"
+      ],
+      "accion": "psiquiatria_sin_esperar",
+      "duda": "derivar_el_psicologo_no_descarta_psicosis_por_su_cuenta"
+    },
+    "senales_neurologicas": {
+      "senales": [
+        "inicio_brusco_con_alteracion_de_conciencia",
+        "automatismos",
+        "lagunas",
+        "cefalea_nueva",
+        "focalidad",
+        "episodios_breves_repetidos_identicos",
+        "tras_traumatismo_craneal"
+      ],
+      "accion": "neurologia_o_urgencias_segun_gravedad"
+    },
+    "valoracion_medica_inicial": {
+      "nivel": "suficiente_juicio_medico_abierto",
+      "decide_pruebas": "medico",
+      "no_repetir_para_tranquilizar": true,
+      "pruebas_de_la_guia": "no_verificado"
+    },
+    "sintoma_nuevo_o_cambio_de_patron": "medico; mantener_apoyo_y_parar_ejercicios_que_interfieran",
+    "inicio_atipico": "tardio_o_sin_precipitante_no_descarta_pero_pide_valoracion_medica_dato_de_grupo_Mainz",
+    "sustancias": {
+      "preguntar": [
+        "cannabis",
+        "alucinogenos",
+        "ketamina",
+        "MDMA",
+        "alcohol",
+        "inicio_o_retirada_de_farmacos"
+      ],
+      "accion": "M-CONS_y_medico",
+      "no_consumir": "prudencia_clinica_sin_datos_primarios"
+    },
+    "riesgo_suicida": {
+      "pregunta_directa": [
+        "primera_sesion",
+        "empeora_el_animo",
+        "cada_checkpoint"
+      ],
+      "cifras": "no_verificadas_no_se_citan",
+      "ideacion": "plan_de_seguridad",
+      "plan_o_intencion": "atencion_mismo_dia"
+    },
+    "estratificacion_por_escalas": false,
+    "item9_negativo_no_descarta_riesgo": true,
+    "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+    "medicacion": {
+      "decide": "psiquiatria",
+      "psicologo": "informa_nunca_aconseja_empezar_subir_bajar_ni_dejar",
+      "benzodiacepinas": "sin_datos_localizados"
+    },
+    "meditacion_y_atencion_al_cuerpo": {
+      "practicas_largas_o_recorridos_corporales": false,
+      "ejercicios": "breves_y_hacia_fuera",
+      "si_aumenta_extraneza": "parar_y_anotar",
+      "fuente": "Castillo_1990_cualitativo_no_estima_riesgo"
+    },
+    "conduccion": "sin_fuente; individualizar_y_consultar_al_medico; psicologo_no_retira_ni_autoriza",
+    "trauma": "no_se_busca_ni_se_presupone",
+    "no_es_este_protocolo": [
+      "psicosis_o_sospecha",
+      "causa_neurologica_o_medica_sin_valorar",
+      "intoxicacion_o_abstinencia",
+      "solo_dentro_de_panico_TEPT_u_otro_disociativo",
+      "menores"
+    ],
+    "efectos_no_deseados_a_vigilar": [
+      "mas_atencion_al_sintoma_por_los_registros",
+      "ejercicio_que_empeora_la_extraneza_de_forma_mantenida",
+      "terapeuta_como_fuente_de_reaseguro",
+      "sintoma_nuevo_dado_por_conocido"
+    ],
+    "efectos_no_deseados_registro": [
+      "fecha",
+      "hecho",
+      "relacion_posible_o_desconocida",
+      "que_se_hizo",
+      "como_siguio"
+    ],
+    "efectos_no_deseados_evidencia": "ningun_estudio_de_TCC_en_el_trastorno_los_informa_de_forma_sistematica",
+    "alertas_asistenciales": {
+      "tiempo_real": false,
+      "aviso_app": "informacion_para_el_paciente_no_vigilancia"
+    },
+    "sin_consentimiento_para_contactar": "no_se_deja_de_atender_acordar_limites_usar_informes",
+    "planes_no_limitan_atencion_urgente": true,
+    "ajustes_de_seguridad_y_energia": {
+      "transversal": true,
+      "regla": "si_el_esfuerzo_empeora_de_forma_mantenida_durante_dias_reducir_carga_y_revisar"
+    }
+  },
+  "nucleo": {
+    "tratamiento": "TCC_especifica_individual_formulada_modelo_Hunter_2003_protocolo_Maudsley",
+    "componentes": [
+      "psicoeducacion",
+      "diario",
+      "formulacion",
+      "interpretaciones_catastroficas",
+      "atencion_y_comprobacion",
+      "evitacion",
+      "anclaje_y_regulacion_emocional",
+      "plan_de_mantenimiento"
+    ],
+    "limites": [
+      "sin_aleatorizar",
+      "un_solo_equipo",
+      "sin_cegamiento",
+      "Hunter_2023_sin_seguimiento_y_solo_completadores_de_8_o_mas",
+      "no_manualizado",
+      "depresion_mejoro_tambien_en_espera",
+      "danos_no_informados"
+    ],
+    "desmantelamiento": "ningun_componente_evaluado_por_separado",
+    "objetivo": "funcionamiento_y_relacion_con_la_sensacion_ademas_de_intensidad",
+    "promesa_de_curacion": false,
+    "experimentos": [
+      "prediccion",
+      "tarea",
+      "resultado",
+      "aprendizaje"
+    ],
+    "tecnicas_de_atencion_y_anclaje": "breves_para_seguir_con_la_actividad_no_rituales; si_se_usan_para_comprobar_o_quitar_la_sensacion_se_retiran",
+    "es": "diseno_operativo_no_manual_validado"
+  },
+  "no_se_ofrecen": {
+    "meditacion_prolongada_retiros_recorridos_corporales": "precaucion",
+    "EMDR_o_trauma_sin_TEPT_diagnosticado": "no",
+    "TFP": "solo_en_protocolo_TLP",
+    "polivagal_como_tratamiento_e_IFS_como_tecnica": "sin_evidencia",
+    "hipnosis_biofeedback_neurofeedback": "sin_resultados_verificados",
+    "EMTr": "serie_de_7_no_se_ofrece_ni_recomienda_informar_y_decide_psiquiatria",
+    "psicodinamica": "guia_la_acepta_sin_estudios_de_resultados_derivar_si_se_prefiere",
+    "reaseguro_repetido_pruebas_para_tranquilizar_foros": "no"
+  },
+  "dosis": {
+    "tipo": "horizonte",
+    "sesiones": [
+      12,
+      18
+    ],
+    "minutos": 50,
+    "cadencia": "semanal_o_quincenal",
+    "nota": "estimacion_desde_medias_13_y_18; sin_evidencia_para_fijar_dosis; no_cuotas",
+    "fases_orientativas_no_cuotas": {
+      "evaluacion": [
+        1,
+        2
+      ],
+      "fase_1": [
+        2,
+        4
+      ],
+      "fase_2": [
+        6,
+        10
+      ],
+      "fase_3": [
+        1,
+        2
+      ]
+    },
+    "revision_temprana_sesion": [
+      8
+    ],
+    "revision_temprana_nota": "umbral_de_analisis_de_Hunter_2023_no_punto_de_decision_validado",
+    "controles_meses": [
+      3,
+      6,
+      12
+    ],
+    "controles_evidencia": "decision_asistencial",
+    "modulos": "anaden_sesiones_acordarlo",
+    "progresion": "por_objetivos"
+  },
+  "farmaco": {
+    "decide": "psiquiatria",
+    "evidencia": "fluoxetina_negativo_Simeon_2004; lamotrigina_sola_negativo_Sierra_2003; lamotrigina_mas_antidepresivo_solo_serie_retrospectiva_Sierra_2006; Aliyev_2011_retractado_no_usar; naltrexona_abierto_n14_via_guia",
+    "indicacion_en_fichas_espanolas": "no_verificado",
+    "psicologo": "informa_deriva_no_prescribe_ni_recomienda"
+  },
+  "instrumentos": {
+    "precedencia": {
+      "mandan": "checkpoints_de_este_protocolo",
+      "clasificacion_automatica": false,
+      "cambio_fiable": false,
+      "remision_por_puntuacion": false,
+      "escalada_por_puntuacion": false
+    },
+    "principal": [
+      "registro_semanal_propio",
+      "des-b"
+    ],
+    "registro_semanal_propio": {
+      "campos": [
+        "intensidad_0_10",
+        "interferencia_0_10",
+        "tiempo_de_comprobacion_y_busqueda",
+        "evitado_y_recuperado"
+      ],
+      "es_test": false
+    },
+    "des-b": {
+      "items": 8,
+      "ventana": "7_dias",
+      "escala": "0-4",
+      "total": [
+        0,
+        32
+      ],
+      "omitidos": "no_se_calcula_con_tres_o_mas",
+      "corte": "no_localizado",
+      "validacion_espanola": "no_localizada",
+      "licencia": "APA_reproducible_por_clinicos_con_atribucion_no_se_pronuncia_sobre_software",
+      "mide": "disociacion_general_no_solo_despersonalizacion",
+      "catalogo": "por_cargar_verificar_con_formulario",
+      "no_redactar_ni_traducir_items": true
+    },
+    "cds": {
+      "papel": "opcional_inicio_y_alta_solo_con_permiso",
+      "items": 29,
+      "ventana": "6_meses",
+      "validacion_espanola": "Molina_Castillo_2006_sin_trastorno_primario_test_retest_0.39_corte_71",
+      "licencia": "no_publicada_version_espanola_previa_solicitud_a_los_autores",
+      "puntuacion": "regla_exacta_no_verificada",
+      "ambito_si_se_obtiene": "test_privado"
+    },
+    "normas": false,
+    "ausente_no_es_cero": true,
+    "sintomas_generales": {
+      "phq-9": "inicio_cada_4_sesiones_alta",
+      "gad-7": "inicio_cada_4_sesiones_alta"
+    },
+    "funcionamiento": "objetivos_de_vida_acordados_sin_escala; valoracion_global_del_paciente_con_sus_palabras",
+    "no_usar": {
+      "WSAS": "permiso_para_software_no_acreditado",
+      "CDS-2": "sin_validacion_espanola",
+      "DES-II": "licencia_no_verificada"
+    },
+    "MCID_o_RCI": "no_localizados",
+    "respuesta_y_remision": "sin_consenso",
+    "cobertura": {
+      "ventanas_equivalentes": true,
+      "semana_sin_registro": "sin_dato",
+      "minimo_para_tendencia": "mitad_de_las_semanas"
+    }
+  },
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_suicida_y_autolesion",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "perdida_del_juicio_de_realidad",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "irrealidad_de_uno_mismo",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "irrealidad_del_entorno",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "miedo_a_la_locura_o_al_dano_cerebral",
+      "accion": "fase_2_A"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "vigilancia_y_comprobacion",
+      "accion": "fase_2_B"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "busqueda_de_informacion_y_reaseguro",
+      "accion": "fase_2_B"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "evitacion",
+      "accion": "fase_2_C"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "apagamiento_emocional",
+      "accion": "fase_2_D_o_M-EMO"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "actuar_en_automatico_extraneza_del_cuerpo_voz_o_reflejo",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "recuerdos_que_no_se_sienten_propios",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "rumiacion_existencial",
+      "accion": "M-RUM"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "ansiedad_o_crisis_de_panico",
+      "accion": "M-PAN"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "animo_bajo",
+      "accion": "M-DEP"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "problemas_de_sueno",
+      "accion": "M-SUE"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "dificultad_para_concentrarse_y_cansancio",
+      "accion": "nucleo"
+    }
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_y_puerta_de_seguridad",
+      "sesiones_estimadas": [
+        1,
+        2
+      ],
+      "insercion": [
+        "M-MED",
+        "M-CONS"
+      ],
+      "progresion": "estado_diagnostico_anotado_y_sin_senal_abierta"
+    },
+    {
+      "n": 1,
+      "nombre": "entender",
+      "sesiones_estimadas": [
+        2,
+        4
+      ],
+      "contenido": [
+        "explicacion_con_nombre",
+        "lo_que_no_es",
+        "diario_breve_limitado",
+        "formulacion_compartida",
+        "objetivos_de_funcionamiento"
+      ],
+      "insercion": [
+        "M-DX",
+        "M-FAM"
+      ],
+      "progresion": "explica_que_lo_mantiene_y_hay_dos_o_tres_objetivos"
+    },
+    {
+      "n": 2,
+      "nombre": "cambiar_lo_que_lo_mantiene",
+      "sesiones_estimadas": [
+        6,
+        10
+      ],
+      "bloques": {
+        "A": "interpretaciones_catastroficas_con_experimentos",
+        "B": "atencion_y_comprobacion",
+        "C": "evitacion",
+        "D": "volver_al_presente_y_regular_la_emocion"
+      },
+      "orden": "segun_formulacion",
+      "insercion": [
+        "M-PAN",
+        "M-DEP",
+        "M-RUM",
+        "M-SUE",
+        "M-EMO",
+        "M-EMDR"
+      ],
+      "progresion": "objetivos_avanzan_y_bajan_comprobacion_y_evitacion_aunque_la_sensacion_siga_a_ratos"
+    },
+    {
+      "n": 3,
+      "nombre": "mantener",
+      "sesiones_estimadas": [
+        1,
+        2
+      ],
+      "contenido": [
+        "resumen_escrito",
+        "senales_tempranas",
+        "plan_de_repunte",
+        "cuando_pedir_cita",
+        "cuando_ir_al_medico"
+      ],
+      "progresion": "plan_escrito"
+    }
+  ],
+  "checkpoints": {
+    "cuando": [
+      "sesion_4",
+      "sesion_8",
+      "sesion_12",
+      "sesion_16",
+      "alta",
+      "seguimientos"
+    ],
+    "dimensiones": [
+      "funcionamiento",
+      "procesos_que_mantienen",
+      "sintoma",
+      "animo_ansiedad_y_seguridad"
+    ],
+    "cada_checkpoint": [
+      "registro_semanal",
+      "des-b",
+      "phq-9",
+      "gad-7",
+      "riesgo",
+      "juicio_de_realidad",
+      "consumo",
+      "efectos_no_deseados"
+    ],
+    "formulas_automaticas": false
+  },
+  "rutas_por_presentacion": {
+    "base": "criterio_clinico_sin_estudios_por_subgrupo; dimensiones_de_Sierra_2005_exploratorias_sirven_para_preguntar",
+    "miedo_a_locura_o_dano_con_ansiedad": "A_luego_C; M-PAN_si_crisis",
+    "comprobacion_busqueda_dudas": "B; M-RUM",
+    "apagamiento_y_animo_bajo": "D_y_activacion; M-DEP",
+    "evitacion_amplia": "C",
+    "inicio_con_sustancias": "A; M-CONS",
+    "sube_con_recuerdos_de_trauma": "D; valorar_TEPT; M-EMDR_solo_con_TEPT_diagnosticado"
+  },
+  "regla_inicio_modulos": {
+    "desde_inicio_sin_revision_de_dosis": [
+      "M-MED",
+      "M-CONS"
+    ],
+    "resto": "cuando_aparece_su_indicacion_y_tras_revisar_dosis_fidelidad_y_diseno",
+    "una_intervencion_por_diana": true,
+    "tarea_digital_incompleta_no_bloquea_avance_clinico": true
+  },
+  "max_modulos_activos": {
+    "n": 2,
+    "no_cuentan_ni_esperan": [
+      "M-MED",
+      "M-CONS",
+      "ajustes_de_seguridad_y_energia"
+    ]
+  },
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "valoracion_pendiente_medicacion_o_senal_de_la_puerta",
+      "procedimiento": "carta_a_medico_de_familia_o_psiquiatria_sintomas_diana_quien_decide_que",
+      "respaldo": "coordinacion"
+    },
+    {
+      "id": "M-CONS",
+      "indicacion": "inicio_con_consumo_o_consumo_actual",
+      "procedimiento": "registro_acuerdo_de_no_consumir_como_prueba_coordinacion_con_medico_o_adicciones",
+      "respaldo": "prudencia_clinica_sin_datos_primarios"
+    },
+    {
+      "id": "M-PAN",
+      "indicacion": "crisis_de_panico_o_ansiedad_anticipatoria_que_mantienen_el_miedo",
+      "procedimiento": "tecnicas_del_protocolo_de_panico_exposicion_a_sensaciones_solo_como_experimento",
+      "respaldo": "extrapolacion"
+    },
+    {
+      "id": "M-DEP",
+      "indicacion": "episodio_depresivo_que_limita_el_nucleo",
+      "procedimiento": "activacion_conductual_del_protocolo_de_depresion",
+      "respaldo": "extrapolacion; depresion_mejoro_tambien_en_espera_en_2023"
+    },
+    {
+      "id": "M-RUM",
+      "indicacion": "dudas_sobre_la_realidad_comprobacion_mental_horas_de_busqueda",
+      "procedimiento": "reducir_comprobacion_y_respuesta_mental_aplazar_rumiacion_defusion_como_lenguaje",
+      "respaldo": "sin_estudios_localizados"
+    },
+    {
+      "id": "M-SUE",
+      "indicacion": "insomnio_o_sueno_irregular",
+      "procedimiento": "componentes_del_protocolo_de_insomnio",
+      "respaldo": "sin_datos_especificos"
+    },
+    {
+      "id": "M-EMO",
+      "indicacion": "embotamiento_como_queja_principal_tras_bloque_D",
+      "procedimiento": "identificacion_y_tolerancia_de_emociones_autocompasion",
+      "respaldo": "sin_estudios_localizados"
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "TEPT_diagnosticado_y_condiciones_para_participar",
+      "procedimiento": "protocolo_TEPT",
+      "condiciones": [
+        "orientado_y_en_contacto",
+        "puede_parar",
+        "vuelve_al_presente_con_ayuda",
+        "sin_senal_de_seguridad_abierta"
+      ],
+      "no_exige_cero_despersonalizacion": true,
+      "respaldo": "ningun_estudio_en_este_trastorno; en_TEPT_Hoeboer_2020_no_modera_Kleindienst_2025_predictor_negativo_post_hoc_exploratorios"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "entorno_que_reasegura_vigila_o_no_entiende",
+      "procedimiento": "una_sesion_informativa_con_consentimiento",
+      "respaldo": "sin_fuentes_primarias"
+    },
+    {
+      "id": "M-DX",
+      "indicacion": "dudas_sobre_el_nombre_miedo_a_la_etiqueta",
+      "procedimiento": "explicacion_ampliada_y_material_escrito",
+      "respaldo": "sin_estudios_cualitativos_localizados"
+    }
+  ],
+  "workflow": {
+    "archivo": "pendiente_tras_la_revision",
+    "version": null
+  },
+  "lenguaje_formulacion": {
+    "IFS": "solo_lenguaje_sin_horas_propias",
+    "veto": "ninguno_sobre_reduccion_de_comprobacion_vuelta_a_lo_evitado_ni_plan_de_seguridad",
+    "ACT_y_autocompasion": "lenguaje_dentro_de_M-RUM_y_M-EMO",
+    "somatico": "solo_anclaje_breve"
+  },
+  "progreso": {
+    "dimensiones": [
+      "funcionamiento",
+      "procesos",
+      "sintoma",
+      "animo_y_seguridad"
+    ],
+    "funcionalidad_mide": [
+      "objetivos_acordados",
+      "actividades_recuperadas"
+    ],
+    "conducta_mide": [
+      "tiempo_de_comprobacion_y_busqueda",
+      "evitaciones"
+    ],
+    "aprendizaje_mide": [
+      "credibilidad_de_interpretaciones_catastroficas",
+      "experimentos_hechos"
+    ],
+    "sintomas_mide": [
+      "intensidad_e_interferencia_registro_semanal",
+      "des-b"
+    ]
+  },
+  "criterios": {
+    "tipo": "convenciones_locales_sin_consenso",
+    "cortes_numericos_que_decidan": false,
+    "avanza": "mejora_funcionamiento_o_bajan_procesos_aunque_la_sensacion_no_haya_cambiado",
+    "sin_cambio_sesion_8": "revision_estructurada_antes_de_anadir",
+    "deterioro": "puerta_de_seguridad_no_mas_sesiones",
+    "alta": "objetivos_alcanzados_o_suficientes_procesos_bajo_control_y_plan_escrito_no_exige_desaparicion"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "diagnostico",
+      "dosis_y_fidelidad",
+      "diseno",
+      "terapeuta_como_reaseguro_y_registros_como_vigilancia",
+      "comorbilidad_y_modulo",
+      "derivacion"
+    ],
+    "derivacion": "psiquiatria_u_otra_psicoterapia_si_el_paciente_la_prefiere_sin_prometer_resultado",
+    "EMDR_o_IFS_como_salida": false
+  },
+  "reentrada": {
+    "primero": "reevaluar_riesgo_y_diagnostico_tres_salidas",
+    "sintoma_nuevo_o_distinto": "puerta_de_seguridad_no_es_recaida",
+    "condicion": "interferencia_mas_de_dos_semanas_o_vuelven_comprobacion_y_evitacion",
+    "refuerzo_sesiones": [
+      1,
+      2
+    ],
+    "si_no_basta": "reabrir_fase_2_con_formulacion_revisada",
+    "tipo": "convencion_local"
+  },
+  "coordinacion": {
+    "medico_de_familia": [
+      "valoracion_inicial",
+      "sintomas_nuevos",
+      "consumo",
+      "farmacos"
+    ],
+    "psiquiatria": [
+      "duda_sobre_juicio_de_realidad",
+      "riesgo",
+      "depresion_grave",
+      "sin_respuesta",
+      "paciente_quiere_valorar_medicacion"
+    ],
+    "neurologia": "via_medico_o_urgencias",
+    "adicciones": "dependencia_o_consumo_que_no_cede",
+    "consentimiento": "siempre_salvo_riesgo_vital",
+    "Espana": "sin_guia_ni_unidad_especializada_localizadas",
+    "recursos_Murcia": "no_localizados"
+  },
+  "pendiente": [
+    "cotejar_DSM-5-TR_y_CDDR_oficial",
+    "comprobar_si_hay_actualizacion_de_la_guia_AWMF_y_que_pruebas_recomienda",
+    "pedir_permiso_y_condiciones_de_la_CDS_espanola_a_los_autores",
+    "comprobar_texto_y_adaptacion_espanola_de_la_DES-B_y_su_uso_en_software",
+    "leer_Hunter_2005_completo_y_Hunter_2014",
+    "verificar_cifras_de_suicidio",
+    "fichas_AEMPS",
+    "recursos_en_Murcia",
+    "workflow_y_manual_tras_la_revision"
+  ],
+  "auditoria": "pendiente_inicial"
+}

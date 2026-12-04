@@ -50,7 +50,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Ansiedad social | SPIN o LSAS-SR | Con licencia (permiso del autor) | Comprobado el aviso de copyright | Papel, solo con permiso | No |
 | Síntomas somáticos | Hoja semanal propia (A-SOM-SEM) y PHQ-15 descriptivo | PHQ-15: libre (PHQ Screeners); sin bloqueo identificado por el carácter comercial | Versión española estudiada en pacientes de psiquiatría con depresión o ansiedad, no en este trastorno | Sí | Sí |
 | TDAH adulto | ASRS v1.1 (cribado de 6 preguntas) + DIVA-5 (entrevista) | Libre total / libre clínico | Comprobado | Sí (ASRS); DIVA-5 en sesión | ASRS sí; DIVA-5 no |
-| Despersonalización / desrealización | DES-B (medida APA de síntomas disociativos) + DES-II | Libre total / libre clínico | Comprobado | Sí | DES-B sí; DES-II con permiso |
+| Despersonalización / desrealización | Registro semanal propio + DES-B (medida APA de síntomas disociativos); CDS opcional solo con permiso de los autores. La DES-II no se usa | Propio; APA (reproducción con atribución); CDS sin licencia publicada | Protocolo 26: DES-B sin validación española localizada; CDS española validada sin casos del trastorno primario | Sí | Registro y DES-B sí; CDS solo como test privado si hay permiso |
 | Amnesia disociativa | DES-II + entrevista | Libre clínico | Comprobado | Sí | Con permiso |
 | Pánico | PDSS o medida APA de gravedad del pánico | Libre clínico | Comprobado | Sí | Con permiso |
 | Agorafobia | Medida APA de gravedad de la agorafobia | Libre clínico | Comprobado | Sí | Con permiso de la APA |
@@ -389,6 +389,16 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | DES-B y PCL-5 | Solo con los módulos M-DISOC y M-EMDR. DES-B: 8 ítems, siete días, 0 a 4; no se calcula con tres o más omitidos; sin adaptación española validada acreditada. PCL-5: traducción española sin validación publicada; anotar archivo, idioma y periodo | APA (reproducción con atribución); dominio público (VA) | Global |
 | WSAS, CORE-10, EQ-5D, SF-36, DES-II, SDQ-20, B-IPQ, CGI-I, S-FMDRS, QOLIE-31 | — | Permiso sin acreditar, licencia no comercial (CORE-10: CC BY-NC-ND), de pago o condiciones no publicadas | No se usan |
 | Módulos M-DX (D-TNF-DX), M-CRISIS (D-TNF-SEG, A-TNF-CRI, D-TNF-PRES), M-NEURO (A-TNF-NEURO), M-REHAB (D-TNF-REHAB, A-TNF-OBJ), M-FAM (D-TNF-FAM), M-DISOC, M-MOTIV, M-PANICO | Piezas propias del workflow 25; el diagnóstico solo se nombra en M-DX; M-CRISIS es la ruta de crisis del núcleo | Propias | Privado (Trazo) |
+
+**Añadidos desde el protocolo de despersonalización / desrealización**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Registro semanal propio (intensidad, interferencia, tiempo de comprobación y búsqueda, evitado y recuperado) | Medida principal junto con la DES-B. Una semana sin registro es «sin dato»; se comparan ventanas equivalentes. En este protocolo mandan sus checkpoints sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propio | Privado (Trazo) |
+| DES-B | Inicio, cada 4 sesiones, alta y seguimientos. 8 ítems, siete días, 0 a 4; no se calcula con tres o más omitidos; sin corte ni adaptación española validada localizados; mide disociación general. Anotar archivo e idioma | APA (reproducción con atribución; no se pronuncia sobre software) | Global |
+| PHQ-9 y GAD-7 | Inicio, cada 4 sesiones y alta; no determinan la evolución del cuadro | Libres | Global |
+| CDS (Cambridge) | Opcional, inicio y alta, solo con permiso. 29 ítems, seis meses. Versión española (Molina Castillo 2006) sin casos del trastorno primario y con test-retest de 0,39 | No publicada; versión española «previa solicitud a los autores» | Pendiente; privado si se obtiene |
+| WSAS, CDS-2, DES-II | — | Permiso sin acreditar, sin validación española o licencia no verificada | No se usan |
 
 ## Huecos y cómo cubrirlos
 
