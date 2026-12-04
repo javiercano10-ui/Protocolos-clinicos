@@ -70,6 +70,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
   - [x] Investigación avanzada hecha el 4 de diciembre
   - [x] Protocolo v1.1 (TCC específica para TDAH individual como núcleo, con ajustes del entorno desde el inicio y derivación para la valoración médica), con la revisión #31 de Manus aplicada, workflow y manual del protocolo
 - [ ] Dismórfico corporal
+  - [x] Investigación avanzada hecha el 4 de diciembre
+  - [x] Protocolo v1 y Kit (TCC específica con exposición y prevención de rituales como núcleo único; rescripción de imágenes y EMDR solo como módulos), pendiente de la revisión de Manus
+  - [ ] Aplicar la revisión, workflow y manual del protocolo
 - [ ] Tricotilomanía
 - [ ] Excoriación
 - [ ] Atracones

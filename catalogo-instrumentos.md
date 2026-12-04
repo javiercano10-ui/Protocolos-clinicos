@@ -324,6 +324,21 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | M-REG · Regulación emocional | Explosiones, impulsividad o autolesión; apoyo | — | Módulo |
 | M-MIND · Atención plena | Preferencia, o distracción y reactividad que siguen con el sistema en uso | — | Módulo |
 
+**Añadidos desde el protocolo de trastorno dismórfico corporal**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Mi semana con la preocupación (A-TDC-SEM: espejo, comprobaciones, camuflaje, reafirmación, evitación y convicción) | Medida propia; principal | Propia | Privado (Trazo) |
+| PHQ-9 y GAD-7 | C0, revisión y alta | Libres | Global |
+| BDD-YBOCS (entrevista del clínico, 12 ítems) | Gravedad, opcional; sin validación española localizada | De pago: permiso y tasas del titular (OCD Scales); software con licencia; no traducir sin autorización | Papel solo con permiso y versión autorizada |
+| DCQ (7 ítems) | Cribado; validación española en población no clínica | Licencia sin verificar | No se carga hasta verificarla |
+| AAI, COPS, BDDQ, BABS, BSQ y similares, MASS, MDDI | — | Sin versión española, sin licencia verificada o no miden TDC | No se usan |
+| M-PROC · Procedimiento previsto | Informar, proponer aplazar y coordinar; no se prohíbe | — | Módulo |
+| M-FAM · Familia o pareja | Reafirmación, ayuda en rituales o pago de procedimientos | — | Módulo |
+| M-HAB · Rascado o arrancado | Inversión del hábito junto a la exposición | — | Módulo |
+| M-MUSC · Dismorfia muscular | Ejercicio, dieta y sustancias; valoración médica | — | Módulo |
+| M-IMG · Rescripción de imágenes | Imagen intrusa ligada a un recuerdo de burla | — | Módulo |
+
 ## Huecos y cómo cubrirlos
 
 Ocho protocolos no tienen un instrumento libre específico. En todos se puede trabajar con una combinación de medida general libre y registro propio. Un registro propio no tiene problema de licencia y sirve también como documento de trabajo.
