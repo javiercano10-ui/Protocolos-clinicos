@@ -79,6 +79,9 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
   - [x] Investigación avanzada hecha el 4 de diciembre
   - [x] Protocolo v1.1 (terapia conductual con inversión del hábito, control de estímulos, aceptación integrada y cuidado de la piel como núcleo; coordinación con dermatología), con la revisión #37 de Manus aplicada, workflow y manual del protocolo
 - [ ] Atracones
+  - [x] Investigación avanzada hecha el 4 de diciembre
+  - [x] Protocolo v1 y Kit (TCC centrada en el trastorno alimentario, individual, como núcleo; autoayuda guiada como ruta breve con escalada en la semana 4; objetivo de atracones y no de peso; coordinación médica y con nutrición), pendiente de la revisión de Manus
+  - [ ] Aplicar la revisión, workflow y manual del protocolo
 - [ ] Síntomas somáticos
 - [ ] Conversión (síntomas neurológicos funcionales)
 - [ ] Despersonalización / desrealización
