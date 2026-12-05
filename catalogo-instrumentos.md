@@ -51,7 +51,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Síntomas somáticos | Hoja semanal propia (A-SOM-SEM) y PHQ-15 descriptivo | PHQ-15: libre (PHQ Screeners); sin bloqueo identificado por el carácter comercial | Versión española estudiada en pacientes de psiquiatría con depresión o ansiedad, no en este trastorno | Sí | Sí |
 | TDAH adulto | ASRS v1.1 (cribado de 6 preguntas) + DIVA-5 (entrevista) | Libre total / libre clínico | Comprobado | Sí (ASRS); DIVA-5 en sesión | ASRS sí; DIVA-5 no |
 | Despersonalización / desrealización | Registro semanal propio + DES-B (medida APA de síntomas disociativos); CDS opcional solo con permiso de los autores. La DES-II no se usa | Propio; APA (reproducción con atribución); CDS sin licencia publicada | Protocolo 26: DES-B sin traducción española cotejada ni validación localizada; CDS española validada sin casos del trastorno primario | Sí | Hoja semanal (A-DPR-SEM) sí; DES-B solo con un formulario adecuado en castellano; CDS solo como test privado si hay permiso |
-| Amnesia disociativa | DES-II + entrevista | Libre clínico | Comprobado | Sí | Con permiso |
+| Amnesia disociativa | Hoja semanal propia y mapa de lagunas; PHQ-9 y GAD-7 de apoyo; DES-B solo como complemento con formulario adecuado. La DES-II no se usa | Propios; PHQ libres; DES-B de dominio público con atribución | Protocolo 27: sin medida validada de cambio en este cuadro; licencia de la DES-II sin verificar | Sí | Hoja semanal sí; DES-B solo con formulario adecuado en castellano |
 | Pánico | PDSS o medida APA de gravedad del pánico | Libre clínico | Comprobado | Sí | Con permiso |
 | Agorafobia | Medida APA de gravedad de la agorafobia | Libre clínico | Comprobado | Sí | Con permiso de la APA |
 | Ansiedad social | Medida APA de gravedad de la ansiedad social | Libre clínico | Comprobado | Sí | Con permiso de la APA |
@@ -400,6 +400,17 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | CDS (Cambridge) | Opcional, solo con permiso. 29 ítems, seis meses (ventana que se solapa entre inicio y alta). Versión española (Molina Castillo 2006): 130 pacientes sin casos del trastorno primario; kappa ponderada de 0,39 para la clasificación con el corte de 71. No se usa como diagnóstico ni como criterio de alta | No publicada; versión española «previa solicitud a los autores» | Pendiente; privado si se obtiene |
 | WSAS, CDS-2, DES-II | — | Permiso sin acreditar, sin validación española o licencia no verificada | No se usan |
 | Módulos M-DX (D-DPR-DX), M-MED (A-SOM-MED), M-CONS (D-DPR-CONS, A-DPR-CONS), M-FAM (D-DPR-FAM, A-SOM-FAM), M-DEP, M-RUM, M-SUE, M-EMO, M-EMDR, M-PAN | Piezas propias y compartidas del workflow 26; el diagnóstico solo se nombra en M-DX; M-PAN en sesión, sin pieza | Propias | Privado (Trazo) |
+
+**Añadidos desde el protocolo de amnesia disociativa**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Hoja semanal propia | Últimos siete días con fecha: episodios de pérdida de tiempo (número), interferencia de la memoria y malestar (0–10), objetivo de vida. Una semana sin apunte es «sin dato». En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
+| Mapa de lagunas | Lo lleva el terapeuta: periodo, tipo, inicio, contexto y, para cada fragmento que vuelve, fecha, cómo volvió y fuente. Descriptivo; no se puntúa | Propio | Notas clínicas |
+| PHQ-9 y GAD-7 | Inicio, cada cuatro sesiones y alta; no determinan la evolución del cuadro | Libres | Global |
+| DES-B (DES-B—Modified, APA) | Complemento, solo con formulario adecuado en castellano; mismas reglas que en el protocolo 26. Mide disociación general, no amnesia | Dominio público con atribución | Global |
+| PCL-5 | Solo con M-TRAUMA, según el protocolo de TEPT | Dominio público (VA) | Global |
+| DES-II, SDQ-20, MID, DIS-Q, MDI, SCID-D, DDIS, WSAS | — | Licencia o uso en software sin verificar, comerciales, sin validación española independiente o permiso sin acreditar | No se usan |
 
 ## Huecos y cómo cubrirlos
 

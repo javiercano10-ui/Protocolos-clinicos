@@ -1,0 +1,822 @@
+{
+  "trastorno": "amnesia-disociativa",
+  "version": "1",
+  "nombre": "Amnesia disociativa",
+  "codigo": [
+    "6B61 (CIE-11; 6B61.0 con fuga, 6B61.1 sin fuga)",
+    "F44.0 y F44.1 (CIE-10-MC, DSM-5-TR)"
+  ],
+  "investigacion": "investigacion_avanzada_2026-12-05; DSM-5-TR_solo_por_fuentes_secundarias; CDDR_OMS_2024_leido_en_parte_en_copia; Harrison_2017_leido_en_parte; Brand_2025_por_fuente_secundaria; registros_de_ensayos_y_retractaciones_no_consultados_sistematicamente",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar",
+    "fuga": "solo_ya_terminada"
+  },
+  "evidencia_global": "muy_baja; ningun_ensayo_controlado_estudio_de_viabilidad_ni_ensayo_registrado_en_amnesia_disociativa_primaria_en_las_fuentes_revisadas; Harrison_2017_serie_retrospectiva_n53_describe_evolucion_no_tratamiento; indirecta_en_trastornos_disociativos_complejos_Brand_2025_n291_sin_diferencia_en_disociacion_y_Baekkelund_2022_n59_sin_diferencias; tratamiento_por_fases_sin_superioridad_demostrada_Griffiths_2025",
+  "lenguaje_con_el_paciente": {
+    "explicacion": "bajo_estres_intenso_el_acceso_a_recuerdos_puede_bloquearse_a_menudo_vuelven_sin_forzar_a_veces_no_del_todo_no_sabemos_con_certeza_por_que",
+    "modelo": "de_trabajo_no_mecanismo_demostrado_sin_elegir_bando",
+    "memoria_reconstructiva": "lo_que_vuelva_puede_ser_exacto_inexacto_o_mixto_no_se_juzga",
+    "no_presuponer_trauma_ni_abuso": true,
+    "no_prometer_que_la_memoria_vuelva_ni_plazo": true,
+    "se_puede_vivir_bien_sin_recuperar": true,
+    "diagnostico_sensible": true
+  },
+  "asignacion": {
+    "decide": "clinico",
+    "por": "presentacion_y_encaje",
+    "estado_diagnostico": {
+      "sistema": [
+        "DSM-5-TR",
+        "CIE-11"
+      ],
+      "estado": [
+        "confirmado",
+        "provisional",
+        "subumbral"
+      ],
+      "registrar": [
+        "quien_y_cuando",
+        "valoracion_medica_o_neurologica_hecha_pendiente_o_rechazada",
+        "con_o_sin_fuga_y_si_ha_terminado",
+        "consumo_y_farmacos",
+        "proceso_legal"
+      ],
+      "provisional_o_diferencial_pendiente": "apoyo_explicacion_y_seguridad_sin_trabajo_con_la_memoria"
+    },
+    "olvido_corriente_o_amnesia_infantil": "explicacion_no_es_el_trastorno",
+    "amnesia_global_transitoria_epilepsia_TCE_ictus_encefalitis_demencia_Korsakoff": "urgencias_neurologia_o_medicina",
+    "sustancias_y_farmacos": "valoracion_medica_si_persiste_sin_consumo_este_protocolo_con_M-CONS",
+    "TEPT_o_TEPT_complejo": "protocolo_TEPT_la_amnesia_del_trauma_es_sintoma_del_TEPT",
+    "TID_u_otro_disociativo_complejo": "fuera_derivacion_especializada",
+    "trastorno_neurologico_o_cognitivo_funcional": "protocolo_25",
+    "depresion": "protocolo_de_depresion_con_laguna_este_con_M-DEP",
+    "psicosis": "psiquiatria",
+    "simulacion_o_facticio": "no_lo_valora_el_terapeuta_valoracion_independiente_sin_prueba_unica_fiable",
+    "forma_continua": "descartar_causa_organica_con_especial_cuidado",
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "criterios_fuente": "resumen_propio; DSM-5-TR_no_verificado; CDDR_OMS_2024_leido_en_parte"
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": [
+      "estado_diagnostico",
+      "consentimiento_especifico",
+      "mapa_de_lagunas",
+      "fuente_de_cada_fragmento_recuperado",
+      "modulos_activos",
+      "efectos_no_deseados"
+    ],
+    "excepcion_seguridad": true
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "parar_cualquier_ejercicio": true,
+    "decidir_no_mirar_claves": true
+  },
+  "consentimiento_especifico": {
+    "escrito": true,
+    "contenido": [
+      "evidencia_escasa",
+      "objetivo_funcionamiento_y_seguridad_no_recuperar_recuerdos",
+      "sin_tecnicas_de_recuperacion",
+      "lo_recordado_no_se_verifica_en_terapia",
+      "posibles_repercusiones_legales",
+      "coordinacion_con_el_medico",
+      "limites_de_la_confidencialidad"
+    ],
+    "revisar_si": [
+      "aparecen_recuerdos",
+      "proceso_legal"
+    ]
+  },
+  "seguridad": {
+    "tres_salidas": {
+      "1": "urgencia_112_urgencias_o_mismo_dia_segun_gravedad",
+      "2": "valoracion_medica_neurologica_o_psiquiatrica_antes_de_mas_sesiones",
+      "3": "intensificacion_psicologica_solo_si_el_encaje_sigue_siendo_este",
+      "gravedad_clinica_manda_sobre_listas": true
+    },
+    "fuga_en_curso_o_amnesia_de_identidad": "urgencias_e_identificacion_no_es_consulta",
+    "valoracion_medica_inicial": {
+      "nivel": "suficiente_juicio_medico_abierto",
+      "decide_pruebas": "medico",
+      "pruebas_habituales": "no_contrastadas_con_guia"
+    },
+    "senales_para_consultar_sin_esperar": [
+      "inicio_brusco_despues_de_los_50",
+      "cefalea_repentina",
+      "focalidad",
+      "fiebre",
+      "crisis",
+      "golpe_reciente_en_la_cabeza",
+      "no_fija_recuerdos_nuevos_o_repite_preguntas",
+      "confusion_o_somnolencia",
+      "intoxicacion_o_abstinencia",
+      "primer_episodio_sin_estresor"
+    ],
+    "sumision_quimica_o_agresion": "atencion_medica_urgente_y_circuito_medico_legal_sin_preguntas_inductivas",
+    "sintoma_nuevo_o_cambio_de_patron": "medico; mantener_apoyo_y_parar_ejercicios_que_interfieran",
+    "riesgo_suicida": {
+      "pregunta_directa": [
+        "primera_sesion",
+        "cada_sesion_mientras_vuelven_recuerdos_o_tras_una_fuga",
+        "empeora_el_animo",
+        "cada_revision"
+      ],
+      "cifras_especificas": "no_hay_las_de_otros_disociativos_no_se_citan",
+      "al_ceder_la_amnesia_de_golpe": "posible_aumento_segun_DSM-5-TR_por_fuente_secundaria",
+      "ideacion": "plan_de_seguridad_escrito",
+      "plan_o_intencion": "atencion_mismo_dia"
+    },
+    "estratificacion_por_escalas": false,
+    "item9_negativo_no_descarta_riesgo": true,
+    "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+    "violencia_o_abuso_actuales": "preguntar_a_solas_en_abierto_seguridad_primero_recursos_de_proteccion; menores_o_vulnerables_deberes_de_comunicacion_consultar_Colegio",
+    "recuerdos_que_vuelven": {
+      "se_buscan": false,
+      "anotar": [
+        "literal",
+        "cuando",
+        "contexto_solo_ante_clave_o_en_sesion",
+        "que_se_dijo_antes"
+      ],
+      "separar": [
+        "observado",
+        "referido",
+        "interpretado"
+      ],
+      "confirmar_o_desmentir": false,
+      "revisar_riesgo_esa_sesion": true
+    },
+    "tecnicas_prohibidas": [
+      "hipnosis",
+      "regresion",
+      "imaginacion_guiada",
+      "trabajo_corporal_suenos_o_escritura_para_recuperar",
+      "EMDR_para_explorar_lagunas",
+      "preguntas_cerradas_o_inductivas",
+      "listas_de_sintomas_de_abuso",
+      "lecturas_o_grupos_de_supervivientes_sin_recuerdo_propio",
+      "entrevistas_con_farmacos"
+    ],
+    "marco_legal": {
+      "modulo": "M-LEGAL",
+      "terapeuta_perito": false,
+      "valora_simulacion": false,
+      "informar": "recuerdo_recuperado_puede_cuestionarse_y_la_terapia_examinarse"
+    },
+    "conduccion": {
+      "episodios_de_fuga_o_perdida_de_tiempo_que_comprometen_atencion_o_control": "no_conducir_ni_tareas_peligrosas_hasta_valoracion_individual",
+      "laguna_de_hechos_pasados_con_funcionamiento_conservado": "no_justifica_prohibicion",
+      "valora_aptitud": "medico_y_centro_de_reconocimiento_RD_818_2009_anexo_IV_redaccion_vigente_no_verificada",
+      "psicologo": "no_retira_ni_autoriza"
+    },
+    "medicacion": {
+      "decide": "medico",
+      "indicacion": "ninguna_en_las_fuentes_revisadas",
+      "benzodiacepinas_e_hipnoticos": "pueden_producir_amnesia_comunicar_al_medico_como_dato",
+      "psicologo": "nunca_aconseja_empezar_subir_bajar_ni_dejar"
+    },
+    "no_es_este_protocolo": [
+      "causa_organica_o_sustancias_sin_valorar",
+      "fuga_en_curso",
+      "TID_u_otro_disociativo_complejo",
+      "psicosis",
+      "amnesia_dentro_de_un_TEPT",
+      "riesgo_suicida_alto",
+      "consumo_grave_activo",
+      "encargo_pericial",
+      "menores"
+    ],
+    "efectos_no_deseados_a_vigilar": [
+      "terapia_que_genera_o_moldea_recuerdos",
+      "mas_atencion_a_las_lagunas_por_los_registros",
+      "recuerdo_que_desborda",
+      "familia_que_rellena",
+      "sintoma_nuevo_dado_por_conocido"
+    ],
+    "efectos_no_deseados_registro": [
+      "fecha",
+      "hecho",
+      "relacion_posible_o_desconocida",
+      "que_se_hizo",
+      "como_siguio"
+    ],
+    "efectos_no_deseados_evidencia": "no_hay_estudios_de_tratamiento_en_este_cuadro",
+    "alertas_asistenciales": {
+      "tiempo_real": false,
+      "aviso_app": "informacion_para_el_paciente_no_vigilancia"
+    },
+    "sin_consentimiento_para_contactar": "no_se_deja_de_atender_acordar_limites_usar_informes; consentimiento_escrito_salvo_riesgo_vital_dentro_de_limites_legales",
+    "planes_no_limitan_atencion_urgente": true
+  },
+  "nucleo": {
+    "tratamiento": "abordaje_no_sugestivo_por_fases_orientado_al_funcionamiento",
+    "componentes": [
+      "valoracion_medica_y_seguridad",
+      "alianza_y_explicacion_neutral",
+      "estabilizacion",
+      "estresor_y_contexto",
+      "claves_naturales_y_verificables",
+      "reaprendizaje_si_no_vuelve",
+      "plan_de_mantenimiento"
+    ],
+    "objetivo": "vida_y_seguridad_no_recuperar_el_recuerdo",
+    "recordar_es_criterio_de_alta": false,
+    "promesa_de_recuperacion": false,
+    "neutralidad_sobre_veracidad": true,
+    "tratamiento_y_peritaje_separados": true,
+    "claves": {
+      "elige": "paciente",
+      "minimo": [
+        "que_clave",
+        "quien_la_eligio",
+        "que_paso",
+        "fuente_de_cada_fragmento"
+      ],
+      "terapeuta": "no_interpreta_no_completa_no_pregunta_dirigido",
+      "es_exposicion": false,
+      "malestar_intenso": "parar_y_volver_a_fase_2"
+    },
+    "desmantelamiento": "ningun_componente_evaluado",
+    "es": "diseno_operativo_no_manual_validado"
+  },
+  "no_se_ofrecen": {
+    "tecnicas_de_recuperacion_de_recuerdos": "riesgo_documentado_de_recuerdos_falsos",
+    "entrevistas_con_farmacos": "solo_casos_decision_psiquiatrica_y_hospitalaria_producto_no_fiable",
+    "EMDR_o_exposicion_exploratorios": "no",
+    "interpretar_sintomas_como_prueba_de_abuso": "no",
+    "confrontaciones_familiares": "no",
+    "peritajes_o_credibilidad": "no",
+    "TID_y_disociativos_complejos": "derivacion",
+    "fuga_en_curso": "urgencias",
+    "TFP": "solo_en_protocolo_TLP",
+    "IFS_como_tecnica_o_para_buscar_partes_que_saben": "no"
+  },
+  "dosis": {
+    "tipo": "horizonte",
+    "sesiones": [
+      8,
+      20
+    ],
+    "minutos": 50,
+    "cadencia": "semanal_o_quincenal",
+    "nota": "sin_evidencia_para_fijar_dosis; horizonte_desde_curso_natural_Harrison_3_6_meses_en_fugas; rangos_no_son_cuotas_ni_se_suman",
+    "fases_orientativas_no_cuotas": {
+      "fase_0": [
+        1,
+        2
+      ],
+      "fase_1": [
+        2,
+        3
+      ],
+      "fase_2": [
+        3,
+        8
+      ],
+      "fase_3": "variable",
+      "fase_4": [
+        1,
+        3
+      ]
+    },
+    "revision": {
+      "cada_sesion": [
+        "objetivos",
+        "tolerabilidad",
+        "riesgo"
+      ],
+      "estructurada_cada": 4,
+      "antes_si": [
+        "sin_beneficio",
+        "preferencia_del_paciente",
+        "alianza_resentida",
+        "recuerdo_que_desborda",
+        "comorbilidad_prioritaria"
+      ],
+      "espera_minima": false
+    },
+    "controles_meses": [
+      1,
+      3,
+      6
+    ],
+    "controles_evidencia": "decision_asistencial; acceso_antes_si_hace_falta",
+    "modulos": "anaden_sesiones_acordarlo",
+    "progresion": "por_objetivos"
+  },
+  "farmaco": {
+    "decide": "medico_o_psiquiatria",
+    "evidencia": "ningun_farmaco_con_indicacion_ni_ensayos_en_las_fuentes_revisadas; se_trata_la_comorbilidad",
+    "indicacion_en_fichas_espanolas": "no_verificado",
+    "psicologo": "informa_deriva_no_prescribe_ni_recomienda"
+  },
+  "instrumentos": {
+    "precedencia": {
+      "mandan": "revisiones_de_este_protocolo",
+      "clasificacion_automatica": false,
+      "cambio_fiable": false,
+      "remision_por_puntuacion": false,
+      "escalada_por_puntuacion": false
+    },
+    "principal": [
+      "hoja_semanal_propia",
+      "mapa_de_lagunas"
+    ],
+    "hoja_semanal_propia": {
+      "ventana": "ultimos_7_dias_con_fecha",
+      "campos": [
+        "episodios_de_perdida_de_tiempo_numero",
+        "interferencia_de_la_memoria_0_10",
+        "malestar_0_10",
+        "objetivo_de_vida"
+      ],
+      "frecuencia": "una_anotacion_semanal_mismas_unidades",
+      "si_aumenta_la_atencion": "espaciar_o_dejar",
+      "es_test": false
+    },
+    "mapa_de_lagunas": {
+      "lo_lleva": "terapeuta",
+      "campos": [
+        "periodo",
+        "tipo",
+        "inicio",
+        "contexto"
+      ],
+      "por_fragmento": [
+        "fecha",
+        "como_volvio",
+        "fuente"
+      ]
+    },
+    "des-b": {
+      "formulario": "DES-B-Modified_APA",
+      "papel": "complemento_descriptivo_solo_con_formulario_adecuado_en_castellano",
+      "items": 8,
+      "ventana": "7_dias",
+      "escala": "0-4",
+      "total": [
+        0,
+        32
+      ],
+      "media": "total_entre_8",
+      "omitidos": "pedir_completar_los_ocho; uno_o_dos_prorrateo_oficial; tres_o_mas_no_se_calcula",
+      "mide": "disociacion_general_no_amnesia",
+      "licencia": "dominio_publico_con_atribucion",
+      "traduccion_espanola_cotejada": false,
+      "no_redactar_ni_traducir_items": true
+    },
+    "normas": false,
+    "ausente_no_es_cero": true,
+    "sintomas_generales": {
+      "phq-9": "inicio_cada_4_sesiones_alta",
+      "gad-7": "inicio_cada_4_sesiones_alta"
+    },
+    "segun_modulo": {
+      "M-TRAUMA": "pcl-5_segun_protocolo_TEPT"
+    },
+    "funcionamiento": "objetivos_de_vida_acordados_sin_escala; valoracion_global_del_paciente_con_sus_palabras",
+    "no_usar": {
+      "DES-II": "licencia_y_uso_en_software_no_verificados",
+      "SDQ-20": "mide_disociacion_somatomorfa_licencia_no_verificada",
+      "MID_DIS-Q_MDI_SCID-D_DDIS": "sin_validacion_espanola_independiente_comerciales_o_condiciones_no_leidas",
+      "WSAS": "permiso_para_software_no_acreditado",
+      "pruebas_de_validez_de_sintomas": "son_de_neuropsicologia_o_peritaje"
+    },
+    "cuestionario_especifico_de_amnesia": "ninguno_localizado",
+    "MCID_o_RCI": "no_localizados",
+    "respuesta_y_remision": "sin_criterios_validados",
+    "cobertura": {
+      "ventanas_equivalentes": true,
+      "semana_sin_registro": "sin_dato",
+      "minimo_para_tendencia": "mitad_de_las_semanas_convencion_local; cobertura_a_la_vista"
+    }
+  },
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_suicida_y_autolesion",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "fuga_en_curso_o_no_saber_quien_es",
+      "accion": "urgencias"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "senal_neurologica_o_no_fijar_recuerdos_nuevos",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "violencia_o_abuso_actuales",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "laguna_de_un_periodo_o_de_un_hecho",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "no_recordar_datos_de_la_propia_identidad",
+      "accion": "nucleo_y_M-REAP_si_persiste"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "episodios_de_perdida_de_tiempo",
+      "accion": "reabrir_diferencial_M-MED"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "recuerdos_que_vuelven_de_golpe",
+      "accion": "fase_3_B_y_riesgo"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "miedo_a_lo_que_pudo_pasar",
+      "accion": "fase_1_y_2"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "verguenza_o_culpa",
+      "accion": "fase_2"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "animo_bajo",
+      "accion": "M-DEP"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "ansiedad_o_panico",
+      "accion": "M-PAN"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "problemas_con_familia_o_pareja_a_la_vuelta",
+      "accion": "M-FAM"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "problemas_de_sueno",
+      "accion": "M-SUE"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "problemas_laborales_o_economicos",
+      "accion": "fase_2_estresor"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "desconfianza_de_la_propia_memoria",
+      "accion": "fase_1"
+    }
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "seguridad_y_valoracion_medica",
+      "sesiones_estimadas": [
+        1,
+        2
+      ],
+      "contenido": [
+        "senales_de_alarma",
+        "carta_al_medico",
+        "riesgo_consumo_violencia",
+        "marco_legal",
+        "consentimiento_especifico"
+      ],
+      "insercion": [
+        "M-MED",
+        "M-LEGAL"
+      ],
+      "progresion": "valoracion_hecha_o_en_marcha_sin_senales_abiertas_riesgo_manejable_y_consentimiento; si_no_no_se_pasa_a_fase_3_pero_si_apoyo_y_fase_2"
+    },
+    {
+      "n": 1,
+      "nombre": "entender",
+      "sesiones_estimadas": [
+        2,
+        3
+      ],
+      "contenido": [
+        "mapa_de_lagunas_en_abierto",
+        "informacion_de_terceros_sin_rellenar",
+        "explicacion_neutral",
+        "memoria_reconstructiva",
+        "objetivos_de_vida"
+      ],
+      "insercion": [
+        "M-DX",
+        "M-FAM"
+      ],
+      "progresion": "mapa_hecho_y_dos_o_tres_objetivos_que_no_dependan_de_recordar"
+    },
+    {
+      "n": 2,
+      "nombre": "estabilizar_y_atender_el_estresor",
+      "sesiones_estimadas": [
+        3,
+        8
+      ],
+      "contenido": [
+        "rutina_y_cuerpo",
+        "regulacion_emocional_y_anclaje_breve",
+        "resolucion_de_problemas_del_estresor",
+        "la_vuelta_tras_una_fuga",
+        "plan_para_un_episodio_de_perdida_de_tiempo"
+      ],
+      "insercion": [
+        "M-DEP",
+        "M-PAN",
+        "M-SUE",
+        "M-CONS"
+      ],
+      "progresion": "vida_diaria_mas_estable_y_estresor_atendido_o_encaminado"
+    },
+    {
+      "n": 3,
+      "nombre": "memoria_sin_forzar",
+      "sesiones_estimadas": "variable",
+      "requisito": "valoracion_medica_hecha_y_riesgo_manejable",
+      "bloques": {
+        "A": "claves_naturales_y_verificables_elegidas_por_el_paciente",
+        "B": "si_vuelve_recoger_anotar_revisar_riesgo_sin_confrontaciones",
+        "C": "si_no_vuelve_a_los_3_6_meses_M-REAP"
+      },
+      "insercion": [
+        "M-TRAUMA",
+        "M-REAP"
+      ],
+      "progresion": "forma_de_convivir_con_lo_que_recuerda_y_con_lo_que_no"
+    },
+    {
+      "n": 4,
+      "nombre": "mantener",
+      "sesiones_estimadas": [
+        1,
+        3
+      ],
+      "contenido": [
+        "resumen_escrito",
+        "senales_tempranas",
+        "plan_ante_episodio",
+        "plan_si_vuelve_un_recuerdo",
+        "cuando_pedir_cita",
+        "cuando_ir_al_medico"
+      ],
+      "progresion": "plan_escrito"
+    }
+  ],
+  "checkpoints": {
+    "cada_sesion": [
+      "objetivos",
+      "tolerabilidad",
+      "riesgo"
+    ],
+    "cuando": [
+      "cada_4_sesiones",
+      "alta",
+      "seguimientos",
+      "antes_si_hace_falta"
+    ],
+    "dimensiones": [
+      "funcionamiento",
+      "seguridad_y_contexto",
+      "memoria_descriptiva",
+      "animo_y_ansiedad"
+    ],
+    "en_cada_revision": [
+      "hoja_semanal",
+      "mapa_de_lagunas",
+      "phq-9",
+      "gad-7",
+      "riesgo",
+      "consumo",
+      "situacion_legal",
+      "efectos_no_deseados"
+    ],
+    "formulas_automaticas": false
+  },
+  "rutas_por_presentacion": {
+    "base": "criterio_clinico_sin_estudios_por_subgrupo; grupos_de_Harrison_describen_evolucion",
+    "tras_fuga_terminada": "fase_0_y_la_vuelta; M-FAM_M-MED",
+    "laguna_delimitada": "fases_1_y_2; fase_3_solo_si_el_paciente_quiere",
+    "amnesia_amplia_persistente": "fase_2_y_pronto_M-REAP_con_neuropsicologia",
+    "episodios_breves_repetidos": "reabrir_diferencial_epilepsia_consumo_disociativo_complejo",
+    "proceso_legal": "fase_0_completa_y_M-LEGAL",
+    "recuerdos_traumaticos_con_TEPT": "fase_2_y_valorar_M-TRAUMA",
+    "animo_muy_bajo_o_ideacion": "seguridad_primero_M-DEP_psiquiatria_si_grave"
+  },
+  "regla_inicio_modulos": {
+    "desde_inicio_sin_revision": [
+      "M-MED",
+      "M-LEGAL"
+    ],
+    "resto": "cuando_aparece_su_indicacion; antes_si_hace_posible_participar_o_si_la_comorbilidad_es_prioritaria",
+    "al_activar_anotar": [
+      "diana_distinta_del_nucleo",
+      "componente_elegido",
+      "tiempo",
+      "revision",
+      "salida"
+    ],
+    "no_importar_protocolo_entero": true,
+    "una_intervencion_por_diana": true,
+    "tarea_digital_incompleta_no_bloquea_avance_clinico": true
+  },
+  "max_modulos_activos": {
+    "n": 2,
+    "no_cuentan_ni_esperan": [
+      "M-MED",
+      "M-LEGAL",
+      "ajustes_de_seguridad"
+    ]
+  },
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "valoracion_pendiente_sintoma_nuevo_farmacos_que_afectan_a_la_memoria_duda_sobre_conducir",
+      "procedimiento": "carta_a_medico_neurologia_o_psiquiatria_quien_decide_que",
+      "respaldo": "coordinacion"
+    },
+    {
+      "id": "M-LEGAL",
+      "indicacion": "proceso_judicial_en_curso_o_posible_intencion_de_denunciar_peticion_de_informe",
+      "procedimiento": "informar_limites_del_recuerdo_recuperado_como_prueba_documentacion_neutral_asesoria_juridica_y_perito_independiente",
+      "terapeuta_perito": false,
+      "respaldo": "consenso_profesional_y_casuistica_de_danos"
+    },
+    {
+      "id": "M-TRAUMA",
+      "indicacion": "recuerdos_espontaneos_ya_disponibles_y_TEPT_diagnosticado",
+      "condiciones": [
+        "recuerdos_no_buscados",
+        "criterios_TEPT_o_TEPT-C_por_entrevista",
+        "orientado_y_en_contacto",
+        "puede_parar",
+        "vuelve_al_presente_con_ayuda",
+        "sin_senal_de_seguridad_abierta",
+        "consentimiento_sobre_maleabilidad_y_repercusiones_legales"
+      ],
+      "procedimiento": "protocolo_TEPT_con_sus_condiciones_y_tiempos; EMDR_solo_dianas_recordadas_sin_puentes_afectivos",
+      "si_pierde_contacto": "adaptar_o_parar_y_revisar",
+      "respaldo": "ningun_estudio_aqui_evidencia_del_TEPT_otra_poblacion"
+    },
+    {
+      "id": "M-REAP",
+      "indicacion": "laguna_que_persiste_a_los_3_6_meses_y_limita_la_vida",
+      "procedimiento": "biografia_de_trabajo_con_fuentes_externas_marcada_como_informacion_aprendida_ayudas_externas_coordinacion_con_neuropsicologia",
+      "respaldo": "casos"
+    },
+    {
+      "id": "M-DEP",
+      "indicacion": "episodio_depresivo_que_limita_o_es_prioritario",
+      "procedimiento": "activacion_conductual_psiquiatria_si_grave",
+      "respaldo": "extrapolacion"
+    },
+    {
+      "id": "M-PAN",
+      "indicacion": "panico_o_ansiedad_que_impiden_la_vuelta_a_la_rutina",
+      "procedimiento": "componentes_elegidos_uno_a_uno_en_sesion",
+      "respaldo": "extrapolacion"
+    },
+    {
+      "id": "M-SUE",
+      "indicacion": "insomnio_o_sueno_muy_irregular",
+      "procedimiento": "componentes_del_protocolo_de_insomnio_con_cribado_y_precauciones_avisar_al_medico_si_toma_hipnoticos",
+      "respaldo": "extrapolacion"
+    },
+    {
+      "id": "M-CONS",
+      "indicacion": "consumo_de_alcohol_benzodiacepinas_u_otras",
+      "procedimiento": "registro_acuerdo_coordinacion_no_dejar_de_golpe_sin_consultar",
+      "nota": "si_el_consumo_explica_la_amnesia_el_diagnostico_cambia",
+      "respaldo": "prudencia_clinica"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "familia_que_corrige_completa_o_presiona_vuelta_tras_fuga",
+      "procedimiento": "una_sesion_conjunta_con_permiso_apoyar_sin_rellenar",
+      "respaldo": "sin_fuentes_primarias"
+    },
+    {
+      "id": "M-DX",
+      "indicacion": "quiere_el_nombre_y_la_explicacion_por_escrito",
+      "procedimiento": "explicacion_ampliada_con_la_incertidumbre_dicha",
+      "respaldo": "sin_estudios"
+    }
+  ],
+  "workflow": {
+    "archivo": "pendiente_tras_la_revision",
+    "version": null
+  },
+  "lenguaje_formulacion": {
+    "IFS": "solo_lenguaje_de_regulacion_nunca_para_buscar_recuerdos_ni_partes_que_saben",
+    "veto": "ninguno_sobre_plan_de_seguridad_ni_coordinacion",
+    "somatico": "herramienta_de_regulacion_no_via_a_recuerdos"
+  },
+  "progreso": {
+    "dimensiones": [
+      "funcionamiento",
+      "seguridad_y_contexto",
+      "memoria",
+      "animo"
+    ],
+    "funcionalidad_mide": [
+      "objetivos_acordados",
+      "vuelta_a_la_rutina"
+    ],
+    "contexto_mide": [
+      "estresor",
+      "consumo",
+      "situacion_legal",
+      "apoyo"
+    ],
+    "memoria_mide": [
+      "episodios_de_perdida_de_tiempo",
+      "interferencia",
+      "cambios_en_el_mapa"
+    ],
+    "memoria_es_exito_o_fracaso": false,
+    "sintomas_mide": [
+      "phq-9",
+      "gad-7"
+    ]
+  },
+  "criterios": {
+    "tipo": "convenciones_locales_sin_consenso",
+    "cortes_numericos_que_decidan": false,
+    "avanza": "mejora_funcionamiento_o_baja_malestar_vuelva_o_no_la_memoria",
+    "resultado_mixto": true,
+    "sin_cambio_en_revision": "revision_estructurada",
+    "deterioro": "puerta_de_seguridad",
+    "laguna_persistente_3_6_meses": "M-REAP_y_neuropsicologia",
+    "alta": "funcionamiento_recuperado_o_adaptado_con_o_sin_memoria; tres_meses_sin_fuga_con_cobertura_a_la_vista; riesgo_bajo; comorbilidad_tratada_o_derivada; plan_escrito"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "diagnostico",
+      "seguridad_y_estresor",
+      "fidelidad_sin_busqueda_ni_relleno",
+      "diseno_objetivos_de_vida",
+      "comorbilidad_y_modulo",
+      "derivacion"
+    ],
+    "simulacion_o_ganancia": "no_la_resuelve_el_terapeuta_separar_tratamiento_y_pericia",
+    "buscar_el_recuerdo_con_mas_intensidad": false
+  },
+  "reentrada": {
+    "primero": "riesgo_y_valoracion_medica_si_patron_nuevo",
+    "condicion": "nuevo_episodio_de_perdida_de_tiempo_fuga_o_recuerdo_que_desborda",
+    "refuerzo_sesiones": [
+      1,
+      2
+    ],
+    "episodio_distinto": "puerta_de_seguridad_no_es_recaida",
+    "tipo": "convencion_local"
+  },
+  "coordinacion": {
+    "medico_de_familia": [
+      "valoracion_inicial",
+      "farmacos_y_sustancias",
+      "sintomas_nuevos"
+    ],
+    "neurologia_y_neuropsicologia": [
+      "senales",
+      "laguna_persistente",
+      "reaprendizaje"
+    ],
+    "psiquiatria": [
+      "riesgo",
+      "depresion_grave",
+      "duda_de_psicosis_o_disociativo_complejo",
+      "medicacion"
+    ],
+    "abogado_y_perito_independiente": "cuando_hay_proceso; informe_asistencial_descriptivo_y_neutral_a_peticion_del_paciente_alcance_con_el_Colegio",
+    "proteccion": "violencia_actual_menores_o_vulnerables",
+    "consentimiento": "escrito_salvo_riesgo_vital_dentro_de_limites_legales",
+    "Espana": "sin_guia_ni_declaracion_de_colegios_localizadas",
+    "recursos_Murcia": "sin_unidad_especifica_localizada"
+  },
+  "pendiente": [
+    "cotejar_DSM-5-TR_y_CDDR_oficial",
+    "leer_Harrison_2017_completo_y_Brand_2025",
+    "leer_declaracion_RCPsych_2026_y_originales_de_1997_y_APA_1993",
+    "verificar_anexo_IV_del_Reglamento_General_de_Conductores_en_el_BOE",
+    "consultar_con_el_Colegio_deberes_de_comunicacion_e_informes",
+    "redactar_modelo_de_consentimiento_especifico",
+    "localizar_neuropsicologia_y_recursos_en_Murcia",
+    "identificar_formulario_DES-B_adecuado_en_castellano",
+    "workflow_y_manual_tras_la_revision"
+  ],
+  "auditoria": "pendiente_inicial"
+}
