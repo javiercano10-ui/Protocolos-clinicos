@@ -1,5 +1,7 @@
 # Solicitudes de permiso listas para enviar
 
+Documento editable: https://claude.ai/artifact/JZXmy4NkmnbKvRGtRg5up9
+
 Un modelo en español y otro en inglés, y la tabla de a quién va cada uno y qué hay que cambiar. Los corchetes se sustituyen. Solo se da un contacto cuando está comprobado; en el resto se indica dónde buscarlo. Antes de enviar: decidir si se pide solo el uso en consulta o también el uso dentro de Trazo (son dos preguntas distintas y conviene hacerlas las dos).
 
 ## Modelo en español
