@@ -66,7 +66,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Excoriación | Registro propio (A-EXC-SEM y A-EXC-REG); SPS-R y SPIS solo opcionales | SPS-R: autorización de Keuthen solo para el estudio español; SPIS: artículo español CC BY 4.0; derechos de los originales por delimitar | Versiones en español validadas en Paraguay; sin muestra clínica española | No | No |
 | Adaptativo | Medidas propias, PHQ-9 y GAD-7; ADNM-20 en español solo en papel con permiso de sus autores | ADNM-20: el documento original no indica licencia; formulario español en el material adicional de Quero 2024 | Parcial (muestra no clínica) | No, hasta tener permiso | Con permiso |
 | Ansiedad por enfermedad | Índice de Whiteley o SHAI | Libre probable | Verificar | Verificar | Verificar |
-| Juego | PGSI | Libre probable | Verificar | Verificar | Verificar |
+| Juego | Registro semanal propio (días con juego, dinero apostado y pérdida neta, tiempo, ganas y ganas aguantadas, deudas nuevas, barreras); PHQ-9, GAD-7 y AUDIT de apoyo. El PGSI no se usa hasta verificar su licencia | Propia; PHQ libres | Protocolo 30: PGSI validado en España en apostadores deportivos (López-González 2018), licencia sin verificar | Sí | Registro semanal sí |
 | Insomnio | ISI (o diario de sueño propio) | © Charles M. Morin, distribuido por Mapi Research Trust; gratuidad, tarifa y versión española autorizada sin verificar; confirmar permiso para papel y para digital por separado | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
 | Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
@@ -434,6 +434,16 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | DAR-R | Validado en España (Kannis-Dymand 2019) | Sin verificar | Pendiente; no se usa |
 | OAS-M, Buss-Perry, NAS-PI, BIS-11, UPPS-P | — | Sin verificar o sin validación española localizada | No se usan |
 | HCR-20 V3 y SARA-v3 | Guía para ordenar la entrevista de riesgo, solo con formación; no dan una probabilidad individual | Comerciales (Edicions UB) | Fuera de Trazo |
+
+**Añadidos desde el protocolo de trastorno de juego**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Registro semanal propio | Medida principal. Últimos siete días con fecha: días con juego, tipo y canal, dinero apostado y pérdida neta, tiempo, ganas más fuertes (0–10), veces que las aguantó, dinero pedido o deudas nuevas, ocultación, barreras puestas, consumo al jugar. Línea base: el último mes de memoria y una semana registrada. En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
+| PHQ-9 y GAD-7 | Inicio y final, en sesión | Libres | Global |
+| AUDIT | Inicio | Libre según la OMS; pendiente de confirmar para Trazo | Pendiente |
+| PGSI | 9 ítems, últimos doce meses; validado en España en apostadores deportivos (López-González 2018); no mide el cambio semanal | Sin verificar | Pendiente; no se usa |
+| SOGS, NODS, G-SAS, PG-YBOCS, GRCS | — | Licencia o validación española sin verificar | No se usan |
 
 ## Huecos y cómo cubrirlos
 
