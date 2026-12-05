@@ -66,6 +66,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de amnesia disociativa ([enlace](https://claude.ai/artifact/WohALn348TGshTnrmM763Z); en el repositorio, `manuales/27-amnesia-disociativa.md`)
 - [x] Manual del protocolo de pesadillas ([enlace](https://claude.ai/artifact/1ic8KxqQnQQGgKKjX6LPPZ); en el repositorio, `manuales/28-pesadillas.md`)
 - [x] Manual del protocolo de trastorno explosivo intermitente ([enlace](https://claude.ai/artifact/22Lb8FZdepMQJmJZFQpneA); en el repositorio, `manuales/29-explosivo-intermitente.md`)
+- [x] Manual del protocolo de trastorno de la personalidad dependiente ([enlace](https://claude.ai/artifact/2tfN5acndE26EGdEtvZdgN); en el repositorio, `manuales/32-dependiente.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -356,3 +357,15 @@ Los módulos se repiten entre protocolos, así que esta formación sirve para va
 - Las obras están citadas sin búsqueda bibliográfica. Antes de comprarlas, comprueba la edición más reciente y si hay traducción al español. Las marcadas con (verificar) son las más inseguras.
 - Los manuales propios se basan en el protocolo y en su informe de investigación. Lo que el protocolo marca como pendiente de verificar sigue pendiente en el manual.
 - Esta hoja tiene copia en el repositorio (`formacion.md`), como la hoja de ruta de trastornos.
+
+### Trastorno de la personalidad dependiente
+
+- [x] Manual del protocolo de trastorno de la personalidad dependiente (formación propia)
+- [ ] Bornstein (2005), *The Dependent Patient: A Practitioner's Guide* (APA): leer completo
+- [ ] Bornstein (2007), *Current Psychiatry* 6(1): terapia de tiempo limitado
+- [ ] Svartberg y colaboradores (2004): leer completo y cotejar la tabla 1 (10 pacientes dependientes)
+- [ ] Bamelis y colaboradores (2014) y Venhuizen y colaboradores (2026, QUEST-CLC): cotejar las cifras por diagnóstico
+- [ ] Terapia de esquemas: formación acreditada solo si se quiere usar completa (hoy es variante alternativa)
+- [ ] Seguridad ante violencia de pareja en los dos sentidos y seguridad digital: formación práctica
+- [ ] Formación acreditada específica en España: no localizada
+

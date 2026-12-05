@@ -1,12 +1,12 @@
 {
   "trastorno": "dependiente",
-  "version": "1",
+  "version": "1.1",
   "nombre": "Trastorno de la personalidad dependiente",
   "codigo": [
-    "F60.7 (DSM-5-TR, sin abrir el texto oficial)",
-    "CIE-11: trastorno de la personalidad 6D10 con su gravedad y rasgos (códigos por comprobar)"
+    "F60.7 (DSM-5-TR, por fuente secundaria; criterio 3 excluye temores realistas a represalias)",
+    "CIE-11: 6D10.0 leve, 6D10.1 moderado, 6D10.2 grave o QE50.7 dificultad de la personalidad; rasgo 6D11.0 afectividad negativa si corresponde (cotejar texto oficial en español)"
   ],
-  "investigacion": "investigacion_avanzada_2026-12-05; DSM-5-TR_y_CIE-11_no_verificados_en_texto_oficial; Bornstein_y_Disney_por_fuente_secundaria; AEMPS_registros_de_ensayos_y_retractaciones_no_consultados",
+  "investigacion": "investigacion_avanzada_2026-12-05; revision_unica_Gemini_Neon_issue_50; DSM-5-TR_y_CIE-11_no_cotejados_en_texto_oficial_en_espanol; Bornstein_y_Disney_por_extractos",
   "alcance": "patron_generalizado_y_duradero_de_necesidad_de_que_otros_decidan_y_cuiden_en_adultos; no_se_diagnostica_ni_se_aplica_con_violencia_o_control_activos",
   "poblacion": {
     "edad": "adultos",
@@ -16,17 +16,20 @@
   },
   "evidencia_global": "muy_baja_ningun_ensayo_aleatorizado_fiable_en_este_trastorno_solo_muestras_mixtas_del_grupo_ansioso_con_muy_pocos_pacientes_dependientes_sin_guia_especifica",
   "evidencia_por_poblacion": {
-    "trastornos_de_personalidad_mixtos_frente_a_tratamiento_habitual": "Bamelis_2014_320_analizados_36_dependiente_principal_y_14_secundario_terapia_de_esquemas_individual_50_sesiones_sin_diagnostico_a_3_anos_81.4_frente_a_51.8_y_60.0_por_ciento; el_diagnostico_no_cambio_el_resultado_OR_0.93_IC_0.40_2.16_sin_potencia",
-    "grupo_ansioso_frente_a_tratamiento_especializado": "Venhuizen_2026_QUEST-CLC_369_pacientes_10_dependiente_principal_y_6_secundario_d_0.33_y_0.41_al_ano_no_significativo_a_2_anos_mejor_retencion",
-    "grupo_ansioso_dinamica_frente_a_cognitiva": "Svartberg_2004_n50_40_sesiones_sin_diferencias_sin_datos_de_este_diagnostico",
-    "descartado": "supuesto_ensayo_por_internet_2023_dudoso_no_se_usa",
+    "grupo_ansioso_dinamica_frente_a_cognitiva": "Svartberg_2004_n50_completadores_10_dependientes_4_dinamica_6_cognitiva_tabla_1_segun_auditoria_40_sesiones_sin_diferencias_a_2_anos",
+    "trastornos_de_personalidad_mixtos_frente_a_tratamiento_habitual": "Bamelis_2014_323_aleatorizados_36_dependiente_principal_y_14_secundario_por_fuente_secundaria_terapia_de_esquemas_individual_50_sesiones_sin_diagnostico_a_3_anos_81.4_frente_a_51.8_y_60.0; diagnostico_sin_efecto_OR_0.93_sin_potencia; efecto_de_cohorte_formativa_de_terapeutas",
+    "grupo_ansioso_frente_a_tratamiento_especializado": "Venhuizen_2026_QUEST-CLC_369_muy_pocos_dependientes_d_0.33_y_0.41_al_ano_no_significativo_a_2_anos; 1_suicidio_en_grupo_de_esquemas_no_relacionado",
+    "revisiones_sin_datos_propios": "Zhang_2023_metaanalisis_esquemas; Keefe_2020_metaanalisis_dinamicas; I-FORCE_en_curso",
+    "curso": "CLPS_no_incluyo_dependiente; MSAD_lo_agrupo_como_comparacion",
+    "descartado": "Ahangari_2023_Medical_Science_errores_estadisticos_graves",
     "cifras_de_grupo_no_predicen_el_caso": true
   },
-  "guias": "ninguna_especifica_localizada; guia_neerlandesa_2025_cita_terapia_de_esquemas_para_el_grupo_ansioso; guia_alemana_2025_para_afectacion_grave",
+  "guias": "ninguna_especifica; guia_neerlandesa_2025_terapia_de_esquemas_para_el_grupo_ansioso; guia_alemana_2025_afectacion_grave_recomienda_apoyo_al_empleo",
   "lenguaje_con_el_paciente": {
     "etiqueta_diagnostica": "solo_si_la_acepta_como_hipotesis",
     "objetivo": "dependencia_sana_pedir_ayuda_cuando_hace_falta_y_decidir_por_uno_mismo_no_independencia_como_ideal",
-    "honestidad": "no_hay_estudios_hechos_solo_con_este_problema_lo_propuesto_viene_de_tratamientos_de_problemas_parecidos"
+    "honestidad": "no_hay_estudios_hechos_solo_con_este_problema_lo_propuesto_viene_de_tratamientos_de_problemas_parecidos",
+    "partes": "solo_metafora_opcional"
   },
   "asignacion": {
     "decide": "clinico",
@@ -43,15 +46,37 @@
       ],
       "registrar": [
         "quien_y_cuando",
-        "violencia_y_control_explorados_a_solas",
+        "violencia_y_control_explorados_a_solas_en_los_dos_sentidos",
         "depresion_agorafobia_dependencia_real_evitativo_y_limite_valorados",
         "contexto_cultural_familiar_y_economico"
       ],
       "provisional_si": [
-        "episodio_depresivo_grave",
-        "ruptura_o_duelo_reciente"
+        "depresion_sin_tratar",
+        "ruptura_o_duelo_reciente",
+        "cualquier_duda_sobre_violencia"
       ],
       "no_diagnosticar_si": "violencia_o_control_activos"
+    },
+    "encaje": {
+      "no_es_este_protocolo": [
+        "violencia_o_control_activos_sufridos_o_ejercidos",
+        "riesgo_suicida_inminente_con_plan_o_intencion",
+        "psicosis_o_mania",
+        "dependencia_grave_de_sustancias_incompatible_con_ambulatorio",
+        "menores"
+      ],
+      "derivacion_prioritaria": [
+        "depresion_mayor_grave",
+        "agorafobia_principal",
+        "trastorno_limite_con_autolesiones_repetidas",
+        "duelo_prolongado"
+      ],
+      "precauciones": [
+        "control_sutil_sin_violencia",
+        "enfermedad_cronica_o_discapacidad",
+        "dependencia_economica_grave",
+        "rasgos_evitativos_predominantes"
+      ]
     }
   },
   "decisiones": {
@@ -69,16 +94,20 @@
     "en_cualquier_momento": true,
     "parar_cualquier_ejercicio": true,
     "sesion_de_cierre": "se_ofrece_puede_rechazarla",
-    "puerta_abierta": true
+    "puerta_abierta": true,
+    "si_lo_deja_porque_alguien_se_lo_exige": "puerta_de_seguridad"
   },
   "consentimiento_informado": {
     "por_escrito": true,
     "excepcion": "riesgo_vital_o_deberes_legales",
     "contenido": [
-      "que_se_propone_cuanto_dura_y_que_respaldo_tiene",
-      "alternativas",
-      "final_con_fecha",
-      "limites_de_la_confidencialidad",
+      "que_se_propone_cuanto_dura_y_cuando_termina",
+      "no_hay_estudios_solo_con_este_problema",
+      "alternativas_tratar_antes_depresion_o_ansiedad_grupo_no_tratar",
+      "las_decisiones_las_toma_el_paciente",
+      "contacto_entre_sesiones",
+      "que_recoge_el_registro_y_que_no_se_vigila_en_tiempo_real",
+      "limites_de_la_confidencialidad_incluido_deber_LOPIVI",
       "derecho_a_parar"
     ]
   },
@@ -87,7 +116,17 @@
     "el_terapeuta_no_decide_por_el_paciente": true,
     "peticiones_de_que_decida_el_terapeuta": "se_devuelve_la_pregunta",
     "asentir_a_todo": "se_pregunta_en_que_no_esta_de_acuerdo",
-    "la_despedida_se_trabaja": true
+    "la_despedida_se_trabaja": true,
+    "fecha_de_final_solo_se_mueve": "complicacion_clinica_importante_documentada_nunca_por_ansiedad_de_despedida",
+    "contacto_entre_sesiones": {
+      "canal": "solo_citas_y_cambios",
+      "respuesta": "plazo_acordado_no_inmediata",
+      "urgencias": "024_o_112",
+      "ausencias_del_terapeuta": "avisadas_con_antelacion_y_preparadas",
+      "pseudoemergencias": "se_trabajan_en_sesion_sin_reproche_ni_respuesta_inmediata"
+    },
+    "complacencia": "se_pregunta_abiertamente_y_se_valora_apuntar_lo_que_cuesta",
+    "contratransferencia": "vigilar_rescate_e_irritacion_supervision_si_se_repiten"
   },
   "seguridad": {
     "tres_salidas": {
@@ -97,33 +136,57 @@
       "gravedad_clinica_manda_sobre_listas": true
     },
     "violencia_y_control": {
-      "se_explora": "a_solas_antes_de_diagnosticar_y_en_cada_revision",
-      "si_activos": "no_es_este_protocolo_seguridad_y_recursos_se_reevalua_cuando_este_a_salvo",
+      "se_explora": "a_solas_antes_de_diagnosticar_y_en_cada_revision_en_los_dos_sentidos",
+      "si_la_sufre": "no_es_este_protocolo_seguridad_y_recursos_se_reevalua_cuando_este_a_salvo",
+      "preguntas_perpetracion": [
+        "revisa_movil_o_cuentas_de_la_pareja",
+        "celos_con_vigilancia_o_discusiones_fuertes",
+        "amenaza_con_hacerse_dano_para_que_no_se_vaya",
+        "intimidacion_empujones_o_golpes"
+      ],
+      "si_la_ejerce": "no_es_este_protocolo_mientras_siga_cese_de_la_violencia_y_recurso_especifico_112_si_riesgo_grave",
       "recursos": [
         "112",
-        "016",
-        "CAVI_Region_de_Murcia_900710061_atiende_a_mujeres",
-        "servicios_sociales"
+        "016_y_WhatsApp_600000016",
+        "CAVI_Region_de_Murcia_mujeres_900710061_WhatsApp_674801295",
+        "OAVD_Murcia_cualquier_victima_968229264_victimas.murcia@justicia.es",
+        "policia_091_062",
+        "servicios_sociales_municipales"
       ],
-      "hombres": "recurso_regional_no_localizado",
+      "programa_voluntario_para_agresores_en_Murcia": "no_localizado",
       "sin_sesion_conjunta_ni_terapia_de_pareja": true,
-      "menores_en_riesgo": "consulta_al_Colegio_sobre_el_deber_de_comunicar"
+      "menores_en_riesgo": "deber_vigente_LOPIVI_art_16_comunicacion_inmediata_a_servicios_sociales_y_si_peligra_a_FFCCSE_o_Fiscalia; Colegio_solo_tramites_y_redaccion; anotar_que_a_quien_y_cuando"
     },
     "riesgo_suicida": {
       "pregunta_directa": [
         "inicio",
         "cada_revision",
         "ruptura_perdida_o_duelo",
-        "animo_bajo"
+        "anuncio_de_separacion",
+        "cercania_del_final"
       ],
-      "dato": "Chioqueta_y_Stiles_2004_la_relacion_con_intentos_desaparece_al_controlar_la_depresion",
-      "PHQ-9": "en_sesion_item_9_positivo_lleva_a_pregunta_directa_negativo_no_descarta",
-      "con_plan_o_intencion": "atencion_el_mismo_dia"
+      "vigilar": "amenazas_de_derrumbe_o_de_hacerse_dano_cuando_alguien_se_aleja",
+      "sin_plan_ni_intencion": "plan_de_seguridad_escrito_seis_puntos_senales_estrategias_propias_personas_y_lugares_profesionales_024_112_medios_revision",
+      "con_plan_intencion_o_intento_reciente": "atencion_el_mismo_dia_urgencias_o_112",
+      "ausencia_tras_ideacion": "contacto_ese_dia_luego_persona_de_contacto_112_si_hay_motivos",
+      "PHQ-9": "en_sesion_item_9_positivo_lleva_a_pregunta_directa_negativo_no_descarta_Na_2018",
+      "dato": "Chioqueta_y_Stiles_2004_transversal_n142_la_relacion_desaparece_al_controlar_depresion_no_tranquiliza_en_un_caso_individual"
     },
-    "sin_alertas_en_tiempo_real": true
+    "sin_alertas_en_tiempo_real": true,
+    "seguridad_digital": {
+      "si_sospecha_de_control_del_movil_o_la_casa": [
+        "no_activar_portal_Trazo",
+        "no_dar_registros_ni_cartas_en_papel",
+        "canal_seguro_para_citas",
+        "no_escribir_sospechas_en_informes_que_lleve_encima"
+      ]
+    },
+    "sustancias": "AUDIT_y_pregunta_por_tranquilizantes_hipnoticos_y_otras; informar_riesgo_de_dependencia_del_uso_prolongado; coordinar_revision_con_medico_M-MED; no_dejarlos_de_golpe"
   },
   "nucleo": {
-    "tratamiento": "terapia_individual_con_final_pactado_unas_40_sesiones_semanales_y_hasta_10_de_refuerzo_formato_de_los_ensayos_de_terapia_de_esquemas",
+    "tratamiento": "TCC_interpersonal_orientada_a_la_autonomia_de_tiempo_limitado_horizonte_unas_40_sesiones_como_en_ensayos_del_grupo_ansioso",
+    "no_es": "terapia_de_esquemas_sin_reparentalizacion_reescritura_ni_modos",
+    "variante_alternativa": "terapia_de_esquemas_completa_solo_con_formacion_acreditada",
     "componentes": [
       "decidir_por_uno_mismo",
       "pasos_graduados_de_autonomia",
@@ -132,10 +195,42 @@
       "relacion_terapeutica_explicita",
       "despedida"
     ],
-    "version_breve": [
-      20,
-      25
-    ],
+    "version_breve": {
+      "sesiones": [
+        20,
+        25
+      ],
+      "para": "afectacion_leve_6D10.0_o_QE50.7_o_dependencia_residual_tras_depresion_o_ansiedad",
+      "reparto": {
+        "evaluacion": [
+          2,
+          3
+        ],
+        "fase_1": [
+          3,
+          4
+        ],
+        "fase_2": [
+          6,
+          8
+        ],
+        "fase_3": [
+          5,
+          6
+        ],
+        "despedida": [
+          3,
+          4
+        ]
+      },
+      "revisiones": [
+        "sesion_6",
+        "sesion_12",
+        "sesion_20"
+      ],
+      "pasar_a_larga": "si_en_sesion_12_hace_falta_mas"
+    },
+    "fases_2_y_3": "pueden_adelantarse_o_mezclarse",
     "declarado": "diseno_operativo_propio_no_manual_validado"
   },
   "no_se_ofrecen": {
@@ -145,14 +240,16 @@
     "imponer_la_independencia_o_empujar_rupturas": "no",
     "terapia_sin_fecha_ni_revisiones": "no",
     "diagnosticar_con_cuestionarios_de_dependencia_emocional": "no",
-    "recomendar_o_desaconsejar_farmacos": "no",
+    "recomendar_o_desaconsejar_farmacos": "no_pero_se_informa_del_riesgo_de_dependencia_de_tranquilizantes_y_se_coordina",
     "terapia_de_grupo": "con_respaldo_en_el_grupo_ansioso_no_se_ofrece_con_un_solo_terapeuta",
-    "prometer_resultado": "no"
+    "prometer_resultado": "no",
+    "mover_fecha_por_miedo_a_la_despedida": "no",
+    "tecnicas_de_otros_modelos_sin_respaldo": "no"
   },
   "dosis": {
     "tipo": "horizonte",
     "sesiones": [
-      40,
+      31,
       40
     ],
     "refuerzo_hasta": 10,
@@ -176,11 +273,16 @@
     "controles_meses": [
       6,
       12
+    ],
+    "revision_breve": [
+      "sesion_6",
+      "sesion_12",
+      "sesion_20"
     ]
   },
   "farmaco": {
     "decide": "medico",
-    "psicologo": "informa_no_recomienda_ni_desaconseja",
+    "psicologo": "no_prescribe_ni_desaconseja; explora_informa_riesgo_de_dependencia_y_coordina_con_el_medico",
     "indicacion": "ninguna_para_este_trastorno_AEMPS_no_consultada"
   },
   "instrumentos": {
@@ -199,31 +301,52 @@
       "ventana": "ultimos_siete_dias_con_fecha",
       "campos": [
         "decisiones_tomadas_sin_consultar",
-        "peticiones_de_tranquilizacion",
+        "pidio_ayuda_porque_la_necesitaba",
+        "pidio_confirmacion_tranquilizacion_o_que_decidieran",
         "desacuerdos_o_noes_expresados",
         "ratos_a_solas",
-        "pasos_de_autonomia",
+        "pasos_de_autonomia_previstos_y_hechos",
         "nervios_0_10"
       ],
       "sin_dato_no_es_cero": true,
-      "linea_base": "ultimo_mes_de_memoria_y_dos_semanas_registradas"
+      "linea_base": "ultimo_mes_de_memoria_y_dos_semanas_registradas_desde_la_primera_sesion",
+      "complacencia": "puede_salir_demasiado_bien_se_habla"
     },
     "apoyo": {
       "phq-9": "inicio_y_revisiones_en_sesion",
       "gad-7": "inicio_y_revisiones",
-      "pid-5-bf": "inicio_y_final_APA_libre_uso_clinico_apps_con_permiso",
-      "audit": "inicio"
+      "pid-5-bf": "inicio_y_final_rasgos_amplios_sin_escala_de_dependencia_poco_sensible_al_cambio_APA_libre_uso_clinico_apps_con_permiso",
+      "audit": "inicio",
+      "bandas_orientativas": {
+        "phq-9": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "gad-7": [
+          5,
+          10,
+          15
+        ],
+        "audit": "8_varones_6_mujeres_riesgo",
+        "deciden_solas": false
+      }
     },
     "no_usar": [
       "escalas_de_dependencia_sin_licencia_verificada_RPT_IDI_CDE_IRIDS-100_ASA-27_Rathus",
-      "LPFS-BF_2.0_hasta_tener_permiso"
+      "LPFS-BF_2.0_en_Trazo_hasta_tener_permiso"
     ],
-    "no_redactar_ni_traducir_items": true
+    "no_redactar_ni_traducir_items": true,
+    "objetivos_acordados": "conducta_observable_y_escala_de_logro_0_10",
+    "pendiente_de_permiso": {
+      "LPFS-BF_2.0": "prioritario_pedir_permiso_a_De_Viersprong_inicio_revision_y_final"
+    }
   },
   "sintomas_probables": [
     {
       "prioridad": 0,
-      "sintoma": "violencia_o_control_en_la_relacion",
+      "sintoma": "violencia_o_control_en_la_relacion_sufrida_o_ejercida",
       "accion": "puerta_seguridad"
     },
     {
@@ -248,8 +371,38 @@
     },
     {
       "prioridad": 1,
+      "sintoma": "pasarlo_mal_a_solas",
+      "accion": "nucleo_fase_2"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "sentir_que_no_sabria_arreglarselas",
+      "accion": "nucleo_fase_2"
+    },
+    {
+      "prioridad": 1,
       "sintoma": "no_poder_discrepar_ni_decir_no",
       "accion": "nucleo_fase_3"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "ceder_aunque_no_quiera",
+      "accion": "nucleo_fase_3"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "hacer_de_mas_para_que_no_se_alejen",
+      "accion": "nucleo_fase_3"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "miedo_a_quedarse_solo",
+      "accion": "nucleo_fases_2_y_3"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "buscar_enseguida_a_alguien_cuando_una_relacion_acaba",
+      "accion": "nucleo_fase_3_y_M-PER"
     },
     {
       "prioridad": 2,
@@ -263,7 +416,7 @@
     },
     {
       "prioridad": 2,
-      "sintoma": "depender_de_otros_para_dinero_o_gestiones",
+      "sintoma": "necesita_orientacion_laboral_o_economica_externa",
       "accion": "M-OCU"
     }
   ],
@@ -278,13 +431,16 @@
       ],
       "contenido": [
         "entrevista",
-        "violencia_y_control_a_solas",
+        "violencia_y_control_a_solas_en_los_dos_sentidos",
+        "seguridad_digital",
         "riesgo_suicida",
         "diagnostico_y_diferencial",
+        "sustancias",
         "consentimiento_escrito",
         "fecha_aproximada_de_final",
-        "objetivos_segun_sus_valores",
-        "registro_y_medidas"
+        "contacto_entre_sesiones",
+        "objetivos_con_escala_0_10",
+        "registro_desde_la_primera_sesion"
       ],
       "paso": "sin_violencia_ni_control_activos_sin_riesgo_que_pida_otro_recurso_consentimiento_objetivos_y_fecha"
     },
@@ -316,7 +472,7 @@
         "aplazar_la_peticion_de_confirmacion",
         "experimentos_sobre_no_ser_capaz",
         "resolver_problemas_por_pasos",
-        "equivocarse_a_proposito_en_algo_pequeno"
+        "equivocarse_a_proposito_solo_sin_coste_real_nunca_en_trabajo_precario_ni_ante_alguien_critico"
       ],
       "paso": "hace_de_forma_habitual_cosas_que_antes_delegaba"
     },
@@ -330,11 +486,13 @@
       "contenido": [
         "discrepar_pedir_y_decir_no_de_menos_a_mas_en_relaciones_seguras",
         "tolerar_que_el_otro_se_moleste",
+        "culpa_y_enfado_adaptativo",
         "relaciones_mas_equilibradas",
+        "frenar_la_prisa_por_sustituir",
         "decisiones_importantes_sin_prisa",
         "anticipar_la_reaccion_de_los_demas"
       ],
-      "paso": "expresa_desacuerdo_en_una_relacion_importante"
+      "paso": "expresa_desacuerdo_o_pone_un_limite_en_una_relacion_importante_y_tolera_el_malestar_con_independencia_de_la_reaccion_del_otro"
     },
     {
       "n": 4,
@@ -346,7 +504,8 @@
       "contenido": [
         "resumen_escrito_con_sus_palabras",
         "la_despedida_se_habla",
-        "sesiones_espaciadas_hasta_10_de_refuerzo"
+        "sesiones_espaciadas_hasta_10_de_refuerzo",
+        "vigilar_amenazas_de_derrumbe_al_acercarse_el_final"
       ],
       "seguimiento_meses": [
         6,
@@ -364,6 +523,7 @@
       "sesion_10",
       "sesion_20",
       "sesion_40",
+      "breve_6_12_20",
       "final",
       "seguimientos",
       "antes_si_hace_falta"
@@ -374,18 +534,19 @@
   "rutas_por_presentacion": {
     "base": "juicio_clinico",
     "tras_ruptura_o_duelo": "riesgo_suicida_M-PER_antes_de_la_autonomia",
-    "relacion_con_violencia_o_control": "no_es_este_protocolo_seguridad_y_recursos",
+    "relacion_con_violencia_o_control": "si_la_sufre_no_es_este_protocolo_seguridad_y_recursos",
     "adulto_que_depende_de_sus_padres": "objetivos_graduales_M-FAM_con_permiso",
     "con_rasgos_evitativos": "si_domina_la_retirada_protocolo_31_con_los_pasos_de_este",
     "con_depresion_o_ansiedad": "se_tratan_y_se_reevalua_el_diagnostico_M-DEP",
     "con_enfermedad_cronica_o_discapacidad": "distinguir_la_ayuda_necesaria_objetivo_autonomia_posible",
-    "familia_o_pareja_no_quiere_el_cambio": "anticiparlo_explorar_control_M-FAM_solo_si_es_seguro",
-    "sin_ingresos_propios": "M-OCU"
+    "familia_o_pareja_no_quiere_el_cambio": "anticiparlo_explorar_control_adelantar_limites_basicos_M-FAM_solo_si_es_seguro",
+    "sin_ingresos_propios": "M-OCU_recursos_externos_gestiones_en_fase_2",
+    "ejerce_control_o_violencia": "no_es_este_protocolo_mientras_siga_cese_y_recurso_especifico"
   },
   "atasco": [
     "puerta_de_seguridad",
     "diagnostico",
-    "la_relacion_si_el_terapeuta_decide_tranquiliza_o_protege_de_mas",
+    "la_relacion_si_el_terapeuta_decide_tranquiliza_o_protege_de_mas_o_hay_complacencia",
     "los_pasos",
     "el_entorno",
     "modulo",
@@ -416,33 +577,38 @@
   "complementos": [
     {
       "id": "M-MED",
-      "indicacion": "depresion_que_no_cede_tranquilizantes_valorar_medicacion_senales_de_psiquiatria",
-      "procedimiento": "carta_al_medico_quien_decide_que",
+      "indicacion": "depresion_que_no_cede_tranquilizantes_o_hipnoticos_valorar_medicacion_senales_de_psiquiatria",
+      "procedimiento": "carta_al_medico_quien_decide_que_revision_de_tranquilizantes_sin_retirada_brusca",
+      "revision": "mientras_haga_falta",
       "respaldo": "coordinacion"
     },
     {
       "id": "M-DEP",
       "indicacion": "episodio_depresivo_que_limita",
-      "procedimiento": "activacion_conductual_del_protocolo_de_depresion_psiquiatria_si_grave_riesgo_en_cada_sesion",
+      "procedimiento": "activacion_conductual_PHQ-9_en_cada_revision_psiquiatria_si_grave_riesgo_en_cada_sesion",
+      "revision": "4_6_sesiones_si_grave_derivar",
       "respaldo": "indirecto"
     },
     {
       "id": "M-PER",
       "indicacion": "acude_tras_perder_a_la_persona_en_quien_se_apoyaba",
-      "procedimiento": "acompanar_la_perdida_riesgo_en_cada_sesion_frenar_decisiones_precipitadas_duelo_prolongado_a_su_protocolo",
+      "procedimiento": "acompanar_la_perdida_riesgo_en_cada_sesion_frenar_decisiones_precipitadas_y_prisa_por_sustituir",
+      "revision": "4_6_sesiones_luego_nucleo_o_protocolo_de_duelo_prolongado",
       "respaldo": "sin_ensayos"
     },
     {
       "id": "M-FAM",
-      "indicacion": "el_paciente_quiere_que_participen_y_no_hay_violencia_miedo_ni_control",
-      "procedimiento": "una_o_dos_sesiones_con_permiso_tras_hablar_a_solas_con_el_paciente",
+      "indicacion": "el_paciente_quiere_que_participen_y_no_hay_violencia_miedo_ni_control_tampoco_sutil",
+      "procedimiento": "una_o_dos_sesiones_con_permiso_tras_hablar_a_solas_el_familiar_no_supervisa_tareas",
+      "revision": "sesion_a_solas_despues_desautorizaciones_o_represalias",
       "respaldo": "sin_ensayos"
     },
     {
       "id": "M-OCU",
-      "indicacion": "depende_de_otros_para_dinero_o_gestiones_y_quiere_cambiarlo",
-      "procedimiento": "pasos_graduados_y_recursos_de_orientacion",
-      "respaldo": "sin_ensayos"
+      "indicacion": "necesita_orientacion_laboral_formacion_o_nociones_economicas_externas",
+      "procedimiento": "derivacion_y_acompanamiento_a_recursos_externos_gestiones_cotidianas_en_fase_2",
+      "revision": "cuando_este_vinculado",
+      "respaldo": "indirecto_guia_alemana_2025_apoyo_al_empleo"
     }
   ],
   "derivaciones": {
@@ -452,15 +618,16 @@
     "duelo_prolongado": "su_protocolo",
     "evitativo": "protocolo_31",
     "violencia": "recursos_de_proteccion",
-    "no_son_modulos": true
+    "no_son_modulos": true,
+    "tept": "su_protocolo"
   },
   "workflow": {
-    "archivo": "pendiente_tras_la_revision",
-    "version": null
+    "archivo": "workflows/32-dependiente.json",
+    "version": "1.1"
   },
   "lenguaje_formulacion": {
-    "IFS_y_lenguaje_de_partes": "opcional_para_formular_sin_ensayos_en_este_trastorno",
-    "EMDR_ACT_TFP_mentalizacion_EFT_somaticos_autocompasion": "apoyo_declarandolo_no_como_tratamiento",
+    "lenguaje_de_partes": "solo_metafora_opcional",
+    "EMDR_ACT_TFP_mentalizacion_EFT_somaticos_autocompasion": "no_se_usan_en_este_protocolo_comorbilidad_a_su_protocolo",
     "programas_de_dependencia_emocional": "no_se_usan"
   },
   "progreso": {
@@ -498,21 +665,22 @@
     "tipo": "convencion_local"
   },
   "coordinacion": {
-    "proteccion": "112_016_CAVI_900710061_servicios_sociales",
+    "proteccion": "112_016_WhatsApp_600000016_CAVI_900710061_WhatsApp_674801295_OAVD_Murcia_968229264_policia_091_062_servicios_sociales",
     "medico_o_psiquiatria": "depresion_ansiedad_tranquilizantes",
     "salud_mental_publica": "riesgo_alto",
     "orientacion_laboral_y_social": "objetivos_de_autonomia",
-    "colegio": "deber_de_comunicar_riesgo_de_menores",
-    "consentimiento": "escrito_salvo_riesgo_vital_o_deberes_legales"
+    "colegio": "solo_tramites_y_redaccion_de_comunicaciones_de_riesgo_de_menores",
+    "consentimiento": "escrito_salvo_riesgo_vital_o_deberes_legales",
+    "menores": "LOPIVI_servicios_sociales_y_si_peligra_FFCCSE_o_Fiscalia"
   },
   "pendiente": [
-    "cotejar_DSM-5-TR_y_CIE-11",
-    "consulta_al_Colegio_sobre_deber_de_comunicar_riesgo_de_menores_en_consulta_privada",
-    "localizar_recurso_regional_para_hombres_victimas",
+    "cotejar_DSM-5-TR_y_CIE-11_en_espanol",
+    "pedir_permiso_LPFS-BF_2.0",
+    "precisar_con_el_Colegio_tramites_LOPIVI",
+    "localizar_programa_para_agresores_en_Murcia",
     "verificar_licencias_de_escalas_de_dependencia",
     "decidir_formacion_en_terapia_de_esquemas",
-    "decidir_criterio_sobre_lenguaje_de_partes",
     "confirmar_AUDIT_para_Trazo"
   ],
-  "auditoria": "pendiente_inicial"
+  "auditoria": "revision_unica_aplicada_Gemini_Neon_issue_50"
 }

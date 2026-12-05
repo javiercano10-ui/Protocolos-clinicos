@@ -1,0 +1,567 @@
+{
+ "protocolo": "32-dependiente",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno de la personalidad dependiente",
+ "protocolo_ref": "protocolos/32-dependiente.md",
+ "notas": "Un solo workflow en Trazo. Diagnóstico sensible: ninguna pieza fuera de M-DX nombra la etiqueta (prefijo neutro AUT, de autonomía); D-AUT-DX solo tras hablarlo en sesión y si lo acepta. Antes de asignar: violencia y control explorados a solas en los dos sentidos; si se sospecha que alguien revisa su móvil o su casa, NO se asigna el workflow ni se dan registros en papel (seguridad digital, auditoría #50). Secuencia principal: inicio, fase 0 (objetivos), fases 1 a 4 y seguimiento a 6 y 12 meses. El registro semanal (medida principal) va en paralelo desde la fase 0 durante 16 semanas; si el tratamiento sigue, se reasigna otro bloque de semanas desde la ficha. PHQ-9 y GAD-7 al inicio, al empezar las fases 2 y 3 y al final; PID-5-BF al inicio y al final (test privado). El AUDIT no está en Trazo (licencia pendiente): papel. La LPFS-BF 2.0 entra cuando haya permiso de De Viersprong. Versión breve (20-25 sesiones): mismas fases, el clínico acorta los pasos repetidos al asignar. M-MED no cuenta para el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte ante ideas de suicidio.",
+ "workflows_trazo": [
+  {
+   "nombre": "AUT · Inicio",
+   "descripcion": "Primera cita: cómo funcionan las tareas, cómo vamos a trabajar (fecha de final, contacto entre sesiones, seguridad digital), historia en breve y PHQ-9, GAD-7 y PID-5-BF (mejor en sesión). Antes de asignar: violencia y control explorados a solas en los dos sentidos; si hay sospecha de que alguien revisa el móvil, no se asigna.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-AUT-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PID-5-BF",
+     "test_id": "pid-5-bf",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · 0 · Objetivos",
+   "descripcion": "Fase 0: objetivos con sus palabras, conducta observable y logro 0-10. El registro semanal empieza a la vez (línea base de dos semanas antes de la fase 1).",
+   "cuando_asignar": "inicio_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mis objetivos",
+     "pieza": "A-AUT-OBJ",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · 1 · Entender y empezar a decidir",
+   "descripcion": "Fase 1: formulación compartida y primeras decisiones pequeñas sin consultar.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El círculo de apoyarse de más",
+     "pieza": "D-AUT-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decidir por mi cuenta",
+     "pieza": "A-AUT-DEC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decidir por mi cuenta · semana 2",
+     "pieza": "A-AUT-DEC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decidir por mi cuenta · semana 3",
+     "pieza": "A-AUT-DEC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · 2 · Hacer solo y comprobar",
+   "descripcion": "Fase 2 (hacia la sesión 10): revisión con PHQ-9 y GAD-7; pasos graduados de autonomía, ratos a solas, aplazar la confirmación y experimentos. Se repite el registro del paso como dosis.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Hacer solo y comprobar",
+     "pieza": "D-AUT-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía · semana 2",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía · semana 3",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía · semana 4",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía · semana 5",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía · semana 6",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía · semana 7",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía · semana 8",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · 3 · Decir lo que pienso",
+   "descripcion": "Fase 3 (hacia la sesión 22): revisión con PHQ-9 y GAD-7; discrepar, pedir y decir que no en relaciones seguras; culpa y enfado. Si alguien responde con amenazas o más control, puerta de seguridad.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Decir lo que pienso",
+     "pieza": "D-AUT-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso",
+     "pieza": "A-AUT-LIM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso · semana 2",
+     "pieza": "A-AUT-LIM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso · semana 3",
+     "pieza": "A-AUT-LIM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso · semana 4",
+     "pieza": "A-AUT-LIM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso · semana 5",
+     "pieza": "A-AUT-LIM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso · semana 6",
+     "pieza": "A-AUT-LIM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · 4 · Despedirnos",
+   "descripcion": "Fase 4: plan escrito, la despedida hablada y evaluación final. Vigilar amenazas de derrumbe al acercarse el final.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Despedirnos",
+     "pieza": "D-AUT-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para seguir",
+     "pieza": "A-AUT-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PID-5-BF",
+     "test_id": "pid-5-bf",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · Seguimiento 12 meses",
+   "descripcion": "Seguimiento a los 6 y a los 12 meses del último refuerzo: semana, señales de aviso y PHQ-9.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 6 meses",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 12 meses",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · Mi semana (16 semanas)",
+   "descripcion": "Registro semanal en paralelo desde la fase 0, por calendario, 16 semanas. Es la medida principal: si el tratamiento sigue, se reasigna otro bloque.",
+   "cuando_asignar": "inicio_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AUT-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · M-DX · Psicoeducación del diagnóstico",
+   "descripcion": "Activar solo después de haber hablado el diagnóstico en sesión y si el paciente lo acepta o lo pide. Es la única pieza que lo nombra.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Lo que hemos hablado sobre tu forma de apoyarte en los demás",
+     "pieza": "D-AUT-DX",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · M-MED · Coordinación médica",
+   "descripcion": "Activar ante depresión que no cede, tranquilizantes o pastillas para dormir, interés en valorar medicación o señales que piden psiquiatría. No cuenta para el límite de dos módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "pieza": "A-SOM-MED",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · M-DEP · Ánimo bajo",
+   "descripcion": "Activar con un episodio depresivo que limita. PHQ-9 en cada revisión; revisión a las 4-6 sesiones; si es grave, derivar.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · M-PER · Ruptura o pérdida",
+   "descripcion": "Activar si acude tras perder a la persona en quien se apoyaba. De 4 a 6 sesiones antes del núcleo; riesgo en cada sesión; si cumple criterios de duelo prolongado, su protocolo.",
+   "cuando_asignar": "al_activar_M-PER",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tras una ruptura o una pérdida",
+     "pieza": "D-AUT-PER",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · M-FAM · Familia",
+   "descripcion": "Activar solo si el paciente quiere que participen y no hay violencia, miedo ni control, tampoco sutil. La hoja es para el familiar; después, sesión a solas con el paciente.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para la familia: cómo apoyar sin hacer por él o por ella",
+     "pieza": "D-AUT-FAM",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AUT · M-OCU · Recursos externos",
+   "descripcion": "Activar si necesita orientación laboral, formación o nociones de economía y quiere buscarlas. Hasta que esté vinculado al recurso.",
+   "cuando_asignar": "al_activar_M-OCU",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Trabajo, formación y dinero: dónde pedir orientación",
+     "pieza": "D-AUT-OCU",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de autonomía",
+     "pieza": "A-AUT-PASO",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad de seis puntos ante ideas de suicidio sin plan ni intención; se revisa en cada sesión."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Exploración de violencia y control en los dos sentidos",
+   "motivo": "Entrevista a solas; nada por escrito que pueda leer la pareja",
+   "uso": "En sesión, al inicio y en cada revisión"
+  },
+  {
+   "id": "Todo el portal si hay sospecha de control del móvil o la casa",
+   "motivo": "Seguridad física y digital",
+   "uso": "Canal seguro acordado; sin registros en papel"
+  },
+  {
+   "id": "Firma del consentimiento y reglas de contacto entre sesiones",
+   "motivo": "Se comprueba la comprensión en persona",
+   "uso": "En consulta, por escrito"
+  },
+  {
+   "id": "Comunicaciones por riesgo de menores (LOPIVI)",
+   "motivo": "Deber legal del profesional",
+   "uso": "Servicios sociales y, si el menor peligra, fuerzas de seguridad o Fiscalía"
+  },
+  {
+   "id": "AUDIT",
+   "motivo": "Licencia para Trazo pendiente de confirmar",
+   "uso": "En papel, al inicio"
+  },
+  {
+   "id": "LPFS-BF 2.0",
+   "motivo": "Uso electrónico solo con permiso de De Viersprong",
+   "uso": "Pendiente de permiso"
+  },
+  {
+   "id": "Escalas de dependencia (RPT, IDI, CDE y otras)",
+   "motivo": "Sin validación española en adultos con este diagnóstico o licencia sin verificar",
+   "uso": "No se usan"
+  }
+ ]
+}
