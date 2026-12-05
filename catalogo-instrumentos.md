@@ -72,7 +72,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
 | Pesadillas | Hoja semanal propia (noches con pesadilla, número, malestar, día siguiente, calidad del sueño, práctica); PHQ-9 y GAD-7 de apoyo. El Nightmare Disorder Index no se usa hasta verificar su licencia | Propia; PHQ libres | Protocolo 28 v1.1: versión en español del NDI validada en Perú, no en España; sin criterios consensuados de respuesta | Sí | Hoja semanal sí |
 | Explosivo intermitente | Registro semanal propio de episodios (verbales, físicos sin daño, con destrozos, con lesión; impulsos contenidos); PHQ-9, GAD-7 y AUDIT de apoyo. STAXI-2 solo en papel, comprado, fuera de Trazo | Propia; PHQ libres | Protocolo 29: DAR-R validado en España con licencia sin verificar; OAS-M sin validación española localizada | Sí | Registro semanal sí |
-| Evitativo | PID-5 (rasgos) + medida APA de ansiedad social | Hueco específico | Verificar | — | — |
+| Evitativo | Registro semanal propio (afrontado y evitado, contactos iniciados, experimentos, vergüenza, autocrítica, pasos hacia objetivos de vida) y objetivos de vida acordados; PHQ-9, GAD-7 y PID-5-BF de apoyo. LPFS-BF 2.0 solo con permiso | Propia; PHQ libres; PID-5-BF de la APA | Protocolo 31: sin escala específica utilizable; SPIN y LSAS fuera de Trazo | Sí | Registro semanal sí |
 | Dependiente | PID-5 (rasgos) | Hueco específico | Verificar | — | — |
 | Obsesivo-compulsivo de la personalidad | PID-5 (perfeccionismo rígido) | Hueco específico | Verificar | — | — |
 
@@ -444,6 +444,17 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | AUDIT | Inicio | Libre según la OMS; pendiente de confirmar para Trazo | Pendiente |
 | PGSI | 9 ítems, últimos doce meses; validado en España en apostadores deportivos (López-González 2018); no mide el cambio semanal | Sin verificar | Pendiente; no se usa |
 | SOGS, NODS, G-SAS, PG-YBOCS, GRCS | — | Licencia o validación española sin verificar | No se usan |
+
+**Añadidos desde el protocolo de trastorno de la personalidad evitativo**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Registro semanal propio | Medida principal. Últimos siete días con fecha: situaciones afrontadas y evitadas, contactos iniciados, experimentos con lo esperado y lo ocurrido, vergüenza y autocrítica (0–10), un paso hacia cada objetivo de vida, consumo para afrontar, y lo que no se atrevió a decir en sesión. Línea base: el último mes de memoria y dos semanas registradas. En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo | Propia | Privado (Trazo) |
+| Objetivos de vida acordados | Funcionamiento (trabajo o estudios, amistades, pareja, autonomía), en el inicio y en cada revisión | — | — |
+| PHQ-9 y GAD-7 | Inicio y revisiones | Libres | Global |
+| PID-5-BF | Inicio y final | APA: libre para uso clínico con los propios pacientes; en aplicaciones, con permiso | Privado |
+| LPFS-BF 2.0 | Funcionamiento de la personalidad | De Viersprong: electrónica con permiso | Pendiente; no se usa |
+| SPIN, LSAS, YSQ, SMI, IIP, escalas de vergüenza | — | Derechos de autor o licencia sin verificar | No se usan |
 
 ## Huecos y cómo cubrirlos
 

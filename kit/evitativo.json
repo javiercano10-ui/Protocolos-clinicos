@@ -1,0 +1,712 @@
+{
+  "trastorno": "evitativo",
+  "version": "1",
+  "nombre": "Trastorno de la personalidad evitativo",
+  "codigo": [
+    "F60.6 (DSM-5-TR, sin abrir el texto oficial)",
+    "CIE-11: trastorno de la personalidad 6D10 con gravedad y rasgos de afectividad negativa y desapego (códigos por comprobar)"
+  ],
+  "investigacion": "investigacion_avanzada_2026-12-05; DSM-5-TR_y_CIE-11_no_verificados_en_texto_oficial; Bamelis_2014_Balje_2024_y_Wilberg_2023_leidos_en_texto_completo_o_parcial_el_resto_en_resumen_o_fuente_secundaria; Cochrane_ISRCTN_AEMPS_NICE_y_retractaciones_no_consultados",
+  "alcance": "patron_evitativo_generalizado_y_duradero_en_adultos; se_distingue_del_protocolo_de_ansiedad_social",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar"
+  },
+  "evidencia_global": "baja_pocos_ensayos_pequenos_o_de_muestras_mixtas_sin_guia_especifica_ningun_tratamiento_probado_para_el_trastorno_puro",
+  "evidencia_por_poblacion": {
+    "trastornos_de_personalidad_mayoria_grupo_C_frente_a_tratamiento_habitual": "Bamelis_2014_n323_terapia_de_esquemas_individual_40_mas_10_recuperacion_a_3_anos_81.4_IC_67.4_90.2_frente_a_51.8_por_ciento; sin_diferencias_en_autoinforme; un_tercio_de_entrevistas_imputadas; tratamiento_habitual_con_menos_sesiones; abandono_26_por_ciento; en_torno_a_la_mitad_con_este_trastorno_segun_cita_secundaria",
+    "este_trastorno_frente_a_lista_de_espera_y_dinamica_breve": "Emmelkamp_2006_n62_TCC_20_sesiones_superior_a_ambas",
+    "este_trastorno_en_grupo_frente_a_lista_de_espera": "Alden_1989_n76_exposicion_graduada_10_semanas_mejoria_sin_niveles_normativos_las_habilidades_sociales_no_anadieron",
+    "ansiedad_social_con_este_trastorno_en_grupo": "Balje_2024_n154_30_sesiones_esquemas_y_TCC_sin_diferencias_no_termino_62_y_35_por_ciento",
+    "programas_combinados_individual_y_grupo_sin_control": "Wilberg_2023_n28_y_Simonsen_2022_n30_efectos_grandes",
+    "serie": "Wan-Vermeer_2024_n12_terapia_de_esquemas_experiencial_25_sesiones",
+    "duracion": "Emmelkamp_2025_sin_pruebas_de_que_lo_largo_supere_a_lo_breve",
+    "no_trasladar_cifras_entre_poblaciones": true
+  },
+  "guias": "ninguna_especifica_localizada",
+  "lenguaje_con_el_paciente": {
+    "etiqueta_diagnostica": "no_se_usa_salvo_que_la_pida",
+    "terminos": [
+      "miedo_al_rechazo",
+      "evitar"
+    ],
+    "honestidad": "a_muchas_personas_les_ayuda_de_forma_clara_el_resultado_varia_mucho_la_vida_de_fuera_cambia_mas_despacio_que_los_sintomas_alrededor_de_un_ano_hay_que_exponerse_de_verdad_es_normal_tener_ganas_de_dejarlo",
+    "no_prometer": [
+      "resultado"
+    ],
+    "no_dar_por_hecho_un_pasado": true,
+    "lenguaje_de_partes": "opcional_para_formular_no_validado_nunca_sustituye_a_la_exposicion"
+  },
+  "diferencia_con_ansiedad_social": {
+    "usar_ansiedad_social_si": [
+      "no_cumple_criterios_de_este_trastorno",
+      "afectacion_de_la_personalidad_leve"
+    ],
+    "usar_este_si": [
+      "imagen_de_inferioridad_global",
+      "evita_intimidad_y_emociones",
+      "vida_muy_limitada",
+      "fracaso_o_abandono_de_terapia_estandar_de_ansiedad_social",
+      "ansiedad_social_y_este_trastorno_a_la_vez"
+    ]
+  },
+  "asignacion": {
+    "decide": "clinico",
+    "por": "presentacion_y_encaje",
+    "estado_diagnostico": {
+      "sistema": [
+        "DSM-5-TR",
+        "CIE-11"
+      ],
+      "estado": [
+        "confirmado",
+        "provisional",
+        "por_debajo_del_umbral"
+      ],
+      "registrar": [
+        "quien_y_cuando",
+        "entrevista_estructurada_o_clinica",
+        "diagnosticos_descartados",
+        "animo",
+        "consumo",
+        "riesgo"
+      ],
+      "provisional_si": [
+        "una_sola_sesion",
+        "episodio_depresivo_grave"
+      ]
+    },
+    "miedo_a_situaciones_concretas_con_vida_conservada": "protocolo_11_ansiedad_social",
+    "no_desea_relaciones": "no_es_este_trastorno",
+    "dificultades_sociales_desde_la_primera_infancia_intereses_restringidos_sensibilidad_sensorial": "evaluacion_especializada_de_espectro_autista",
+    "inestabilidad_autolesiones_miedo_al_abandono": "protocolo_de_trastorno_limite",
+    "depresion_grave": "protocolo_de_depresion_y_psiquiatria_primero_o_a_la_vez",
+    "evitacion_centrada_en_un_defecto_fisico": "protocolo_20_dismorfico",
+    "criterios_de_TEPT": "protocolo_09_antes_o_a_la_vez",
+    "ideas_raras_o_experiencias_perceptivas_extranas": "valoracion_psiquiatrica",
+    "criterios_fuente": "resumen_propio_valorados_en_entrevista"
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": [
+      "estado_diagnostico",
+      "linea_larga_o_breve",
+      "objetivos_de_vida",
+      "plan_contra_el_abandono",
+      "tecnicas_complementarias_usadas_y_declaradas",
+      "modulos_activos",
+      "efectos_no_deseados"
+    ],
+    "excepcion_seguridad": true
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "parar_cualquier_ejercicio": true,
+    "sesion_de_cierre": "se_ofrece_puede_rechazarla",
+    "puerta_abierta": true
+  },
+  "consentimiento_informado": {
+    "por_escrito": true,
+    "contenido": [
+      "que_se_propone_cuanto_dura_y_que_respaldo_tiene_pequeno_y_no_especifico",
+      "alternativas_protocolo_de_ansiedad_social_grupo_medicacion_por_via_medica_no_tratar",
+      "habra_que_exponerse_y_puede_resultar_incomodo",
+      "que_tecnicas_son_complementarias_y_no_estan_probadas",
+      "como_se_contactara_si_falta",
+      "que_recoge_el_registro_y_que_nadie_vigila_en_tiempo_real",
+      "limites_de_la_confidencialidad",
+      "derecho_a_parar"
+    ]
+  },
+  "encuadre": {
+    "plan_contra_el_abandono": {
+      "dato": "en_los_ensayos_abandono_entre_14_y_62_por_ciento_segun_formato_motivo_mas_repetido_miedo_al_tratamiento",
+      "se_habla_el_primer_dia": true,
+      "como_avisar": "un_mensaje_basta_sin_explicaciones",
+      "tras_una_falta": "contacto_segun_lo_acordado",
+      "pedir_opinion_sobre_la_sesion": "a_menudo_y_agradecer_la_critica"
+    },
+    "dependencia": {
+      "duracion_prevista": "alrededor_de_un_ano_con_refuerzo",
+      "revisiones_con_fecha": [
+        10,
+        20,
+        40
+      ],
+      "contacto_entre_sesiones": "limites_claros_y_explicados",
+      "final": "se_prepara_desde_la_mitad_espaciando"
+    },
+    "terapia_de_esquemas": "se_toma_el_formato_y_los_componentes_no_se_presenta_como_certificada_sin_formacion_especifica"
+  },
+  "seguridad": {
+    "tres_salidas": {
+      "1": "urgencia_112_urgencias_o_mismo_dia",
+      "2": "valoracion_medica_o_derivacion_antes_de_seguir",
+      "3": "intensificacion_psicologica_si_el_encaje_sigue_siendo_este",
+      "gravedad_clinica_manda_sobre_listas": true
+    },
+    "riesgo_suicida": {
+      "pregunta_directa": [
+        "inicio",
+        "cada_revision",
+        "cuando_el_animo_empeore",
+        "tras_un_reves_rechazo_perdida_o_exposicion_fallida",
+        "seguimientos"
+      ],
+      "dato": "en_los_estudios_consultados_sin_asociacion_propia_con_intentos_el_riesgo_va_con_depresion_desesperanza_y_aislamiento_certeza_baja",
+      "no_sirve_para_tranquilizar_en_un_caso": true,
+      "ideacion_sin_plan": "se_sigue_con_plan_de_seguridad_escrito",
+      "plan_o_intencion": "atencion_mismo_dia_y_la_exposicion_se_aplaza",
+      "phq-9": "en_sesion_siempre_que_se_pueda_item_9_positivo_lleva_a_pregunta_directa_negativo_no_descarta",
+      "autolesiones": "preguntar_de_forma_directa_tienden_a_callar_lo_que_averguenza"
+    },
+    "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_del_protocolo_de_trastorno_limite",
+    "exposicion": "graduada_con_el_paciente_prediccion_escrita_revision_de_lo_ocurrido_y_de_la_verguenza; mal_dosificada_puede_confirmar_la_idea_de_inferioridad_y_precipitar_el_abandono; sin_datos_localizados_de_empeoramiento",
+    "alcohol_y_tranquilizantes": "AUDIT_al_inicio; usarlos_para_exponerse_mantiene_el_problema; no_dejar_de_golpe_coordinar_con_el_medico",
+    "senales_de_otro_nivel": {
+      "lista": [
+        "ideacion_con_plan_intento_reciente_o_autolesiones",
+        "depresion_grave_o_con_sintomas_psicoticos",
+        "dependencia_de_alcohol_o_tranquilizantes",
+        "trastorno_alimentario_con_riesgo_fisico",
+        "sospecha_de_psicosis_o_de_espectro_autista_sin_evaluar",
+        "aislamiento_casi_total_con_abandono_del_cuidado_personal",
+        "ningun_avance_tras_unas_20_sesiones_bien_hechas"
+      ],
+      "fuente": "consenso_clinico"
+    },
+    "medicacion": "sin_farmaco_con_indicacion; se_extrapola_de_ansiedad_social; la_decide_el_medico; anotar_al_inicio_y_pedir_que_se_comuniquen_los_cambios",
+    "no_es_este_protocolo": [
+      "riesgo_suicida_no_manejable_en_consulta",
+      "dependencia_de_sustancias",
+      "depresion_grave_sin_tratar",
+      "psicosis",
+      "necesidad_de_programa_intensivo",
+      "menores"
+    ],
+    "efectos_no_deseados_a_vigilar": [
+      "mas_verguenza_o_animo_peor_tras_una_exposicion",
+      "sentirse_criticado_por_el_terapeuta_y_callarlo",
+      "complacer_en_sesion",
+      "apoyarse_cada_vez_mas_en_la_terapia",
+      "malestar_intenso_tras_la_reescritura_en_imaginacion"
+    ],
+    "efectos_no_deseados_registro": [
+      "fecha",
+      "hecho",
+      "relacion_posible_o_desconocida",
+      "que_se_hizo",
+      "como_siguio"
+    ],
+    "efectos_no_deseados_evidencia": "los_ensayos_casi_no_recogen_danos",
+    "alertas_asistenciales": {
+      "tiempo_real": false,
+      "aviso_app": "informacion_para_el_paciente_no_vigilancia"
+    },
+    "planes_no_limitan_atencion_urgente": true
+  },
+  "nucleo": {
+    "tratamiento": "terapia_individual_de_un_ano_con_exposicion_y_experimentos_como_eje_formato_de_Bamelis_40_mas_10",
+    "componentes": [
+      "exposicion_graduada_y_experimentos_conductuales_desde_las_primeras_semanas",
+      "revisar_la_imagen_de_uno_mismo_como_inferior_o_defectuoso",
+      "verguenza_y_voz_critica",
+      "reescritura_en_imaginacion_de_recuerdos_de_humillacion_o_rechazo",
+      "intimidad_y_apertura_personal",
+      "relacion_terapeutica_trabajada_de_forma_explicita"
+    ],
+    "habilidades_sociales": "se_practican_al_exponerse_no_como_entrenamiento_aparte",
+    "reescritura_en_imaginacion": "con_preparacion_el_paciente_al_mando_tiempo_al_final_con_criterios_de_TEPT_ese_protocolo",
+    "version_breve": {
+      "sesiones": [
+        20,
+        25
+      ],
+      "para": "afectacion_leve_o_centrada_en_ansiedad_social",
+      "apoyo": "Emmelkamp_2006_y_Wan-Vermeer_2024",
+      "si_en_la_revision_de_la_sesion_20_hace_falta_mas": "pasar_a_la_linea_larga"
+    },
+    "es": "diseno_operativo_no_manual_validado"
+  },
+  "no_se_ofrecen": {
+    "habilidades_sociales_como_tratamiento_aparte": "no_anadieron_a_la_exposicion",
+    "terapia_de_grupo": "con_respaldo_no_se_ofrece_con_un_solo_terapeuta_se_informa",
+    "alargar_sin_fecha_ni_revisiones": "no",
+    "presentar_como_probadas_tecnicas_que_no_lo_estan": "no",
+    "dar_por_hecho_trauma_o_rechazo_infantil": "no",
+    "recomendar_farmacos": "no",
+    "internet": "ninguno_localizado",
+    "terapia_dinamica_breve": "no_supero_a_la_lista_de_espera_en_este_trastorno",
+    "terapia_focalizada_en_la_transferencia": "sin_estudios_no_se_usa",
+    "terapia_metacognitiva_interpersonal_y_mentalizacion": "sin_control_no_se_ofrece_se_informa"
+  },
+  "dosis": {
+    "tipo": "horizonte",
+    "sesiones": [
+      40,
+      40
+    ],
+    "refuerzo_mensual_hasta": 10,
+    "mas_evaluacion": [
+      3,
+      4
+    ],
+    "minutos": 50,
+    "cadencia": "semanal_y_refuerzo_mensual",
+    "nota": "formato_de_Bamelis; sin_estudios_de_dosis_en_este_trastorno; duracion_fijada_de_antemano_y_revisada; rangos_no_son_cuotas_ni_se_suman",
+    "fases_orientativas_no_cuotas": {
+      "fase_0": [
+        3,
+        4
+      ],
+      "fase_1": [
+        5,
+        6
+      ],
+      "fase_2": [
+        15,
+        18
+      ],
+      "fase_3": [
+        10,
+        14
+      ],
+      "fase_4": [
+        2,
+        4
+      ]
+    },
+    "revision": {
+      "cada_sesion": [
+        "registro_semanal",
+        "pasos_dados",
+        "tolerabilidad",
+        "como_va_la_relacion"
+      ],
+      "estructurada": "sesiones_10_20_y_40_al_final_y_en_seguimientos",
+      "antes_si": [
+        "sin_beneficio",
+        "empeora",
+        "lo_pide",
+        "otra_prioridad"
+      ],
+      "espera_minima": false,
+      "pregunta_por_el_suicidio": "en_cada_revision_y_si_el_animo_empeora",
+      "segunda_revision_sin_cambio": "derivar_espaciar_o_cerrar_con_seguimiento",
+      "sin_avance_tras_20_sesiones_bien_hechas": "senal_para_replantear"
+    },
+    "controles_meses": [
+      3,
+      6,
+      12
+    ],
+    "controles_evidencia": "decision_asistencial",
+    "modulos": "anaden_sesiones_acordarlo",
+    "progresion": "por_objetivos"
+  },
+  "farmaco": {
+    "decide": "medico",
+    "psicologo": "informa_no_recomienda_ni_desaconseja",
+    "indicacion": "ninguna_para_este_trastorno_AEMPS_no_comprobada",
+    "extrapolacion": "de_ansiedad_social",
+    "tranquilizantes": "pueden_crear_dependencia_y_mantener_la_evitacion_se_comenta_con_el_medico"
+  },
+  "instrumentos": {
+    "precedencia": {
+      "mandan": "revisiones_de_este_protocolo",
+      "clasificacion_automatica": false,
+      "cambio_fiable": false,
+      "remision_por_puntuacion": false,
+      "escalada_por_puntuacion": false
+    },
+    "principal": [
+      "registro_semanal_propio",
+      "objetivos_de_vida_acordados"
+    ],
+    "registro_semanal_propio": {
+      "ventana": "ultimos_7_dias_con_fecha",
+      "campos": [
+        "situaciones_afrontadas",
+        "situaciones_evitadas",
+        "contactos_iniciados",
+        "experimentos_con_prediccion_y_resultado",
+        "verguenza_mas_alta_0_10",
+        "autocritica_0_10",
+        "un_paso_hacia_cada_objetivo_de_vida",
+        "bebio_o_tomo_algo_para_afrontar",
+        "lo_que_no_se_atrevio_a_decir_en_sesion"
+      ],
+      "linea_base": "ultimo_mes_de_memoria_y_dos_semanas_registradas",
+      "pasos_dados": "cuentan_aunque_salgan_mal",
+      "es_test": false
+    },
+    "ausente_no_es_cero": true,
+    "no_registrar": "puede_ser_evitacion_se_nombra_con_tacto",
+    "sintomas_generales": {
+      "phq-9": "inicio_y_revisiones_en_sesion",
+      "gad-7": "inicio_y_revisiones",
+      "pid-5-bf": "inicio_y_final_APA_libre_para_uso_clinico_con_los_propios_pacientes_en_apps_con_permiso",
+      "audit": "inicio_licencia_pendiente_de_confirmar_para_Trazo"
+    },
+    "no_usar": {
+      "LPFS-BF_2.0": "De_Viersprong_papel_gratis_solo_si_no_se_cobra_al_paciente_electronica_con_permiso",
+      "SPIN_y_LSAS": "derechos_de_autor_fuera_de_Trazo",
+      "YSQ_SMI_escalas_de_verguenza_IIP": "licencia_o_version_espanola_sin_verificar"
+    },
+    "criterios_diagnosticos": "en_entrevista",
+    "no_redactar_ni_traducir_items": true,
+    "cobertura": {
+      "ventanas_equivalentes": "del_mismo_tamano_que_la_linea_base_disponible",
+      "semana_sin_registro": "sin_dato",
+      "minimo_para_tendencia": "mitad_de_las_semanas_convencion_local"
+    }
+  },
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_suicida_y_autolesion",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "senales_de_otro_nivel_de_atencion",
+      "accion": "puerta_seguridad_M-MED"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "evitar_situaciones_con_gente",
+      "accion": "nucleo_fase_2"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "miedo_a_la_critica_y_al_rechazo",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "sentirse_inferior_o_poco_interesante",
+      "accion": "nucleo_fase_2"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "verguenza_intensa",
+      "accion": "nucleo_fase_2"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "no_empezar_conversaciones_ni_proponer_planes",
+      "accion": "fase_1_y_2"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "dureza_con_uno_mismo",
+      "accion": "fase_2"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "no_mostrar_lo_que_se_siente_o_se_piensa",
+      "accion": "fase_3"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "rehuir_la_intimidad",
+      "accion": "fase_3_M-INT"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "dejar_pasar_oportunidades_de_trabajo_o_estudio",
+      "accion": "M-OCU"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "soledad",
+      "accion": "fase_3"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "dar_vueltas_a_lo_que_se_dijo",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "animo_bajo",
+      "accion": "M-DEP_si_episodio"
+    }
+  ],
+  "sintomas_probables_nota": "las_dos_entradas_de_prioridad_0_son_de_seguridad_y_no_figuran_en_la_lista_del_paciente",
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_y_encuadre",
+      "sesiones_estimadas": [
+        3,
+        4
+      ],
+      "contenido": [
+        "entrevista_sin_prisa",
+        "diagnostico_y_diferencial",
+        "riesgo_autolesiones_consumo_medicacion",
+        "consentimiento_escrito",
+        "plan_contra_el_abandono",
+        "objetivos_de_vida",
+        "registro_semanal_PHQ-9_GAD-7_PID-5-BF",
+        "decidir_linea_larga_breve_o_ansiedad_social"
+      ],
+      "progresion": "encaje_decidido_consentimiento_firmado_objetivos_acordados_forma_de_avisar_pactada"
+    },
+    {
+      "n": 1,
+      "nombre": "entender_y_empezar_a_moverse",
+      "sesiones_estimadas": [
+        5,
+        6
+      ],
+      "contenido": [
+        "formulacion_compartida",
+        "formas_de_evitar_tambien_las_finas",
+        "primeros_experimentos_pequenos",
+        "la_relacion_en_la_sesion"
+      ],
+      "progresion": "reconoce_su_manera_de_evitar_y_ha_hecho_algun_experimento"
+    },
+    {
+      "n": 2,
+      "nombre": "exponerse_y_revisar_la_imagen_de_uno_mismo",
+      "sesiones_estimadas": [
+        15,
+        18
+      ],
+      "contenido": [
+        "exposicion_graduada_y_experimentos",
+        "idea_de_ser_inferior_o_defectuoso",
+        "verguenza",
+        "voz_critica",
+        "reescritura_en_imaginacion",
+        "revision_tras_cada_exposicion_dificil"
+      ],
+      "progresion": "afronta_de_forma_habitual_lo_que_evitaba_y_la_inferioridad_ya_no_es_la_unica_explicacion"
+    },
+    {
+      "n": 3,
+      "nombre": "intimidad_y_vida",
+      "sesiones_estimadas": [
+        10,
+        14
+      ],
+      "contenido": [
+        "abrirse",
+        "amistades_y_pareja",
+        "trabajo_o_estudios",
+        "decisiones_aplazadas",
+        "autonomia"
+      ],
+      "progresion": "cambios_sostenidos_en_al_menos_un_objetivo_de_vida"
+    },
+    {
+      "n": 4,
+      "nombre": "cerrar",
+      "sesiones_estimadas": [
+        2,
+        4
+      ],
+      "contenido": [
+        "resumen_escrito",
+        "final_hablado_con_tiempo",
+        "refuerzo_mensual_hasta_diez"
+      ],
+      "progresion": "plan_escrito"
+    }
+  ],
+  "checkpoints": {
+    "cada_sesion": [
+      "registro_semanal",
+      "pasos_dados",
+      "tolerabilidad",
+      "como_va_la_relacion"
+    ],
+    "cuando": [
+      "sesion_10",
+      "sesion_20",
+      "sesion_40",
+      "final",
+      "seguimientos",
+      "antes_si_hace_falta"
+    ],
+    "dimensiones": [
+      "lo_que_hace_afrontar_frente_a_evitar",
+      "vida_de_fuera_objetivos",
+      "como_se_trata_verguenza_y_autocritica",
+      "animo_y_seguridad"
+    ],
+    "formulas_automaticas": false
+  },
+  "rutas_por_presentacion": {
+    "base": "juicio_clinico",
+    "con_ansiedad_social_marcada": "nucleo_con_mas_peso_de_la_exposicion_al_principio_grupo_si_lo_hay",
+    "con_animo_bajo_persistente": "M-DEP_y_coordinacion_medica_antes_o_a_la_vez_riesgo_en_cada_sesion",
+    "aislamiento_casi_total_sin_trabajo_ni_estudios": "M-OCU_desde_el_inicio_pasos_muy_pequenos_valorar_recurso_mas_intensivo",
+    "muy_dependiente_de_su_familia": "M-FAM_con_permiso",
+    "con_rasgos_dependientes": "limites_claros_en_el_contacto_y_preparar_el_final_desde_pronto",
+    "con_rasgos_de_espectro_autista": "evaluacion_especializada_exposicion_adaptada",
+    "con_acoso_escolar_u_otro_trauma": "reescritura_en_imaginacion_protocolo_TEPT_si_cumple_criterios",
+    "con_consumo_de_alcohol": "AUDIT_M-OH_con_dependencia_derivar",
+    "quiere_pareja_y_nunca_la_ha_tenido": "M-INT",
+    "se_aleja_cuando_la_terapia_se_vuelve_cercana": "anticiparlo_hablar_de_la_relacion_sesion_de_cierre_si_decide_irse"
+  },
+  "regla_inicio_modulos": {
+    "desde_inicio_sin_revision": [
+      "M-MED"
+    ],
+    "resto": "cuando_aparece_su_indicacion",
+    "al_activar_anotar": [
+      "diana_distinta_del_nucleo",
+      "componente_elegido",
+      "tiempo",
+      "revision",
+      "salida"
+    ],
+    "retirada": "diana_mejorada_sin_avance_en_su_primera_revision_o_solo_repite_el_nucleo",
+    "no_importar_protocolo_entero": true
+  },
+  "max_modulos_activos": {
+    "n": 2,
+    "no_cuentan_ni_esperan": [
+      "M-MED"
+    ]
+  },
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "depresion_que_no_cede_consumo_o_tranquilizantes_valorar_medicacion_senales_de_psiquiatria",
+      "procedimiento": "carta_al_medico_quien_decide_que_aviso_de_cambios_de_medicacion",
+      "respaldo": "coordinacion"
+    },
+    {
+      "id": "M-DEP",
+      "indicacion": "episodio_depresivo_que_limita_o_es_prioritario",
+      "procedimiento": "activacion_conductual_psiquiatria_si_grave_riesgo_en_cada_sesion",
+      "respaldo": "indirecto"
+    },
+    {
+      "id": "M-OCU",
+      "indicacion": "sin_trabajo_ni_estudios_o_muy_por_debajo_de_lo_que_quiere_por_evitacion",
+      "procedimiento": "pasos_graduados_informarse_curso_entrevista_de_prueba_primer_empleo_o_voluntariado_recursos_de_insercion",
+      "respaldo": "sin_ensayos"
+    },
+    {
+      "id": "M-INT",
+      "indicacion": "quiere_amistades_o_pareja_y_lo_evita",
+      "procedimiento": "abrirse_de_menos_a_mas_iniciar_y_mantener_el_contacto_citas_como_experimentos_verguenza_con_el_cuerpo_y_la_sexualidad_si_la_trae",
+      "respaldo": "Alden_1989_anadir_habilidades_de_intimidad_no_aporto_diferencias"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "vive_muy_protegido_o_la_familia_hace_por_el_lo_que_evita_y_el_lo_quiere_cambiar",
+      "procedimiento": "una_o_dos_sesiones_con_permiso_como_ayudar_sin_sustituirle_plan_de_autonomia_por_pasos",
+      "respaldo": "sin_ensayos"
+    },
+    {
+      "id": "M-OH",
+      "indicacion": "bebe_o_toma_algo_para_afrontar_situaciones",
+      "procedimiento": "registro_junto_a_las_exposiciones_exponerse_sin_esa_ayuda_de_forma_gradual_coordinacion_medica_con_dependencia_derivar",
+      "respaldo": "indirecto"
+    }
+  ],
+  "derivaciones": {
+    "TEPT": "protocolo_09",
+    "depresion_grave": "protocolo_de_depresion_y_psiquiatria",
+    "trastorno_limite": "protocolo_04",
+    "dismorfico": "protocolo_20",
+    "espectro_autista": "evaluacion_especializada",
+    "programa_intensivo": "salud_mental_publica_sin_programa_especifico_localizado_en_Murcia"
+  },
+  "workflow": {
+    "archivo": "pendiente_tras_la_revision",
+    "version": null
+  },
+  "lenguaje_formulacion": {
+    "IFS_y_lenguaje_de_partes": "opcional_para_formular_por_su_parecido_con_el_trabajo_con_modos_sin_ensayos_en_este_trastorno_nunca_sustituye_a_la_exposicion",
+    "autocompasion": "apoyo_para_verguenza_y_voz_critica_solo_casos",
+    "EMDR": "solo_recuerdos_traumaticos_con_criterios_de_TEPT_por_ese_protocolo",
+    "ACT_EFT_somatico_mindfulness": "apoyo_declarandolo_sin_ensayos_localizados",
+    "TFP": "no_se_usa"
+  },
+  "progreso": {
+    "dimensiones": [
+      "conducta",
+      "vida_de_fuera",
+      "trato_consigo_mismo",
+      "animo_y_seguridad"
+    ],
+    "conducta_mide": [
+      "situaciones_afrontadas",
+      "situaciones_evitadas",
+      "contactos_iniciados",
+      "experimentos"
+    ],
+    "funcionalidad_mide": [
+      "objetivos_de_vida"
+    ],
+    "trato_mide": [
+      "verguenza",
+      "autocritica"
+    ],
+    "sintomas_mide": [
+      "phq-9",
+      "gad-7",
+      "pid-5-bf"
+    ]
+  },
+  "criterios": {
+    "tipo": "convenciones_locales",
+    "cortes_numericos_que_decidan": false,
+    "avanza": "afronta_mas_y_evita_menos_de_forma_sostenida_y_hay_algun_paso_real_en_sus_objetivos_de_vida",
+    "resultado_mixto": true,
+    "encontrarse_mejor_sin_cambio_fuera": "no_basta",
+    "sin_cambio_en_la_sesion_10_o_20": "revision_estructurada",
+    "empeora": "puerta_de_seguridad",
+    "alta": "afronta_por_su_cuenta_cambios_sostenidos_en_al_menos_un_objetivo_se_trata_con_menos_dureza_sin_senales_abiertas_plan_escrito_no_exige_perder_el_diagnostico"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "diagnostico_y_encaje",
+      "la_relacion",
+      "exposicion",
+      "objetivos",
+      "lo_que_lo_frena_fuera_y_su_modulo",
+      "formato_grupo_o_programa_intensivo",
+      "coordinacion_con_el_medico"
+    ],
+    "tras_la_segunda": "derivar_espaciar_o_cerrar_con_seguimiento"
+  },
+  "reentrada": {
+    "condicion": "vuelve_a_encerrarse_mas_de_un_mes_o_tras_un_reves_importante",
+    "refuerzo_sesiones": [
+      2,
+      4
+    ],
+    "cuadro_distinto": "puerta_de_seguridad",
+    "tipo": "convencion_local"
+  },
+  "coordinacion": {
+    "medico_o_psiquiatria": "depresion_consumo_tranquilizantes_medicacion",
+    "espectro_autista": "evaluacion_especializada",
+    "salud_mental_publica": "riesgo_o_programa_intensivo_sin_programa_especifico_localizado",
+    "recursos_de_formacion_empleo_y_ocio": "para_objetivos_de_vida",
+    "formacion_del_terapeuta": "oferta_acreditada_de_terapia_de_esquemas_en_Espana_no_verificada",
+    "consentimiento": "escrito_salvo_riesgo_vital_o_deberes_legales"
+  },
+  "pendiente": [
+    "cotejar_DSM-5-TR_y_CIE-11",
+    "pedir_permiso_a_De_Viersprong_para_la_LPFS-BF_2.0",
+    "verificar_formacion_acreditada_de_terapia_de_esquemas_en_Espana",
+    "leer_completos_Emmelkamp_2006_Alden_1989_y_Strauss_2006",
+    "localizar_grupos_o_programas_en_Murcia",
+    "comprobar_AEMPS",
+    "consultar_registros_de_ensayos_y_retractaciones",
+    "workflow_y_manual_tras_la_revision"
+  ],
+  "auditoria": "pendiente_inicial"
+}
