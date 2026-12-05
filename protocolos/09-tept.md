@@ -261,6 +261,8 @@ M-RA y M-VT son maniobras transversales breves y no cuentan. El lenguaje de part
 
 **Nota de dependencia (5 de diciembre de 2026, desde el protocolo 27 de amnesia disociativa; no reabre este protocolo).** Cuando el recuerdo que se va a procesar ha vuelto hace poco tras una laguna y no está corroborado: (1) se revisa antes el diagnóstico (si la laguna se limitaba al trauma, es un TEPT y se trata aquí); (2) se anota cómo volvió (sin clave, tras una clave o tras información de otra persona) y se deja un relato literal y fechado antes de la primera sesión de procesamiento; (3) no se usan técnicas que aporten contenido ni que busquen recuerdos anteriores, y en EMDR se trabaja solo con dianas que el paciente recuerda; (4) no se confirma ni se desmiente el hecho; y (5) el consentimiento incluye la maleabilidad de la memoria y las posibles repercusiones legales.
 
+**Nota de dependencia (5 de diciembre de 2026, desde el protocolo 28 de pesadillas; no reabre este protocolo).** Frontera entre M-PES y el protocolo de pesadillas: mientras dura el núcleo de TEPT se usa M-PES; si las pesadillas persisten al terminar, o son el problema principal con el TEPT estable, se pasa al protocolo 28; nunca los dos a la vez. Los umbrales de M-PES (más de una noche por semana para activar, menos de una para salir) se leen como orientativos: la indicación es que las pesadillas sigan pesando a mitad del núcleo, según el paciente y el clínico. Dato útil para decidir el paso: tras tratar el TEPT en militares, en torno a la mitad seguía con pesadillas, y el 13 % entre quienes ya no tenían TEPT (Pruiksma 2016, leído en resumen).
+
 ## Fuera del protocolo de TEPT
 
 - **Técnicas de IFS como tratamiento:** solo un piloto sin grupo control (n = 17). Queda el lenguaje de formulación.

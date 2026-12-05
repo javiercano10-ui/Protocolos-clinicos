@@ -70,7 +70,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Insomnio | ISI (o diario de sueño propio) | © Charles M. Morin, distribuido por Mapi Research Trust; gratuidad, tarifa y versión española autorizada sin verificar; confirmar permiso para papel y para digital por separado | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
 | Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
-| Pesadillas | Hoja semanal propia (noches con pesadilla, número, malestar, día siguiente, calidad del sueño, práctica); PHQ-9 y GAD-7 de apoyo. El Nightmare Disorder Index no se usa hasta verificar su licencia | Propia; PHQ libres | Protocolo 28: versión en español del NDI validada en Perú, no en España; sin criterios consensuados de respuesta | Sí | Hoja semanal sí |
+| Pesadillas | Hoja semanal propia (noches con pesadilla, número, malestar, día siguiente, calidad del sueño, práctica); PHQ-9 y GAD-7 de apoyo. El Nightmare Disorder Index no se usa hasta verificar su licencia | Propia; PHQ libres | Protocolo 28 v1.1: versión en español del NDI validada en Perú, no en España; sin criterios consensuados de respuesta | Sí | Hoja semanal sí |
 | Explosivo intermitente | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Evitativo | PID-5 (rasgos) + medida APA de ansiedad social | Hueco específico | Verificar | — | — |
 | Dependiente | PID-5 (rasgos) | Hueco específico | Verificar | — | — |
@@ -417,7 +417,7 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| Hoja semanal propia | Medida principal. Últimos siete días con fecha: noches con pesadilla (0–7), número de pesadillas, malestar medio y afectación del día siguiente (0–10), calidad del sueño (0–10), días de práctica. Línea base de una o dos semanas. Una semana sin apunte es «sin dato». En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
+| Hoja semanal propia | Medida principal. Últimos siete días con fecha: noches con pesadilla (0–7), número de pesadillas, malestar medio y afectación del día siguiente (0–10), calidad del sueño (0–10), días de práctica. Línea base: la semana anterior de memoria y una semana registrada. Una semana sin apunte es «sin dato». En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
 | PHQ-9 y GAD-7 | Inicio y final; no determinan la evolución del cuadro | Libres | Global |
 | PCL-5 | Solo con sospecha de TEPT o con M-TEPT, según el protocolo de TEPT | Dominio público (VA) | Global |
 | Nightmare Disorder Index | 5 ítems, último mes. Versión en español validada en Perú (2025), no en España | Sin verificar | Pendiente; no se usa |
@@ -431,7 +431,7 @@ Ocho protocolos no tienen un instrumento libre específico. En todos se puede tr
 | --- | --- |
 | Dismórfico corporal | Entrevista clínica + registro propio de comprobaciones (espejo, comparación) y tiempo dedicado al día |
 | Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios; mandan los checkpoints de su protocolo (25) |
-| Pesadillas | Diario propio de pesadillas (frecuencia, intensidad 0-10, despertares) |
+| Pesadillas | Hoja semanal propia del protocolo 28 (noches con pesadilla, número, malestar, día siguiente, calidad del sueño, práctica); mandan sus revisiones |
 | Insomnio | Diario de sueño propio (latencia, despertares, eficiencia). ISI solo si se pide acceso a Mapi |
 | Explosivo intermitente | Registro propio de episodios (disparador, intensidad, conducta, consecuencia) |
 | Evitativo, dependiente y obsesivo-compulsivo de la personalidad | PID-5 para rasgos + entrevista; seguimiento con objetivos individuales medibles |
@@ -449,11 +449,11 @@ Cómo se construye cada lista:
 3. La parte de presencia y diagnóstico la rellena el clínico en sesión. La intensidad y la frecuencia pueden ir por workflow.
 4. Medida de cambio: número de criterios cumplidos e intensidad media.
 
-Se aplica a dismórfico corporal, pesadillas, explosivo intermitente y los tres trastornos de personalidad sin escala libre. En insomnio se combina con el diario de sueño.
+Se aplica a dismórfico corporal, explosivo intermitente y los tres trastornos de personalidad sin escala libre. En insomnio se combina con el diario de sueño.
 
 La CIE-11 tiene licencia CC BY-ND 3.0 IGO: permite usarla pero no hacer adaptaciones. Aun así, la lista con palabras propias es la opción más limpia para la biblioteca común.
 
-Criterio de mejora para estas listas (convención propia, sin validar): deja de cumplirse el criterio diagnóstico (solo si se cumplía al empezar: un paciente puede seguir un protocolo sin cumplirlo si es donde mejor encaja), o la intensidad media baja un 30 % o más respecto a la línea base.
+Criterio de mejora para estas listas (convención propia, sin validar): deja de cumplirse el criterio diagnóstico (solo si se cumplía al empezar: un paciente puede seguir un protocolo sin cumplirlo si es donde mejor encaja), o la intensidad media baja un 30 % o más respecto a la línea base. En pesadillas no se aplica este criterio: mandan las revisiones del protocolo 28, sin porcentajes.
 
 ## Workflows al paciente
 

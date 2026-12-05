@@ -12,6 +12,7 @@ Encargo de Javier. Léelo junto con `CARGA-TRAZO-PASO-A-PASO.md`, que manda sobr
 | `455103e` | Protocolo nuevo: trastorno neurológico funcional (workflow 25); `D-SOM-05`, `A-SOM-SEM` y `A-SOM-PLAN` corregidos por la reevaluación #42 | `carga/25-trastorno-neurologico-funcional.sql` es nuevo; recargar también `24-sintomas-somaticos.sql` |
 | `fe5104f` | Protocolo nuevo: despersonalización / desrealización (workflow 26); etiquetas de los resúmenes de `A-TNF-CRI` y `A-TNF-SEM` corregidas por la reevaluación #44 | `carga/26-despersonalizacion-desrealizacion.sql` es nuevo; recargar también `25-trastorno-neurologico-funcional.sql` |
 | `9278119` | Protocolo nuevo: amnesia disociativa (workflow 27, «Plan de trabajo 27») | `carga/27-amnesia-disociativa.sql` es nuevo |
+| (5 dic) | Protocolo nuevo: pesadillas (workflow 28, «Plan de trabajo 28») | `carga/28-pesadillas.sql` es nuevo |
 | (5 dic) | **Nombres visibles sin diagnóstico:** cada workflow de protocolo pasa a llamarse «Plan de trabajo NN» y los tests de sesión «Plan de trabajo NN · <test> de la sesión» | **Todos** los `carga/NN-*.sql` se han regenerado; cada uno borra también el nombre antiguo («Protocolo · …»). Recargar todos los que estén cargados. Los pacientes que ya tienen asignado uno con el nombre antiguo lo siguen viendo así hasta reasignar: pregúntale a Javier |
 | `2d17348` | Motor común de las apps (`_motor/registro.html`) | **Todos** los `carga/NN-*.sql` y `dist/*.html` se han regenerado |
 | `2d17348` | Textos de piezas de insomnio, ansiedad por enfermedad y excoriación | `A-MOD-INS`, `D-INS-02`, `D-INS-04`, `D-MOD-INS`, `D-SAL-FAM`, `A-EXC-REG`, `A-EXC-SEM`, `A-EXC-NOCHE`, `D-EXC-01` |
@@ -31,9 +32,9 @@ Qué hace el motor nuevo: volver a pulsar una respuesta la quita; no guarda entr
    order by w.nombre;
    ```
    Enséñale la lista a Javier.
-2. **Si no hay ninguno cargado:** no hay nada que recargar. Sigue la carga normal de `CARGA-TRAZO-PASO-A-PASO.md`, que ya incluye del 22 al 27 (28 archivos, 33 workflows).
-3. **Si ya hay workflows cargados:** vuelve a ejecutar el SQL de cada protocolo que esté cargado, más `00-comunes.sql`, `22-excoriacion.sql`, `23-atracones.sql`, `24-sintomas-somaticos.sql`, `25-trastorno-neurologico-funcional.sql`, `26-despersonalizacion-desrealizacion.sql` y `27-amnesia-disociativa.sql`. Cada SQL es una transacción que borra los workflows con el mismo nombre y los crea de nuevo, así que se puede repetir sin duplicar. Usa una copia temporal fuera del repositorio con el correo sustituido, como dice el paso a paso.
-4. **Comprobar** con la consulta del punto 1: ningún workflow publicado (`publicado = false`), ningún paso vacío y, si se cargan todos, 33 workflows de la carga (27 «Plan de trabajo NN», 3 comunes y 3 tests de sesión).
+2. **Si no hay ninguno cargado:** no hay nada que recargar. Sigue la carga normal de `CARGA-TRAZO-PASO-A-PASO.md`, que ya incluye del 22 al 28 (29 archivos, 34 workflows).
+3. **Si ya hay workflows cargados:** vuelve a ejecutar el SQL de cada protocolo que esté cargado, más `00-comunes.sql`, `22-excoriacion.sql`, `23-atracones.sql`, `24-sintomas-somaticos.sql`, `25-trastorno-neurologico-funcional.sql`, `26-despersonalizacion-desrealizacion.sql`, `27-amnesia-disociativa.sql` y `28-pesadillas.sql`. Cada SQL es una transacción que borra los workflows con el mismo nombre y los crea de nuevo, así que se puede repetir sin duplicar. Usa una copia temporal fuera del repositorio con el correo sustituido, como dice el paso a paso.
+4. **Comprobar** con la consulta del punto 1: ningún workflow publicado (`publicado = false`), ningún paso vacío y, si se cargan todos, 34 workflows de la carga (28 «Plan de trabajo NN», 3 comunes y 3 tests de sesión).
 5. **Probar en el portal con un paciente ficticio:** abre «Registro de episodios» del protocolo de excoriación, guarda dos apuntes con la misma fecha y comprueba que queda uno; abre el diario de sueño y comprueba que bajo la eficiencia salen las fechas de las noches usadas.
 
 ## Avisos para Javier

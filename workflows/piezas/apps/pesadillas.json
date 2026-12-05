@@ -1,0 +1,203 @@
+{
+ "A-PES-SEM": {
+  "titulo": "Mi semana",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si te mueves mucho, golpeas, gritas o te caes de la cama dormido, o te has hecho daño tú o quien duerme contigo: **cuéntaselo a tu médico** y dímelo. Mientras tanto, despeja lo que haya junto a la cama.\n- Si roncas con pausas, te despiertas con ahogo o te duermes de día sin querer: **cuéntaselo a tu médico**.\n- Si tienes sueño de día: **no conduzcas ni hagas tareas peligrosas** hasta hablarlo con tu médico.\n- Si las pesadillas empezaron o empeoraron al empezar, cambiar o dejar un medicamento: **díselo a tu médico**. No cambies la medicación por tu cuenta.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones, y usa el mismo día de la semana como cierre. Si guardas dos veces con la misma fecha, se queda el último apunte. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero.\n- **Qué cuenta como pesadilla:** un sueño muy desagradable que recuerdas bien al despertar. Cuenta aunque no te despierte.\n- Si prefieres apuntar cada mañana en un papel y pasar aquí el resumen, también vale.\n- Si llevar la cuenta te hace dormir peor, dímelo y la simplificamos.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "noches",
+    "etiqueta": "Noches de esta semana en las que he tenido alguna pesadilla (0 a 7)",
+    "tipo": "numero",
+    "corta": "Noches con pesadilla",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "numero",
+    "etiqueta": "Número total de pesadillas de la semana",
+    "tipo": "numero",
+    "corta": "Pesadillas",
+    "min": 0,
+    "max": 70
+   },
+   {
+    "id": "malestar",
+    "etiqueta": "De media, cuánto malestar me han dejado (0 = nada, 10 = el máximo)",
+    "tipo": "escala",
+    "corta": "Malestar",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "dia",
+    "etiqueta": "Cuánto me han afectado al día siguiente (0 = nada, 10 = del todo)",
+    "tipo": "escala",
+    "corta": "Día siguiente",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "sueno",
+    "etiqueta": "Cómo he dormido esta semana (0 = muy mal, 10 = muy bien)",
+    "tipo": "escala",
+    "corta": "Calidad del sueño",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "practica",
+    "etiqueta": "Días que he ensayado mi versión nueva (0 a 7; en blanco si aún no hemos empezado)",
+    "tipo": "numero",
+    "corta": "Días de práctica",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "nuevo",
+    "etiqueta": "¿Ha aparecido algo nuevo al dormir (moverme o golpear dormido, pausas al respirar, despertar confuso) o un cambio de medicación?",
+    "tipo": "si_no",
+    "corta": "Algo nuevo",
+    "riesgo": {}
+   },
+   {
+    "id": "volante",
+    "etiqueta": "¿He tenido sueño mientras conducía o hacía algo peligroso?",
+    "tipo": "si_no",
+    "corta": "Sueño al volante o con riesgo",
+    "riesgo": {}
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Apuntes semanales (fechas de cierre distintas)"
+   },
+   {
+    "metrica": "noches_ultimo",
+    "etiqueta": "Noches con pesadilla en la última semana apuntada"
+   },
+   {
+    "metrica": "malestar_ultimo",
+    "etiqueta": "Malestar en la última semana apuntada"
+   }
+  ]
+ },
+ "A-PES-GUION": {
+  "titulo": "Mi sueño, con otro guion",
+  "subtitulo": "Una pesadilla cada vez.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Aquí escribes la versión nueva del sueño, la que vas a ensayar despierto.\n- **Elige una pesadilla que se repita y que no sea la peor.** Si reproduce tal cual algo que te pasó, empieza por otra.\n- **Escribe la original en dos o tres líneas,** lo justo para tenerla delante. No hace falta repasarla con detalle.\n- **Cámbiala como quieras:** el principio, el final, un personaje, el lugar o todo. No hace falta un final feliz; basta con que te resulte menos mala o con que tú tengas más mano en ella.\n- **Ensaya solo la versión nueva,** unos minutos al día, despierto. Mejor no justo antes de dormir si te activa.\n- Puedes parar cuando quieras. Si las imágenes se te quedan de día o el malestar sube y no baja, déjalo y lo vemos en sesión.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Fecha",
+    "tipo": "fecha"
+   },
+   {
+    "id": "original",
+    "etiqueta": "La pesadilla, en dos o tres líneas",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cambio",
+    "etiqueta": "Qué he decidido cambiar",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "nueva",
+    "etiqueta": "La versión nueva, contada en presente y con detalle (qué veo, qué oigo, qué hago)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "cuando",
+    "etiqueta": "Cuándo y dónde voy a ensayarla cada día",
+    "tipo": "texto"
+   },
+   {
+    "id": "tolerable",
+    "etiqueta": "Al imaginar la versión nueva, cuánto malestar noto (0 = nada, 10 = el máximo)",
+    "tipo": "escala",
+    "corta": "Malestar con la versión nueva",
+    "min": 0,
+    "max": 10
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Versiones escritas"
+   }
+  ]
+ },
+ "A-PES-PLAN": {
+  "titulo": "Mi plan para mantenerme",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Este es tu resumen para seguir bien y para reaccionar pronto si las pesadillas vuelven. Nos vemos a los tres y a los seis meses, y puedes pedir cita antes.\n- **Este plan nunca te impide pedir atención médica.** Si aparece algo nuevo al dormir, consulta con tu médico.",
+  "campos": [
+   {
+    "id": "pasos",
+    "etiqueta": "Los cuatro pasos, con mis palabras",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "me_sirve",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "mantener",
+    "etiqueta": "Lo que voy a seguir haciendo (horario, cómo vuelvo a dormirme tras un mal sueño)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "vuelven",
+    "etiqueta": "Si las pesadillas vuelven durante más de dos o tres semanas, haré…",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "medico",
+    "etiqueta": "Cuándo iré al médico (moverme o golpear dormido, pausas al respirar, sueño de día, un cambio de medicación)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "sesion",
+    "etiqueta": "Cuándo pediré una sesión sin esperar a la revisión",
+    "tipo": "texto_largo"
+   }
+  ]
+ }
+}

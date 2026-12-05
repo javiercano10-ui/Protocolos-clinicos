@@ -64,6 +64,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno neurológico funcional ([enlace](https://claude.ai/artifact/TDck13bJVK7zDTSh94xSrV); en el repositorio, `manuales/25-trastorno-neurologico-funcional.md`)
 - [x] Manual del protocolo de trastorno de despersonalización / desrealización ([enlace](https://claude.ai/artifact/CFPM43JxxHzPv9j5vmy1FK); en el repositorio, `manuales/26-despersonalizacion-desrealizacion.md`)
 - [x] Manual del protocolo de amnesia disociativa ([enlace](https://claude.ai/artifact/WohALn348TGshTnrmM763Z); en el repositorio, `manuales/27-amnesia-disociativa.md`)
+- [x] Manual del protocolo de pesadillas ([enlace](https://claude.ai/artifact/1ic8KxqQnQQGgKKjX6LPPZ); en el repositorio, `manuales/28-pesadillas.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -310,6 +311,14 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] El debate sobre los recuerdos recuperados: Otgaar y colaboradores (2019), Brewin (2021) y el número especial de *Legal and Criminological Psychology* (2025)
 - [ ] Declaraciones profesionales: American Psychiatric Association (reafirmada en 2013) y Royal College of Psychiatrists PS04/26 (2026)
 - [ ] Consulta con el Colegio sobre el marco legal (menores en riesgo, denuncia, secreto ante un requerimiento, citación, informes) antes del primer caso
+
+### Pesadillas
+
+- [x] Manual del protocolo de pesadillas (formación propia)
+- [ ] Krakow y Zadra (2006), descripción de la técnica por sus autores
+- [ ] Morgenthaler y colaboradores (2018), documento de posición de la AASM
+- [ ] Lancee y colaboradores (2021), Kunze y colaboradores (2017) y van Schagen y colaboradores (2015): leer completos
+- [ ] Formación acreditada específica en España: no localizada
 - [ ] OMS, requisitos diagnósticos de la CIE-11 (2024), 6B61 y su diferencial
 - [ ] Formación acreditada específica en España: no localizada
 

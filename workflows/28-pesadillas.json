@@ -1,0 +1,369 @@
+{
+ "protocolo": "28-pesadillas",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno de pesadillas",
+ "protocolo_ref": "protocolos/28-pesadillas.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal (fase 0, preparar y cambiar el sueño, ampliar, mantener y seguimiento a 3 y 6 meses) con la hoja semanal en paralelo 8 semanas. Ninguna pieza nombra el diagnóstico: se habla de «pesadillas». Regla única ante una señal de otro trastorno del sueño (auditoría #48, H01): con una señal de nivel 1 (movimientos o caídas dormido, episodios iguales, despertar confuso, somnolencia que compromete la conducción, sospecha de narcolepsia) no se activa «Cambiar el sueño» hasta la valoración; con una de nivel 2 (ronquido con pausas sin somnolencia de riesgo y pesadillas claras) se deriva y la técnica puede ir en paralelo. Las fases 1 y 2 van en un mismo bloque (H08). El modelo de consentimiento (D-PES-CONS) se lee en el portal y se firma en consulta (H12). Pregunta directa de riesgo en todas las sesiones; el PHQ-9 se rellena en sesión siempre que se pueda (H10). No se ofrece la exposición en imaginación como variante (H05). Frontera con el protocolo de TEPT: no se asigna este workflow mientras esté activo su bloque M-PES; nunca los dos a la vez (H06). M-INS solo si el insomnio persiste en la revisión, sin restricción estricta del tiempo en cama (H04). M-MED es seguridad y coordinación: no espera por el límite de dos módulos. M-PAN se hace en sesión, sin pieza. No se usa IFS ni lenguaje de partes. Mandan las revisiones del protocolo sobre el catálogo: sin cortes, cambio fiable, remisión ni escalada automática. No hay alertas asistenciales activas. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar; el seguimiento cuenta desde el alta.",
+ "workflows_trazo": [
+  {
+   "nombre": "PES · 0 · Primeros pasos",
+   "descripcion": "Fase 0: explicación, cuándo pedir ayuda, modelo de consentimiento para leer antes de firmarlo en consulta y PHQ-9 y GAD-7 (mejor en sesión). La hoja semanal va en paralelo desde el primer día. Carta al médico aparte (M-MED).",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-PES-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cuándo pedir ayuda sin esperar",
+     "pieza": "D-PES-SEG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Consentimiento informado para este tratamiento",
+     "pieza": "D-PES-CONS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "PES · 1-2 · Cambiar el sueño",
+   "descripcion": "Fases 1 y 2: preparación y primera pesadilla. Activar sin señales abiertas de nivel 1 ni riesgo activo. La práctica de imágenes agradables se hace en sesión.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cambiar el sueño: los cuatro pasos",
+     "pieza": "D-PES-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi sueño, con otro guion",
+     "pieza": "A-PES-GUION",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "PES · 3 · Otra pesadilla, por tu cuenta",
+   "descripcion": "Fase 3: segunda pesadilla, llevada por el paciente.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi sueño, con otro guion",
+     "pieza": "A-PES-GUION",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "PES · 4 · Mantener",
+   "descripcion": "Fase 4: plan escrito, qué hacer si vuelven, cuándo pedir cita y cuándo ir al médico. PHQ-9 y GAD-7 finales.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mantener lo conseguido",
+     "pieza": "D-PES-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para mantenerme",
+     "pieza": "A-PES-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "PES · Seguimiento 6 meses",
+   "descripcion": "Controles a los 3 y a los 6 meses. Decisión asistencial; el paciente puede pedir cita antes.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "PES · Mi semana (8 semanas)",
+   "descripcion": "Hoja semanal en paralelo, por calendario: la primera es la línea base. Si llevar la cuenta empeora el sueño, se simplifica o se espacia.",
+   "cuando_asignar": "tras_C0",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "PES · M-MED · Coordinación médica",
+   "descripcion": "Activar con señales de otro trastorno del sueño, fármacos o sustancias relacionados, deseo de valorar medicación o somnolencia. Seguridad y coordinación: no espera por el límite de módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "pieza": "A-SOM-MED",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "PES · M-INS · Sueño",
+   "descripcion": "Activar solo si el insomnio persiste en la revisión. Control de estímulos y compresión suave; sin restricción estricta del tiempo en cama. Anotar diana, tiempo, revisión y salida.",
+   "cuando_asignar": "al_activar_M-INS",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    }
+   ]
+  },
+  {
+   "nombre": "PES · M-DEP · Ánimo bajo",
+   "descripcion": "Activar si un episodio depresivo limita el trabajo o pasa a ser lo prioritario. Riesgo en cada sesión. Anotar diana, tiempo, revisión y salida.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "PES · M-CONS · Alcohol y pastillas",
+   "descripcion": "Activar con consumo que puede influir en el sueño. Coordinar con el médico; no dejar de golpe un consumo diario. El seguimiento se hace en sesión.",
+   "cuando_asignar": "al_activar_M-CONS",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Alcohol, pastillas y sueños",
+     "pieza": "D-PES-CONSU",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "PES · M-PAR · Quien duerme al lado",
+   "descripcion": "Disponible desde la fase 0, con permiso del paciente y tras la sesión informativa.",
+   "cuando_asignar": "al_activar_M-PAR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para quien duerme al lado",
+     "pieza": "D-PES-PAR",
+     "delay_dias": 0
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión (circuito común)."
+  },
+  {
+   "id": "pcl5",
+   "tipo": "test",
+   "test_id": "pcl-5",
+   "descripcion": "PCL-5 solo con sospecha de TEPT, según el protocolo de TEPT."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Firma del consentimiento",
+   "motivo": "Se comprueba la comprensión en persona",
+   "uso": "En consulta, con copia para el paciente"
+  },
+  {
+   "id": "Carta al médico de familia y a la unidad del sueño",
+   "motivo": "Coordinación con consentimiento",
+   "uso": "La escribe el terapeuta con las señales concretas"
+  },
+  {
+   "id": "NDI, NDQ, NFQ, DDNSI, NSI, TRNS, PSQI-A, ISI, WSAS",
+   "motivo": "Licencia sin verificar, permiso digital sin acreditar o sin validación española peninsular localizada",
+   "uso": "No se usan"
+  },
+  {
+   "id": "M-PAN (pánico nocturno)",
+   "motivo": "Componentes elegidos uno a uno",
+   "uso": "En sesión, sin pieza"
+  },
+  {
+   "id": "Práctica de imágenes agradables",
+   "motivo": "Se comprueba en directo si puede formar imágenes",
+   "uso": "En sesión"
+  }
+ ]
+}
