@@ -115,7 +115,13 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
   - [x] Protocolo v1 y Kit (terapia individual de un año con la exposición y los experimentos como eje, en el formato del ensayo de terapia de esquemas; versión breve de 20 a 25 sesiones; plan contra el abandono; diferencia con el protocolo de ansiedad social; registro semanal propio y objetivos de vida; respaldo bajo), pendiente de la revisión
   - [ ] Aplicar la revisión, workflow y manual
 - [ ] Dependiente
+  - [x] Investigación avanzada hecha el 5 de diciembre
+  - [x] Protocolo v1 y Kit (terapia individual con final pactado, unas 40 sesiones y hasta 10 de refuerzo, en el formato de los ensayos de terapia de esquemas; versión breve de 20 a 25; violencia y control explorados antes de diagnosticar; objetivo de «dependencia sana»; registro semanal propio; respaldo muy bajo), pendiente de la revisión
+  - [ ] Aplicar la revisión, workflow y manual
 - [ ] Obsesivo-compulsivo de la personalidad
+  - [x] Investigación avanzada hecha el 5 de diciembre
+  - [x] Protocolo v1 y Kit (terapia individual centrada en la flexibilidad, con experimentos de «suficientemente bien», unas 40 sesiones y hasta 10 de refuerzo; versión breve de 20 a 25; diferencia con el TOC; tareas y registro cortos a propósito; respaldo bajo), pendiente de la revisión
+  - [ ] Aplicar la revisión, workflow y manual
 
 En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación y protocolo). Se desglosan al llegar a ellos.
 
@@ -178,6 +184,9 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Explosivo intermitente: consultar con el Colegio y con un jurista los deberes legales (LOPIVI en consulta privada, denuncia de hechos pasados contados en terapia, conducción y armas) antes del primer caso; cotejar los artículos en el BOE; cotejar el DSM-5-TR y la CIE-11; leer completos McCloskey 2008 y 2022 y localizar el manual del programa; verificar las licencias del DAR-R, la OAS-M y el AUDIT; localizar programas para agresores en la Región de Murcia
 - [ ] Juego: consultar con el Colegio y con un jurista (delitos pasados revelados en terapia; comunicación de menores en riesgo) antes del primer caso; confirmar en el BOE los artículos 59 y 60 del Real Decreto 1614/2011 (quién puede pedir la autoprohibición); verificar la licencia del PGSI; comprobar los datos actuales de las asociaciones, grupos de ayuda mutua y unidades públicas de la Región que atienden juego; cotejar el DSM-5-TR y la CIE-11; leer los ensayos de Echeburúa y los estudios sobre el objetivo de reducir
 - [ ] Evitativo: decidir si te formas en terapia de esquemas (el protocolo toma su formato y componentes, sin presentarse como certificado) y verificar la oferta acreditada en España; pedir permiso a De Viersprong para la LPFS-BF 2.0; cotejar el DSM-5-TR y la CIE-11; leer completos Emmelkamp 2006, Alden 1989 y Strauss 2006; localizar grupos o programas de trastornos de la personalidad en Murcia
+- [ ] Dependiente: consultar al Colegio el deber de comunicar el riesgo de menores en una consulta privada; localizar un recurso regional para hombres víctimas de violencia; cotejar el DSM-5-TR y la CIE-11; decidir el criterio sobre el lenguaje de partes
+- [ ] Obsesivo-compulsivo de la personalidad: verificar la licencia de la FMPS y la DUWAS (tienen validación española); localizar el estudio completo de Enero 2013; cotejar el DSM-5-TR y la CIE-11
+- [ ] Evitativo: añadir el ensayo QUEST-CLC (Venhuizen 2026) al aplicar su revisión
 - [ ] Estrés agudo: cotejar los criterios con el DSM-5-TR antes de registrar un diagnóstico «completo»; decidir la base jurídica y la custodia de las grabaciones del relato; confirmar el acceso y la población del CAIVAX al coordinar; revisar el texto de las piezas nuevas (A-EST-*, D-EST-*); cargar el workflow en Trazo (`18-estres-agudo.sql`)
 - [ ] Trastorno adaptativo: pedir permiso a los autores del ADNM-20 en español (Quero y colaboradores) para usar el formulario y aclarar su ventana temporal; confirmar con el Colegio el alcance de los informes para bajas; revisar el texto de las piezas nuevas (A-ADA-*, D-ADA-*); cargar el workflow en Trazo (`17-trastorno-adaptativo.sql`)
 - [ ] Duelo prolongado: comprobar en OSF las condiciones de uso del TGI-SR+ en español; pedir permiso a Cornell para el PG-13-R e identificar un formulario en español de España; conseguir el manual de la CGT de Shear para comprobar los minutos y la frecuencia de revisitar y de escucha en casa; revisar el texto de las piezas nuevas (A-DUE-*, D-DUE-*) antes de usarlas; cargar el workflow en Trazo (`16-duelo-prolongado.sql`); decidir si el seguimiento debe ir por calendario

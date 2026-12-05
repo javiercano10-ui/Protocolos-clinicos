@@ -73,8 +73,8 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Pesadillas | Hoja semanal propia (noches con pesadilla, número, malestar, día siguiente, calidad del sueño, práctica); PHQ-9 y GAD-7 de apoyo. El Nightmare Disorder Index no se usa hasta verificar su licencia | Propia; PHQ libres | Protocolo 28 v1.1: versión en español del NDI validada en Perú, no en España; sin criterios consensuados de respuesta | Sí | Hoja semanal sí |
 | Explosivo intermitente | Registro semanal propio de episodios (verbales, físicos sin daño, con destrozos, con lesión; impulsos contenidos); PHQ-9, GAD-7 y AUDIT de apoyo. STAXI-2 solo en papel, comprado, fuera de Trazo | Propia; PHQ libres | Protocolo 29: DAR-R validado en España con licencia sin verificar; OAS-M sin validación española localizada | Sí | Registro semanal sí |
 | Evitativo | Registro semanal propio (afrontado y evitado, contactos iniciados, experimentos, vergüenza, autocrítica, pasos hacia objetivos de vida) y objetivos de vida acordados; PHQ-9, GAD-7 y PID-5-BF de apoyo. LPFS-BF 2.0 solo con permiso | Propia; PHQ libres; PID-5-BF de la APA | Protocolo 31: sin escala específica utilizable; SPIN y LSAS fuera de Trazo | Sí | Registro semanal sí |
-| Dependiente | PID-5 (rasgos) | Hueco específico | Verificar | — | — |
-| Obsesivo-compulsivo de la personalidad | PID-5 (perfeccionismo rígido) | Hueco específico | Verificar | — | — |
+| Dependiente | Registro semanal propio (decisiones sin consultar, peticiones de tranquilización, desacuerdos o noes, ratos a solas, pasos de autonomía, nervios) y objetivos acordados; PHQ-9, GAD-7 y PID-5-BF de apoyo | Propia; PHQ libres; PID-5-BF de la APA | Protocolo 32: escalas de dependencia sin licencia verificada, fuera de Trazo | Sí | Registro semanal sí |
+| Obsesivo-compulsivo de la personalidad | Registro semanal propio, corto (horas de trabajo y descanso, tareas delegadas y dejadas «suficientemente bien», tiempo repasando, roces por control, ocio sin objetivo, cambios de plan, malestar) y objetivos acordados; PHQ-9, GAD-7 y PID-5-BF de apoyo | Propia; PHQ libres; PID-5-BF de la APA | Protocolo 33: POPS y CPQ sin versión española; FMPS y DUWAS con licencia sin verificar | Sí | Registro semanal sí |
 
 Cribado general previo al diagnóstico: la medida transversal de nivel 1 del DSM-5-TR (APA) es de libre uso clínico y ayuda a decidir qué protocolo abrir.
 
@@ -455,6 +455,23 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | PID-5-BF | Inicio y final | APA: libre para uso clínico con los propios pacientes; en aplicaciones, con permiso | Privado |
 | LPFS-BF 2.0 | Funcionamiento de la personalidad | De Viersprong: electrónica con permiso | Pendiente; no se usa |
 | SPIN, LSAS, YSQ, SMI, IIP, escalas de vergüenza | — | Derechos de autor o licencia sin verificar | No se usan |
+
+**Añadidos desde el protocolo de trastorno de la personalidad dependiente**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Registro semanal propio | Medida principal. Últimos siete días con fecha: decisiones tomadas sin consultar, peticiones de tranquilización, desacuerdos o noes expresados, ratos a solas, pasos de autonomía y nervios (0–10). Línea base: el último mes de memoria y dos semanas registradas | Propia | Privado |
+| PHQ-9, GAD-7, PID-5-BF y AUDIT | Apoyo, como en el protocolo de evitativo | Las ya anotadas | — |
+| Escalas de dependencia (RPT, IDI, CDE, IRIDS-100, ASA-27, Rathus) | No se usan | Sin verificar | Fuera de Trazo |
+
+**Añadidos desde el protocolo de trastorno obsesivo-compulsivo de la personalidad**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Registro semanal propio, corto | Medida principal. Últimos siete días con fecha, no más de dos minutos y con cifras aproximadas: horas de trabajo y de descanso, tareas delegadas, tareas dejadas «suficientemente bien», tiempo repasando, roces por querer controlar, ocio sin objetivo, cambios de plan aceptados y malestar (0–10) | Propia | Privado |
+| PHQ-9, GAD-7, PID-5-BF y AUDIT | Apoyo | Las ya anotadas | — |
+| POPS, CPQ | No se usan: sin versión española validada | Sin verificar | Fuera de Trazo |
+| FMPS, DUWAS | Con validación española; no se usan hasta confirmar la licencia | Sin verificar | Pendiente |
 
 ## Huecos y cómo cubrirlos
 
