@@ -6,42 +6,86 @@
     "campo_fecha": "fecha",
     "intro": "Apunta cada práctica con algo que evitabas. Lo importante es repetirlas.\n- **Malestar:** de 0 (nada) a 10 (el máximo).\n- Quédate hasta notar que baja o que lo que temías no ocurre.\n- Solo situaciones seguras de verdad.",
     "campos": [
-      {"id": "fecha", "etiqueta": "Día", "tipo": "fecha"},
-      {"id": "situacion", "etiqueta": "Qué hice", "corta": "Situación", "tipo": "texto", "requerido": true},
-      {"id": "temia", "etiqueta": "Qué temía que pasara", "tipo": "texto"},
-      {"id": "malestar_inicio", "etiqueta": "Malestar al empezar", "corta": "Inicio", "tipo": "escala", "min": 0, "max": 10},
-      {"id": "malestar_pico", "etiqueta": "Malestar en el peor momento", "corta": "Pico", "tipo": "escala", "min": 0, "max": 10},
-      {"id": "malestar_final", "etiqueta": "Malestar al terminar", "corta": "Final", "tipo": "escala", "min": 0, "max": 10},
-      {"id": "minutos", "etiqueta": "Minutos que me quedé", "tipo": "numero", "min": 0},
-      {"id": "me_quede", "etiqueta": "¿Me quedé hasta que bajó o comprobé que no pasaba lo que temía?", "corta": "Me quedé", "tipo": "si_no"},
-      {"id": "aprendi", "etiqueta": "Qué aprendí", "tipo": "texto"}
+      {
+        "id": "fecha",
+        "etiqueta": "Día",
+        "tipo": "fecha"
+      },
+      {
+        "id": "situacion",
+        "etiqueta": "Qué hice",
+        "corta": "Situación",
+        "tipo": "texto",
+        "requerido": true
+      },
+      {
+        "id": "temia",
+        "etiqueta": "Qué temía que pasara",
+        "tipo": "texto"
+      },
+      {
+        "id": "malestar_inicio",
+        "etiqueta": "Malestar al empezar",
+        "corta": "Inicio",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "malestar_pico",
+        "etiqueta": "Malestar en el peor momento",
+        "corta": "Pico",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "malestar_final",
+        "etiqueta": "Malestar al terminar",
+        "corta": "Final",
+        "tipo": "escala",
+        "min": 0,
+        "max": 10
+      },
+      {
+        "id": "minutos",
+        "etiqueta": "Minutos que me quedé",
+        "tipo": "numero",
+        "min": 0
+      },
+      {
+        "id": "me_quede",
+        "etiqueta": "¿Me quedé hasta que bajó o comprobé que no pasaba lo que temía?",
+        "corta": "Me quedé",
+        "tipo": "si_no"
+      },
+      {
+        "id": "aprendi",
+        "etiqueta": "Qué aprendí",
+        "tipo": "texto"
+      }
     ],
-    "metricas_extra": [{"id": "pct_me_quede", "tipo": "proporcion_si", "campo": "me_quede"}],
-    "mostrar": [
-      {"metrica": "dias_registrados", "etiqueta": "Días con práctica"},
-      {"metrica": "malestar_pico_media", "etiqueta": "Malestar medio en el pico"},
-      {"metrica": "pct_me_quede", "etiqueta": "Prácticas completas", "sufijo": " %"}
-    ]
-  },
-  "A-TEPT-PES": {
-    "titulo": "Registro de pesadillas",
-    "subtitulo": "Un minuto cada mañana.",
-    "modo": "entradas",
-    "campo_fecha": "fecha",
-    "intro": "Rellénalo cada mañana, también si no hubo pesadillas: los días sin pesadillas cuentan tanto como los otros.\n- No hace falta describir la pesadilla.\n- Si al despertar estás muy alterado, usa tus recursos de anclaje antes de rellenarlo.",
-    "campos": [
-      {"id": "fecha", "etiqueta": "Noche del día", "tipo": "fecha"},
-      {"id": "pesadilla", "etiqueta": "¿Tuve alguna pesadilla?", "corta": "Pesadilla", "tipo": "si_no"},
-      {"id": "intensidad", "etiqueta": "Intensidad (si la hubo)", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Nada", "Máxima"]},
-      {"id": "desperte", "etiqueta": "¿Me despertó?", "tipo": "si_no"},
-      {"id": "ensayo", "etiqueta": "¿Ensayé ayer la versión nueva?", "corta": "Ensayo", "tipo": "si_no"},
-      {"id": "nota", "etiqueta": "Algo para comentar en sesión", "tipo": "texto"}
+    "metricas_extra": [
+      {
+        "id": "pct_me_quede",
+        "tipo": "proporcion_si",
+        "campo": "me_quede"
+      }
     ],
-    "metricas_extra": [{"id": "pct_noches_pesadilla", "tipo": "proporcion_si", "campo": "pesadilla"}, {"id": "pct_ensayo", "tipo": "proporcion_si", "campo": "ensayo"}],
     "mostrar": [
-      {"metrica": "dias_registrados", "etiqueta": "Noches registradas"},
-      {"metrica": "pct_noches_pesadilla", "etiqueta": "Noches con pesadilla", "sufijo": " %"},
-      {"metrica": "pct_ensayo", "etiqueta": "Días con ensayo", "sufijo": " %"}
+      {
+        "metrica": "dias_registrados",
+        "etiqueta": "Días con práctica"
+      },
+      {
+        "metrica": "malestar_pico_media",
+        "etiqueta": "Malestar medio en el pico"
+      },
+      {
+        "metrica": "pct_me_quede",
+        "etiqueta": "Prácticas completas",
+        "sufijo": " %"
+      }
     ]
   },
   "A-TEPT-PREV": {
@@ -50,12 +94,36 @@
     "modo": "ficha",
     "intro": "Este plan recoge lo que has conseguido y qué hacer si algo vuelve a removerse. Que un aniversario o una noticia te afecte no significa una recaída: es esperable, y saber qué hacer ayuda.",
     "campos": [
-      {"id": "lo_logrado", "etiqueta": "Lo que he conseguido (lo que ya no evito, cómo ha cambiado el recuerdo)", "tipo": "texto_largo"},
-      {"id": "que_me_ayuda", "etiqueta": "Lo que me ayuda (recursos, personas, rutinas)", "tipo": "texto_largo"},
-      {"id": "disparadores", "etiqueta": "Fechas y situaciones previsibles que me pueden remover (aniversarios, juicios, noticias, lugares)", "tipo": "texto_largo"},
-      {"id": "senales", "etiqueta": "Mis señales de aviso (pesadillas que vuelven, evitar otra vez, estar en guardia, dormir mal)", "tipo": "texto_largo"},
-      {"id": "plan_por_senal", "etiqueta": "Qué haré ante cada señal", "tipo": "texto_largo"},
-      {"id": "como_volver", "etiqueta": "Cuándo y cómo pediré ayuda", "tipo": "texto_largo"}
+      {
+        "id": "lo_logrado",
+        "etiqueta": "Lo que he conseguido (lo que ya no evito, cómo ha cambiado el recuerdo)",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "que_me_ayuda",
+        "etiqueta": "Lo que me ayuda (recursos, personas, rutinas)",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "disparadores",
+        "etiqueta": "Fechas y situaciones previsibles que me pueden remover (aniversarios, juicios, noticias, lugares)",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "senales",
+        "etiqueta": "Mis señales de aviso (pesadillas que vuelven, evitar otra vez, estar en guardia, dormir mal)",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "plan_por_senal",
+        "etiqueta": "Qué haré ante cada señal",
+        "tipo": "texto_largo"
+      },
+      {
+        "id": "como_volver",
+        "etiqueta": "Cuándo y cómo pediré ayuda",
+        "tipo": "texto_largo"
+      }
     ]
   }
 }

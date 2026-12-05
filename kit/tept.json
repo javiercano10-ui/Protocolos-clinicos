@@ -538,8 +538,8 @@
   },
   {
    "id": "M-PES",
-   "indicacion": ">1_noche_semana_a_mitad_nucleo",
-   "procedimiento": "ensayo_en_imaginacion",
+   "indicacion": "pesadillas_que_siguen_pesando_a_mitad_del_nucleo_segun_paciente_y_clinico_orientativo_>1_noche_semana; sin_senal_de_nivel_1_sin_valorar",
+   "procedimiento": "modulo_comun_del_protocolo_28_ensayo_en_imaginacion_en_cuatro_pasos_no_empezar_por_una_replica_del_trauma",
    "tiempo": {
     "minutos": [
      15,
@@ -551,14 +551,21 @@
     ]
    },
    "medida": {
-    "id": "noches_pesadilla"
+    "id": "noches_pesadilla",
+    "fuente": "A-PES-SEM_campo_noches_hoja_semanal"
    },
    "primera_revision_semanas": 3,
    "salida": [
-    "<1_noche_semana"
+    "pesan_claramente_menos_orientativo_<1_noche_semana",
+    "si_persisten_al_terminar_el_nucleo_protocolo_28_nunca_los_dos_a_la_vez"
    ],
    "responsable": "clinico",
-   "evidencia": "insuficiente_APA_VA_manual"
+   "evidencia": "insuficiente_APA_VA; nula_en_veteranos_un_ensayo_favorable_en_TEPT_civil; se_dice_al_paciente",
+   "piezas": [
+    "A-PES-SEM",
+    "D-MOD-PES",
+    "A-PES-GUION"
+   ]
   },
   {
    "id": "M-INS",

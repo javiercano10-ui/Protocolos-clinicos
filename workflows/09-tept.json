@@ -10,7 +10,7 @@
  },
  "nombre": "Trastorno de estrés postraumático",
  "protocolo_ref": "protocolos/09-tept.md",
- "notas": "EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manual oficial y van en papel. El PCL-5 de cada sesión va como workflow de un paso hasta R1. Los recursos de anclaje y M-REG son estabilización y quedan fuera del límite de una tarea nueva por semana. El plan de seguridad es el workflow común A-COM-02.",
+ "notas": "EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manual oficial y van en papel. El PCL-5 de cada sesión va como workflow de un paso hasta R1. Los recursos de anclaje y M-REG son estabilización y quedan fuera del límite de una tarea nueva por semana. El plan de seguridad es el workflow común A-COM-02. M-PES pasa a ser el módulo común tomado del protocolo de pesadillas (5 de diciembre de 2026): A-PES-SEM, D-MOD-PES y A-PES-GUION sustituyen a A-TEPT-PES y D-TEPT-04.",
  "workflows_trazo": [
   {
    "nombre": "TEPT · 0 · Inicio",
@@ -298,37 +298,43 @@
   },
   {
    "nombre": "TEPT · M-PES · Pesadillas",
-   "descripcion": "Módulo M-PES: ensayo en imaginación y registro de cada mañana.",
+   "descripcion": "Módulo común M-PES, tomado del protocolo de pesadillas (28): hoja semanal (la primera es la línea base), los cuatro pasos y la versión nueva del sueño. Activar si las pesadillas siguen pesando a mitad del núcleo, según el paciente y el clínico (orientativo: más de una noche por semana). No se empieza por una pesadilla que reproduzca el trauma tal cual. No activar con señales de otro trastorno del sueño de nivel 1 sin valorar. Respaldo insuficiente en TEPT: se le dice al paciente. Si persisten al terminar el núcleo, se pasa al protocolo de pesadillas; nunca los dos a la vez.",
    "cuando_asignar": "al_activar_M-PES",
    "pasos": [
     {
      "tipo": "app",
-     "titulo": "Registro de pesadillas · línea base",
-     "pieza": "A-TEPT-PES",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
      "delay_dias": 0
     },
     {
      "tipo": "documento",
      "titulo": "Pesadillas: cambiar el guion",
-     "pieza": "D-TEPT-04",
-     "delay_dias": 7
-    },
-    {
-     "tipo": "app",
-     "titulo": "Registro de pesadillas · semana 2",
-     "pieza": "A-TEPT-PES",
+     "pieza": "D-MOD-PES",
      "delay_dias": 0
     },
     {
      "tipo": "app",
-     "titulo": "Registro de pesadillas · semana 3",
-     "pieza": "A-TEPT-PES",
+     "titulo": "Mi sueño, con otro guion",
+     "pieza": "A-PES-GUION",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
      "delay_dias": 7
     },
     {
      "tipo": "app",
-     "titulo": "Registro de pesadillas · semana 4",
-     "pieza": "A-TEPT-PES",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
      "delay_dias": 7
     }
    ]

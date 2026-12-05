@@ -27,13 +27,13 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `06-anorexia-nerviosa` | Anorexia | 11 | 65 |
 | `07-depresion-mayor` | Depresión mayor (incluye M-LAB) | 13 | 58 |
 | `08-burnout` | Síndrome de burnout | 15 | 69 |
-| `09-tept` | TEPT (EMDR como núcleo por defecto) | 14 | 60 |
+| `09-tept` | TEPT (EMDR como núcleo por defecto; M-PES es el módulo común del protocolo de pesadillas) | 14 | 61 |
 | `10-tag` | Ansiedad generalizada (TCC como núcleo) | 15 | 68 |
 | `11-ansiedad-social` | Ansiedad social (CT-SAD como núcleo) | 13 | 62 |
 | `12-agorafobia` | Agorafobia (TCC con exposición guiada; reutiliza piezas de pánico) | 13 | 86 |
 | `13-fobia-especifica` | Fobia específica (exposición in vivo; sesión única o varias) | 9 | 43 |
 | `14-ansiedad-por-enfermedad` | Ansiedad por enfermedad (TCC con exposición y prevención de respuesta; ACT alternativa) | 12 | 60 |
-| `15-insomnio` | Insomnio (TCC-I multicomponente; ACT-I alternativa; ruta breve) | 11 | 42 |
+| `15-insomnio` | Insomnio (TCC-I multicomponente; ACT-I alternativa; ruta breve; M-PES para pesadillas como síntoma) | 12 | 48 |
 | `16-duelo-prolongado` | Duelo prolongado (TCC centrada en el duelo con exposición; diario en paralelo) | 16 | 69 |
 | `17-trastorno-adaptativo` | Trastorno adaptativo (TCC breve centrada en el estresor, tres fases solapadas) | 15 | 55 |
 | `18-estres-agudo` | Estrés agudo (vigilancia activa o TCC breve centrada en el trauma; relato en casa solo como módulo pactado) | 17 | 49 |
@@ -50,7 +50,7 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 
 Cada protocolo se carga en Trazo como **un solo workflow** con todos sus bloques dentro. Su nombre visible es «Plan de trabajo NN», con el número de esta tabla y sin el diagnóstico, porque el paciente lo ve en su portal (decisión de Javier, 5 de diciembre de 2026). Los tests «de la sesión» se llaman «Plan de trabajo NN · <test> de la sesión». Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 28 workflows de protocolo, 3 comunes y 3 tests de sesión.
 
-Piezas: 170 apps y 150 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
+Piezas: 169 apps y 150 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 
 ## Cómo está organizado cada protocolo
 

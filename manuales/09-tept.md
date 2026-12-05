@@ -158,9 +158,9 @@ Plan escrito en sesión: lo logrado, lo que ayuda, disparadores previsibles (ani
 
 **Por qué funciona.** Se propone que ensayar despierto un guion nuevo cambia el guion del sueño. La APA 2025 y el VA/DoD 2023 consideran la evidencia insuficiente; se dice al paciente.
 
-**Cómo se hace.** Solo si a mitad del núcleo persisten pesadillas más de una noche por semana. Elegir una pesadilla no extrema, escribirla en breve, cambiar algo, escribir la versión nueva y ensayarla 10-15 minutos al día.
+**Cómo se hace.** Si a mitad del núcleo las pesadillas siguen pesando, según el paciente y el clínico (orientativo: más de una noche por semana). Es el módulo común del protocolo de pesadillas (28): elegir una pesadilla que no sea la peor ni una réplica del trauma, escribirla en breve, cambiarla como quiera y ensayar solo la versión nueva unos minutos al día. Antes, preguntas por otros trastornos del sueño. Si persisten al terminar el núcleo, protocolo de pesadillas; nunca los dos a la vez.
 
-**Pieza.** D-TEPT-04 y A-TEPT-PES.
+**Pieza.** A-PES-SEM (hoja semanal), D-MOD-PES y A-PES-GUION. Sustituyen desde el 5 de diciembre de 2026 a D-TEPT-04 y A-TEPT-PES.
 
 ### 4.10 M-PRC · Prevención de recaídas adaptada (consumo)
 

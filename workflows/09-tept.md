@@ -4,7 +4,7 @@ Versión 1.1 · Protocolo: `protocolos/09-tept.md` · Archivo generado desde `09
 
 Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
 
-EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manual oficial y van en papel. El PCL-5 de cada sesión va como workflow de un paso hasta R1. Los recursos de anclaje y M-REG son estabilización y quedan fuera del límite de una tarea nueva por semana. El plan de seguridad es el workflow común A-COM-02.
+EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manual oficial y van en papel. El PCL-5 de cada sesión va como workflow de un paso hasta R1. Los recursos de anclaje y M-REG son estabilización y quedan fuera del límite de una tarea nueva por semana. El plan de seguridad es el workflow común A-COM-02. M-PES pasa a ser el módulo común tomado del protocolo de pesadillas (5 de diciembre de 2026): A-PES-SEM, D-MOD-PES y A-PES-GUION sustituyen a A-TEPT-PES y D-TEPT-04.
 
 ## Workflow único: «Plan de trabajo 09» (nombre visible para el paciente, sin el diagnóstico)
 
@@ -19,7 +19,7 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 | Fase 5 · Prevención | Secuencia principal (al completar el anterior) | Mi plan para después de la terapia (A-TEPT-PREV) |
 | Seguimiento 12 meses | Secuencia principal (al completar el anterior) | Tu seguimiento: qué recibirás y cuándo (D-COM-04); PCL-5 (estrés postraumático) · 1 mes +30; PHQ-9 (ánimo) · 1 mes; Revisión de mis señales de aviso · 1 mes (A-COM-05); PCL-5 (estrés postraumático) · 3 meses +60; PHQ-9 (ánimo) · 3 meses; Revisión de mis señales de aviso · 3 meses (A-COM-05); PCL-5 (estrés postraumático) · 6 meses +90; PHQ-9 (ánimo) · 6 meses; Revisión de mis señales de aviso · 6 meses (A-COM-05); PCL-5 (estrés postraumático) · 12 meses +180; PHQ-9 (ánimo) · 12 meses; Revisión de mis señales de aviso · 12 meses (A-COM-05) |
 | M-REG · Regulación breve | Módulo: llega apagado; se activa por paciente | Habilidades para los momentos de crisis (D-MOD-DBT); Registro de conductas y habilidades · semana 1 (A-MOD-DBT); Registro de conductas y habilidades · semana 2 (A-MOD-DBT) +7; Registro de conductas y habilidades · semana 3 (A-MOD-DBT) +7 |
-| M-PES · Pesadillas | Módulo: llega apagado; se activa por paciente | Registro de pesadillas · línea base (A-TEPT-PES); Pesadillas: cambiar el guion (D-TEPT-04) +7; Registro de pesadillas · semana 2 (A-TEPT-PES); Registro de pesadillas · semana 3 (A-TEPT-PES) +7; Registro de pesadillas · semana 4 (A-TEPT-PES) +7 |
+| M-PES · Pesadillas | Módulo: llega apagado; se activa por paciente | Mi semana (A-PES-SEM); Pesadillas: cambiar el guion (D-MOD-PES); Mi sueño, con otro guion (A-PES-GUION); Mi semana (A-PES-SEM) +7; Mi semana (A-PES-SEM) +7; Mi semana (A-PES-SEM) +7 |
 | M-INS · Insomnio | Módulo: llega apagado; se activa por paciente | Diario de sueño · línea base (A-MOD-INS); Pautas para la cama y el sueño (D-MOD-INS) +7; Diario de sueño · semana 2 (A-MOD-INS); Diario de sueño · semana 3 (A-MOD-INS) +7; Diario de sueño · semana 4 (A-MOD-INS) +7 |
 | M-AC · Autocrítica y vergüenza | Módulo: llega apagado; se activa por paciente | La voz crítica y la voz que cuida (D-MOD-AC); Responder como a un amigo (A-MOD-AC); Responder como a un amigo · semana 2 (A-MOD-AC) +7 |
 | M-EE · Aceptación y valores | Módulo: llega apagado; se activa por paciente | Hacer lo que importa aunque haya malestar (D-MOD-EE); Hacer lo que importa, con el malestar (A-MOD-EE); Hacer lo que importa, con el malestar · semana 2 (A-MOD-EE) +7 |
@@ -63,8 +63,9 @@ Se quedan como workflows sueltos, para asignar en cada sesión: «TEPT · PCL-5 
 | A-COM-05 | Revisión de mis señales de aviso | App (ficha) | como_estoy, senales_presentes, cuales, plan_usado, pensar_hacerme_dano, quiero_cita |
 | D-MOD-DBT | Habilidades para los momentos de crisis | Documento | — |
 | A-MOD-DBT | Registro de conductas y habilidades | App (entradas) | fecha, emocion, intensidad, impulso, conductas, ideacion, habilidad, me_ayudo |
-| A-TEPT-PES | Registro de pesadillas | App (entradas) | fecha, pesadilla, intensidad, desperte, ensayo, nota |
-| D-TEPT-04 | Pesadillas: cambiar el guion | Documento | — |
+| A-PES-SEM | Mi semana | App (entradas) | fecha, noches, numero, malestar, dia, sueno, practica, nuevo, volante, pensamientos |
+| D-MOD-PES | Pesadillas: cambiar el guion | Documento | — |
+| A-PES-GUION | Mi sueño, con otro guion | App (entradas) | fecha, original, cambio, nueva, cuando, tolerable |
 | A-MOD-INS | Diario de sueño | App (entradas) | fecha, hora_acostarse, minutos_dormirse, despertares, minutos_despierto, hora_levantarse, minutos_en_cama, minutos_dormido, calidad, siesta_minutos, somnolencia, adormilado_riesgo, farmaco_alcohol |
 | D-MOD-INS | Pautas para la cama y el sueño | Documento | — |
 | D-MOD-AC | La voz crítica y la voz que cuida | Documento | — |

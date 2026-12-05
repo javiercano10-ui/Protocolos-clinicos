@@ -718,5 +718,26 @@
       "no_exige_menos_pesadillas_antes": true,
       "dato": "Pruiksma_2016_en_torno_a_la_mitad_seguia_con_pesadillas_tras_tratar_el_TEPT_13_por_ciento_entre_quienes_ya_no_tenian_TEPT; sin_ensayos_de_EMDR_para_el_trastorno_de_pesadillas"
     }
+  },
+  "modulo_exportable": {
+    "id": "M-PES",
+    "para": [
+      "protocolo_09_TEPT",
+      "protocolo_15_insomnio"
+    ],
+    "cuando": "pesadillas_como_sintoma_dentro_de_esos_protocolos_no_como_problema_principal",
+    "piezas": [
+      "A-PES-SEM",
+      "D-MOD-PES",
+      "A-PES-GUION"
+    ],
+    "condiciones": [
+      "sin_senal_de_nivel_1_sin_valorar",
+      "pregunta_directa_de_riesgo",
+      "en_TEPT_no_empezar_por_una_replica_del_trauma",
+      "en_insomnio_compresion_suave_sin_restriccion_estricta"
+    ],
+    "respaldo": "insuficiente_en_TEPT; extrapolado_en_insomnio; se_dice_al_paciente",
+    "frontera": "si_persisten_al_terminar_o_pasan_a_ser_el_problema_principal_este_protocolo_nunca_los_dos_a_la_vez"
   }
 }

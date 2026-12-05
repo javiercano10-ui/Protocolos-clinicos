@@ -4,7 +4,7 @@
  "destino": "cuenta_privada_javier_publicado_false",
  "nombre": "Insomnio",
  "protocolo_ref": "protocolos/15-insomnio.md",
- "notas": "Reutiliza el diario y las pautas del módulo M-INS (A-MOD-INS, D-MOD-INS), ampliados con somnolencia, aviso de seguridad y fármacos; y los módulos compartidos (experimentos, ACT, rumiación, depresión). Menos es más: una pieza nueva por semana más el diario. Las cifras del horario de sueño se pautan solo en sesión.",
+ "notas": "Reutiliza el diario y las pautas del módulo M-INS (A-MOD-INS, D-MOD-INS), ampliados con somnolencia, aviso de seguridad y fármacos; y los módulos compartidos (experimentos, ACT, rumiación, depresión). Menos es más: una pieza nueva por semana más el diario. Las cifras del horario de sueño se pautan solo en sesión. M-PES (5 de diciembre de 2026): módulo común tomado del protocolo de pesadillas, para pesadillas que aparecen como síntoma durante el tratamiento del insomnio.",
  "workflows_trazo": [
   {
    "nombre": "IN · 0 · Inicio",
@@ -332,6 +332,49 @@
      "delay_dias": 7,
      "pieza": "A-MOD-ACT",
      "titulo": "Registro de actividad y ánimo"
+    }
+   ]
+  },
+  {
+   "nombre": "IN · M-PES · Pesadillas",
+   "descripcion": "Módulo común M-PES, tomado del protocolo de pesadillas (28): hoja semanal (la primera es la línea base), los cuatro pasos y la versión nueva del sueño. Activar si aparecen pesadillas repetidas que pesan y no son el problema principal (si lo son, protocolo de pesadillas). Antes, preguntar por señales de otro trastorno del sueño: con una de nivel 1 (movimientos o caídas dormido, episodios iguales, despertar confuso, somnolencia que compromete la conducción) no se activa hasta la valoración médica. Con pesadillas, compresión suave en lugar de restricción estricta. Respaldo extrapolado: en veteranos, añadir la técnica al tratamiento del insomnio no aportó ventaja; se le dice al paciente. Anotar diana, tiempo, revisión y salida.",
+   "cuando_asignar": "al_activar_M-PES",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Pesadillas: cambiar el guion",
+     "pieza": "D-MOD-PES",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi sueño, con otro guion",
+     "pieza": "A-PES-GUION",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-PES-SEM",
+     "delay_dias": 7
     }
    ]
   }

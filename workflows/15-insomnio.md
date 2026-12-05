@@ -4,7 +4,7 @@ Versión 1 · Protocolo: `protocolos/15-insomnio.md` · Archivo generado desde `
 
 Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El Kit de sesión no envía nada: lee de Trazo los tests y registros para mostrar el progreso.
 
-Reutiliza el diario y las pautas del módulo M-INS (A-MOD-INS, D-MOD-INS), ampliados con somnolencia, aviso de seguridad y fármacos; y los módulos compartidos (experimentos, ACT, rumiación, depresión). Menos es más: una pieza nueva por semana más el diario. Las cifras del horario de sueño se pautan solo en sesión.
+Reutiliza el diario y las pautas del módulo M-INS (A-MOD-INS, D-MOD-INS), ampliados con somnolencia, aviso de seguridad y fármacos; y los módulos compartidos (experimentos, ACT, rumiación, depresión). Menos es más: una pieza nueva por semana más el diario. Las cifras del horario de sueño se pautan solo en sesión. M-PES (5 de diciembre de 2026): módulo común tomado del protocolo de pesadillas, para pesadillas que aparecen como síntoma durante el tratamiento del insomnio.
 
 ## Workflow único: «Plan de trabajo 15» (nombre visible para el paciente, sin el diagnóstico)
 
@@ -23,6 +23,7 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 | M-HIP · Pastillas para dormir | Módulo: llega apagado; se activa por paciente | Dejar las pastillas para dormir con tu médico (D-INS-HIP) |
 | M-PREOC · Preocupación nocturna | Módulo: llega apagado; se activa por paciente | Del «¿por qué?» al «¿qué hago ahora?» (D-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM); Registro de rumiación o preocupación (A-MOD-RUM) +7 |
 | M-DEP · Depresión | Módulo: llega apagado; se activa por paciente | El ciclo del ánimo bajo: por qué empezamos por lo que haces (D-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT); Registro de actividad y ánimo (A-MOD-ACT) +7 |
+| M-PES · Pesadillas | Módulo: llega apagado; se activa por paciente | Mi semana (A-PES-SEM); Pesadillas: cambiar el guion (D-MOD-PES); Mi sueño, con otro guion (A-PES-GUION); Mi semana (A-PES-SEM) +7; Mi semana (A-PES-SEM) +7; Mi semana (A-PES-SEM) +7 |
 
 ## Asignaciones sueltas
 
@@ -67,3 +68,6 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 | A-MOD-RUM | Registro de rumiación o preocupación | App (entradas) | fecha, minutos, disparador, tema, tipo_pregunta, paso_concreto, lo_corte |
 | D-MOD-ACT | El ciclo del ánimo bajo: por qué empezamos por lo que haces | Documento | — |
 | A-MOD-ACT | Registro de actividad y ánimo | App (entradas) | fecha, franja, actividad, placer, dominio, animo, evitada, ejercicio_minutos |
+| A-PES-SEM | Mi semana | App (entradas) | fecha, noches, numero, malestar, dia, sueno, practica, nuevo, volante, pensamientos |
+| D-MOD-PES | Pesadillas: cambiar el guion | Documento | — |
+| A-PES-GUION | Mi sueño, con otro guion | App (entradas) | fecha, original, cambio, nueva, cuando, tolerable |

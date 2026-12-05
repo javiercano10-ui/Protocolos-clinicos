@@ -109,7 +109,7 @@ Procedimiento para cada archivo:
 | `12-agorafobia.sql` | 13 | phq-9, apa-agorafobia |
 | `13-fobia-especifica.sql` | 9 | phq-9 |
 | `14-ansiedad-por-enfermedad.sql` | 12 | phq-9, phq-15 |
-| `15-insomnio.sql` | 11 | phq-9 |
+| `15-insomnio.sql` | 12 | phq-9 |
 | `16-duelo-prolongado.sql` | 16 | phq-9 |
 | `17-trastorno-adaptativo.sql` | 15 | phq-9, gad-7 |
 | `18-estres-agudo.sql` | 17 | phq-9, gad-7, pcl-5 |

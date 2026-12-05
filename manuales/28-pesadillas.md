@@ -168,6 +168,10 @@ Máximo dos activos; M-MED no cuenta. Al activar uno se anota la diana, el compo
 
 Con un TEPT, primero su protocolo, que tiene su propio módulo de pesadillas. Este protocolo se usa si persisten al terminar o si son el problema principal con el TEPT estable. Nunca los dos a la vez.
 
+### M-PES: este protocolo, como módulo de otros
+
+Cuando las pesadillas son un síntoma más dentro de un TEPT o de un insomnio, no se cambia de protocolo: se activa en el suyo el módulo M-PES, que usa tres piezas de este (la hoja semanal, «Pesadillas: cambiar el guion» y «Mi sueño, con otro guion»). Valen las mismas reglas: preguntas del sueño antes de empezar, pregunta directa de riesgo y los cuatro pasos. En TEPT no se empieza por una pesadilla que reproduzca el trauma. En insomnio, compresión suave en lugar de restricción estricta. El respaldo en esos dos contextos es menor que en las pesadillas sin TEPT, y se le dice al paciente.
+
 ## 6. Casos ilustrativos (ficticios)
 
 ### Inicio: «llevo años soñando lo mismo»

@@ -74,7 +74,7 @@
    },
    {
     "si": "pesadillas_principal",
-    "protocolo": "pesadillas_pendiente"
+    "protocolo": "pesadillas_28; si_son_un_sintoma_mas_M-PES"
    }
   ]
  },
@@ -659,6 +659,24 @@
    },
    "revision": "4_sesiones",
    "evidencia": "extrapolacion_Irwin_2022_es_prevencion_no_apoya_por_si_solo"
+  },
+  {
+   "id": "M-PES",
+   "indicacion": "pesadillas_repetidas_que_pesan_y_no_son_el_problema_principal; con_senal_de_nivel_1_de_otro_trastorno_del_sueno_no_se_activa_hasta_la_valoracion_medica",
+   "procedimiento": "modulo_comun_del_protocolo_28_ensayo_en_imaginacion_en_cuatro_pasos; con_pesadillas_compresion_suave_en_lugar_de_restriccion_estricta",
+   "piezas": [
+    "A-PES-SEM",
+    "D-MOD-PES",
+    "A-PES-GUION"
+   ],
+   "medida": {
+    "id": [
+     "noches_pesadilla"
+    ],
+    "fuente": "A-PES-SEM_campo_noches_hoja_semanal"
+   },
+   "revision": "3_semanas",
+   "evidencia": "extrapolacion_Harb_2019_en_veteranos_sin_ventaja_al_anadir_la_tecnica; Lancee_2021_la_tecnica_sola_mejoro_el_insomnio; se_dice_al_paciente"
   }
  ],
  "lenguaje_formulacion": {

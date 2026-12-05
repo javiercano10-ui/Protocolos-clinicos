@@ -90,7 +90,7 @@ El tratamiento actúa sobre los perpetuantes: concentra el sueño (restricción 
 
 ### 4.7 Módulos compartidos
 
-Preocupación nocturna (M-PREOC) remite al módulo de rumiación; depresión (M-DEP), a la activación conductual; TEPT (M-TEPT), al protocolo de TEPT. Los manuales transversales de esos módulos están pendientes. Relajación aplicada (M-REL), ritmo circadiano (M-CIRC) y bipolar (M-BIP) se trabajan en sesión según la ficha del protocolo.
+Preocupación nocturna (M-PREOC) remite al módulo de rumiación; depresión (M-DEP), a la activación conductual; TEPT (M-TEPT), al protocolo de TEPT. Pesadillas (M-PES, añadido el 5 de diciembre de 2026): módulo común del protocolo de pesadillas, para pesadillas repetidas que pesan y no son el problema principal; antes se pregunta por otros trastornos del sueño, se usan los cuatro pasos del ensayo en imaginación y, con pesadillas, compresión suave en lugar de restricción estricta. Los manuales transversales de esos módulos están pendientes. Relajación aplicada (M-REL), ritmo circadiano (M-CIRC) y bipolar (M-BIP) se trabajan en sesión según la ficha del protocolo.
 
 ## 5. Casos ilustrativos ficticios
 

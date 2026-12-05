@@ -98,6 +98,7 @@ Estado de los 32 protocolos con ★. Cada día: una o dos investigaciones y uno 
   - [x] Protocolo v1.1 y Kit (terapia de ensayo en imaginación individual, 3 a 6 sesiones, como núcleo; respaldo moderado sin TEPT, bajo en veteranos con TEPT crónico; regla única en dos niveles ante señales de otro trastorno del sueño; pregunta directa de riesgo en todas las sesiones; hoja semanal propia; sin interpretar sueños ni exposición como variante)
   - [x] Auditoría inicial (issue 48, hecha por un subagente de Claude en sustitución de Manus) aplicada: cerrado tras una revisión
   - [x] Workflow («Plan de trabajo 28») y manual
+  - [x] Módulo común M-PES, activable en los protocolos de TEPT y de insomnio cuando las pesadillas son un síntoma más
 - [ ] Explosivo intermitente
 - [ ] Juego
 
