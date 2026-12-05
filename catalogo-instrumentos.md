@@ -71,7 +71,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
 | Pesadillas | Hoja semanal propia (noches con pesadilla, número, malestar, día siguiente, calidad del sueño, práctica); PHQ-9 y GAD-7 de apoyo. El Nightmare Disorder Index no se usa hasta verificar su licencia | Propia; PHQ libres | Protocolo 28 v1.1: versión en español del NDI validada en Perú, no en España; sin criterios consensuados de respuesta | Sí | Hoja semanal sí |
-| Explosivo intermitente | Sin instrumento libre comprobado | Hueco | — | — | — |
+| Explosivo intermitente | Registro semanal propio de episodios (verbales, físicos sin daño, con destrozos, con lesión; impulsos contenidos); PHQ-9, GAD-7 y AUDIT de apoyo. STAXI-2 solo en papel, comprado, fuera de Trazo | Propia; PHQ libres | Protocolo 29: DAR-R validado en España con licencia sin verificar; OAS-M sin validación española localizada | Sí | Registro semanal sí |
 | Evitativo | PID-5 (rasgos) + medida APA de ansiedad social | Hueco específico | Verificar | — | — |
 | Dependiente | PID-5 (rasgos) | Hueco específico | Verificar | — | — |
 | Obsesivo-compulsivo de la personalidad | PID-5 (perfeccionismo rígido) | Hueco específico | Verificar | — | — |
@@ -422,6 +422,18 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | PCL-5 | Solo con sospecha de TEPT o con M-TEPT, según el protocolo de TEPT | Dominio público (VA) | Global |
 | Nightmare Disorder Index | 5 ítems, último mes. Versión en español validada en Perú (2025), no en España | Sin verificar | Pendiente; no se usa |
 | NDQ, NFQ, DDNSI, NSI, TRNS, PSQI-A, ISI, WSAS | — | Sin validación española peninsular localizada, licencia no verificada o permiso digital sin acreditar | No se usan |
+
+**Añadidos desde el protocolo de trastorno explosivo intermitente**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Registro semanal propio | Medida principal. Últimos siete días con fecha: arrebatos solo verbales, con agresión física sin daño, con destrozos y con lesión; intensidad máxima (0–10); impulsos contenidos; consumo en las horas previas; estrategia usada. Línea base: dos semanas anteriores de memoria y una registrada. En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
+| PHQ-9 y GAD-7 | Inicio y final, en sesión | Libres | Global |
+| AUDIT | Inicio | Libre según la OMS; pendiente de confirmar para Trazo | Pendiente |
+| STAXI-2 | Opcional, en papel y comprado | Comercial (Hogrefe TEA); el editor prohíbe integrarlo sin permiso | Fuera de Trazo |
+| DAR-R | Validado en España (Kannis-Dymand 2019) | Sin verificar | Pendiente; no se usa |
+| OAS-M, Buss-Perry, NAS-PI, BIS-11, UPPS-P | — | Sin verificar o sin validación española localizada | No se usan |
+| HCR-20 V3 y SARA-v3 | Guía para ordenar la entrevista de riesgo, solo con formación; no dan una probabilidad individual | Comerciales (Edicions UB) | Fuera de Trazo |
 
 ## Huecos y cómo cubrirlos
 
