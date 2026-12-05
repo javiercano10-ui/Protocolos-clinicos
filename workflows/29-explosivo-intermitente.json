@@ -1,0 +1,459 @@
+{
+ "protocolo": "29-explosivo-intermitente",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno explosivo intermitente",
+ "protocolo_ref": "protocolos/29-explosivo-intermitente.md",
+ "notas": "Un solo workflow en Trazo. Requisito previo (auditoría #49, Gemini Neon): no se asigna a ningún paciente hasta tener el dictamen escrito del Colegio y de un jurista sanitario y el texto final del consentimiento. Secuencia principal: fase 0, bajar la activación, otra lectura, ensayar (en sesión), mantener y seguimiento a 3 y 6 meses. La hoja semanal va en paralelo 12 semanas. Ninguna pieza nombra el diagnóstico: se habla de «arrebatos» (prefijo ARR). El consentimiento (D-ARR-CONS) se lee en el portal y se firma en consulta; sus excepciones concretas se explican por escrito en consulta cuando haya dictamen. Las provocaciones imaginadas se hacen solo en sesión, con cierre seguro (activación de 2 o 3 sobre 10 como máximo antes de salir): no hay pieza. PHQ-9 y GAD-7 al inicio, al empezar la fase 2 (hacia la sesión 6) y al final. El AUDIT no está en Trazo (licencia pendiente): se pasa en papel. M-CONV: solo arrebatos verbales o contra objetos, nunca violencia física hacia la conviviente ni indicadores de control; la hoja D-ARR-CONV es para la persona que convive, con 112, 016 y CAVI. M-MOT: una o dos sesiones; si no reconoce ninguna responsabilidad, no se activa el núcleo. M-MED no espera por el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte, siempre que haya riesgo para otros o para sí.",
+ "workflows_trazo": [
+  {
+   "nombre": "ARR · 0 · Primeros pasos",
+   "descripcion": "Fase 0: cómo funcionan las tareas, explicación de los arrebatos, modelo de consentimiento para leer antes de firmarlo en consulta, historia en breve y PHQ-9 y GAD-7 (mejor en sesión). La hoja semanal va en paralelo desde el primer día. Plan de seguridad aparte (A-COM-02).",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Entender los arrebatos",
+     "pieza": "D-ARR-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Antes de empezar: lo que te propongo y lo que queda entre nosotros",
+     "pieza": "D-ARR-CONS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · 1 · Bajar la activación",
+   "descripcion": "Fase 1: señales tempranas, práctica diaria en calma y versión rápida, tiempo fuera con cuatro reglas. Se activa cuando el clínico cierra la fase 0 (sin señales médicas abiertas ni violencia de pareja con control).",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Bajar la activación y el tiempo fuera",
+     "pieza": "D-ARR-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica para bajar la activación",
+     "pieza": "A-ARR-PRAC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Práctica para bajar la activación · semana 2",
+     "pieza": "A-ARR-PRAC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · 2 · Otra lectura",
+   "descripcion": "Fase 2 (hacia la sesión 6): revisión con PHQ-9 y GAD-7, otra lectura y cortar el darle vueltas, con el registro breve tras un momento de tensión.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Otra lectura y dejar de darle vueltas",
+     "pieza": "D-ARR-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Después de un momento de tensión",
+     "pieza": "A-ARR-INC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Después de un momento de tensión · semana 2",
+     "pieza": "A-ARR-INC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · 3 · Ensayar",
+   "descripcion": "Fase 3: el ensayo con provocaciones imaginadas es solo en sesión, con cierre seguro. Aquí va la explicación y la práctica de decir las cosas sin atacar.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Ensayar y decir las cosas sin atacar",
+     "pieza": "D-ARR-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Después de un momento de tensión",
+     "pieza": "A-ARR-INC",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · 4 · Mantener",
+   "descripcion": "Fase 4: tropiezo frente a recaída, plan escrito y evaluación final.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mantener lo conseguido",
+     "pieza": "D-ARR-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para mantenerme",
+     "pieza": "A-ARR-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · Seguimiento 6 meses",
+   "descripcion": "Seguimiento a los 3 y a los 6 meses: hoja semanal y revisión de señales.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 3 meses",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 6 meses",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · Mi semana (12 semanas)",
+   "descripcion": "Hoja semanal en paralelo desde la fase 0 (línea base) durante 12 semanas, por calendario.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-ARR-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · M-MED · Coordinación médica",
+   "descripcion": "Activar ante señales médicas, fármacos o sustancias relacionados, interés en valorar medicación, conducción o armas. No cuenta para el límite de dos módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "pieza": "A-SOM-MED",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · M-MOT · Qué quiero yo",
+   "descripcion": "Activar si viene presionado por alguien o por un juzgado, o duda de querer cambiar. Una o dos sesiones antes del núcleo; si no reconoce ninguna responsabilidad, no se activa el núcleo.",
+   "cuando_asignar": "al_activar_M-MOT",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Qué quiero yo",
+     "pieza": "A-ARR-MOT",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · M-OH · Alcohol y otras sustancias",
+   "descripcion": "Activar con AUDIT de riesgo (en papel) o consumo antes de los arrebatos. Con dependencia, derivar.",
+   "cuando_asignar": "al_activar_M-OH",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Alcohol, otras sustancias y arrebatos",
+     "pieza": "D-ARR-OH",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · M-DEP · Ánimo bajo",
+   "descripcion": "Activar con un episodio depresivo que limita. PHQ-9 en cada revisión mientras esté activo.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · M-INS · Sueño",
+   "descripcion": "Activar si duerme poco o mal y lo relaciona con los arrebatos. Horarios regulares y control de estímulos; sin restricción estricta del tiempo en cama.",
+   "cuando_asignar": "al_activar_M-INS",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    }
+   ]
+  },
+  {
+   "nombre": "ARR · M-CONV · Quien convive",
+   "descripcion": "Activar solo si los arrebatos son verbales o contra objetos, nunca ha habido violencia física hacia la persona que convive y no hay indicadores de control, con las salvaguardas del protocolo. La hoja es para esa persona.",
+   "cuando_asignar": "al_activar_M-CONV",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para quien convive: el tiempo fuera",
+     "pieza": "D-ARR-CONV",
+     "delay_dias": 0
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad: siempre que haya riesgo para otras personas o para sí, desde la fase 0 (circuito del propio protocolo)."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Firma del consentimiento",
+   "motivo": "Se comprueba la comprensión en persona; las excepciones concretas dependen del dictamen del Colegio y de un jurista",
+   "uso": "En consulta, con copia para el paciente"
+  },
+  {
+   "id": "AUDIT",
+   "motivo": "Licencia para Trazo pendiente de confirmar",
+   "uso": "En papel, al inicio y en la revisión de M-OH"
+  },
+  {
+   "id": "Ensayo con provocaciones imaginadas",
+   "motivo": "Riesgo de activarse en sesión; necesita cierre seguro",
+   "uso": "Solo en sesión"
+  },
+  {
+   "id": "Mapa de riesgo, indicadores de control y árbol ante amenazas",
+   "motivo": "Entrevista clínica a solas",
+   "uso": "En sesión"
+  },
+  {
+   "id": "Lo que cuenta la persona que convive",
+   "motivo": "No va a la historia del paciente (Ley 41/2002)",
+   "uso": "Registro aparte, mínimo"
+  },
+  {
+   "id": "STAXI-2, DAR-R, OAS-M, HCR-20 V3, SARA-v3",
+   "motivo": "Comerciales o con licencia sin verificar; los de riesgo requieren formación",
+   "uso": "No se usan en Trazo"
+  }
+ ]
+}

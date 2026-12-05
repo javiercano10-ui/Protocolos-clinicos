@@ -464,8 +464,10 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
 | Registro semanal propio | Medida principal. Últimos siete días con fecha: arrebatos solo verbales, con agresión física sin daño, con destrozos y con lesión; intensidad máxima (0–10); impulsos contenidos; consumo en las horas previas; estrategia usada. Línea base: dos semanas anteriores de memoria y una registrada. En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
-| PHQ-9 y GAD-7 | Inicio y final, en sesión | Libres | Global |
-| AUDIT | Inicio | Libre según la OMS; pendiente de confirmar para Trazo | Pendiente |
+| PHQ-9 y GAD-7 | Inicio, revisión de la sesión 6 y final, en sesión; el PHQ-9 en cada revisión con M-DEP (versión 1.1) | Libres | Global |
+| AUDIT | Inicio y revisión de M-OH, en papel; cortes orientativos 8 en varones y 6 en mujeres | Libre para uso no comercial según la OMS; pendiente de confirmar para Trazo | Pendiente |
+| Objetivos acordados con escala de logro 0–10 | Funcionamiento (versión 1.1) | Propia | — |
+| Indicadores de control en la pareja | Preguntas propias a solas; no es un test ni puntúa (versión 1.1) | Propia | En sesión |
 | STAXI-2 | Opcional, en papel y comprado | Comercial (Hogrefe TEA); el editor prohíbe integrarlo sin permiso | Fuera de Trazo |
 | DAR-R | Validado en España (Kannis-Dymand 2019) | Sin verificar | Pendiente; no se usa |
 | OAS-M, Buss-Perry, NAS-PI, BIS-11, UPPS-P | — | Sin verificar o sin validación española localizada | No se usan |

@@ -1,0 +1,361 @@
+{
+ "A-ARR-SEM": {
+  "titulo": "Mi semana",
+  "subtitulo": "Unos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si crees que puedes hacer daño a alguien ahora, o alguien corre peligro: **aléjate de la situación y llama al 112**.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Si alguien ha salido herido: que le vea un médico, y cuéntamelo en la próxima sesión, o antes si puedes.\n- Si tienes armas en casa, sácalas de casa como acordamos en tu plan de seguridad.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa en los siete días que terminan en la fecha que pones, y usa siempre el mismo día de la semana como cierre. Si guardas dos veces con la misma fecha, se queda el último apunte. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero.\n- **Apunta también las semanas malas.** Los tropiezos son lo que más nos ayuda a ver qué cambiar; no hay que esconderlos.\n- **Las veces que notaste el impulso y te frenaste cuentan:** es justo lo que estamos entrenando.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "verbales",
+    "etiqueta": "Arrebatos solo con palabras (gritos, insultos, amenazas)",
+    "tipo": "numero",
+    "corta": "Solo palabras",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "fisicos",
+    "etiqueta": "Arrebatos con empujones o golpes, sin heridas ni cosas rotas",
+    "tipo": "numero",
+    "corta": "Físicos sin daño",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "destrozos",
+    "etiqueta": "Arrebatos en los que rompí o estropeé cosas",
+    "tipo": "numero",
+    "corta": "Con destrozos",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "lesion",
+    "etiqueta": "Arrebatos en los que alguien (una persona o un animal) salió herido",
+    "tipo": "numero",
+    "corta": "Con alguien herido",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "intensidad",
+    "etiqueta": "La ira más fuerte de la semana (0 = nada, 10 = la máxima)",
+    "tipo": "escala",
+    "corta": "Ira máxima",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "contenidos",
+    "etiqueta": "Veces que noté el impulso y me frené",
+    "tipo": "numero",
+    "corta": "Impulsos frenados",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "consumo",
+    "etiqueta": "¿Había bebido alcohol o tomado otra sustancia en las horas antes de algún arrebato?",
+    "tipo": "si_no",
+    "corta": "Consumo antes"
+   },
+   {
+    "id": "estrategia",
+    "etiqueta": "Lo que usé esta semana",
+    "tipo": "multiple",
+    "corta": "Lo que usé",
+    "opciones": [
+     "Notar mis señales pronto",
+     "Respiración rápida",
+     "Tiempo fuera",
+     "Otra lectura",
+     "Cortar el darle vueltas",
+     "Decirlo sin atacar",
+     "Nada esta vez"
+    ]
+   },
+   {
+    "id": "herido",
+    "etiqueta": "¿Alguien ha salido herido o ha tenido miedo de mí esta semana?",
+    "tipo": "si_no",
+    "corta": "Alguien herido o con miedo",
+    "riesgo": {}
+   },
+   {
+    "id": "danar",
+    "etiqueta": "¿He pensado en hacer daño a una persona concreta?",
+    "tipo": "opcion",
+    "corta": "Ideas de dañar a alguien",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   },
+   {
+    "id": "autolesion",
+    "etiqueta": "¿Me he hecho daño a mí mismo esta semana?",
+    "tipo": "si_no",
+    "corta": "Me hice daño",
+    "riesgo": {}
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   },
+   {
+    "id": "nota",
+    "etiqueta": "Lo que quiero comentar en la sesión",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Semanas apuntadas"
+   },
+   {
+    "metrica": "verbales_ultimo",
+    "etiqueta": "Arrebatos con palabras, última semana"
+   },
+   {
+    "metrica": "contenidos_ultimo",
+    "etiqueta": "Impulsos frenados, última semana"
+   }
+  ]
+ },
+ "A-ARR-PRAC": {
+  "titulo": "Práctica para bajar la activación",
+  "subtitulo": "Un apunte al día.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "intro": "Apunta cada día la práctica en calma (de 10 a 15 minutos) y si has usado la versión rápida en algún momento de tensión. Si guardas dos veces el mismo día, se queda el último apunte.\n- La práctica en calma es la que hace que la versión rápida funcione cuando la necesitas.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "minutos",
+    "etiqueta": "Minutos de práctica en calma",
+    "tipo": "numero",
+    "corta": "Minutos",
+    "min": 0,
+    "max": 120
+   },
+   {
+    "id": "antes",
+    "etiqueta": "Tensión antes de practicar (0 a 10)",
+    "tipo": "escala",
+    "corta": "Antes",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Tensión después (0 a 10)",
+    "tipo": "escala",
+    "corta": "Después",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "rapida",
+    "etiqueta": "¿He usado hoy la versión rápida o el tiempo fuera en un momento de tensión?",
+    "tipo": "si_no",
+    "corta": "Usada en tensión"
+   },
+   {
+    "id": "como_fue",
+    "etiqueta": "Si la usé: qué pasó y cómo me fue",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Días con práctica apuntada"
+   },
+   {
+    "metrica": "minutos_media",
+    "etiqueta": "Minutos de media"
+   }
+  ]
+ },
+ "A-ARR-INC": {
+  "titulo": "Después de un momento de tensión",
+  "subtitulo": "Un registro breve, cuando pase algo.",
+  "modo": "entradas",
+  "intro": "Rellénalo cuando ya estés tranquilo, no en caliente. Sirve igual si estallaste que si te frenaste.\n- Separa lo que se vio (lo que la otra persona hizo o dijo) de lo que pensaste que pretendía.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Cuándo fue",
+    "tipo": "fecha"
+   },
+   {
+    "id": "que_paso",
+    "etiqueta": "Qué pasó (lo que se vio y se oyó)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "pense",
+    "etiqueta": "Qué pensé que pretendía la otra persona",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "otra",
+    "etiqueta": "Otra explicación posible de lo que hizo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "ira",
+    "etiqueta": "Ira en el momento más alto (0 a 10)",
+    "tipo": "escala",
+    "corta": "Ira",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "hice",
+    "etiqueta": "Qué hice",
+    "tipo": "opcion",
+    "corta": "Qué hice",
+    "opciones": [
+     "Me frené",
+     "Me frené a medias",
+     "Estallé"
+    ]
+   },
+   {
+    "id": "vueltas",
+    "etiqueta": "Minutos que estuve dándole vueltas después",
+    "tipo": "numero",
+    "corta": "Minutos de vueltas",
+    "min": 0,
+    "max": 1440
+   },
+   {
+    "id": "proxima",
+    "etiqueta": "Qué probaré la próxima vez",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "ira_media",
+    "etiqueta": "Ira media en estos momentos"
+   }
+  ]
+ },
+ "A-ARR-PLAN": {
+  "titulo": "Mi plan para mantenerme",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Este es tu resumen para seguir bien y para reaccionar pronto si los arrebatos vuelven. Nos vemos a los tres y a los seis meses, y puedes pedir cita antes.\n- **Un tropiezo no es una recaída.** Un episodio es información; volver al patrón de antes es lo que hay que frenar pronto.\n- **Este plan nunca te impide pedir ayuda urgente.** Si alguien corre peligro: 112.",
+  "campos": [
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales tempranas",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "funciona",
+    "etiqueta": "Lo que más me funciona",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "riesgo",
+    "etiqueta": "Situaciones de riesgo para mí (personas, lugares, horas, alcohol, cansancio)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "tropiezo",
+    "etiqueta": "Si tengo un tropiezo, haré…",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "cita",
+    "etiqueta": "Pediré cita sin esperar si…",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "medico",
+    "etiqueta": "Iré al médico si… (un cambio brusco, un golpe en la cabeza, un medicamento nuevo, lagunas)",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-ARR-MOT": {
+  "titulo": "Qué quiero yo",
+  "subtitulo": "Antes de decidir si empezamos.",
+  "modo": "ficha",
+  "intro": "Venir porque te lo han pedido es habitual. Antes de empezar, piensa qué querrías tú. Lo hablamos en la sesión; no hay respuestas correctas.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "por_que",
+    "etiqueta": "Por qué he venido, con mis palabras",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "cuesta",
+    "etiqueta": "Qué me cuestan los arrebatos (a mí y a los míos)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "miedo",
+    "etiqueta": "Qué temo perder si cambio",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "quiero",
+    "etiqueta": "Qué me gustaría que fuera distinto dentro de unos meses",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dispuesto",
+    "etiqueta": "Cuánto quiero trabajar en ello (0 = nada, 10 = mucho)",
+    "tipo": "escala",
+    "corta": "Ganas de trabajar",
+    "min": 0,
+    "max": 10
+   }
+  ]
+ }
+}

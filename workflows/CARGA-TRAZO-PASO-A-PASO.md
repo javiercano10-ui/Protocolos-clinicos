@@ -32,7 +32,7 @@ Javier Cano (psicólogo, no desarrollador) quiere ver en **su propia cuenta de T
 
 ## 1. Cómo funcionan los archivos de carga
 
-- Hay un archivo por protocolo: `00-comunes.sql`, `01-trastorno-de-panico.sql` … `28-pesadillas.sql`.
+- Hay un archivo por protocolo: `00-comunes.sql`, `01-trastorno-de-panico.sql` … `29-explosivo-intermitente.sql`.
 - Cada uno es **una transacción** (`begin; … commit;`): o entra entero o no entra nada.
 - Contienen el marcador `__EMAIL_CLINICO__`. Hay que sustituirlo por el correo de Javier **en una copia temporal fuera del repositorio**, nunca en el archivo original:
   ```bash
@@ -123,6 +123,7 @@ Procedimiento para cada archivo:
 | `26-despersonalizacion-desrealizacion.sql` | 15 | phq-9, gad-7 (des-b y pcl-5 solo como asignación suelta) |
 | `27-amnesia-disociativa.sql` | 17 | phq-9, gad-7 (pcl-5 solo como asignación suelta) |
 | `28-pesadillas.sql` | 11 | phq-9, gad-7 (pcl-5 solo como asignación suelta) |
+| `29-explosivo-intermitente.sql` | 13 | phq-9, gad-7 (el AUDIT, en papel) |
 
 Los workflows de cada protocolo citan solo los tests de esta tabla. Los demás tests privados (prioridades 2 y 3) quedan disponibles para que Javier los asigne a mano o los añada a sus workflows.
 
@@ -153,7 +154,7 @@ where clinico_id = (select id from auth.users where email = '<correo de Javier>'
 group by 1 order by 1;
 ```
 
-Cifras esperadas tras cargar los 29 archivos: 34 workflows (28 «Plan de trabajo NN», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
+Cifras esperadas tras cargar los 30 archivos: 35 workflows (29 «Plan de trabajo NN», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
 
 ## 5. Prueba en el portal con un paciente ficticio
 

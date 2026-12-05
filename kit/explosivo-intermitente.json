@@ -1,12 +1,12 @@
 {
   "trastorno": "explosivo-intermitente",
-  "version": "1",
+  "version": "1.1",
   "nombre": "Trastorno explosivo intermitente",
   "codigo": [
     "F63.81 (DSM-5-TR, por fuentes secundarias)",
-    "6C73 (CIE-11, texto oficial no abierto)"
+    "6C73 (CIE-11, código comprobado por la auditoría en el texto oficial)"
   ],
-  "investigacion": "investigacion_avanzada_2026-12-05; DSM-5-TR_y_CIE-11_no_verificados_en_texto_oficial; casi_todo_leido_en_resumen; marco_legal_en_copias_secundarias; registros_ISRCTN_Cochrane_y_retractaciones_no_consultados",
+  "investigacion": "investigacion_avanzada_2026-12-05; DSM-5-TR_y_CIE-11_no_verificados_en_texto_oficial; casi_todo_leido_en_resumen; marco_legal_en_copias_secundarias; registros_ISRCTN_Cochrane_y_retractaciones_no_consultados; revision_unica_Gemini_Neon_2026-12-05_issue_49",
   "alcance": "arrebatos_repetidos_de_agresion_impulsiva_en_adultos; no_cubre_violencia_de_pareja_con_miedo_o_control_ni_agresion_instrumental",
   "poblacion": {
     "edad": "adultos",
@@ -16,17 +16,18 @@
   },
   "evidencia_global": "baja_dos_ensayos_pequenos_del_mismo_equipo_seguimiento_3_meses_sin_guia_especifica_localizada",
   "evidencia_por_poblacion": {
-    "adultos_con_el_diagnostico_frente_a_lista_de_espera": "McCloskey_2008_n45_individual_o_grupo_12_semanas_menos_agresion_ira_pensamiento_hostil_y_depresion_mantenido_3_meses; respuesta_70_y_remision_33_por_ciento_segun_fuente_secundaria",
+    "adultos_con_el_diagnostico_frente_a_lista_de_espera": "McCloskey_2008_n45_15_por_brazo_individual_o_grupo_12_semanas_menos_agresion_ira_pensamiento_hostil_y_depresion_mantenido_3_meses; sin_agresiones_al_terminar_47_individual_13_grupo_7_lista_de_espera_solo_individual_superior; abandonos_4_de_45; excluyo_ideacion_suicida_u_homicida_y_tratamiento_en_2_meses; cifras_del_texto_completo_segun_la_auditoria",
     "adultos_con_el_diagnostico_frente_a_terapia_de_apoyo": "McCloskey_2022_n44_completadores_12_sesiones_individuales_superior_en_agresion_no_en_ira",
     "predictores": "Ciesinski_2024_n64_completadores_solo_menor_ira_rasgo_predijo_remision_la_motivacion_no",
-    "sin_control": "Costa_2018_Brasil_n59_grupo_15_mas_3",
+    "sin_control": "Costa_2018_Brasil_84_reclutados_59_terminaron_25_abandonos_30_por_ciento_grupo_15_mas_3_de_90_min_dos_terapeutas",
     "no_trasladables": "ira_en_poblacion_general_o_psiquiatrica_Lee_y_DiGiuseppe_2018; forense_Henwood_2015; agresores_de_pareja_Smedslund_2011_RR_0.86_IC_0.54_1.38_sin_efecto_demostrado; trastorno_limite_un_ensayo_de_programa_de_grupo",
     "no_se_sabe": [
       "perdidas",
       "danos",
       "efecto_mas_alla_de_3_meses"
     ],
-    "no_trasladar_cifras_entre_poblaciones": true
+    "no_trasladar_cifras_entre_poblaciones": true,
+    "heterogeneidad": "Ciesinski_2022_y_2024_clases_latentes_internalizante_frente_a_externalizante"
   },
   "guias": "ninguna_especifica_localizada; NICE_NG10_es_manejo_a_corto_plazo_en_servicios",
   "lenguaje_con_el_paciente": {
@@ -38,9 +39,9 @@
       "ataques_de_ira",
       "etiqueta_diagnostica"
     ],
-    "modelo": "umbral_bajo_activacion_rapida_lectura_hostil_descarga_que_refuerza_culpa; alcohol_sueno_dolor_y_estres_bajan_el_umbral",
+    "modelo": "predisponentes_temperamento_violencia_en_la_infancia_reactividad; disparadores_provocacion_y_lo_que_baja_el_umbral_alcohol_drogas_sueno_dolor_estres_farmacos; mantenedores_activacion_rapida_lectura_hostil_rumiacion_deficit_de_peticion_descarga_y_que_los_demas_cedan_culpa",
     "responsabilidad": "no_elige_sentir_la_ira_si_es_responsable_de_lo_que_hace",
-    "honestidad": "a_la_mayoria_de_quienes_lo_completan_les_ayuda_a_un_tercio_le_desaparecen_no_se_sabe_cuanto_dura_ni_si_a_el_le_ayudara",
+    "honestidad": "a_la_mayoria_de_quienes_lo_completan_les_ayuda; en_formato_individual_a_casi_la_mitad_de_15_les_desaparecieron; estudio_muy_pequeno; no_se_sabe_cuanto_dura_ni_si_a_el_le_ayudara",
     "no_prometer": [
       "que_la_ira_desaparezca",
       "que_no_volvera_a_ocurrir"
@@ -81,7 +82,9 @@
     "inestabilidad_general_autolesiones_miedo_al_abandono": "protocolo_de_trastorno_limite",
     "TEPT": "protocolo_09_aqui_tras_estabilizar_o_si_los_arrebatos_son_el_problema_principal",
     "inicio_tras_los_40_cambio_brusco_golpe_en_la_cabeza_confusion_o_lagunas": "medico_primero",
-    "criterios_fuente": "resumen_propio_de_fuentes_secundarias"
+    "criterios_fuente": "resumen_propio_de_fuentes_secundarias",
+    "diagnostico_concurrente": "con_TDAH_trastorno_de_conducta_negativista_desafiante_o_TEA_si_los_arrebatos_exceden_lo_habitual_y_piden_atencion_propia",
+    "criterios_incluyen_animales": true
   },
   "decisiones": {
     "modo": "propuesta_pendiente_aprobacion_clinica",
@@ -105,11 +108,18 @@
     "contenido": [
       "que_se_propone_y_que_respaldo_tiene",
       "alternativas_medicacion_por_via_medica_no_tratar",
-      "limites_de_la_confidencialidad_riesgo_grave_e_inminente_violencia_contra_menores_y_demas_casos_legales",
+      "confidencialidad_salvo_casos_en_que_la_ley_obliga",
       "que_recoge_el_registro_y_que_nadie_vigila_en_tiempo_real",
       "derecho_a_parar"
     ],
-    "alcance_legal": "pendiente_de_consulta_con_el_Colegio_y_un_jurista"
+    "texto_de_excepciones": "definitivo_tras_dictamen_escrito_del_Colegio_y_un_jurista",
+    "preguntas_al_Colegio_y_jurista": [
+      "LOPIVI_15_16_en_consulta_privada",
+      "delitos_pasados_sin_riesgo_actual_LECrim_262_263_frente_a_CP_199",
+      "deberes_en_conduccion_o_armas",
+      "proteccion_en_la_historia_clinica_de_lo_que_cuentan_terceros_Ley_41_2002_art_18"
+    ],
+    "mientras_tanto": "no_se_usa_con_pacientes"
   },
   "seguridad": {
     "previo_a_la_tecnica": [
@@ -226,21 +236,139 @@
       "aviso_app": "informacion_para_el_paciente_no_vigilancia"
     },
     "sin_consentimiento_para_contactar": "no_se_deja_de_atender_salvo_los_deberes_legales",
-    "planes_no_limitan_atencion_urgente": true
+    "planes_no_limitan_atencion_urgente": true,
+    "niveles": {
+      "no_es_este_protocolo": [
+        "menores",
+        "violencia_de_pareja_con_miedo_control_o_intimidacion",
+        "agresion_planificada_o_instrumental",
+        "amenazas_o_agresion_al_terapeuta",
+        "armas_en_casa_sin_disposicion_a_retirarlas_con_riesgo_abierto",
+        "riesgo_inminente_de_violencia_grave_o_suicidio_con_plan_o_intencion"
+      ],
+      "aplazar_el_nucleo": [
+        "senal_medica_abierta",
+        "psicosis_o_mania",
+        "dependencia_grave_o_arrebatos_solo_con_intoxicacion",
+        "TEPT_o_trastorno_limite_dominante",
+        "acude_intoxicado_se_suspende_y_vuelve_sin_conducir"
+      ],
+      "seguir_con_precauciones": [
+        "ideas_de_suicidio_sin_plan_ni_intencion",
+        "antecedentes_de_lesiones_o_destrozos",
+        "arrebatos_al_volante",
+        "depresion_moderada_o_insomnio",
+        "presion_judicial_o_familiar"
+      ]
+    },
+    "indicadores_de_control_en_la_pareja": {
+      "preguntas_propias_a_solas": [
+        "revisa_movil_o_cuentas",
+        "decide_con_quien_se_ve_o_a_donde_va",
+        "controla_el_dinero",
+        "celos_que_acaban_en_discusiones",
+        "la_pareja_deja_de_hacer_cosas_por_miedo",
+        "amenazas_de_dano_quitar_hijos_o_hacerse_dano"
+      ],
+      "es_test": false,
+      "varias_afirmativas": "pensar_en_violencia_de_pareja_con_control_no_es_este_protocolo"
+    },
+    "amenaza_a_persona_identificable": {
+      "preguntar": [
+        "a_quien",
+        "que_ha_pensado",
+        "plan",
+        "medios",
+        "cuando",
+        "que_le_frena"
+      ],
+      "sin_plan_ni_intencion_con_frenos": "trabajo_en_sesion_plan_de_seguridad_retirar_medios_revisar_en_la_siguiente",
+      "plan_intencion_medios_o_momento_cercano": "112_desde_la_consulta_explicando_lo_justo",
+      "intermedio_o_dudas": "valoracion_urgente_el_mismo_dia_y_consulta_a_un_colega",
+      "registrar": [
+        "que_se_pregunto",
+        "que_respondio",
+        "que_se_decidio",
+        "a_quien_se_comunico",
+        "cuando"
+      ]
+    },
+    "tension_en_sesion": {
+      "antes": [
+        "salida_libre",
+        "sin_objetos_lanzables",
+        "colega_avisado_y_forma_de_pedir_ayuda"
+      ],
+      "durante": [
+        "hablar_despacio_y_bajo",
+        "nombrar_sin_juzgar",
+        "no_discutir_contenido",
+        "ofrecer_pausa_o_tiempo_fuera",
+        "distancia_sin_tocar_ni_bloquear_salida"
+      ],
+      "si_no_baja_o_amenaza": "terminar_con_frase_neutra_salir_o_pedir_ayuda_112_si_peligro_retomar_en_otra_cita"
+    },
+    "circuito_suicida": {
+      "preguntar": [
+        "ideas",
+        "plan",
+        "medios",
+        "momento",
+        "intentos_previos",
+        "que_le_frena"
+      ],
+      "sin_plan_ni_intencion": "seguir_con_plan_de_seguridad_escrito_024_112_alejar_medios_revisar_cada_sesion",
+      "plan_intencion_o_intento_reciente": "atencion_el_mismo_dia_aplazar_programa_avisar_a_alguien_de_confianza_con_permiso",
+      "falta_a_cita_tras_hablar_de_ideas": "contacto_el_mismo_dia_si_no_responde_y_riesgo_alto_persona_de_contacto_y_112_si_se_teme_por_su_vida",
+      "autocontenido": true,
+      "PHQ-9_item_9": "en_sesion_positivo_lleva_a_pregunta_directa_negativo_no_descarta"
+    },
+    "senal_medica_abierta": "no_empieza_el_nucleo_tanto_si_la_valoracion_llega_por_carta_como_por_informes_del_paciente",
+    "senales_medicas_extra": [
+      "tiroides",
+      "otras_drogas"
+    ],
+    "terceros_en_la_historia": "lo_que_cuenta_la_pareja_u_otro_conviviente_no_se_anota_en_la_historia_del_paciente_se_guarda_aparte_con_lo_minimo",
+    "CAVI": "900710061_cita_previa_no_es_de_emergencias; emergencias_112"
   },
   "nucleo": {
-    "tratamiento": "TCC_individual_de_la_agresion_impulsiva_modelo_CRCST_de_McCloskey_12_sesiones",
+    "tratamiento": "TCC_individual_de_la_agresion_impulsiva_modelo_CRCST_de_McCloskey_10_a_14_sesiones",
     "componentes": [
       "bajar_la_activacion_respiracion_relajacion_tiempo_fuera_pactado",
       "otra_lectura_de_la_atribucion_hostil",
       "ensayo_de_afrontamiento_con_provocaciones_en_imaginacion_graduadas",
       "prevencion_de_recaidas"
     ],
-    "contenido_sesion_a_sesion_del_original": "no_verificado_el_reparto_es_propio",
-    "tiempo_fuera": "salir_al_notar_las_senales_avisando_con_frase_acordada_tiempo_acordado_y_volver_a_hablar; pactado_con_quien_convive_cuando_es_posible_y_seguro; no_es_portazo_ni_no_hablar_nunca",
+    "contenido_sesion_a_sesion_del_original": "adaptacion_de_Deffenbacher_y_McKay_a_12_sesiones_mas_peso_en_resistir_el_impulso_ensayo_y_tropiezo_frente_a_recaida; el_reparto_es_propio",
+    "tiempo_fuera": {
+      "reglas": [
+        "frase_neutra_acordada_sin_reproche",
+        "duracion_fijada_20_a_60_minutos",
+        "sin_conducir_beber_consumir_ni_rumiar_actividad_que_baje_la_activacion",
+        "vuelve_cuando_dijo_y_retoma_o_acuerda_cuando"
+      ],
+      "pactado_con_quien_convive": "cuando_es_posible_y_seguro",
+      "no_es": [
+        "portazo",
+        "castigo_con_silencio",
+        "no_hablar_nunca"
+      ]
+    },
     "no_se_hace": "desahogo_golpeando_gritando_o_corriendo_enfadado",
     "objetivo": "la_conducta_no_que_la_ira_desaparezca",
-    "es": "diseno_operativo_no_manual_validado"
+    "es": "diseno_operativo_no_manual_validado",
+    "desactivacion": "10_a_15_min_diarios_en_calma_al_menos_dos_semanas_y_version_rapida_de_30_a_60_segundos",
+    "ensayo_en_imaginacion": {
+      "escenas": [
+        6,
+        8
+      ],
+      "inicio": "3_o_4_sobre_10",
+      "tope_inicial": 7,
+      "monitorizacion_verbal": true,
+      "cierre_seguro": "no_termina_hasta_activacion_2_o_3_como_maximo_y_sin_impulso_de_agredir_no_sale_conduciendo_activado"
+    },
+    "fases_2_y_3": "intercambiables_o_mezcladas_segun_perfil"
   },
   "no_se_ofrecen": {
     "desahogo": "Kjaervik_y_Bushman_2024_no_reduce_la_ira_bajar_la_activacion_si_g-0.63_poblacion_no_clinica",
@@ -254,8 +382,8 @@
   "dosis": {
     "tipo": "horizonte",
     "sesiones": [
-      12,
-      12
+      10,
+      14
     ],
     "mas_evaluacion": [
       2,
@@ -263,7 +391,7 @@
     ],
     "minutos": 50,
     "cadencia": "semanal",
-    "nota": "12_sesiones_de_los_dos_ensayos; sin_estudios_de_dosis; rangos_no_son_cuotas_ni_se_suman",
+    "nota": "los_dos_ensayos_usaron_12; sin_estudios_de_dosis; por_objetivos; rangos_no_son_cuotas",
     "fases_orientativas_no_cuotas": {
       "fase_0": [
         2,
@@ -274,7 +402,7 @@
         4
       ],
       "fase_2": [
-        3,
+        2,
         4
       ],
       "fase_3": [
@@ -294,7 +422,7 @@
         "pregunta_directa_por_el_suicidio",
         "episodios_con_dano_o_cambios_en_el_mapa_de_riesgo"
       ],
-      "estructurada": "hacia_la_sesion_6_del_programa_al_final_y_en_seguimientos",
+      "estructurada": "hacia_la_sesion_6_del_programa_con_PHQ-9_y_GAD-7_al_final_y_en_seguimientos",
       "antes_si": [
         "sin_beneficio",
         "empeora",
@@ -316,12 +444,16 @@
   "farmaco": {
     "decide": "medico",
     "psicologo": "informa_no_recomienda_ni_desaconseja",
-    "fluoxetina": "Coccaro_2009_n100_12_semanas_menos_agresion_e_irritabilidad_remision_completa_29_por_ciento; otro_ensayo_n30_sin_diferencias",
+    "fluoxetina": "Coccaro_2009_12_semanas_menos_agresion_e_irritabilidad_remision_completa_29_por_ciento_segun_revision_tamano_no_verificado; otro_ensayo_n30_sin_diferencias_sin_identificar",
     "valproato": "Hollander_2003_sin_efecto_en_este_trastorno",
-    "otros": "sin_ensayos_convincentes_localizados",
+    "otros": "litio_antipsicoticos_betabloqueantes_sin_ensayos_convincentes_localizados",
     "combinacion_con_psicoterapia": "sin_ensayos",
     "no_comparar_cifras_de_ensayos_distintos": true,
-    "fichas_espanolas": "no_comprobadas_previsiblemente_fuera_de_indicacion"
+    "fichas_espanolas": "ningun_farmaco_con_esta_indicacion_fluoxetina_y_valproato_fuera_de_indicacion_comprobado_por_la_auditoria_en_CIMA",
+    "oxcarbazepina": "Mattes_2005_n48_agresion_impulsiva_10_con_TEI_DSM-IV_mejor_que_placebo_9_abandonos_por_efectos_adversos",
+    "levetiracetam": "Mattes_2008_n40_sin_efecto",
+    "revision_cochrane": "Huband_2010_antiepilepticos_evidencia_insuficiente",
+    "valproato_teratogenia": "contraindicado_en_embarazo_programa_de_prevencion_de_embarazo"
   },
   "instrumentos": {
     "precedencia": {
@@ -332,7 +464,8 @@
       "escalada_por_puntuacion": false
     },
     "principal": [
-      "registro_semanal_propio"
+      "registro_semanal_propio",
+      "objetivos_acordados_con_escala_0_10"
     ],
     "registro_semanal_propio": {
       "ventana": "ultimos_7_dias_con_fecha",
@@ -344,7 +477,8 @@
         "intensidad_maxima_0_10",
         "impulsos_contenidos",
         "consumo_en_las_horas_previas",
-        "estrategia_usada"
+        "estrategia_usada",
+        "autolesion"
       ],
       "linea_base": "dos_semanas_anteriores_de_memoria_y_una_registrada",
       "impulsos_contenidos": "se_registran_como_logro",
@@ -353,7 +487,8 @@
         "ideas_de_hacerse_dano",
         "ideas_de_danar_a_alguien"
       ],
-      "es_test": false
+      "es_test": false,
+      "infranotificacion": "se_habla_abiertamente_se_valoran_los_tropiezos_contraste_con_el_entorno_si_es_seguro_y_consentido"
     },
     "ausente_no_es_cero": true,
     "sintomas_generales": {
@@ -378,6 +513,14 @@
       "ventanas_equivalentes": "del_mismo_tamano_que_la_linea_base_disponible",
       "semana_sin_registro": "sin_dato",
       "minimo_para_tendencia": "mitad_de_las_semanas_convencion_local"
+    },
+    "phq-9_gad-7": "inicio_revision_sesion_6_final; PHQ-9_en_cada_revision_con_M-DEP",
+    "DAR-R": "validado_en_Espana_licencia_sin_verificar_entra_al_confirmarla_inicio_sesion_6_final",
+    "conceptos": {
+      "respuesta": "menos_arrebatos_o_menos_graves_mantenido_frente_a_linea_base",
+      "remision": "no_cumplir_criterios_en_sus_ventanas_3_meses_o_12_meses",
+      "recuperacion": "mejora_comprobable_en_convivencia_trabajo_y_seguridad",
+      "cortes_automaticos": false
     }
   },
   "sintomas_probables": [
@@ -385,6 +528,11 @@
       "prioridad": 0,
       "sintoma": "riesgo_para_otras_personas",
       "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "amenaza_a_persona_identificable",
+      "accion": "puerta_seguridad_arbol_de_amenaza"
     },
     {
       "prioridad": 0,
@@ -452,7 +600,7 @@
       "accion": "M-OH"
     }
   ],
-  "sintomas_probables_nota": "las_tres_entradas_de_prioridad_0_son_de_seguridad_y_no_figuran_en_la_lista_del_paciente",
+  "sintomas_probables_nota": "las_cuatro_entradas_de_prioridad_0_son_de_seguridad_y_no_figuran_en_la_lista_del_paciente",
   "fases": [
     {
       "n": 0,
@@ -463,15 +611,16 @@
       ],
       "contenido": [
         "entrevista_de_los_arrebatos_impulsivo_o_pensado",
-        "mapa_de_riesgo",
+        "mapa_de_riesgo_e_indicadores_de_control",
         "pregunta_directa_por_el_suicidio",
-        "cribado_medico_AUDIT_y_otros_diagnosticos",
+        "cribado_medico_AUDIT_otras_drogas_y_otros_diagnosticos",
         "consentimiento_escrito",
         "plan_de_seguridad_escrito",
         "registro_semanal",
-        "objetivos"
+        "objetivos_con_conducta_observable_y_escala_0_10",
+        "pacto_si_falta_tras_un_tropiezo"
       ],
-      "progresion": "mapa_de_riesgo_hecho_sin_riesgo_inminente_sin_senales_medicas_abiertas_consentimiento_firmado_encaje_confirmado"
+      "progresion": "mapa_de_riesgo_hecho_sin_riesgo_inminente_sin_senales_medicas_abiertas_sin_violencia_de_pareja_con_control_consentimiento_firmado_encaje_confirmado"
     },
     {
       "n": 1,
@@ -486,20 +635,21 @@
         "respiracion_y_relajacion_a_diario_en_calma",
         "tiempo_fuera_pactado"
       ],
-      "progresion": "reconoce_sus_senales_y_ha_usado_respiracion_o_tiempo_fuera_antes_de_estallar"
+      "progresion": "practica_diaria_en_calma_y_al_menos_dos_usos_con_exito_de_deteccion_temprana_o_tiempo_fuera_en_tension_leve_o_moderada"
     },
     {
       "n": 2,
       "nombre": "otra_lectura",
       "sesiones_estimadas": [
-        3,
+        2,
         4
       ],
       "contenido": [
         "pensamientos_que_encienden",
-        "lectura_hostil_y_alternativas",
+        "lo_que_se_ve_frente_a_la_intencion_atribuida_registro_breve_tras_incidente",
+        "reglas_rigidas_de_respeto_o_justicia_con_experimentos",
         "frases_propias",
-        "cortar_la_rumiacion_con_una_accion"
+        "cortar_la_rumiacion_con_accion_y_rato_fijo"
       ],
       "progresion": "genera_otra_lectura_en_situaciones_reales"
     },
@@ -511,11 +661,12 @@
         4
       ],
       "contenido": [
-        "lista_de_provocaciones_graduada",
-        "ensayo_en_imaginacion_en_sesion",
-        "decir_las_cosas_sin_atacar",
+        "lista_de_6_a_8_provocaciones",
+        "ensayo_en_imaginacion_de_3_4_sobre_10_sin_pasar_de_7_al_principio_con_monitorizacion",
+        "cierre_seguro_obligatorio_activacion_2_3_maximo",
+        "decir_las_cosas_sin_atacar_validando_y_bajando_el_tono",
         "solucion_de_problemas",
-        "practica_real_solo_sin_riesgo_para_nadie"
+        "practica_real_sin_riesgo"
       ],
       "progresion": "afronta_sin_estallar_situaciones_que_antes_acababan_en_arrebato"
     },
@@ -527,10 +678,11 @@
         2
       ],
       "contenido": [
-        "resumen_escrito",
-        "situaciones_de_riesgo",
-        "que_hacer_tras_un_tropiezo",
-        "cuando_pedir_cita_y_cuando_ir_al_medico"
+        "plan_escrito",
+        "tropiezo_frente_a_recaida",
+        "verguenza_y_no_esconderse",
+        "cuando_pedir_cita_y_cuando_ir_al_medico",
+        "evaluacion_final_registro_PHQ-9_GAD-7_objetivos"
       ],
       "progresion": "plan_escrito"
     }
@@ -544,7 +696,7 @@
       "episodios_con_dano_o_cambios_en_el_mapa_de_riesgo"
     ],
     "cuando": [
-      "hacia_la_sesion_6",
+      "hacia_la_sesion_6_con_PHQ-9_y_GAD-7",
       "final",
       "seguimientos",
       "antes_si_hace_falta"
@@ -564,10 +716,11 @@
     "con_alcohol": "AUDIT_M-OH_desde_el_inicio_con_dependencia_o_solo_bebido_el_consumo_primero",
     "con_animo_bajo": "nucleo_y_M-DEP_riesgo_en_cada_sesion",
     "con_rasgos_limite": "protocolo_de_trastorno_limite_si_domina",
-    "con_TEPT": "protocolo_TEPT_aqui_tras_estabilizar_un_ensayo_del_programa_excluia_el_TEPT",
-    "con_TDAH": "valoracion_psiquiatrica_sesiones_mas_estructuradas",
-    "presionado_por_alguien_o_por_un_juzgado": "M-MOT_antes_del_nucleo_acuerdo_escrito_sobre_que_se_informa",
-    "con_violencia_de_pareja_con_miedo_o_control": "no_es_este_protocolo"
+    "con_TEPT": "protocolo_TEPT_aqui_tras_estabilizar",
+    "con_TDAH": "valoracion_psiquiatrica_sesiones_mas_estructuradas_fases_2_y_3_mas_practicas",
+    "presionado_por_alguien_o_por_un_juzgado": "M-MOT_una_o_dos_sesiones_antes_del_nucleo_acuerdo_escrito",
+    "con_violencia_de_pareja_con_miedo_o_control": "no_es_este_protocolo",
+    "ira_rasgo_muy_alta": "nucleo_con_mas_desactivacion_revision_temprana_considerar_coordinacion_medica"
   },
   "regla_inicio_modulos": {
     "desde_inicio_sin_revision": [
@@ -602,33 +755,44 @@
     {
       "id": "M-MOT",
       "indicacion": "viene_presionado_o_duda_de_querer_cambiar",
-      "procedimiento": "dos_o_tres_sesiones_antes_del_nucleo_que_quiere_que_le_cuesta_que_teme_perder_acuerdo_escrito_sobre_que_se_informa",
-      "respaldo": "sin_estudios_localizados_en_ira_o_agresion; la_motivacion_inicial_no_predijo_el_resultado_en_completadores"
+      "procedimiento": "una_o_dos_sesiones_antes_del_nucleo_que_quiere_que_le_cuesta_que_teme_perder_acuerdo_escrito_sobre_que_se_informa",
+      "respaldo": "indirecto_Pinto_e_Silva_2023_y_2025_agresores_de_pareja_y_causas_judiciales; fin_reducir_abandono_temprano; la_motivacion_inicial_no_predijo_el_resultado_en_completadores",
+      "salida": "si_no_reconoce_ninguna_responsabilidad_ni_quiere_trabajarla_no_empieza_el_nucleo_se_cierra_con_recursos_y_puerta_abierta"
     },
     {
       "id": "M-OH",
-      "indicacion": "AUDIT_de_riesgo_o_consumo_antes_de_los_arrebatos",
+      "indicacion": "AUDIT_de_riesgo_orientativo_8_varones_6_mujeres_no_decide_solo_o_consumo_de_alcohol_u_otras_drogas_antes_de_los_arrebatos",
       "procedimiento": "registro_del_consumo_junto_a_los_episodios_acuerdo_de_no_beber_en_situaciones_de_riesgo_coordinacion_medica_no_dejar_de_golpe_un_consumo_diario_con_dependencia_derivar",
-      "respaldo": "indirecto"
+      "respaldo": "indirecto",
+      "revision": "AUDIT_de_nuevo"
     },
     {
       "id": "M-DEP",
       "indicacion": "episodio_depresivo_que_limita_o_es_prioritario",
       "procedimiento": "activacion_conductual_psiquiatria_si_grave_riesgo_en_cada_sesion",
-      "respaldo": "indirecto"
+      "respaldo": "indirecto",
+      "medida": "PHQ-9_en_cada_revision_mientras_este_activo"
     },
     {
       "id": "M-INS",
       "indicacion": "duerme_poco_o_mal_y_lo_relaciona_con_los_arrebatos",
-      "procedimiento": "pautas_y_componentes_del_protocolo_de_insomnio_con_su_cribado",
+      "procedimiento": "horarios_regulares_y_control_de_estimulos_del_protocolo_de_insomnio; restriccion_del_sueno_solo_con_mucha_prudencia_puede_aumentar_la_irritabilidad",
       "respaldo": "sin_datos_localizados"
     },
     {
       "id": "M-CONV",
-      "indicacion": "quien_convive_quiere_saber_como_actuar_y_no_hay_violencia_fisica_hacia_ella_miedo_ni_control",
+      "indicacion": "conviviente_quiere_pautas_arrebatos_solo_verbales_o_contra_objetos_nunca_violencia_fisica_hacia_ella_sin_indicadores_de_control",
       "condicion": "hablar_antes_a_solas_con_el_paciente_y_dar_a_la_otra_persona_ocasion_de_decir_en_privado_si_tiene_miedo; si_lo_tiene_no_hay_sesion_conjunta_se_dan_recursos_y_se_revisa_el_encaje",
       "procedimiento": "una_sesion_informativa_con_permiso_tiempo_fuera_que_no_ayuda_a_quien_acudir",
-      "respaldo": "sin_ensayos"
+      "respaldo": "sin_ensayos",
+      "salvaguardas": [
+        "no_se_activa_si_alguna_vez_violencia_fisica_o_dudas_de_control",
+        "minutos_a_solas_ofrecidos_siempre_a_todas_para_no_senalar",
+        "si_tiene_miedo_recursos_en_privado_112_016_CAVI_y_plan_de_seguridad_con_ella",
+        "sesion_conjunta_no_se_hace_o_se_acorta_con_motivo_neutro_nunca_atribuido_a_ella",
+        "replantear_encaje_despues_en_sesion_individual_por_lo_que_ve_el_clinico",
+        "no_anotar_su_relato_en_la_historia_del_paciente"
+      ]
     }
   ],
   "derivaciones": {
@@ -644,12 +808,13 @@
     "dependencia": "red_de_adicciones"
   },
   "workflow": {
-    "archivo": "pendiente_tras_la_revision",
-    "version": null
+    "archivo": "workflows/29-explosivo-intermitente.json",
+    "version": "1.1"
   },
   "lenguaje_formulacion": {
     "IFS_y_lenguaje_de_partes": "no_se_usan_en_este_protocolo",
-    "ACT_mindfulness_autocompasion_DBT_somatico": "apoyo_sin_presentarlos_como_tratamiento_sin_ensayos_localizados_en_este_trastorno"
+    "ACT_mindfulness_autocompasion_DBT_somatico": "apoyo_sin_presentarlos_como_tratamiento_sin_ensayos_localizados_en_este_trastorno",
+    "DBT": "metaanalisis_Ciesinski_2022_efecto_en_ira_y_agresion_en_otras_poblaciones_apoyo"
   },
   "progreso": {
     "dimensiones": [
@@ -684,7 +849,7 @@
     "resultado_mixto": true,
     "sin_cambio_hacia_la_sesion_6": "revision_estructurada",
     "empeora": "puerta_de_seguridad",
-    "alta": "baja_clara_y_sostenida_sin_episodios_con_dano_en_dos_meses_usa_las_tecnicas_solo_sin_senales_abiertas_plan_escrito",
+    "alta": "baja_clara_y_sostenida_frente_a_linea_base_sin_episodios_con_dano_durante_mas_tiempo_que_su_intervalo_habitual_afronta_disparadores_solo_sin_senales_abiertas_plan_escrito",
     "alta_no_certifica": "ausencia_de_riesgo_ni_aptitud"
   },
   "revision_sin_cambio": {
@@ -712,10 +877,10 @@
     "medicacion": "medico_o_psiquiatria",
     "adicciones": "si_hay_dependencia",
     "salud_mental_publica": "si_hace_falta_equipo",
-    "proteccion": "112_016_CAVI_900710061_servicios_sociales",
-    "programas_para_agresores_en_Murcia": "no_confirmados",
+    "proteccion": "112_emergencias_016_CAVI_900710061_cita_previa_servicios_sociales",
+    "programas_para_agresores_en_Murcia": "ninguno_voluntario_localizado",
     "consentimiento": "escrito_salvo_riesgo_vital_o_deberes_legales",
-    "Colegio_y_jurista": "consulta_pendiente"
+    "Colegio_y_jurista": "consulta_escrita_requisito_previo"
   },
   "marco_legal": {
     "citado": [
@@ -724,25 +889,34 @@
       "Codigo_Deontologico_8_40_41_42",
       "LOPIVI_15_y_16",
       "RD_818_2009_anexo_IV_10.7",
-      "RD_2487_1998"
+      "RD_2487_1998",
+      "Ley_41_2002_art_18"
     ],
-    "leido": "mayoria_en_copias_secundarias",
+    "leido": "CP_Ley_41_2002_y_RD_818_2009_en_BOE_por_la_auditoria; LOPIVI_y_LECrim_en_copias_secundarias",
     "pendiente_de_consulta": [
       "LOPIVI_en_consulta_privada",
       "denuncia_de_hechos_pasados_contados_en_terapia",
-      "deber_de_comunicar_en_conduccion_o_armas"
+      "deber_de_comunicar_en_conduccion_o_armas",
+      "proteccion_de_terceros_en_la_historia_clinica"
     ]
   },
   "pendiente": [
-    "cotejar_DSM-5-TR_y_CIE-11",
-    "leer_completos_McCloskey_2008_y_2022_y_localizar_el_manual",
-    "cotejar_los_articulos_legales_en_el_BOE_y_leer_Ley_41_2002_Ley_26_2015_y_LO_1_2004",
-    "consulta_al_Colegio_y_a_un_jurista",
+    "cotejar_DSM-5-TR",
+    "cotejar_cifras_de_McCloskey_2008_y_localizar_el_manual",
+    "cotejar_LOPIVI_y_LECrim_en_el_BOE_y_leer_Ley_26_2015_y_LO_1_2004",
+    "consulta_escrita_al_Colegio_y_a_un_jurista_requisito_previo",
     "verificar_licencias_de_DAR-R_OAS-M_y_AUDIT",
-    "comprobar_fichas_tecnicas_en_AEMPS",
     "localizar_programas_para_agresores_en_Murcia",
-    "consultar_registros_de_ensayos_y_retractaciones",
-    "workflow_y_manual_tras_la_revision"
+    "identificar_el_segundo_ensayo_de_fluoxetina",
+    "consultar_registros_de_ensayos_y_retractaciones"
   ],
-  "auditoria": "pendiente_inicial"
+  "auditoria": "cerrada_tras_una_revision_Gemini_Neon_issue_49",
+  "requisito_previo_al_primer_paciente": "dictamen_escrito_del_Colegio_y_de_un_jurista_sanitario_sobre_deberes_de_comunicacion_y_texto_final_del_consentimiento",
+  "abandono_y_verguenza": {
+    "dato": "Costa_2018_30_por_ciento",
+    "se_habla_desde_la_primera_sesion": true,
+    "si_falta": "mensaje_breve_sin_reproche_ofreciendo_cita",
+    "tropiezo": "informacion_no_fracaso",
+    "ruptura_de_alianza": "se_nombra_y_se_repara"
+  }
 }

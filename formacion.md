@@ -65,6 +65,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno de despersonalización / desrealización ([enlace](https://claude.ai/artifact/CFPM43JxxHzPv9j5vmy1FK); en el repositorio, `manuales/26-despersonalizacion-desrealizacion.md`)
 - [x] Manual del protocolo de amnesia disociativa ([enlace](https://claude.ai/artifact/WohALn348TGshTnrmM763Z); en el repositorio, `manuales/27-amnesia-disociativa.md`)
 - [x] Manual del protocolo de pesadillas ([enlace](https://claude.ai/artifact/1ic8KxqQnQQGgKKjX6LPPZ); en el repositorio, `manuales/28-pesadillas.md`)
+- [x] Manual del protocolo de trastorno explosivo intermitente ([enlace](https://claude.ai/artifact/22Lb8FZdepMQJmJZFQpneA); en el repositorio, `manuales/29-explosivo-intermitente.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -320,6 +321,16 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Lancee y colaboradores (2021), Kunze y colaboradores (2017) y van Schagen y colaboradores (2015): leer completos
 - [ ] Formación acreditada específica en España: no localizada
 - [ ] OMS, requisitos diagnósticos de la CIE-11 (2024), 6B61 y su diferencial
+- [ ] Formación acreditada específica en España: no localizada
+
+### Trastorno explosivo intermitente
+
+- [x] Manual del protocolo de trastorno explosivo intermitente (formación propia)
+- [ ] McCloskey y colaboradores (2008), el ensayo del programa núcleo: leer completo y cotejar las cifras de remisión y abandono
+- [ ] Deffenbacher y McKay (2000), *Overcoming situational and general anger*, el manual que adaptó el programa (verificar edición)
+- [ ] McCloskey y colaboradores (2022), ensayo frente a terapia de apoyo
+- [ ] Desescalada verbal en consulta y valoración del riesgo para terceros: formación práctica (no localizada una acreditada específica)
+- [ ] HCR-20 V3 y SARA-v3: solo con formación, si se quieren usar como guía de entrevista
 - [ ] Formación acreditada específica en España: no localizada
 
 ## Formación transversal de los módulos compartidos
