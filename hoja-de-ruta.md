@@ -128,7 +128,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 ## Tareas transversales
 
 - [ ] Confirmar licencias con los autores: ASI-3, AAQ-II, IUS-12, FSCRS, DERS-16, BSL-23, PNI, PID-5, AUDIT
-- [ ] Llevar al catálogo las fichas de M-IFS, M-EMDR y M-IU como módulos comunes
+- [x] Llevar al catálogo las fichas de M-IFS, M-EMDR y M-IU como módulos comunes
 - [ ] Revisar con asesoría legal la política de instrumentos en Trazo y las listas de síntomas propias
 - [ ] Comprobar en el original la validación española del DOCS (López-Solà et al., 2014)
 - [ ] Pedir al ZI de Mannheim permiso para usar la BSL-23 en consulta privada (solo permite uso no comercial) y confirmar las licencias de MSI-BPD y CGI-BPD
@@ -147,7 +147,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Revisar con la asesoría del Colegio el marco legal de capacidad y tratamiento involuntario en anorexia
 - [ ] Confirmar licencias para la depresión mayor: WSAS, RRS, SHAPS, BADS-SF y HCL-32 (y el estado actual del QIDS-SR16 para uso comercial)
 - [ ] Comprobar en el manual del PHQ la regla de ítems perdidos y el punto de remisión (PHQ-9 < 5)
-- [ ] Alinear distimia v1 con la seguridad actual: quitar la alerta inmediata por el ítem 9 y la estratificación «moderado o alto», como en TLP v3.1 y depresión mayor
+- [x] Alinear distimia v1 con la seguridad actual: quitar la alerta inmediata por el ítem 9 y la estratificación «moderado o alto», como en TLP v3.1 y depresión mayor
 - [ ] Identificar en la Región de Murcia un grupo de MBCT y terapeutas de pareja conductual a los que derivar
 - [ ] Formación para la depresión mayor: manual de activación conductual y, si se quiere el núcleo alternativo, TIP
 - [x] Workflow del paciente de depresión mayor (workflows/07 en el repositorio): 12 workflows de Trazo y 25 piezas por crear

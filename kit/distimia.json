@@ -15,7 +15,7 @@
     "linea_base": ["RRS", "FSCRS", "AAQ-II", "CTQ"]
   },
   "sintomas_probables": [
-    { "prioridad": 1, "sintoma": "riesgo_suicida", "instrumento": ["PHQ-9_item9", "evaluacion_estructurada"], "accion": "psiquiatria_inmediata_si_moderado_alto" },
+    { "prioridad": 1, "sintoma": "riesgo_suicida", "instrumento": ["PHQ-9_item9", "evaluacion_estructurada"], "accion": "valoracion_en_sesion_y_atencion_el_mismo_dia_si_plan_o_intencion" },
     { "prioridad": 2, "sintoma": "bipolaridad_psicosis", "instrumento": "entrevista", "accion": "psiquiatria_inmediata" },
     { "prioridad": 3, "sintoma": "gravedad_alta", "instrumento": "PHQ-9", "regla": { "op": ">=", "valor": 20 }, "accion": "psiquiatria_preferente" },
     { "prioridad": 4, "sintoma": "maltrato_infantil", "instrumento": ["CTQ", "entrevista"], "accion": "priorizar_CBASP" },
@@ -55,7 +55,7 @@
   "grafico_paciente": ["PHQ-9", "WSAS", "objetivos"],
   "publicacion_paciente": "tras_revision_clinico",
   "alertas": [
-    { "si": "PHQ-9.item9 > 0", "accion": ["alerta_inmediata_clinico", "mostrar_recursos_crisis"] },
+    { "si": "PHQ-9.item9 > 0", "accion": ["valoracion_clinica_en_la_misma_sesion", "mostrar_recursos_crisis_al_paciente"] },
     { "si": "empeoramiento_fiable", "accion": ["alerta_clinico"] },
     { "si": "dos_sesiones_sin_AS", "accion": ["aviso_deriva_apoyo"] }
   ],

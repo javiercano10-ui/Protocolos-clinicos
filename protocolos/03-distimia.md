@@ -4,7 +4,7 @@
 
 ## Cómo usar este protocolo
 
-Versión 1, construida con la investigación del 30 de noviembre de 2026. El núcleo es el CBASP de McCullough, la única psicoterapia diseñada para la depresión crónica, con una dosis amplia y con la combinación con antidepresivo ofrecida desde el principio.
+Versión 1, construida con la investigación del 30 de noviembre de 2026. El núcleo es el CBASP de McCullough, la única psicoterapia diseñada para la depresión crónica, con una dosis amplia y con la combinación con antidepresivo ofrecida desde el principio. Seguridad alineada el 5 de diciembre de 2026 con el protocolo de depresión mayor: el ítem 9 ya no lanza una alerta inmediata ni se estratifica el riesgo en «moderado o alto».
 
 - **Núcleo:** CBASP. Mientras no tengas formación acreditada, el núcleo práctico es una TCC centrada en la cronicidad que incorpore las dos piezas más estructuradas del CBASP: la historia de otros significativos y el análisis situacional. La implicación personal disciplinada y el ejercicio de discriminación interpersonal quedan para después de formarte.
 
@@ -47,7 +47,7 @@ Al seleccionar «Trastorno depresivo persistente» (DSM-5-TR, F34.1) en la evalu
 
 | Prioridad | Síntoma                                     | Instrumento                                                 | Activa si                                       | Módulo o acción                                                                                              |
 |-----------|---------------------------------------------|-------------------------------------------------------------|-------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
-| 1         | Riesgo suicida                              | Ítem 9 del PHQ-9 + evaluación estructurada en cada revisión | Ítem 9 \> 0                                     | Evaluar en sesión; riesgo moderado o alto → psiquiatría inmediata                                            |
+| 1         | Riesgo suicida                              | Ítem 9 del PHQ-9 + evaluación estructurada en cada revisión | Ítem 9 \> 0                                     | Valoración clínica en la misma sesión, con preguntas directas; con plan o intención, atención el mismo día (112 o urgencias) |
 | 2         | Bipolaridad o síntomas psicóticos           | Entrevista                                                  | Sospecha                                        | Psiquiatría inmediata                                                                                        |
 | 3         | Episodio mayor sobreañadido o gravedad alta | PHQ-9 + entrevista                                          | Depresión doble con episodio grave o PHQ-9 ≥ 20 | Psiquiatría preferente: la combinación gana más cuanto más grave es la depresión                             |
 | 4         | Maltrato infantil                           | CTQ (licencia por confirmar) o entrevista                   | Presente                                        | CBASP es claramente preferible; con maltrato grave y rechazo del fármaco, la psicoterapia sola es defendible |
@@ -266,7 +266,7 @@ Los módulos de los protocolos de pánico y TOC (M-IU, exposición) solo entran 
 
 ## Reglas de seguridad
 
-1.  **Riesgo suicida:** evaluación estructurada al inicio y en cada revisión. El ítem 9 del PHQ-9 por encima de 0 en cualquier sesión lanza una alerta inmediata al clínico y muestra al paciente los recursos de crisis (024 y 112).
+1.  **Riesgo suicida:** evaluación estructurada al inicio y en cada revisión. El ítem 9 del PHQ-9 por encima de 0 en cualquier sesión pide una valoración clínica en esa misma sesión, con preguntas directas; no diagnostica ni deriva por sí solo, y un 0 no descarta el riesgo. Al marcarlo, la app muestra al paciente qué hacer si está en peligro (112) o necesita apoyo (024); eso no es una alerta al clínico: no hay alertas en tiempo real.
 
 2.  **Implicación personal disciplinada:** solo tras la formación. Lo que el terapeuta comparte es su reacción a la conducta del paciente en sesión, nunca datos de su vida personal.
 
@@ -294,7 +294,7 @@ La combinación con antidepresivo es el estándar en todas las guías revisadas,
 
 | Urgencia   | Situaciones                                                                                                                                                                  |
 |------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Inmediata  | Riesgo suicida moderado o alto, síntomas psicóticos, sospecha de bipolaridad                                                                                                 |
+| Inmediata  | Ideación suicida con plan o intención (atención el mismo día), síntomas psicóticos, sospecha de bipolaridad                                                                                                 |
 | Preferente | Depresión doble con episodio grave o PHQ-9 ≥ 20; ansiedad comórbida alta; sin cambio fiable en la sesión 12 o sin respuesta en la 24; antecedente de no respuesta a fármacos |
 | Ofrecida   | Todos los demás casos, por decisión compartida                                                                                                                               |
 
@@ -320,7 +320,7 @@ La combinación con antidepresivo es el estándar en todas las guías revisadas,
     "linea_base": ["RRS", "FSCRS", "AAQ-II", "CTQ"]
   },
   "sintomas_probables": [
-    { "prioridad": 1, "sintoma": "riesgo_suicida", "instrumento": ["PHQ-9_item9", "evaluacion_estructurada"], "accion": "psiquiatria_inmediata_si_moderado_alto" },
+    { "prioridad": 1, "sintoma": "riesgo_suicida", "instrumento": ["PHQ-9_item9", "evaluacion_estructurada"], "accion": "valoracion_en_sesion_y_atencion_el_mismo_dia_si_plan_o_intencion" },
     { "prioridad": 2, "sintoma": "bipolaridad_psicosis", "instrumento": "entrevista", "accion": "psiquiatria_inmediata" },
     { "prioridad": 3, "sintoma": "gravedad_alta", "instrumento": "PHQ-9", "regla": { "op": ">=", "valor": 20 }, "accion": "psiquiatria_preferente" },
     { "prioridad": 4, "sintoma": "maltrato_infantil", "instrumento": ["CTQ", "entrevista"], "accion": "priorizar_CBASP" },
@@ -360,7 +360,7 @@ La combinación con antidepresivo es el estándar en todas las guías revisadas,
   "grafico_paciente": ["PHQ-9", "WSAS", "objetivos"],
   "publicacion_paciente": "tras_revision_clinico",
   "alertas": [
-    { "si": "PHQ-9.item9 > 0", "accion": ["alerta_inmediata_clinico", "mostrar_recursos_crisis"] },
+    { "si": "PHQ-9.item9 > 0", "accion": ["valoracion_clinica_en_la_misma_sesion", "mostrar_recursos_crisis_al_paciente"] },
     { "si": "empeoramiento_fiable", "accion": ["alerta_clinico"] },
     { "si": "dos_sesiones_sin_AS", "accion": ["aviso_deriva_apoyo"] }
   ],

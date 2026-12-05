@@ -97,6 +97,42 @@ El protocolo de pánico depende de ASI-3 y AAQ-II para activar sus dos módulos 
 
 **Módulo nuevo desde el protocolo de TOC:** M-IU, intolerancia a la incertidumbre. Instrumento IUS-12, con licencia pendiente de verificar. Mientras tanto se activa por criterio clínico. También sirve para TAG, ansiedad por enfermedad y dismórfico corporal.
 
+### Fichas de los módulos comunes de modelo: M-IFS, M-EMDR y M-IU
+
+Estas fichas recogen lo que es común a todos los protocolos. La indicación concreta, la dosis y la evidencia en cada trastorno están en su protocolo, que manda si hay diferencia. Ninguno de los tres sustituye al núcleo.
+
+**M-IFS · Protectores y conflicto interno**
+
+- **Qué es:** trabajo breve con partes protectoras cuando un conflicto interno o una ambivalencia intensa bloquea la participación en el núcleo.
+- **Dos usos distintos:** como *lenguaje de formulación* opcional (casi todos los protocolos) y como *módulo* por indicación (pánico, TOC y distimia). En depresión mayor, TLP, evitativo, dependiente y obsesivo-compulsivo de la personalidad es solo lenguaje. En amnesia disociativa, pesadillas, explosivo intermitente y juego no se usa.
+- **Indicación como módulo:** conflicto interno o parte que se opone al tratamiento, con las explicaciones anteriores de la jerarquía de atasco descartadas (dosis, fidelidad, diagnóstico) y con consentimiento sobre su base de evidencia.
+- **Qué no incluye:** mapa obligatorio, permiso interno para exponerse, búsqueda de recuerdos ocultos ni diálogo sobre si el contenido de un miedo u obsesión es verdad.
+- **Dosis:** 15-20 minutos dentro de la sesión; de 1 a 4 sesiones. El núcleo continúa en paralelo.
+- **Medida:** sin cuestionario. Se comprueba por la participación en el núcleo.
+- **Salida:** el paciente participa en el núcleo. Si no hay cambio en el plazo marcado, se cierra y se revisa la formulación.
+- **Evidencia:** sin ensayos en ninguno de los trastornos con protocolo; un piloto de 37 personas en depresión, sin diferencias. Se declara así al paciente.
+
+**M-EMDR · Reprocesamiento de recuerdos concretos**
+
+- **Qué es:** EMDR sobre un recuerdo o una imagen identificable que mantiene el problema y no cede con el núcleo bien hecho.
+- **Regla común:** con TEPT diagnosticado no es un módulo, sino el protocolo de TEPT. El respaldo del EMDR en el TEPT no valida su uso para otro trastorno.
+- **Indicación como módulo:** recuerdo concreto con intrusiones o carga emocional que bloquea el núcleo, tras revisar dosis y fidelidad, con estabilidad suficiente y con competencia del clínico. En fobia específica, estrés agudo y duelo prolongado admite además la elección informada del paciente.
+- **Qué se hace:** protocolo estándar sobre esa diana (o el de eventos recientes, o el de fobias, según el protocolo). Después se vuelve al núcleo; en los trastornos de ansiedad, seguido de exposición.
+- **Dosis:** sesiones propias; entre 1 y 8 según el protocolo.
+- **Medida:** malestar de la diana (SUD) y, cuando el protocolo lo indica, intrusiones por semana. El PCL-5 solo orienta, con su licencia y su formulario pendientes.
+- **Salida:** la diana deja de bloquear o el módulo no resulta útil en su revisión.
+- **Evidencia:** de preliminar a ausente fuera del TEPT; cada protocolo da sus cifras. No se usa donde un ensayo no mostró beneficio sobre el síntoma principal (por ejemplo, síntomas alimentarios en anorexia).
+
+**M-IU · Intolerancia a la incertidumbre**
+
+- **Qué es:** experimentos para decidir y actuar sin comprobar ni buscar seguridad total.
+- **Dónde se usa:** TOC (integrado en la exposición con prevención de respuesta), TAG, ansiedad por enfermedad y dismórfico corporal.
+- **Indicación:** la duda («tengo que estar seguro») sostiene los rituales, la preocupación o las comprobaciones. Se activa por criterio clínico.
+- **Técnicas:** decidir sin comprobar, dejar algo sin revisar, aplazar la búsqueda de información; defusión de «tengo que estar seguro» si al paciente le sirve.
+- **Medida:** sin cuestionario en Trazo. La IUS-12 tiene la licencia sin verificar y no se usa hasta confirmarla.
+- **Salida:** decide sin comprobar en las situaciones acordadas.
+- **Evidencia:** componente de tratamientos con respaldo en TAG; en los demás trastornos es una extrapolación.
+
 **Añadidos desde el protocolo de distimia**
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
@@ -585,7 +621,7 @@ Cada checkpoint queda clasificado como mejora fiable, sin cambio fiable, empeora
 
 **Reglas automáticas**
 
-- Ítem 9 del PHQ-9 por encima de 0 en cualquier checkpoint: alerta inmediata al clínico, y el paciente ve en ese momento los recursos de crisis (024 y 112).
+- Ítem 9 del PHQ-9 por encima de 0 en cualquier checkpoint: pide una valoración clínica en la misma sesión, con preguntas directas, y el paciente ve en ese momento los recursos de crisis (024 y 112). No lanza una alerta al clínico: las alertas en tiempo real siguen desactivadas hasta fijar el circuito y hacer las simulaciones.
 - Empeoramiento fiable: alerta al clínico antes de la siguiente sesión.
 - Dos checkpoints seguidos sin mejora fiable: el Kit propone revisar la formulación, los módulos activos o el protocolo.
 - Remisión en dos checkpoints seguidos: el Kit propone pasar a la fase 6 o preparar el alta.
