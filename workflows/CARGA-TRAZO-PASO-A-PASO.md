@@ -151,12 +151,12 @@ where clinico_id = (select id from auth.users where email = '<correo de Javier>'
 group by 1 order by 1;
 ```
 
-Cifras esperadas tras cargar los 27 archivos: 32 workflows (26 «Protocolo · …», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
+Cifras esperadas tras cargar los 27 archivos: 32 workflows (26 «Plan de trabajo NN», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
 
 ## 5. Prueba en el portal con un paciente ficticio
 
 1. Pide a Javier que cree (o crea tú con su permiso, si el repositorio tiene una forma segura de hacerlo) un **paciente de prueba ficticio** en su cuenta, con un correo de prueba. **Nunca un paciente real.**
-2. Asígnale «Protocolo · Insomnio» (o «Protocolo · Ansiedad por enfermedad»). Completa el Inicio y comprueba que se abren la Fase 1 y el diario en paralelo, y que los módulos no se ven hasta activarlos.
+2. Asígnale «Plan de trabajo 15» (insomnio) o «Plan de trabajo 14» (ansiedad por enfermedad). Completa el Inicio y comprueba que se abren la Fase 1 y el diario en paralelo, y que los módulos no se ven hasta activarlos.
 3. Entra al portal como ese paciente y comprueba:
    - el documento se lee bien;
    - la app se abre, guarda una entrada y al recargar sigue ahí;

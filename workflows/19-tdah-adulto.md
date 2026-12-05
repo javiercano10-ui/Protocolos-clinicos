@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Secuencia principal con inicio, cinco bloques de habilidades, cierre y seguimiento de 6 meses; el registro semanal va en paralelo y es la medida principal. Una habilidad cada vez y poca carga: cada bloque entrega una hoja y un registro que se repite. El uso de la agenda no es puerta de acceso: si no se sostiene, se simplifica y se adelanta el bloque que ayude con la barrera (distracción o pensamientos). Limitación de Trazo: las fases avanzan al completar, así que adelantar un bloque exige asignar sus piezas sueltas o completar el anterior; el seguimiento cuenta desde el alta y espera a que el paciente complete cada control. El ASRS se pasa al inicio y a los 6 meses, como contexto: no mide el cambio a corto plazo. La DIVA-5 y la WFIRS-S quedan fuera de Trazo. M-MED es coordinación en sesión, sin pieza.
 
-## Workflow único: «Protocolo · TDAH adulto»
+## Workflow único: «Plan de trabajo 19» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

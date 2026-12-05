@@ -176,6 +176,11 @@ def rol_de(w):
     return "paralelo"
 
 
+def nombre_visible(p):
+    """Nombre que ve el paciente: «Plan de trabajo NN», sin diagnóstico."""
+    return f"Plan de trabajo {p['_num']}"
+
+
 def unificar(p, pasos_de):
     """Un solo workflow por protocolo: carril principal + paralelos + módulos.
 
@@ -225,8 +230,12 @@ def unificar(p, pasos_de):
                    + (f"; {n_par} registro{'s' if n_par != 1 else ''} en paralelo por semanas" if n_par else "")
                    + (f"; {n_mod} módulo{'s' if n_mod != 1 else ''} que llegan apagados y se activan por paciente" if n_mod else "")
                    + ".")
-    unico = {"nombre": f"Protocolo · {p['nombre']}", "descripcion": descripcion, "pasos": pasos}
-    return unico, bloques["sesion"], resumen
+    # El paciente ve el nombre del workflow en su portal: no lleva la etiqueta
+    # diagnóstica, solo el número del protocolo (la tabla de README.md dice cuál es).
+    visible = nombre_visible(p)
+    unico = {"nombre": visible, "descripcion": descripcion, "pasos": pasos}
+    sesion = [{**w, "nombre": f"{visible} · {w['nombre'].split(' · ', 1)[-1]}"} for w in bloques["sesion"]]
+    return unico, sesion, resumen
 
 
 def main():
@@ -287,9 +296,12 @@ def main():
             a_cargar, resumen = p["workflows_trazo"], None
             a_cargar = [{**w, "pasos": pasos_de(w)} for w in a_cargar]
         else:
+            p["_num"] = f.stem[:2]
             unico, sesion, resumen = unificar(p, pasos_de)
             a_cargar = [unico] + [{**w, "pasos": pasos_de(w)} for w in sesion]
         nombres_viejos = [w["nombre"] for w in p["workflows_trazo"]]
+        if not f.stem.startswith("00-"):
+            nombres_viejos.append(f"Protocolo · {p['nombre']}")  # nombre anterior, con el diagnóstico
         for nombre in dict.fromkeys(nombres_viejos + [w["nombre"] for w in a_cargar]):
             sql.append(f"delete from public.workflows w using auth.users u where u.email = '__EMAIL_CLINICO__' and w.clinico_id = u.id and w.nombre = {sql_literal(nombre, 'n')};")
         for w in a_cargar:
@@ -328,7 +340,7 @@ def escribir_md(f, p, apps, docs, resumen=None, externas=None):
         donde = {"principal": "Secuencia principal (al completar el anterior)",
                  "paralelo": "En paralelo, por tiempo (empieza con la primera fase)",
                  "modulo": "Módulo: llega apagado; se activa por paciente"}
-        out += ["", f"## Workflow único: «Protocolo · {p['nombre']}»", "",
+        out += ["", f"## Workflow único: «{nombre_visible(p)}» (nombre visible para el paciente, sin el diagnóstico)", "",
                 "Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:", "",
                 "| Bloque | Dónde va | Pasos (demora en días) |", "| --- | --- | --- |"]
         for tipo, etiqueta, w in resumen:

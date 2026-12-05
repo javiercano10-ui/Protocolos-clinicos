@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Secuencia principal con inicio, tres bloques, cierre y seguimiento de 6 meses; el registro semanal va en paralelo y es la medida principal. Ninguna pieza pide contar pelos, enseñar zonas ni hacer fotos. La respuesta incompatible y el ejercicio con el impulso se ensayan en sesión antes de asignarse. M-MED (coordinación) se hace en sesión, sin pieza. M-ING y M-MED son seguridad: no esperan por el límite de dos módulos. Cada módulo conserva su indicación, medida, revisión y salida de la tabla del protocolo. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar (se asigna el bloque siguiente a mano); para adelantar la aceptación se asigna A-TRI-IMP suelta; el seguimiento cuenta desde el alta. La MGH-HPS queda fuera de Trazo.
 
-## Workflow único: «Protocolo · Tricotilomanía»
+## Workflow único: «Plan de trabajo 21» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

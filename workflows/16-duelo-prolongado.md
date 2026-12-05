@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Secuencia principal: inicio, cuatro fases y seguimiento; el diario del duelo va en paralelo desde la primera fase (como en la CGT) e incluye el paso diario hacia los objetivos de vida, para no añadir otro registro. Menos es más: una tarea nueva por semana en la secuencia principal. Los acercamientos usan una pieza propia (A-DUE-ACER), no el registro de pánico. El plan final se escribe en A-DUE-PLAN; A-COM-05 solo revisa señales en el seguimiento. La escucha de la grabación en casa es un módulo apagado (M-ESC): solo se activa si se acuerda en sesión. Revisitar el relato y la conversación imaginaria se hacen en sesión y no tienen pieza. No se usa en la pérdida ambigua sin muerte confirmada ni antes de 6 meses. Limitaciones de Trazo que afectan: el seguimiento espera a que el paciente complete cada control, y no hay forma de programar el control «antes del aniversario» (se asigna a mano). M-MED es coordinación en sesión, sin pieza.
 
-## Workflow único: «Protocolo · Duelo prolongado»
+## Workflow único: «Plan de trabajo 16» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

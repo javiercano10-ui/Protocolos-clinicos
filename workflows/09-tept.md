@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 EMDR es el núcleo por defecto; con CPT o PE, las hojas de trabajo son del manual oficial y van en papel. El PCL-5 de cada sesión va como workflow de un paso hasta R1. Los recursos de anclaje y M-REG son estabilización y quedan fuera del límite de una tarea nueva por semana. El plan de seguridad es el workflow común A-COM-02.
 
-## Workflow único: «Protocolo · Trastorno de estrés postraumático»
+## Workflow único: «Plan de trabajo 09» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

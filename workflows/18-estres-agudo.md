@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Tratamiento muy breve: inicio, acogida, trabajo del recuerdo, vuelta a lo evitado, revisión del mes y seguimiento; el registro semanal va en paralelo y es la medida principal. Con síntomas leves (vigilancia activa) el paciente se queda en el bloque 1 con el registro semanal; no se avanza al bloque 2 sin reevaluar. El bloque 2 solo entrega la explicación: el registro de casa (M-REL) es un módulo que se activa únicamente con el acuerdo de grabación y escucha anotado. La ruta de terapia cognitiva usa M-COG y la de EMDR, M-EMDR; ninguna exige M-REL. El inicio no pide el relato por escrito. Limitación de Trazo: las fases avanzan al completar, así que el solapamiento de las fases 2 y 3 lo lleva el terapeuta; la revisión del mes va por la fecha del suceso y hay que abrirla a mano si el paciente va por otra fase; el seguimiento cuenta desde el alta y espera a que el paciente complete cada control. M-MED es coordinación en sesión, sin pieza.
 
-## Workflow único: «Protocolo · Estrés agudo»
+## Workflow único: «Plan de trabajo 18» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

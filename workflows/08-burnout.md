@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 El registro de energía corre en paralelo (workflow propio asignado a la vez que las fases). El BAT-12 de cada sesión va como workflow de un paso hasta R1; mientras el BAT-12 no esté cargado, la gravedad se sigue con el PHQ-9 y el registro de energía. Una tarea nueva por semana más el registro; la seguridad (plan de seguridad) queda fuera del límite.
 
-## Workflow único: «Protocolo · Síndrome de burnout»
+## Workflow único: «Plan de trabajo 08» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

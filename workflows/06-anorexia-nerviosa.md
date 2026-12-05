@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 El peso no va por workflow: se toma en sesión (pesaje colaborativo) y el paciente no se pesa en casa. Ningún workflow sustituye la valoración del médico responsable. El registro de comidas muestra qué hacer el mismo día si el paciente marca mareo, desmayo o vómito. EDE-Q y CIA son tests privados que hay que cargar antes.
 
-## Workflow único: «Protocolo · Anorexia nerviosa»
+## Workflow único: «Plan de trabajo 06» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

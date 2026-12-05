@@ -46,7 +46,7 @@ Los workflows son para uso clínico propio. No van a la biblioteca común de Tra
 | `25-trastorno-neurologico-funcional` | Trastorno neurológico funcional o de conversión (solo con diagnóstico de neurología; secuencia común, ruta de crisis en el módulo M-CRISIS y rehabilitación en M-REHAB; hoja semanal en paralelo; diagnóstico solo en el módulo M-DX) | 18 | 77 |
 | `26-despersonalizacion-desrealizacion` | Despersonalización / desrealización (TCC específica; hoja semanal en paralelo 16 semanas; precaución de conducción separada de la evitación; diagnóstico solo en el módulo M-DX; DES-B solo como asignación suelta con formulario adecuado) | 15 | 77 |
 
-Cada protocolo se carga en Trazo como **un solo workflow** («Protocolo · <nombre>») con todos sus bloques dentro. Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 26 workflows de protocolo, 3 comunes y 3 tests de sesión.
+Cada protocolo se carga en Trazo como **un solo workflow** con todos sus bloques dentro. Su nombre visible es «Plan de trabajo NN», con el número de esta tabla y sin el diagnóstico, porque el paciente lo ve en su portal (decisión de Javier, 5 de diciembre de 2026). Los tests «de la sesión» se llaman «Plan de trabajo NN · <test> de la sesión». Burnout, TEPT y TAG añaden además su test «de la sesión» como workflow suelto de un paso. En total: 26 workflows de protocolo, 3 comunes y 3 tests de sesión.
 
 Piezas: 160 apps y 132 documentos, compartidos entre protocolos cuando el contenido es el mismo (por ejemplo, los módulos de autocompasión, rumiación o habilidades DBT). Todas las apps se han probado en un navegador dentro de un marco aislado como el del portal: guardan, envían el progreso y muestran el aviso de riesgo.
 

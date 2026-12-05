@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 El registro de ataques va en un workflow paralelo al de exposición. La PDSS de entrevista se pasa en sesión; la medida de gravedad del pánico de la APA es un test privado que hay que cargar antes que estos workflows.
 
-## Workflow único: «Protocolo · Trastorno de pánico»
+## Workflow único: «Plan de trabajo 01» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

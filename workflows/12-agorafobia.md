@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Reutiliza las piezas de exposición del protocolo de pánico (D-PAN-EXP, A-PAN-JER, A-PAN-EXP). Menos es más: una tarea nueva por semana más el registro semanal; la autoexposición se repite (dosis). M-MED es coordinación en sesión, sin pieza. El aviso médico de A-AGO-SEM es de seguridad y no cuenta en el límite. v1.1: la medida APA y la PDSS-SR no se cargan en Trazo sin permiso escrito; mientras tanto, en papel con el formulario autorizado. El Mobility Inventory no se usa hasta tener permiso clínico.
 
-## Workflow único: «Protocolo · Agorafobia»
+## Workflow único: «Plan de trabajo 12» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

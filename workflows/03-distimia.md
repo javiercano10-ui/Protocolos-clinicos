@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Este workflow sigue las reglas de seguridad actuales (sin alerta inmediata por el ítem 9), aunque el protocolo de distimia v1 está pendiente de alinearse con ellas. La QIDS-SR16 es un test privado que hay que cargar antes.
 
-## Workflow único: «Protocolo · Distimia (trastorno depresivo persistente)»
+## Workflow único: «Plan de trabajo 03» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

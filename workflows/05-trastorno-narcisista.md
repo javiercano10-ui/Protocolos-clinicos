@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 La lista propia de TNP la puntúa el clínico en el Kit. Las conductas objetivo van en un workflow paralelo de 12 semanas. El bloque de cambio se vuelve a asignar en cada bloque de 12 sesiones.
 
-## Workflow único: «Protocolo · Trastorno narcisista de la personalidad»
+## Workflow único: «Plan de trabajo 05» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

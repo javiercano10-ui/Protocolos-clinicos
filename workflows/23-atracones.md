@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Secuencia principal con inicio, tres fases y seguimiento de 12 meses; el registro semanal va en paralelo 20 semanas y es la medida principal. Diagnóstico sensible: ninguna pieza de la secuencia principal, del registro paralelo ni del seguimiento nombra el diagnóstico; el documento que lo nombra va en el módulo M-DX, que se activa solo después de hablarlo en sesión y si el paciente lo acepta. Ruta breve (autoayuda guiada): usa esta misma secuencia como material (D-ATR-01 a D-ATR-05 y los registros), con contactos breves; es adaptación local. La semana 4 se revisa en sesión, sin umbral automático. El peso no se registra en ninguna pieza: se anota en sesión. EDE-Q y CIA no van en la secuencia: se asignan sueltos, y solo cuando esté acreditada la cobertura de licencia de ese uso en Trazo (auditoría #39, H03); mientras tanto, hoja propia y entrevista. M-COMP, M-FARM y M-MED son seguridad y coordinación: no esperan por el límite de dos módulos. M-MED, M-NUT y M-EMDR se hacen en sesión, sin pieza. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar (se asigna el bloque siguiente a mano); el seguimiento cuenta desde el alta y espera a que se complete cada control.
 
-## Workflow único: «Protocolo · Trastorno por atracón»
+## Workflow único: «Plan de trabajo 23» (nombre visible para el paciente, sin el diagnóstico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 
