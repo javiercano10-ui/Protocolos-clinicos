@@ -259,6 +259,8 @@ Máximo dos activos. El responsable es siempre el clínico: el Kit propone y el 
 
 M-RA y M-VT son maniobras transversales breves y no cuentan. El lenguaje de partes no tiene módulo propio.
 
+**Nota de dependencia (5 de diciembre de 2026, desde el protocolo 27 de amnesia disociativa; no reabre este protocolo).** Cuando el recuerdo que se va a procesar ha vuelto hace poco tras una laguna y no está corroborado: (1) se revisa antes el diagnóstico (si la laguna se limitaba al trauma, es un TEPT y se trata aquí); (2) se anota cómo volvió (sin clave, tras una clave o tras información de otra persona) y se deja un relato literal y fechado antes de la primera sesión de procesamiento; (3) no se usan técnicas que aporten contenido ni que busquen recuerdos anteriores, y en EMDR se trabaja solo con dianas que el paciente recuerda; (4) no se confirma ni se desmiente el hecho; y (5) el consentimiento incluye la maleabilidad de la memoria y las posibles repercusiones legales.
+
 ## Fuera del protocolo de TEPT
 
 - **Técnicas de IFS como tratamiento:** solo un piloto sin grupo control (n = 17). Queda el lenguaje de formulación.

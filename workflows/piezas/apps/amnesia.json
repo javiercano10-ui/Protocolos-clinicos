@@ -1,0 +1,451 @@
+{
+ "A-AMN-SEM": {
+  "titulo": "Mi semana",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si de pronto recuerdas algo que te desborda: **sigue tu plan** (no te quedes a solas, llama a tu persona de apoyo) y, si no puedes con ello, **pide atención hoy**.\n- Si te encuentras en un sitio sin saber cómo has llegado, o no sabes quién eres: **pide ayuda a quien tengas cerca y ve a urgencias**.\n- Pérdida de memoria que llega de golpe con dolor de cabeza fuerte, confusión, desmayo, convulsión, fiebre, o pérdida de fuerza, de habla o de visión; o después de un golpe en la cabeza: **urgencias o 112 ahora**.\n- Si notas que no retienes las cosas nuevas, o un síntoma nuevo o distinto: **cuéntaselo a tu médico**, sin esperar a nuestra sesión. Lo que trabajamos aquí nunca te impide pedir atención médica.\n- Si pierdes ratos de tiempo: **no conduzcas ni hagas tareas peligrosas** hasta hablarlo con tu médico.\n- Si alguien te está haciendo daño ahora: **016** (violencia de género) o **112**.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones, y usa el mismo día de la semana como cierre. Si guardas dos veces con la misma fecha, se queda el último apunte. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero.\n- Esta hoja mira cómo va tu vida. **No tienes que apuntar aquí lo que recuerdes ni esforzarte en recordar**: eso se habla en sesión, a tu ritmo.\n- Si rellenarla te hace estar más pendiente de tu memoria, dímelo y la espaciamos.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "interferencia",
+    "etiqueta": "De media esta semana, cuánto me han estorbado los problemas de memoria para hacer mi vida (0 = nada, 10 = del todo)",
+    "tipo": "escala",
+    "corta": "Interferencia",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "malestar",
+    "etiqueta": "De media esta semana, cuánto malestar he tenido (0 = nada, 10 = el máximo)",
+    "tipo": "escala",
+    "corta": "Malestar",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "objetivo",
+    "etiqueta": "Mi objetivo de vida de esta semana (el que acordamos en sesión): ¿lo he hecho?",
+    "tipo": "opcion",
+    "corta": "Objetivo",
+    "opciones": [
+     "Sí",
+     "En parte",
+     "No",
+     "No tenía uno acordado"
+    ]
+   },
+   {
+    "id": "hecho",
+    "etiqueta": "Algo de mi vida diaria que he retomado o mantenido esta semana",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "episodios",
+    "etiqueta": "Solo si lo hemos acordado: ratos de esta semana de los que no recuerdo nada y que otra persona o alguna prueba confirman (número)",
+    "tipo": "numero",
+    "corta": "Ratos perdidos",
+    "min": 0,
+    "max": 50
+   },
+   {
+    "id": "nuevo",
+    "etiqueta": "¿Ha aparecido un síntoma nuevo o distinto, o me cuesta retener cosas nuevas?",
+    "tipo": "si_no",
+    "corta": "Algo nuevo",
+    "riesgo": {}
+   },
+   {
+    "id": "control",
+    "etiqueta": "¿He perdido algún rato mientras conducía o hacía algo peligroso?",
+    "tipo": "si_no",
+    "corta": "Al volante o con riesgo",
+    "riesgo": {}
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Apuntes semanales (fechas de cierre distintas)"
+   },
+   {
+    "metrica": "interferencia_ultimo",
+    "etiqueta": "Interferencia en la última semana apuntada"
+   },
+   {
+    "metrica": "malestar_ultimo",
+    "etiqueta": "Malestar en la última semana apuntada"
+   }
+  ]
+ },
+ "A-AMN-AVISO": {
+  "titulo": "Mi plan si vuelve un recuerdo de golpe",
+  "subtitulo": "Lo dejamos escrito desde el principio.",
+  "modo": "ficha",
+  "intro": "A veces un recuerdo vuelve de pronto, sin buscarlo, y puede remover mucho. No significa que vaya a pasar, pero es mejor tener pensado qué hacer. Este plan también sirve si un día pierdes un rato de tiempo. No hace falta que escribas aquí qué has recordado.\n- **Este plan nunca te impide pedir atención médica o urgente.**\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "primero",
+    "etiqueta": "Lo primero que haré (parar lo que esté haciendo, sentarme, no quedarme a solas)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "persona",
+    "etiqueta": "A quién llamaré (nombre y teléfono)",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "otra",
+    "etiqueta": "Si no contesta, a quién más",
+    "tipo": "texto"
+   },
+   {
+    "id": "calma",
+    "etiqueta": "Lo que me ayuda a aguantar el mal rato",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "no_hare",
+    "etiqueta": "Lo que no haré en ese momento (conducir, beber, tomar decisiones importantes, llamar a alguien para enfrentarme a él)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "hoy",
+    "etiqueta": "Pediré atención ese mismo día (médico, urgencias, 112 o 024) si…",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "encima",
+    "etiqueta": "Lo que llevaré siempre encima (documento, teléfono de contacto, una nota con mi dirección)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "despues",
+    "etiqueta": "Después: se lo contaré a mi psicólogo en la siguiente sesión, o pediré cita antes si lo necesito",
+    "tipo": "si_no",
+    "corta": "Lo contaré"
+   }
+  ]
+ },
+ "A-AMN-VIDA": {
+  "titulo": "Mi vida ahora",
+  "subtitulo": "Lo que quiero recuperar, recuerde o no.",
+  "modo": "ficha",
+  "intro": "El trabajo que vamos a hacer no depende de que recuerdes. Depende de que tu vida vuelva a tener suelo: rutina, gente, tareas y menos peso de lo que te está apretando ahora. Aquí lo ordenamos. Puedes cambiarlo cuando quieras.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "rutina",
+    "etiqueta": "Cómo son ahora mis días (sueño, comidas, trabajo o estudios, movimiento)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "aprieta",
+    "etiqueta": "Lo que más me aprieta ahora mismo (pareja, familia, dinero, trabajo, papeles, salud)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "apoyo",
+    "etiqueta": "Con quién cuento",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "objetivo1",
+    "etiqueta": "Una cosa de mi vida que quiero recuperar o cuidar (que no dependa de recordar)",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "objetivo2",
+    "etiqueta": "Otra",
+    "tipo": "texto"
+   },
+   {
+    "id": "objetivo3",
+    "etiqueta": "Otra",
+    "tipo": "texto"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Mi primer paso de esta semana",
+    "tipo": "texto"
+   },
+   {
+    "id": "practico",
+    "etiqueta": "Datos prácticos que necesito tener a mano y que me han dado otros (los apunto como información, no como recuerdo)",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-AMN-VUELTA": {
+  "titulo": "La vuelta",
+  "subtitulo": "Retomar mi sitio después de una ausencia.",
+  "modo": "ficha",
+  "intro": "Volver después de un tiempo fuera suele traer preguntas de los demás, cosas pendientes y bastante vergüenza. Nada de eso se arregla de golpe. Aquí lo preparamos paso a paso. No tienes que explicar lo que no recuerdas ni inventar una explicación.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "quien",
+    "etiqueta": "A quién le debo o le quiero dar una explicación",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dire",
+    "etiqueta": "Lo que voy a decir (corto y verdadero; vale «no lo recuerdo y lo estoy tratando»)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "no_dire",
+    "etiqueta": "Lo que no tengo por qué contar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pendiente",
+    "etiqueta": "Lo que ha quedado pendiente (trabajo, dinero, papeles) y por dónde empiezo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "ayuda",
+    "etiqueta": "Para qué necesito ayuda de otros (gestoría, abogado, trabajo social, médico)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "verguenza",
+    "etiqueta": "Lo que más vergüenza o culpa me da, y lo que le diría a un amigo en mi lugar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Mi primer paso de esta semana",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-AMN-CLAVE": {
+  "titulo": "Registro de claves",
+  "subtitulo": "Qué he mirado y de dónde sale lo que sé.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Solo si tú quieres y cuando lo hayamos acordado en sesión. Una clave es algo corriente de tu vida: un objeto, un lugar, un documento, una foto. No se trata de esforzarte ni de comprobar si recuerdas. Mira, nota qué pasa y apúntalo. Que no pase nada también es una respuesta.\n- **Aquí no escribas lo que recuerdes.** Solo qué miraste y qué pasó. El contenido lo hablamos en sesión.\n- Empieza por objetos y lugares; deja para el final lo que otros te cuenten. La primera vez, en sesión o con alguien de confianza avisado.\n- Si te remueve mucho, para y sigue tu plan. Y no uses claves si estás pensando en hacerte daño.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día",
+    "tipo": "fecha"
+   },
+   {
+    "id": "clave",
+    "etiqueta": "Qué he mirado o dónde he estado",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "tipo",
+    "etiqueta": "Qué tipo de clave es",
+    "tipo": "opcion",
+    "corta": "Tipo",
+    "opciones": [
+     "Un objeto o un lugar",
+     "Un documento",
+     "Una foto, sin que nadie me la explique",
+     "Algo que me ha contado otra persona"
+    ]
+   },
+   {
+    "id": "eligio",
+    "etiqueta": "Quién la eligió",
+    "tipo": "opcion",
+    "corta": "La eligió",
+    "opciones": [
+     "Yo",
+     "Me la propuso otra persona"
+    ]
+   },
+   {
+    "id": "con",
+    "etiqueta": "Con quién estaba",
+    "tipo": "opcion",
+    "corta": "Con",
+    "opciones": [
+     "En sesión",
+     "Con alguien de confianza",
+     "A solas"
+    ]
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Qué pasó",
+    "tipo": "opcion",
+    "corta": "Qué pasó",
+    "opciones": [
+     "Nada",
+     "Me resultó familiar",
+     "Me vino algo",
+     "Me removió mucho y paré"
+    ]
+   },
+   {
+    "id": "fuente",
+    "etiqueta": "Lo que sé ahora de eso, ¿de dónde sale?",
+    "tipo": "opcion",
+    "corta": "Fuente",
+    "opciones": [
+     "Lo recuerdo yo",
+     "Me lo han contado",
+     "Lo he visto en la foto o en el documento",
+     "No lo sé"
+    ]
+   },
+   {
+    "id": "malestar",
+    "etiqueta": "Malestar después (0 = nada, 10 = el máximo)",
+    "tipo": "escala",
+    "corta": "Malestar",
+    "min": 0,
+    "max": 10
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Claves apuntadas"
+   },
+   {
+    "metrica": "malestar_media",
+    "etiqueta": "Malestar medio después"
+   }
+  ]
+ },
+ "A-AMN-BIO": {
+  "titulo": "Mi historia, por fuentes",
+  "subtitulo": "Lo que sé de mi vida y de dónde lo sé.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Cuando una parte de la vida no vuelve, se puede volver a aprender, igual que se aprende la historia de la familia. Aquí vas anotando datos de tu vida con su fuente. No son recuerdos: son información. Saber algo de ti por una foto o porque te lo han contado es distinto de recordarlo, y las dos cosas valen para vivir.\n- Usa más de una fuente cuando puedas, y fíate más de los documentos que de los relatos.\n- Si hay o puede haber un juicio relacionado con lo que no recuerdas, habla antes con un abogado.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Día en que lo apunto",
+    "tipo": "fecha"
+   },
+   {
+    "id": "epoca",
+    "etiqueta": "Época de mi vida",
+    "tipo": "texto"
+   },
+   {
+    "id": "dato",
+    "etiqueta": "El dato",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "fuente",
+    "etiqueta": "De dónde lo sé",
+    "tipo": "opcion",
+    "corta": "Fuente",
+    "opciones": [
+     "Un documento",
+     "Una foto",
+     "Me lo ha contado una persona",
+     "Me lo han contado varias personas por separado",
+     "Lo recuerdo yo"
+    ]
+   },
+   {
+    "id": "quien",
+    "etiqueta": "Qué documento o quién",
+    "tipo": "texto"
+   },
+   {
+    "id": "util",
+    "etiqueta": "Para qué me sirve saberlo",
+    "tipo": "texto"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "entradas",
+    "etiqueta": "Datos apuntados"
+   }
+  ]
+ },
+ "A-AMN-PLAN": {
+  "titulo": "Mi plan para mantenerme",
+  "subtitulo": "Lo escribimos al terminar.",
+  "modo": "ficha",
+  "intro": "Este es tu resumen para seguir bien y para reaccionar pronto si algo se tuerce. Nos vemos al mes, a los tres y a los seis meses, y puedes pedir cita antes.\n- **Este plan nunca te impide pedir atención médica.** Si aparece algo nuevo o distinto, consulta con tu médico.",
+  "campos": [
+   {
+    "id": "me_sirve",
+    "etiqueta": "Lo que más me ha servido",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "mantener",
+    "etiqueta": "Lo que voy a seguir haciendo (rutina, gente, lo que he recuperado)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "convivo",
+    "etiqueta": "Cómo convivo con lo que recuerdo y con lo que no",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso (más tensión, duermo peor, me noto desconectado, ganas de desaparecer)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "hare",
+    "etiqueta": "Lo que haré cuando las note",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "recuerdo",
+    "etiqueta": "Si vuelve un recuerdo de golpe o pierdo un rato: mi plan sigue siendo…",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "medico",
+    "etiqueta": "Cuándo iré al médico (algo nuevo o distinto, no retener cosas nuevas, perder ratos)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "sesion",
+    "etiqueta": "Cuándo pediré una sesión sin esperar a la revisión",
+    "tipo": "texto_largo"
+   }
+  ]
+ }
+}

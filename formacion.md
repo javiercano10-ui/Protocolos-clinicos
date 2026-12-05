@@ -63,6 +63,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno de síntomas somáticos ([enlace](https://claude.ai/artifact/SzULorb6EWzKYJGvSD8yVe); en el repositorio, `manuales/24-sintomas-somaticos.md`)
 - [x] Manual del protocolo de trastorno neurológico funcional ([enlace](https://claude.ai/artifact/TDck13bJVK7zDTSh94xSrV); en el repositorio, `manuales/25-trastorno-neurologico-funcional.md`)
 - [x] Manual del protocolo de trastorno de despersonalización / desrealización ([enlace](https://claude.ai/artifact/CFPM43JxxHzPv9j5vmy1FK); en el repositorio, `manuales/26-despersonalizacion-desrealizacion.md`)
+- [x] Manual del protocolo de amnesia disociativa ([enlace](https://claude.ai/artifact/WohALn348TGshTnrmM763Z); en el repositorio, `manuales/27-amnesia-disociativa.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -300,6 +301,16 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Baker, Hunter, Lawrence y David, *Overcoming Depersonalisation and Feelings of Unreality* (2.ª ed., en inglés; sin edición española localizada)
 - [ ] OMS, requisitos diagnósticos de la CIE-11 (2024), 6B66 y su diferencial
 - [ ] Reglamento General de Conductores, artículo 44 y anexo IV
+- [ ] Formación acreditada específica en España: no localizada
+
+### Amnesia disociativa
+
+- [x] Manual del protocolo de amnesia disociativa (formación propia)
+- [ ] Harrison y colaboradores (2017), serie de 53 casos de amnesia psicógena, *Brain*
+- [ ] El debate sobre los recuerdos recuperados: Otgaar y colaboradores (2019), Brewin (2021) y el número especial de *Legal and Criminological Psychology* (2025)
+- [ ] Declaraciones profesionales: American Psychiatric Association (reafirmada en 2013) y Royal College of Psychiatrists PS04/26 (2026)
+- [ ] Consulta con el Colegio sobre el marco legal (menores en riesgo, denuncia, secreto ante un requerimiento, citación, informes) antes del primer caso
+- [ ] OMS, requisitos diagnósticos de la CIE-11 (2024), 6B61 y su diferencial
 - [ ] Formación acreditada específica en España: no localizada
 
 ## Formación transversal de los módulos compartidos

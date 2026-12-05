@@ -1,0 +1,567 @@
+{
+ "protocolo": "27-amnesia-disociativa",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Amnesia disociativa",
+ "protocolo_ref": "protocolos/27-amnesia-disociativa.md",
+ "notas": "Un solo workflow en Trazo. Secuencia principal (fase 0, cuatro fases y seguimiento de 6 meses) con la hoja semanal en paralelo 12 semanas. Diagnóstico sensible: ninguna pieza de la secuencia principal, de la hoja en paralelo ni del seguimiento nombra el diagnóstico; lo nombra solo D-AMN-DX (bloque M-EXP), que se activa después de hablarlo en sesión. No se asigna con una fuga en curso. Regla única de la valoración médica (auditoría #47, H01): con una señal abierta, solo apoyo y seguridad; con la valoración en marcha y sin señales, fases 0, 1 y 2; solo con la valoración hecha, fase 3, M-REAP y M-TRAUMA. El plan para un recuerdo que vuelve de golpe se entrega en la fase 0 (H02). Las piezas no piden al paciente que escriba lo que recuerda: el registro inicial fechado y el mapa de lagunas los lleva el terapeuta en sus notas, y A-AMN-CLAVE solo recoge qué clave, quién la eligió, con quién, qué pasó y la fuente (H04, H09). El consentimiento específico (D-AMN-CONS) se lee en el portal y se firma en consulta; se renueva antes de la fase 3, de M-TRAUMA, de M-REAP y si aparece un proceso (H06). No se usa IFS ni lenguaje de partes (H08). La hoja semanal no pregunta por recuerdos nuevos; el campo de ratos perdidos solo se rellena si se ha acordado (H09). La DES-B no se administra (H10). Con un proceso judicial posible: M-LEGAL desde el inicio y asesoría jurídica antes de M-REAP o M-FAM (H04, H11). Ruta breve tras una fuga resuelta: fase 0, fase 1, M-VUELTA y fase 4 (H12). M-MED y M-LEGAL son seguridad y coordinación: no esperan por el límite de dos módulos. M-PAN se hace en sesión, sin pieza. Mandan las revisiones del protocolo sobre el catálogo: sin cortes, cambio fiable, remisión ni escalada automática. No hay alertas asistenciales activas. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar; el seguimiento cuenta desde el alta y espera a que se complete cada control.",
+ "workflows_trazo": [
+  {
+   "nombre": "AMN · 0 · Seguridad y primeros pasos",
+   "descripcion": "Fase 0: explicación, cuándo pedir ayuda, modelo de consentimiento para leer antes de firmarlo en consulta, plan para un recuerdo que vuelve de golpe y línea base (PHQ-9, GAD-7). No se asigna con una fuga en curso. Carta al médico aparte (M-MED).",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-AMN-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cuándo pedir ayuda sin esperar",
+     "pieza": "D-AMN-SEG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Consentimiento informado para este tratamiento",
+     "pieza": "D-AMN-CONS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan si vuelve un recuerdo de golpe",
+     "pieza": "A-AMN-AVISO",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · 1 · Mi vida ahora",
+   "descripcion": "Fase 1: objetivos de vida que no dependen de recordar. El registro inicial de lo que recuerda y el mapa de lagunas los lleva el terapeuta en sus notas, no la aplicación.",
+   "cuando_asignar": "tras_C0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi vida ahora",
+     "pieza": "A-AMN-VIDA",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · 2 · Poner suelo",
+   "descripcion": "Fase 2: rutina, regulación, resolución de los problemas que rodean al episodio y paso semanal. Puede trabajarse con la valoración médica en marcha y sin señales abiertas.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Poner suelo: rutina, emociones y lo que te aprieta",
+     "pieza": "D-AMN-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "pieza": "A-MOD-PROB",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "pieza": "A-MOD-PROB",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi paso de la semana",
+     "pieza": "A-COM-08",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · 3 · La memoria, sin forzar",
+   "descripcion": "Fase 3, voluntaria. Activar solo con la valoración médica hecha, el riesgo manejable, el consentimiento renovado y sin ideación activa. El registro no recoge el contenido de lo recordado: solo qué clave, quién la eligió, qué pasó y la fuente.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La memoria, sin forzar",
+     "pieza": "D-AMN-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de claves",
+     "pieza": "A-AMN-CLAVE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de claves",
+     "pieza": "A-AMN-CLAVE",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de claves",
+     "pieza": "A-AMN-CLAVE",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · 4 · Mantener",
+   "descripcion": "Fase 4: señales de aviso, plan ante un recuerdo o un episodio, cuándo pedir cita y cuándo ir al médico. Plan escrito.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mantener lo conseguido",
+     "pieza": "D-AMN-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para mantenerme",
+     "pieza": "A-AMN-PLAN",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · Seguimiento 6 meses",
+   "descripcion": "Controles al mes, a los 3 y a los 6 meses. Decisión asistencial; el paciente puede pedir cita antes. Aquí se vigila que no haya nuevos episodios.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · Mi semana (12 semanas)",
+   "descripcion": "Hoja semanal en paralelo, por calendario. No pregunta por recuerdos nuevos. Si aumenta la atención a la memoria, se espacia o se deja.",
+   "cuando_asignar": "tras_C0",
+   "rol": "paralelo",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "pieza": "A-AMN-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-EXP · El nombre y la explicación, por escrito",
+   "descripcion": "No es un módulo clínico: es la pieza opcional de la fase 1. Activar después de hablarlo en sesión y si el paciente lo quiere por escrito. Es el único documento que nombra el diagnóstico.",
+   "cuando_asignar": "al_activar_M-EXP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El nombre de lo que te pasa",
+     "pieza": "D-AMN-DX",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-VUELTA · La vuelta tras una ausencia",
+   "descripcion": "Pieza de la fase 2 para quien viene de una fuga ya terminada: qué decir y a quién, lo pendiente, la vergüenza. Forma parte de la ruta breve.",
+   "cuando_asignar": "al_activar_M-VUELTA",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "La vuelta",
+     "pieza": "A-AMN-VUELTA",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-MED · Coordinación médica",
+   "descripcion": "Activar con valoración médica pendiente, síntoma nuevo, fármacos que pueden afectar a la memoria o duda sobre conducir. Seguridad y coordinación: no espera por el límite de módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "pieza": "A-SOM-MED",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-LEGAL · Si hay un proceso judicial",
+   "descripcion": "Activar si hay o puede haber un proceso, si el paciente piensa denunciar, si es el investigado o si se pide un informe. Seguridad y coordinación: no espera. Consultar el marco con el Colegio antes del primer caso.",
+   "cuando_asignar": "al_activar_M-LEGAL",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Si hay o puede haber un proceso judicial",
+     "pieza": "D-AMN-LEGAL",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-TRAUMA · Trabajo con un recuerdo doloroso",
+   "descripcion": "Activar solo tras revisar el diagnóstico (si la laguna se limitaba al trauma, es TEPT y se cambia de protocolo), con recuerdos espontáneos ya disponibles, TEPT diagnosticado, relato literal y fechado previo, condiciones para participar y consentimiento renovado. Sigue el protocolo de TEPT con su nota de dependencia.",
+   "cuando_asignar": "al_activar_M-TRAUMA",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "pieza": "D-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Entre sesiones de EMDR",
+     "pieza": "A-MOD-EMDR",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-REAP · Volver a aprender mi historia",
+   "descripcion": "Activar si la laguna persiste a los 3–6 meses del inicio del cuadro y limita la vida, con la valoración médica hecha y el consentimiento renovado. Con un proceso judicial posible, asesoría jurídica antes. Coordinar con neuropsicología.",
+   "cuando_asignar": "al_activar_M-REAP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Volver a aprender tu historia",
+     "pieza": "D-AMN-REAP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi historia, por fuentes",
+     "pieza": "A-AMN-BIO",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi historia, por fuentes",
+     "pieza": "A-AMN-BIO",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi historia, por fuentes",
+     "pieza": "A-AMN-BIO",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-DEP · Ánimo bajo",
+   "descripcion": "Activar si un episodio depresivo limita el trabajo o pasa a ser lo prioritario. Anotar diana, tiempo, revisión y salida.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-SUE · Sueño",
+   "descripcion": "Activar con insomnio o sueño muy irregular. Conserva el cribado y las precauciones del protocolo de insomnio. Avisar al médico si toma hipnóticos.",
+   "cuando_asignar": "al_activar_M-SUE",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Pautas para la cama y el sueño",
+     "pieza": "D-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    },
+    {
+     "tipo": "app",
+     "titulo": "Diario de sueño",
+     "pieza": "A-MOD-INS",
+     "delay_dias": 1
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-CONS · Alcohol y pastillas",
+   "descripcion": "Activar con consumo de alcohol, benzodiacepinas, hipnóticos u otras sustancias. Coordinar con el médico; no dejar de golpe. Si el consumo explica la pérdida de memoria, el diagnóstico cambia. El seguimiento semanal se hace en sesión.",
+   "cuando_asignar": "al_activar_M-CONS",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Alcohol, pastillas y memoria",
+     "pieza": "D-AMN-CONSU",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "AMN · M-FAM · Familia o pareja",
+   "descripcion": "Activar tras la sesión conjunta, con permiso del paciente y después de descartar violencia o conflicto de interés. Con un proceso judicial posible, asesoría jurídica antes.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para quien acompaña: cómo ayudar",
+     "pieza": "D-AMN-FAM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos en casa",
+     "pieza": "A-SOM-FAM",
+     "delay_dias": 7
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad si hay ideación o autolesión (circuito común)."
+  },
+  {
+   "id": "phq9",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 cada cuatro sesiones y al alta. No mide este cuadro."
+  },
+  {
+   "id": "gad7",
+   "tipo": "test",
+   "test_id": "gad-7",
+   "descripcion": "GAD-7 cada cuatro sesiones y al alta. No mide este cuadro."
+  },
+  {
+   "id": "pcl5",
+   "tipo": "test",
+   "test_id": "pcl-5",
+   "descripcion": "PCL-5 solo con M-TRAUMA, según el protocolo de TEPT. Anotar archivo, idioma y periodo."
+  },
+  {
+   "id": "problema",
+   "tipo": "app",
+   "pieza": "A-MOD-PROB",
+   "descripcion": "Resolución de un problema adicional del estresor."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Registro inicial de lo que recuerda y mapa de lagunas",
+   "motivo": "Contenido sensible y posible relevancia judicial",
+   "uso": "Notas clínicas del terapeuta, con fecha y fórmulas neutrales"
+  },
+  {
+   "id": "Firma del consentimiento",
+   "motivo": "Se comprueba comprensión y capacidad en persona",
+   "uso": "En consulta, con copia para el paciente"
+  },
+  {
+   "id": "DES-B, DES-II, SDQ-20, MID, DIS-Q, MDI, SCID-D, DDIS, WSAS",
+   "motivo": "Sin función en este protocolo, licencia sin verificar, comerciales o sin validación española independiente",
+   "uso": "No se usan"
+  },
+  {
+   "id": "M-PAN y seguimiento de M-CONS",
+   "motivo": "Componentes elegidos uno a uno",
+   "uso": "En sesión, sin pieza"
+  },
+  {
+   "id": "Hoja semanal en papel",
+   "motivo": "Alternativa si el paciente no usa el portal",
+   "uso": "Mismos campos que A-AMN-SEM"
+  }
+ ]
+}

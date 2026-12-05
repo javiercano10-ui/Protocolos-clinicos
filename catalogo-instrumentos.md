@@ -51,7 +51,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Síntomas somáticos | Hoja semanal propia (A-SOM-SEM) y PHQ-15 descriptivo | PHQ-15: libre (PHQ Screeners); sin bloqueo identificado por el carácter comercial | Versión española estudiada en pacientes de psiquiatría con depresión o ansiedad, no en este trastorno | Sí | Sí |
 | TDAH adulto | ASRS v1.1 (cribado de 6 preguntas) + DIVA-5 (entrevista) | Libre total / libre clínico | Comprobado | Sí (ASRS); DIVA-5 en sesión | ASRS sí; DIVA-5 no |
 | Despersonalización / desrealización | Registro semanal propio + DES-B (medida APA de síntomas disociativos); CDS opcional solo con permiso de los autores. La DES-II no se usa | Propio; APA (reproducción con atribución); CDS sin licencia publicada | Protocolo 26: DES-B sin traducción española cotejada ni validación localizada; CDS española validada sin casos del trastorno primario | Sí | Hoja semanal (A-DPR-SEM) sí; DES-B solo con un formulario adecuado en castellano; CDS solo como test privado si hay permiso |
-| Amnesia disociativa | Hoja semanal propia y mapa de lagunas; PHQ-9 y GAD-7 de apoyo; DES-B solo como complemento con formulario adecuado. La DES-II no se usa | Propios; PHQ libres; DES-B de dominio público con atribución | Protocolo 27: sin medida validada de cambio en este cuadro; licencia de la DES-II sin verificar | Sí | Hoja semanal sí; DES-B solo con formulario adecuado en castellano |
+| Amnesia disociativa | Hoja semanal propia (A-AMN-SEM) y mapa de lagunas en las notas clínicas; PHQ-9 y GAD-7 de apoyo. La DES-B y la DES-II no se usan | Propios; PHQ libres | Protocolo 27: sin medida validada de cambio en este cuadro | Sí | Hoja semanal sí |
 | Pánico | PDSS o medida APA de gravedad del pánico | Libre clínico | Comprobado | Sí | Con permiso |
 | Agorafobia | Medida APA de gravedad de la agorafobia | Libre clínico | Comprobado | Sí | Con permiso de la APA |
 | Ansiedad social | Medida APA de gravedad de la ansiedad social | Libre clínico | Comprobado | Sí | Con permiso de la APA |
@@ -405,12 +405,13 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| Hoja semanal propia | Últimos siete días con fecha: episodios de pérdida de tiempo (número), interferencia de la memoria y malestar (0–10), objetivo de vida. Una semana sin apunte es «sin dato». En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
-| Mapa de lagunas | Lo lleva el terapeuta: periodo, tipo, inicio, contexto y, para cada fragmento que vuelve, fecha, cómo volvió y fuente. Descriptivo; no se puntúa | Propio | Notas clínicas |
+| Hoja semanal (A-AMN-SEM) | Últimos siete días con fecha: interferencia media de la memoria y malestar medio (0–10), objetivo de vida. El número de ratos perdidos solo si la presentación los incluye y se ha acordado. No pregunta por recuerdos nuevos. Una semana sin apunte es «sin dato». En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
+| Registro inicial de lo que recuerda y mapa de lagunas | Los lleva el terapeuta en las notas clínicas: literal, fechado, y para cada fragmento cómo volvió (sin clave, tras clave, tras información) y su fuente. Descriptivo; no se puntúa ni se guarda en la aplicación | Propio | Notas clínicas |
+| Registro de claves (A-AMN-CLAVE) | Fase 3, voluntario: qué clave, quién la eligió, con quién, qué pasó y la fuente. No recoge el contenido de lo recordado | Propio | Privado (Trazo) |
 | PHQ-9 y GAD-7 | Inicio, cada cuatro sesiones y alta; no determinan la evolución del cuadro | Libres | Global |
-| DES-B (DES-B—Modified, APA) | Complemento, solo con formulario adecuado en castellano; mismas reglas que en el protocolo 26. Mide disociación general, no amnesia | Dominio público con atribución | Global |
 | PCL-5 | Solo con M-TRAUMA, según el protocolo de TEPT | Dominio público (VA) | Global |
-| DES-II, SDQ-20, MID, DIS-Q, MDI, SCID-D, DDIS, WSAS | — | Licencia o uso en software sin verificar, comerciales, sin validación española independiente o permiso sin acreditar | No se usan |
+| DES-B, DES-II, SDQ-20, MID, DIS-Q, MDI, SCID-D, DDIS, WSAS | — | Sin función en este protocolo, licencia o uso en software sin verificar, comerciales, sin validación española independiente o permiso sin acreditar | No se usan |
+| Módulos M-MED (A-SOM-MED), M-LEGAL (D-AMN-LEGAL), M-TRAUMA, M-REAP (D-AMN-REAP, A-AMN-BIO), M-DEP, M-SUE, M-CONS (D-AMN-CONSU), M-FAM (D-AMN-FAM, A-SOM-FAM) y piezas opcionales M-EXP (D-AMN-DX) y M-VUELTA (A-AMN-VUELTA) | Piezas propias y compartidas del workflow 27; el diagnóstico solo se nombra en D-AMN-DX; el consentimiento específico es D-AMN-CONS | Propias | Privado (Trazo) |
 
 ## Huecos y cómo cubrirlos
 
