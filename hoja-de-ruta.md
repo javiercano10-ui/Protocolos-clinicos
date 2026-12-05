@@ -127,10 +127,15 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 
 ## Tareas transversales
 
+**Avances del 5 de diciembre, sin intervención de Javier.** Resultados en [`verificaciones/2026-12-05-transversales.md`](verificaciones/2026-12-05-transversales.md); correos de permiso listos para enviar en [`verificaciones/solicitudes-de-permiso.md`](verificaciones/solicitudes-de-permiso.md).
+
+- Comprobado: apartado 10.5 del anexo IV del Reglamento General de Conductores; artículos 57 a 61 del Real Decreto 1614/2011 (el protocolo de juego citaba 59 y 60); dronabinol no comercializado en España; teléfono de la red CAVI (900 710 061) y cita del CAIVAX (968 375 252); unidad regional de trastornos alimentarios y su vía de derivación; guía regional de trastornos alimentarios localizada; licencias públicas del AUDIT, el WHO-5 y la familia PHQ.
+- Sigue abierto en esos puntos: cotejo con el BOE consolidado, lectura de la guía regional, decisión sobre el WHO-5 y permisos que solo da el titular.
+
 - [ ] Confirmar licencias con los autores: ASI-3, AAQ-II, IUS-12, FSCRS, DERS-16, BSL-23, PNI, PID-5, AUDIT
 - [x] Llevar al catálogo las fichas de M-IFS, M-EMDR y M-IU como módulos comunes
 - [ ] Revisar con asesoría legal la política de instrumentos en Trazo y las listas de síntomas propias
-- [ ] Comprobar en el original la validación española del DOCS (López-Solà et al., 2014)
+- [x] Comprobar en el original la validación española del DOCS (López-Solà et al., 2014) — hecho el 5 de diciembre, ver `verificaciones/2026-12-05-transversales.md`
 - [ ] Pedir al ZI de Mannheim permiso para usar la BSL-23 en consulta privada (solo permite uso no comercial) y confirmar las licencias de MSI-BPD y CGI-BPD
 - [ ] Decidir si la C-SSRS entra en Trazo como producto vendido a centros: en tu propia historia clínica es gratuita (Columbia); para Trazo, aclarar con Columbia y Clario
 - [ ] Identificar en la Región de Murcia un programa DBT completo o un grupo de habilidades al que derivar
@@ -146,7 +151,7 @@ En las tandas 2 a 4, cada protocolo lleva también sus dos pasos (investigación
 - [ ] Conseguir la guía de trastornos de la conducta alimentaria del Servicio Murciano de Salud y revisar sus criterios de derivación
 - [ ] Revisar con la asesoría del Colegio el marco legal de capacidad y tratamiento involuntario en anorexia
 - [ ] Confirmar licencias para la depresión mayor: WSAS, RRS, SHAPS, BADS-SF y HCL-32 (y el estado actual del QIDS-SR16 para uso comercial)
-- [ ] Comprobar en el manual del PHQ la regla de ítems perdidos y el punto de remisión (PHQ-9 < 5)
+- [x] Comprobar en el manual del PHQ la regla de ítems perdidos y el punto de remisión (PHQ-9 < 5) — hecho el 5 de diciembre, ver `verificaciones/2026-12-05-transversales.md`
 - [x] Alinear distimia v1 con la seguridad actual: quitar la alerta inmediata por el ítem 9 y la estratificación «moderado o alto», como en TLP v3.1 y depresión mayor
 - [ ] Identificar en la Región de Murcia un grupo de MBCT y terapeutas de pareja conductual a los que derivar
 - [ ] Formación para la depresión mayor: manual de activación conductual y, si se quiere el núcleo alternativo, TIP

@@ -1,0 +1,40 @@
+# Verificaciones transversales · 5 de diciembre de 2026
+
+Comprobaciones hechas en fuentes públicas, sin intervención de Javier. Cada línea dice qué se comprobó, dónde y qué queda abierto. Lo que se leyó en una copia no oficial o en un resumen se indica.
+
+## Normativa
+
+| Punto | Resultado | Fuente y límite |
+| --- | --- | --- |
+| Reglamento General de Conductores, anexo IV, apartado 10.5 | El 10.5 es «Trastornos disociativos». Para los dos grupos de permisos: no se admiten los casos que supongan riesgo para la seguridad vial; con dictamen favorable de psiquiatra o psicólogo, la vigencia puede reducirse a criterio facultativo. El apartado 10 incluye además 10.7 (control de los impulsos) y 10.8 (personalidad), que interesan a los protocolos 29 y 31 a 33 | [Texto de la DGT vigente a 31-12-2013](https://revista.dgt.es/Galerias/sabia-que/curiosidades/2014/01ENERO/reglamento_trafico181.pdf). El BOE consolidado no se pudo abrir desde aquí. Las órdenes posteriores localizadas (2018 y 2023) tocan los apartados 4, 5, 8 y 14, no el 10; falta descartar cambios del Real Decreto 1055/2015 en el consolidado |
+| Real Decreto 1614/2011, autoprohibición de juego | La inscripción la puede iniciar el interesado, un tercero interesado o una resolución judicial (art. 57). A instancia del interesado: solicitud en modelo normalizado e inscripción en un máximo de tres días (art. 58). **A petición de un tercero hace falta interés legítimo y una resolución judicial firme** (art. 59). La inscripción voluntaria es indefinida y la cancelación se puede pedir pasados seis meses (art. 60). Modificación y cancelación, en el art. 61 | [Copia no oficial del capítulo III](https://papelea.com/es/leyes/real-decreto-1614-2011-sobre-licencias-autorizaciones-y-registros-del-juego/titulo-iii_capitulo-iii). El protocolo 30 citaba «artículos 59 y 60»: lo correcto es 57 a 61. Cotejar con el BOE consolidado antes de citarlo en un documento para pacientes |
+| Dronabinol en España | Dronabinol y nabilona no están comercializados en España. Los medicamentos con cannabinoides comercializados son Sativex y Epidyolex. Desde octubre de 2025 hay un real decreto de fórmulas magistrales de cannabis (RD 903/2025) | [Boletín INFAC 2026](https://www.euskadi.eus/contenidos/informacion/cevime_infac_2026/es_def/adjuntos/INFAC_Vol_34_6_cannabinoides.pdf), [Pediamecum](https://aeped.es/pediamecum/generatepdf/api?n=83416) y [BOE](https://www.boe.es/eli/es/rd/2025/10/07/903). No se consultó CIMA directamente |
+
+## Instrumentos
+
+| Instrumento | Resultado | Fuente y límite |
+| --- | --- | --- |
+| PHQ-9: ítems perdidos y remisión | El manual oficial de la familia PHQ **no** da regla de ítems perdidos ni define remisión o respuesta; solo da las bandas de gravedad (0-4 mínima). Confirma que las medidas son de dominio público y que no hace falta permiso para reproducirlas, traducirlas ni distribuirlas. La regla de «no calcular con tres o más ítems sin responder y prorratear con uno o dos» es de la versión de la APA, no del manual | [Manual PHQ y GAD-7](https://manual.jointcommission.org/pub/BHCInstruments/RomInstr00054/instructions_PHQ.pdf); [medida de la APA](https://psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityMeasureForDepressionAdult.pdf). Consecuencia: en los protocolos, «PHQ-9 < 5» es una convención de los estudios, no una regla del manual |
+| DOCS, validación española | Existe: López-Solà y colaboradores, *Comprehensive Psychiatry* 2014;55(1):206-214 (DOI 10.1016/j.comppsych.2013.08.015). Muestra no clínica (237) y pacientes adultos con TOC; mejor sensibilidad diagnóstica que el OCI-R | [PubMed](https://pubmed.ncbi.nlm.nih.gov/24209609/). Solo resumen; el tamaño de la muestra clínica y los cortes no se leyeron |
+| AUDIT | De dominio público. No hace falta permiso para un uso no comercial, entendido como que a quien lo rellena no se le cobra por ello | [auditscreen.org, preguntas frecuentes](https://auditscreen.org/about/faqs/). Para Trazo: el paciente no paga por el test; el encaje de un programa vendido a centros no lo aclara la página |
+| WHO-5 | Desde 2024 los derechos son de la OMS, con licencia CC BY-NC-SA 3.0 IGO: se puede copiar y adaptar para fines no comerciales citando la fuente. El uso comercial requiere permiso de la OMS | [Documento de la OMS, 2024](https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf). Decisión pendiente: pedir permiso a la OMS para la biblioteca común o dejarlo en ámbito privado |
+| BAT-12 | El manual de uso reserva todos los derechos y exige permiso escrito de los autores para reproducirlo | [Manual de uso 2.0](https://www.anzsom.org.au/static/uploads/files/journal-club-2022-user-manual-bat-version-2-0-wfyrofkargol.pdf). Sigue haciendo falta la confirmación escrita |
+| WSAS | Derechos de Isaac M. Marks. Un proyecto de software clínico de la Universidad de Cambridge lo trata como «reproducción no permitida o permiso no claro» y no incluye el texto | [CamCOPS](https://camcops.readthedocs.io/en/latest/tasks/wsas.html). Sigue pendiente: no se usa en Trazo sin permiso |
+| PGSI | No se localizó ninguna declaración de licencia. Autores: Ferris y Wynne (2001), para el Canadian Centre on Substance Abuse. Una revisión de 2023 recuerda que no se diseñó como herramienta clínica | [GambleAware, 2023](https://www.gambleaware.org/our-research/publication-library/articles/problem-gambling-severity-index-full-technical-report/). Sigue pendiente |
+| ITQ | No se localizó la página de condiciones de uso. Hay una validación en español hecha en Paraguay (2022) y otra en Chile (2023); ninguna en España | [Validación de 2022](https://www.ejgm.co.uk/article/the-international-trauma-questionnaire-an-assessment-of-the-psychometric-properties-of-its-spanish-12389). Sigue pendiente |
+
+## Recursos de la Región de Murcia
+
+| Recurso | Resultado | Fuente y límite |
+| --- | --- | --- |
+| Red CAVI (violencia de género) | Cita en el **900 710 061**, gratuito; el 112 queda para emergencias. Atiende a mujeres | [Guía de lectura fácil, 2022](https://conocimientoabierto.carm.es/jspui/bitstream/20.500.11914/7103/3/2022_Guia_violencia_genero_lectura_facil.pdf) |
+| CAIVAX «La Jacaranda» (violencia sexual) | Centro de atención integral 24 horas, todo el año, para mujeres. Cita previa en el **968 375 252**, de 8 a 20 h; cita presencial, en línea o telefónica; servicio itinerante en municipios. El 901 101 332 y el 968 22 19 00 eran del servicio anterior (CAVAX, 2019) y no deben usarse | [Tríptico de 2025](https://dspace.carm.es/jspui/bitstream/20.500.11914/8124/4/2025_Triptico_Frente_violencia_sexualCAIVAX2.pdf). El Kit de estrés agudo guarda el 722 515 148 como teléfono de 24 horas, leído en la ficha oficial el 3 de diciembre: conviene confirmar los dos números con una llamada |
+| Unidad de trastornos de la conducta alimentaria | Unidad regional de referencia para hospitalización, en la tercera planta del Hospital Reina Sofía de Murcia. **Se deriva desde las unidades de salud mental**, con los criterios de la guía regional | [MurciaSalud](https://www.murciasalud.es/web/red-de-salud-mental/unidad-de-transtornos-de-la-conducta-alimentaria) |
+| Guía de trastornos de la conducta alimentaria del Servicio Murciano de Salud | Localizada | [Guía](https://murciasalud.es/archivo.php?id=93125). Falta leer sus criterios de derivación y compararlos con los protocolos 06 y 23 |
+| Asociación de familias (AFECTAMUR) | Información y orientación a personas con trastorno alimentario y a sus familias; 968 27 05 17 | [MurciaSalud](https://www.murciasalud.es/web/eurovida-salud-mental/proyectos-en-salud-mental/-/asset_publisher/Jz50sp1GuVi7/content/afectamur) |
+
+## No resuelto en esta tanda
+
+- Recurso regional para hombres víctimas de violencia; programas para agresores; asociaciones y unidades de juego; grupos de MBCT, DBT y de trastornos de la personalidad; unidad del dolor y unidades del sueño.
+- Licencias que solo puede confirmar el titular (ver `solicitudes-de-permiso.md`).
+- Lecturas de artículos completos y cotejo del DSM-5-TR y la CIE-11, que no son de acceso abierto.
