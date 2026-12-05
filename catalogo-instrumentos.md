@@ -70,7 +70,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Insomnio | ISI (o diario de sueño propio) | © Charles M. Morin, distribuido por Mapi Research Trust; gratuidad, tarifa y versión española autorizada sin verificar; confirmar permiso para papel y para digital por separado | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
 | Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
-| Pesadillas | Nightmare Disorder Index (con licencia) | Hueco | Comprobado | — | — |
+| Pesadillas | Hoja semanal propia (noches con pesadilla, número, malestar, día siguiente, calidad del sueño, práctica); PHQ-9 y GAD-7 de apoyo. El Nightmare Disorder Index no se usa hasta verificar su licencia | Propia; PHQ libres | Protocolo 28: versión en español del NDI validada en Perú, no en España; sin criterios consensuados de respuesta | Sí | Hoja semanal sí |
 | Explosivo intermitente | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Evitativo | PID-5 (rasgos) + medida APA de ansiedad social | Hueco específico | Verificar | — | — |
 | Dependiente | PID-5 (rasgos) | Hueco específico | Verificar | — | — |
@@ -412,6 +412,16 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | PCL-5 | Solo con M-TRAUMA, según el protocolo de TEPT | Dominio público (VA) | Global |
 | DES-B, DES-II, SDQ-20, MID, DIS-Q, MDI, SCID-D, DDIS, WSAS | — | Sin función en este protocolo, licencia o uso en software sin verificar, comerciales, sin validación española independiente o permiso sin acreditar | No se usan |
 | Módulos M-MED (A-SOM-MED), M-LEGAL (D-AMN-LEGAL), M-TRAUMA, M-REAP (D-AMN-REAP, A-AMN-BIO), M-DEP, M-SUE, M-CONS (D-AMN-CONSU), M-FAM (D-AMN-FAM, A-SOM-FAM) y piezas opcionales M-EXP (D-AMN-DX) y M-VUELTA (A-AMN-VUELTA) | Piezas propias y compartidas del workflow 27; el diagnóstico solo se nombra en D-AMN-DX; el consentimiento específico es D-AMN-CONS | Propias | Privado (Trazo) |
+
+**Añadidos desde el protocolo de pesadillas**
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Hoja semanal propia | Medida principal. Últimos siete días con fecha: noches con pesadilla (0–7), número de pesadillas, malestar medio y afectación del día siguiente (0–10), calidad del sueño (0–10), días de práctica. Línea base de una o dos semanas. Una semana sin apunte es «sin dato». En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
+| PHQ-9 y GAD-7 | Inicio y final; no determinan la evolución del cuadro | Libres | Global |
+| PCL-5 | Solo con sospecha de TEPT o con M-TEPT, según el protocolo de TEPT | Dominio público (VA) | Global |
+| Nightmare Disorder Index | 5 ítems, último mes. Versión en español validada en Perú (2025), no en España | Sin verificar | Pendiente; no se usa |
+| NDQ, NFQ, DDNSI, NSI, TRNS, PSQI-A, ISI, WSAS | — | Sin validación española peninsular localizada, licencia no verificada o permiso digital sin acreditar | No se usan |
 
 ## Huecos y cómo cubrirlos
 

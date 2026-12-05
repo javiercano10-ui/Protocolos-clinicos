@@ -1,0 +1,707 @@
+{
+  "trastorno": "pesadillas",
+  "version": "1",
+  "nombre": "Trastorno de pesadillas",
+  "codigo": [
+    "F51.5 (DSM-5-TR)",
+    "7B01.2 (CIE-11, no verificado en el navegador de la OMS)",
+    "ICSD-3-TR"
+  ],
+  "investigacion": "investigacion_avanzada_2026-12-05; DSM-5-TR_e_ICSD-3-TR_no_verificados_en_texto_oficial; la_mayoria_de_ensayos_leidos_en_resumen; Provini_2025_y_Lancee_2021_leidos_en_parte; ensayo_de_dronabinol_por_resumen_y_prensa; retractaciones_no_revisadas",
+  "alcance": "pesadillas_como_problema_principal_o_persistente; el_protocolo_TEPT_ya_tiene_M-PES_y_el_de_insomnio_cubre_el_insomnio",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar"
+  },
+  "evidencia_global": "moderada_en_pesadillas_sin_TEPT_baja_en_TEPT_cronico",
+  "evidencia_por_poblacion": {
+    "idiopaticas_o_trastorno_de_pesadillas_frente_a_lista_de_espera": "Lancee_2021_n70_frecuencia_d1.03_malestar_d0.75_mantenido_3_y_6_meses_sin_efecto_en_noches_con_pesadilla; Kunze_2017_n104_reescritura_y_exposicion_eficaces",
+    "psiquiatricos_ambulatorios_frente_a_tratamiento_habitual": "van_Schagen_2015_n90_d0.5_a_0.7",
+    "mujeres_con_trauma_sexual_casi_todas_con_TEPT_frente_a_lista_de_espera": "Krakow_2001_n168_d1.15_a_3_meses_un_tercio_de_perdidas",
+    "veteranos_con_TEPT_cronico_frente_a_control_activo": "Cook_2010_n124_sin_diferencias; Hicks_2024_frecuencia_g-0.10_IC_-0.34_a_0.14",
+    "no_trasladar_cifras_entre_poblaciones": true
+  },
+  "guias": {
+    "AASM_2018": "IRT_recomendada",
+    "World_Sleep_Society_2025": "respalda_AASM",
+    "VA_DoD_2023": "evidencia_insuficiente_para_IRT_en_pesadillas_del_TEPT_prazosina_debil_a_favor"
+  },
+  "lenguaje_con_el_paciente": {
+    "modelo": "habito_del_sueno_que_se_puede_cambiar_practicando_otro_guion_despierto_modelo_de_trabajo",
+    "no_hace_falta": [
+      "entender_el_sueno",
+      "revivir_la_pesadilla",
+      "final_feliz"
+    ],
+    "honestidad": "ayuda_a_muchos_sobre_todo_sin_TEPT_no_a_todos_puede_haber_noches_peores_al_empezar",
+    "no_prometer_desaparicion": true,
+    "no_prometer_menos_ideacion": true,
+    "interpretar_suenos": false,
+    "lenguaje_de_partes": false
+  },
+  "asignacion": {
+    "decide": "clinico",
+    "por": "presentacion_y_encaje",
+    "estado_diagnostico": {
+      "sistema": [
+        "DSM-5-TR",
+        "ICSD-3-TR",
+        "CIE-11"
+      ],
+      "estado": [
+        "confirmado",
+        "provisional",
+        "subumbral"
+      ],
+      "registrar": [
+        "quien_y_cuando",
+        "frecuencia_y_duracion",
+        "idiopaticas_postraumaticas_sin_TEPT_con_TEPT_o_con_otro_trastorno",
+        "cribado_de_otros_trastornos_del_sueno_y_resultado",
+        "farmacos_y_sustancias",
+        "riesgo"
+      ],
+      "senal_abierta_de_otro_trastorno_del_sueno": "provisional_solo_educacion_registro_y_apoyo"
+    },
+    "pesadillas_ocasionales": "explicacion_no_es_el_trastorno",
+    "terrores_nocturnos_y_parasomnias": "medico_o_unidad_del_sueno",
+    "trastorno_de_conducta_del_sueno_REM": "derivar_siempre",
+    "apnea": "unidad_del_sueno_aqui_si_persisten_con_la_apnea_tratada",
+    "narcolepsia": "unidad_del_sueno",
+    "epilepsia_nocturna": "neurologia",
+    "panico_nocturno": "protocolo_de_panico_o_M-PAN",
+    "TEPT": "protocolo_09_aqui_si_persisten_como_problema_propio",
+    "duelo": "protocolo_de_duelo_aqui_si_cumplen_criterios_y_persisten",
+    "farmacos_y_sustancias": "medico_aqui_si_persisten",
+    "insomnio": "protocolo_15_o_M-INS",
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "criterios_fuente": "resumen_propio_no_verificado_en_textos_oficiales"
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": [
+      "estado_diagnostico",
+      "cribado_del_sueno",
+      "pesadilla_elegida_y_tipo_de_cambio",
+      "dias_de_practica",
+      "modulos_activos",
+      "efectos_no_deseados"
+    ],
+    "excepcion_seguridad": true
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "parar_cualquier_ejercicio": true,
+    "elige_con_que_pesadilla_trabajar": true
+  },
+  "seguridad": {
+    "tres_salidas": {
+      "1": "urgencia_112_urgencias_o_mismo_dia_segun_gravedad",
+      "2": "valoracion_medica_o_unidad_del_sueno_antes_de_mas_sesiones",
+      "3": "intensificacion_psicologica_solo_si_el_encaje_sigue_siendo_este",
+      "gravedad_clinica_manda_sobre_listas": true
+    },
+    "riesgo_suicida": {
+      "pregunta_directa": [
+        "primera_sesion",
+        "cada_revision",
+        "empeoran_animo_o_pesadillas"
+      ],
+      "dato": "Sandman_2017_cohorte_n71068_398_suicidios_HR_ajustado_1.84_IC_1.15_2.93_no_significativo_en_veteranos; resto_mayoritariamente_transversal",
+      "es_dato_de_grupo": true,
+      "ideacion": "plan_de_seguridad_escrito",
+      "plan_o_intencion": "atencion_mismo_dia_y_aplazar_o_adaptar_la_tecnica",
+      "tratar_pesadillas_reduce_ideacion": "no_demostrado_solo_un_estudio_no_aleatorizado_y_pilotos"
+    },
+    "estratificacion_por_escalas": false,
+    "item9_negativo_no_descarta_riesgo": true,
+    "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+    "senales_de_otro_trastorno_del_sueno": {
+      "se_mueve_golpea_grita_o_se_cae_dormido_sobre_todo_desde_los_50_o_lesiones": "medico_y_unidad_del_sueno_con_preferencia_antes_de_la_tecnica; entorno_seguro; psicologo_no_diagnostica_ni_da_cifras_de_pronostico",
+      "ronquido_pausas_ahogos_somnolencia_cefalea_matutina": "medico",
+      "somnolencia_intensa_cataplejia_paralisis_alucinaciones": "medico",
+      "episodios_breves_estereotipados_o_despertar_confuso_sin_recuerdo": "medico"
+    },
+    "senal_abierta": "solo_educacion_registro_y_apoyo",
+    "farmacos_y_sustancias": {
+      "relacion_temporal": "comunicar_al_medico_como_dato",
+      "descritos": [
+        "anfetaminas",
+        "anticolinergicos",
+        "benzodiacepinas",
+        "agonistas_dopaminergicos",
+        "alcohol",
+        "alucinogenos",
+        "triciclicos"
+      ],
+      "no_verificados": [
+        "betabloqueantes",
+        "algunos_antidepresivos",
+        "vareniclina",
+        "melatonina",
+        "cannabis"
+      ],
+      "psicologo": "nunca_aconseja_empezar_subir_bajar_ni_dejar"
+    },
+    "alcohol": "preguntar; con_consumo_diario_dejarlo_se_acuerda_con_el_medico",
+    "conduccion": {
+      "somnolencia_que_compromete_la_atencion": "no_conducir_ni_tareas_peligrosas_hasta_valoracion_individual",
+      "marco": "RD_818_2009_anexo_IV_regula_apnea_con_somnolencia_y_narcolepsia_el_trastorno_de_pesadillas_no_figura_en_lo_revisado",
+      "valora_aptitud": "medico_y_centro_de_reconocimiento",
+      "psicologo": "no_retira_ni_autoriza"
+    },
+    "TEPT_sin_tratar_con_replicas": "priorizar_protocolo_TEPT_o_trabajar_con_pesadilla_no_replica",
+    "disociacion_intensa_o_psicosis_activa": "adaptar_o_aplazar_la_imagineria_en_psicosis_solo_con_psiquiatria",
+    "embarazo": "sin_contraindicacion_conocida_medicacion_con_quien_lleve_el_embarazo",
+    "no_es_este_protocolo": [
+      "otro_trastorno_del_sueno_sin_valorar",
+      "riesgo_suicida_activo",
+      "psicosis_aguda",
+      "dependencia_con_riesgo_de_abstinencia",
+      "pesadillas_ocasionales_sin_deterioro",
+      "menores"
+    ],
+    "efectos_no_deseados_a_vigilar": [
+      "mas_pesadillas_o_malestar_al_empezar",
+      "imagenes_intrusivas_de_dia",
+      "mas_atencion_al_sueno_por_el_registro",
+      "evitar_dormir"
+    ],
+    "efectos_no_deseados_registro": [
+      "fecha",
+      "hecho",
+      "relacion_posible_o_desconocida",
+      "que_se_hizo",
+      "como_siguio"
+    ],
+    "efectos_no_deseados_evidencia": "no_cuantificados_los_ensayos_no_los_registran_de_forma_sistematica",
+    "alertas_asistenciales": {
+      "tiempo_real": false,
+      "aviso_app": "informacion_para_el_paciente_no_vigilancia"
+    },
+    "sin_consentimiento_para_contactar": "no_se_deja_de_atender_acordar_limites_usar_informes; consentimiento_escrito_salvo_riesgo_vital_dentro_de_limites_legales",
+    "planes_no_limitan_atencion_urgente": true
+  },
+  "nucleo": {
+    "tratamiento": "terapia_de_ensayo_en_imaginacion_IRT_individual_breve",
+    "pasos": [
+      "elegir_una_pesadilla_repetida_de_intensidad_media_no_la_peor_ni_una_replica",
+      "escribirla_en_breve_sin_repasarla_con_detalle",
+      "cambiarla_como_quiera_el_paciente",
+      "ensayar_solo_la_version_nueva_5_a_10_minutos_al_dia_despierto"
+    ],
+    "reglas_no_verificadas_en_el_manual": [
+      "intensidad_media",
+      "una_o_dos_pesadillas_por_semana"
+    ],
+    "terapeuta": "no_propone_el_cambio_ayuda_a_concretarlo",
+    "preparacion": [
+      "explicacion",
+      "imagenes_agradables",
+      "pautas_basicas_de_sueno_no_son_el_tratamiento"
+    ],
+    "criterio_de_exito_de_la_practica": "que_la_haga_y_la_version_nueva_sea_tolerable_no_que_esa_noche_no_suene",
+    "si_algo_no_va": {
+      "no_forma_imagenes": "escenas_neutras_o_leer_la_version_escrita",
+      "imagenes_intrusivas": "practica_mas_corta_y_pesadilla_menos_intensa",
+      "sube_el_malestar": "bajar_ritmo_revisar_pesadilla_solo_version_nueva",
+      "practica_como_ritual": "nombrar_y_flexibilizar"
+    },
+    "variante": "exposicion_en_imaginacion_graduada_y_en_sesion_si_reescribir_no_encaja_Kunze_2017",
+    "mecanismo_con_apoyo": "dominio_sobre_el_contenido_mediacion_en_dos_ensayos",
+    "desmantelamiento": "sin_estudios_de_dosis_de_practica; en_militares_la_version_sin_exposicion_ni_reescritura_redujo_igual",
+    "es": "diseno_operativo_no_manual_validado"
+  },
+  "no_se_ofrecen": {
+    "interpretacion_de_suenos": "no",
+    "repasar_replicas_del_trauma_sin_protocolo_TEPT": "no",
+    "suenos_lucidos": "puede_usarse_segun_AASM_anadirlos_no_mejoro_no_se_ofrece",
+    "hipnosis": "puede_usarse_segun_AASM_no_se_ofrece",
+    "reactivacion_dirigida_de_la_memoria": "un_ensayo_n36_sin_replica_requiere_equipo_no_aplicable",
+    "apps": "ninguna_con_ensayo_positivo_localizado",
+    "recomendar_farmacos_o_cannabis": "no",
+    "tratar_otros_trastornos_del_sueno": "derivar",
+    "IFS_y_lenguaje_de_partes": "no_se_usan"
+  },
+  "dosis": {
+    "tipo": "horizonte",
+    "sesiones": [
+      3,
+      6
+    ],
+    "mas_evaluacion": [
+      1,
+      2
+    ],
+    "minutos": 50,
+    "cadencia": "semanal_o_quincenal",
+    "nota": "rango_de_los_ensayos_3_en_idiopaticas_y_trauma_civil_6_en_psiquiatricos; sin_comparacion_directa_ni_estudios_de_dosis; rangos_no_son_cuotas_ni_se_suman",
+    "fases_orientativas_no_cuotas": {
+      "fase_0": [
+        1,
+        2
+      ],
+      "fase_1": [
+        1,
+        1
+      ],
+      "fase_2": [
+        1,
+        2
+      ],
+      "fase_3": [
+        1,
+        2
+      ],
+      "fase_4": [
+        1,
+        1
+      ]
+    },
+    "revision": {
+      "cada_sesion": [
+        "hoja_semanal",
+        "practica",
+        "tolerabilidad",
+        "riesgo"
+      ],
+      "estructurada": "tercera_o_cuarta_sesion_de_tecnica_final_y_seguimientos",
+      "antes_si": [
+        "sin_beneficio",
+        "sube_el_malestar",
+        "preferencia_del_paciente",
+        "otra_prioridad"
+      ],
+      "espera_minima": false,
+      "dos_revisiones_sin_cambio": "derivar_espaciar_o_cerrar_con_seguimiento"
+    },
+    "controles_meses": [
+      3,
+      6
+    ],
+    "controles_evidencia": "decision_asistencial; acceso_antes_si_hace_falta",
+    "modulos": "anaden_sesiones_acordarlo",
+    "progresion": "por_objetivos"
+  },
+  "farmaco": {
+    "decide": "medico",
+    "psicologo": "informa_no_recomienda_ni_desaconseja",
+    "prazosina": "ensayos_iniciales_favorables_Raskind_2018_n304_negativo_metaanalisis_posteriores_con_efecto; AASM_puede_usarse; VA_DoD_debil_a_favor_en_pesadillas_del_TEPT; comercializacion_en_Espana_no_verificada",
+    "doxazosina": "un_ensayo_por_resumen_de_congreso_resultados_mixtos",
+    "dronabinol": "un_ensayo_2026_en_TEPT_favorable_con_mas_adversos_graves_conocido_por_resumen_y_prensa; VA_DoD_desaconseja_cannabis_en_TEPT",
+    "no_recomendados_AASM": [
+      "clonazepam",
+      "venlafaxina"
+    ],
+    "indicacion_en_fichas_espanolas": "no_verificado_todo_uso_seria_fuera_de_indicacion"
+  },
+  "instrumentos": {
+    "precedencia": {
+      "mandan": "revisiones_de_este_protocolo",
+      "clasificacion_automatica": false,
+      "cambio_fiable": false,
+      "remision_por_puntuacion": false,
+      "escalada_por_puntuacion": false
+    },
+    "principal": [
+      "hoja_semanal_propia"
+    ],
+    "hoja_semanal_propia": {
+      "ventana": "ultimos_7_dias_con_fecha",
+      "campos": [
+        "noches_con_pesadilla_0_7",
+        "numero_total_de_pesadillas",
+        "malestar_medio_0_10",
+        "afectacion_del_dia_siguiente_0_10",
+        "calidad_del_sueno_0_10",
+        "dias_de_practica_0_7"
+      ],
+      "por_separado": "noches_y_numero_porque_los_ensayos_no_siempre_mejoran_las_dos",
+      "linea_base": "una_o_dos_semanas_antes_de_la_tecnica",
+      "frecuencia": "una_anotacion_semanal_mismas_unidades",
+      "alternativa": "apuntar_cada_manana_en_papel_y_pasar_el_resumen",
+      "si_empeora_el_sueno": "simplificar",
+      "es_test": false
+    },
+    "normas": false,
+    "ausente_no_es_cero": true,
+    "sintomas_generales": {
+      "phq-9": "inicio_y_final",
+      "gad-7": "inicio_y_final"
+    },
+    "segun_modulo": {
+      "M-TEPT": "pcl-5_segun_protocolo_TEPT",
+      "M-INS": "diario_de_sueno_del_modulo"
+    },
+    "funcionamiento": "objetivos_acordados_sin_escala; valoracion_global_del_paciente_con_sus_palabras",
+    "no_usar": {
+      "NDI": "version_en_espanol_validada_en_Peru_licencia_y_permiso_para_software_sin_verificar",
+      "NDQ_NFQ_DDNSI_NSI_TRNS_PSQI-A": "sin_validacion_espanola_peninsular_localizada_o_licencia_no_verificada",
+      "ISI": "derechos_de_autor_permiso_digital_sin_verificar_fuera_de_Trazo",
+      "WSAS": "permiso_para_software_no_acreditado"
+    },
+    "no_redactar_ni_traducir_items": true,
+    "registro_de_memoria_frente_a_diario": "Robert_y_Zadra_2008_n411_diferencia_marginal_en_pesadillas; factor_2.5_a_10_no_verificado",
+    "MCID_o_RCI": "no_localizados",
+    "respuesta_y_remision": "sin_criterios_consensuados",
+    "cobertura": {
+      "ventanas_equivalentes": "dos_ultimas_semanas_frente_a_las_dos_previas_al_inicio",
+      "semana_sin_registro": "sin_dato",
+      "minimo_para_tendencia": "mitad_de_las_semanas_convencion_local; cobertura_a_la_vista"
+    }
+  },
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_suicida_y_autolesion",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "movimientos_golpes_o_caidas_dormido",
+      "accion": "puerta_seguridad_M-MED"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "ronquido_con_pausas_o_somnolencia_intensa",
+      "accion": "puerta_seguridad_M-MED"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "pesadillas_repetidas",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "despertares_con_miedo",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "miedo_a_dormirse_o_retraso_de_la_hora_de_acostarse",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "dificultad_para_volver_a_dormirse",
+      "accion": "nucleo_o_M-INS"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "cansancio_y_somnolencia_de_dia",
+      "accion": "valorar_M-MED_y_M-INS"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "imagenes_de_la_pesadilla_de_dia",
+      "accion": "nucleo_valorar_TEPT"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "animo_bajo_o_irritabilidad",
+      "accion": "M-DEP_si_episodio"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "dificultad_para_concentrarse",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "evitar_dormir_fuera_o_acompanado",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "preocupacion_por_el_significado_de_los_suenos",
+      "accion": "fase_1"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "tension_con_la_pareja_por_el_sueno",
+      "accion": "M-PAR"
+    }
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_y_seguridad",
+      "sesiones_estimadas": [
+        1,
+        2
+      ],
+      "contenido": [
+        "entrevista",
+        "cribado_de_otros_trastornos_del_sueno_tambien_a_quien_duerme_con_el_paciente",
+        "riesgo_farmacos_alcohol_sustancias",
+        "posible_TEPT",
+        "hoja_semanal_una_o_dos_semanas",
+        "objetivos"
+      ],
+      "insercion": [
+        "M-MED"
+      ],
+      "progresion": "sin_senales_abiertas_de_otro_trastorno_del_sueno_ni_riesgo_activo; con_senal_abierta_solo_educacion_registro_y_apoyo"
+    },
+    {
+      "n": 1,
+      "nombre": "preparar",
+      "sesiones_estimadas": [
+        1,
+        1
+      ],
+      "contenido": [
+        "explicacion",
+        "honestidad_sobre_lo_esperable",
+        "imagenes_agradables",
+        "pautas_basicas_de_sueno"
+      ],
+      "progresion": "puede_formar_imagenes_o_se_acuerda_la_via_escrita"
+    },
+    {
+      "n": 2,
+      "nombre": "cambiar_la_pesadilla_y_ensayar",
+      "sesiones_estimadas": [
+        1,
+        2
+      ],
+      "contenido": [
+        "elegir",
+        "escribir_en_breve",
+        "cambiar",
+        "ensayar_la_version_nueva"
+      ],
+      "insercion": [
+        "M-INS",
+        "M-PAN",
+        "M-CONS",
+        "M-DEP"
+      ],
+      "progresion": "practica_la_mayoria_de_los_dias_y_la_tolera"
+    },
+    {
+      "n": 3,
+      "nombre": "ampliar",
+      "sesiones_estimadas": [
+        1,
+        2
+      ],
+      "contenido": [
+        "segunda_pesadilla_llevada_por_el_paciente",
+        "obstaculos"
+      ],
+      "insercion": [
+        "M-TEPT",
+        "M-PAR"
+      ],
+      "progresion": "aplica_la_tecnica_solo"
+    },
+    {
+      "n": 4,
+      "nombre": "mantener",
+      "sesiones_estimadas": [
+        1,
+        1
+      ],
+      "contenido": [
+        "resumen_escrito",
+        "que_hacer_si_vuelven",
+        "cuando_pedir_cita",
+        "cuando_ir_al_medico"
+      ],
+      "progresion": "plan_escrito"
+    }
+  ],
+  "checkpoints": {
+    "cada_sesion": [
+      "hoja_semanal",
+      "practica",
+      "tolerabilidad",
+      "riesgo"
+    ],
+    "cuando": [
+      "tercera_o_cuarta_sesion_de_tecnica",
+      "final",
+      "seguimientos",
+      "antes_si_hace_falta"
+    ],
+    "dimensiones": [
+      "pesadillas_noches_numero_y_malestar",
+      "sueno_y_dia_siguiente",
+      "funcionamiento",
+      "animo_ansiedad_y_seguridad"
+    ],
+    "formulas_automaticas": false
+  },
+  "rutas_por_presentacion": {
+    "base": "la_separacion_por_poblaciones_viene_de_los_ensayos_el_resto_es_juicio_clinico",
+    "sin_trauma_ni_TEPT": "nucleo_3_o_4_sesiones_mejor_respaldo",
+    "tras_trauma_sin_TEPT": "nucleo_si_es_replica_empezar_por_otra",
+    "con_TEPT": "protocolo_TEPT_primero_o_en_paralelo_si_dominan_y_esta_estable; expectativas_modestas; comentar_medicacion_con_el_medico",
+    "con_insomnio": "nucleo_y_M-INS_antes_o_a_la_vez",
+    "con_depresion_u_otro_trastorno": "nucleo_anadido_hasta_6_sesiones_riesgo_en_cada_revision",
+    "con_psicosis": "solo_coordinado_con_psiquiatria"
+  },
+  "regla_inicio_modulos": {
+    "desde_inicio_sin_revision": [
+      "M-MED"
+    ],
+    "resto": "cuando_aparece_su_indicacion; antes_si_hace_posible_participar_o_si_la_comorbilidad_es_prioritaria",
+    "al_activar_anotar": [
+      "diana_distinta_del_nucleo",
+      "componente_elegido",
+      "tiempo",
+      "revision",
+      "salida"
+    ],
+    "retirada": "diana_mejorada_sin_avance_en_su_primera_revision_o_solo_repite_el_nucleo",
+    "no_importar_protocolo_entero": true,
+    "una_intervencion_por_diana": true,
+    "tarea_digital_incompleta_no_bloquea_avance_clinico": true
+  },
+  "max_modulos_activos": {
+    "n": 2,
+    "no_cuentan_ni_esperan": [
+      "M-MED",
+      "ajustes_de_seguridad"
+    ]
+  },
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "senales_de_otro_trastorno_del_sueno_farmacos_o_sustancias_relacionados_valorar_medicacion_somnolencia_y_conduccion",
+      "procedimiento": "carta_al_medico_con_las_senales_concretas_quien_decide_que",
+      "respaldo": "coordinacion"
+    },
+    {
+      "id": "M-INS",
+      "indicacion": "insomnio_clinico_por_entrevista",
+      "procedimiento": "componentes_del_protocolo_de_insomnio_con_su_cribado_y_precauciones",
+      "respaldo": "en_veteranos_tratar_el_insomnio_redujo_pesadillas_traumaticas_a_corto_plazo; anadir_IRT_a_TCC-I_sin_ventaja_en_n31; otra_poblacion"
+    },
+    {
+      "id": "M-TEPT",
+      "indicacion": "TEPT_diagnosticado_y_condiciones_para_participar",
+      "condiciones": [
+        "orientado_y_en_contacto",
+        "puede_parar",
+        "vuelve_al_presente_con_ayuda",
+        "sin_riesgo_activo_ni_senal_abierta"
+      ],
+      "no_exige_menos_pesadillas_antes": true,
+      "procedimiento": "protocolo_TEPT_con_sus_condiciones_y_tiempos",
+      "si_pierde_contacto": "adaptar_o_parar_y_revisar",
+      "respaldo": "sin_ensayos_de_EMDR_para_el_trastorno_de_pesadillas; las_pesadillas_persisten_en_parte_tras_tratar_el_TEPT"
+    },
+    {
+      "id": "M-DEP",
+      "indicacion": "episodio_depresivo_que_limita_o_es_prioritario",
+      "procedimiento": "activacion_conductual_psiquiatria_si_grave_riesgo_en_cada_sesion",
+      "respaldo": "un_estudio_no_aleatorizado_de_IRT_en_depresion"
+    },
+    {
+      "id": "M-PAN",
+      "indicacion": "despertar_con_panico_sin_sueno_recordado",
+      "procedimiento": "componentes_del_protocolo_de_panico_uno_a_uno_en_sesion",
+      "respaldo": "indirecto"
+    },
+    {
+      "id": "M-CONS",
+      "indicacion": "consumo_que_puede_influir_en_el_sueno",
+      "procedimiento": "registro_acuerdo_coordinacion_no_dejar_de_golpe_un_consumo_diario",
+      "respaldo": "indirecto"
+    },
+    {
+      "id": "M-PAR",
+      "indicacion": "pareja_afectada_o_hace_falta_su_informacion",
+      "procedimiento": "una_sesion_informativa_con_permiso_que_observar_y_como_responder",
+      "respaldo": "sin_ensayos"
+    }
+  ],
+  "workflow": {
+    "archivo": "pendiente_tras_la_revision",
+    "version": null
+  },
+  "lenguaje_formulacion": {
+    "IFS_y_lenguaje_de_partes": "no_se_usan_en_este_protocolo",
+    "ACT_mindfulness_autocompasion_somatico": "apoyo_sin_presentarlos_como_tratamiento_de_las_pesadillas_sin_ensayos_localizados"
+  },
+  "progreso": {
+    "dimensiones": [
+      "pesadillas",
+      "sueno_y_dia_siguiente",
+      "funcionamiento",
+      "animo_y_seguridad"
+    ],
+    "pesadillas_mide": [
+      "noches_con_pesadilla",
+      "numero_de_pesadillas",
+      "malestar"
+    ],
+    "sueno_mide": [
+      "calidad_del_sueno",
+      "afectacion_del_dia_siguiente"
+    ],
+    "funcionalidad_mide": [
+      "objetivos_acordados"
+    ],
+    "conducta_mide": [
+      "dias_de_practica"
+    ],
+    "sintomas_mide": [
+      "phq-9",
+      "gad-7"
+    ]
+  },
+  "criterios": {
+    "tipo": "convenciones_locales_sin_consenso",
+    "cortes_numericos_que_decidan": false,
+    "avanza": "menos_noches_o_menos_pesadillas_o_el_mismo_numero_con_claramente_menos_malestar_y_mejor_dia_siguiente",
+    "resultado_mixto": true,
+    "sin_cambio_tras_3_o_4_sesiones_de_tecnica": "revision_estructurada",
+    "empeora_mantenido": "puerta_de_seguridad; aumento_pasajero_al_empezar_puede_ocurrir_si_dura_mas_de_una_o_dos_semanas_se_revisa",
+    "alta": "pesadillas_han_bajado_o_pesan_claramente_menos_duerme_sin_evitar_la_cama_aplica_la_tecnica_solo_sin_senales_abiertas_plan_escrito_no_exige_desaparicion"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "diagnostico",
+      "dosis_y_fidelidad",
+      "diseno",
+      "insomnio_o_comorbilidad_y_modulo",
+      "variante_exposicion_en_imaginacion",
+      "coordinacion_con_el_medico"
+    ],
+    "EMDR_o_IFS_como_salida": false
+  },
+  "reentrada": {
+    "condicion": "pesadillas_vuelven_mas_de_dos_o_tres_semanas",
+    "primero": "repasar_si_hay_algo_nuevo_farmaco_consumo_acontecimiento_otro_sintoma_del_sueno",
+    "refuerzo_sesiones": [
+      1,
+      2
+    ],
+    "cuadro_distinto": "puerta_de_seguridad",
+    "tipo": "convencion_local"
+  },
+  "coordinacion": {
+    "medico_de_familia": "puerta_de_entrada_a_la_unidad_del_sueno_carta_con_senales_concretas",
+    "unidad_del_sueno": "unidades_publicas_en_varias_areas_de_Murcia_segun_prensa_2024_circuitos_no_verificados",
+    "medicacion": "medico_o_psiquiatria",
+    "neurologia": "sospecha_de_trastorno_de_conducta_del_sueno_REM_o_epilepsia",
+    "consentimiento": "escrito_salvo_riesgo_vital_dentro_de_limites_legales",
+    "Espana": "sin_guia_ni_formacion_acreditada_ni_manual_en_castellano_localizados"
+  },
+  "pendiente": [
+    "cotejar_DSM-5-TR_ICSD-3-TR_y_CIE-11",
+    "leer_completos_Lancee_2021_Kunze_2017_van_Schagen_2015_y_el_manual_de_la_tecnica",
+    "verificar_licencia_del_NDI_y_si_hay_validacion_en_Espana",
+    "comprobar_AEMPS_prazosina_y_dronabinol",
+    "verificar_circuitos_de_las_unidades_del_sueno_de_Murcia",
+    "revisar_solape_con_M-PES_del_protocolo_TEPT",
+    "workflow_y_manual_tras_la_revision"
+  ],
+  "auditoria": "pendiente_inicial"
+}
