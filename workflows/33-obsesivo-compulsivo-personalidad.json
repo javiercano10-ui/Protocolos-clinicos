@@ -1,0 +1,510 @@
+{
+ "protocolo": "33-obsesivo-compulsivo-personalidad",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno obsesivo-compulsivo de la personalidad",
+ "protocolo_ref": "protocolos/33-obsesivo-compulsivo-personalidad.md",
+ "notas": "Un solo workflow en Trazo. Diagnóstico sensible: ninguna pieza fuera de M-DX nombra la etiqueta (prefijo neutro FLX, de flexibilidad); D-FLX-DX solo tras hablarlo en sesión y si lo acepta como hipótesis. Antes de asignar: riesgo, ira, control coercitivo y violencia explorados a solas, y cribado de alimentación; con una contraindicación temporal no se asigna. Secuencia principal: inicio, fase 0 (objetivos), fases 1 a 4 y seguimiento a 6 y 12 meses. El registro semanal corto (3 o 4 datos elegidos en sesión, el malestar y la pregunta de riesgo) va en paralelo desde la fase 0 durante 16 semanas; en la línea estándar se reasigna otro bloque. PHQ-9 y GAD-7 al inicio, al empezar las fases 2 y 3 y al final. AUDIT en papel. Sin PID-5-BF (no mide la anancastia). La LPFS-BF 2.0 entra cuando haya permiso. Línea breve (16-24 sesiones): el clínico acorta los pasos repetidos al asignar. M-MED no cuenta para el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte ante ideas de suicidio.",
+ "workflows_trazo": [
+  {
+   "nombre": "FLX · Inicio",
+   "descripcion": "Primera cita: cómo funcionan las tareas, cómo vamos a trabajar (tareas cortas, avisar si se siente criticado, 024 y 112), historia en breve y PHQ-9 y GAD-7 (el PHQ-9 mejor en sesión). El AUDIT, en papel. Sin PID-5-BF.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "pieza": "D-FLX-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · 0 · Objetivos",
+   "descripcion": "Fase 0: objetivos suyos con escala de logro. El registro semanal corto empieza a la vez (línea base de una o dos semanas). En sesión se eligen los 3 o 4 datos del registro.",
+   "cuando_asignar": "inicio_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mis objetivos",
+     "pieza": "A-FLX-OBJ",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · 1 · Costes y valores",
+   "descripcion": "Fase 1: lo que le da y le cuesta, valores, regulador de esfuerzo; eje temprano (límites de trabajo, ira sin violencia, nombrar emociones) si hace falta.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Lo que te da y lo que te cuesta tu forma de hacer las cosas",
+     "pieza": "D-FLX-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cuando el trabajo o el enfado no pueden esperar",
+     "pieza": "D-FLX-EJE",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento",
+     "pieza": "A-FLX-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · 2 · Suficientemente bien",
+   "descripcion": "Fase 2 (hacia la sesión 8-10): revisión con PHQ-9 y GAD-7; experimentos con la guía de cinco pasos. Se repite el experimento como dosis. Pausar ante crisis de vergüenza, ánimo claramente peor o escalada en casa.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Experimentos «suficientemente bien»",
+     "pieza": "D-FLX-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento",
+     "pieza": "A-FLX-EXP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 2",
+     "pieza": "A-FLX-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 3",
+     "pieza": "A-FLX-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 4",
+     "pieza": "A-FLX-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 5",
+     "pieza": "A-FLX-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 6",
+     "pieza": "A-FLX-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · 3 · Descanso, emociones y los demás",
+   "descripcion": "Fase 3: revisión con PHQ-9 y GAD-7; descanso como exposición a la culpa, cambios de plan, expresar lo que siente, relaciones.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Descansar sin tener que ganárselo",
+     "pieza": "D-FLX-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Un rato para nada",
+     "pieza": "A-FLX-DESC",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Un rato para nada · semana 2",
+     "pieza": "A-FLX-DESC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Un rato para nada · semana 3",
+     "pieza": "A-FLX-DESC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Un rato para nada · semana 4",
+     "pieza": "A-FLX-DESC",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · cambio de plan",
+     "pieza": "A-FLX-EXP",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · 4 · Mantener",
+   "descripcion": "Fase 4: plan de una página con las épocas de riesgo y evaluación del cierre.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mantener lo conseguido",
+     "pieza": "D-FLX-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan en una página",
+     "pieza": "A-FLX-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis objetivos · cierre",
+     "pieza": "A-FLX-OBJ",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · Seguimiento 12 meses",
+   "descripcion": "Seguimiento a los 6 y a los 12 meses del final: semana, señales de aviso y PHQ-9.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · 6 meses",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · 12 meses",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · Mi semana (16 semanas)",
+   "descripcion": "Registro semanal corto en paralelo desde la fase 0, por calendario, 16 semanas: solo 3 o 4 datos elegidos, el malestar y la pregunta de riesgo. Si el tratamiento sigue (línea estándar), se reasigna otro bloque.",
+   "cuando_asignar": "inicio_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 2",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 3",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 4",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 5",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 6",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 7",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 8",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 9",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 10",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 11",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 12",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 13",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 14",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 15",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana en dos minutos · semana 16",
+     "pieza": "A-FLX-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · M-DX · Psicoeducación del diagnóstico",
+   "descripcion": "Activar solo después de haber hablado el diagnóstico en sesión y si el paciente lo acepta como hipótesis o lo pide. Es la única pieza que lo nombra.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Lo que hemos hablado sobre tu forma de ser exigente",
+     "pieza": "D-FLX-DX",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · M-MED · Coordinación médica",
+   "descripcion": "Activar ante depresión que no cede, salud resentida, interés en valorar medicación, antidepresivo reciente en menores de 25 años o señales que piden psiquiatría. No cuenta para el límite de dos módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "pieza": "A-SOM-MED",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · M-DEP · Ánimo bajo",
+   "descripcion": "Activar solo con ánimo bajo leve o moderado (no depresión grave). Actividades de disfrute y descanso, no de rendimiento. De 4 a 6 sesiones; si se agrava, el núcleo se pausa y la depresión va primero.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "FLX · M-FAM · Pareja o familia",
+   "descripcion": "Activar solo si el paciente lo pide y no hay violencia, miedo ni control coercitivo (preguntado a la pareja en privado). La hoja es para el familiar; después, sesión a solas con el paciente.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para la familia: cómo ayudar sin discutir quién tiene razón",
+     "pieza": "D-FLX-FAM",
+     "delay_dias": 0
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad de seis puntos ante ideas de suicidio sin plan ni intención; se revisa en cada sesión."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Exploración de ira, control coercitivo y violencia",
+   "motivo": "Entrevista a solas",
+   "uso": "En sesión, al inicio y en cada revisión"
+  },
+  {
+   "id": "Cribado de alimentación y gravedad CIE-11",
+   "motivo": "Se valoran en entrevista",
+   "uso": "Fase 0"
+  },
+  {
+   "id": "Firma del consentimiento",
+   "motivo": "Se comprueba la comprensión en persona",
+   "uso": "En consulta, por escrito"
+  },
+  {
+   "id": "Comunicaciones por riesgo de menores (LOPIVI)",
+   "motivo": "Deber legal del profesional",
+   "uso": "Servicios sociales y, si el menor peligra, fuerzas de seguridad o Fiscalía"
+  },
+  {
+   "id": "AUDIT",
+   "motivo": "Licencia para Trazo pendiente de confirmar",
+   "uso": "En papel, al inicio"
+  },
+  {
+   "id": "LPFS-BF 2.0",
+   "motivo": "Uso electrónico solo con permiso de De Viersprong",
+   "uso": "Pendiente de permiso"
+  },
+  {
+   "id": "PID-5-BF",
+   "motivo": "No mide la anancastia ni el perfeccionismo rígido",
+   "uso": "No se usa en este protocolo"
+  },
+  {
+   "id": "Escalas de perfeccionismo (POPS, FMPS, CPQ, DUWAS)",
+   "motivo": "Sin versión española adecuada o licencia sin verificar",
+   "uso": "No se usan"
+  }
+ ]
+}

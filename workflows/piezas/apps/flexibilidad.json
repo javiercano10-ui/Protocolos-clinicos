@@ -1,0 +1,366 @@
+{
+ "A-FLX-SEM": {
+  "titulo": "Mi semana en dos minutos",
+  "subtitulo": "Solo los datos que hemos elegido.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Un fracaso, un despido o una baja pueden pesar mucho aunque por fuera parezca que lo llevas bien. No te quedes solo con ello: llama a la persona de tu plan.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Rellena **solo los tres o cuatro datos que hayamos elegido** en la sesión, más el malestar y la última pregunta. El resto, déjalo en blanco: en blanco no es cero.\n- **Cifras aproximadas.** No hace falta mirar la agenda ni calcular: lo que te salga en dos minutos.\n- **Si un día lo rellenas a medias, «mal» o te saltas una semana,** no pasa nada: también es un buen experimento.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "trabajo",
+    "etiqueta": "Horas de trabajo, más o menos",
+    "tipo": "numero",
+    "corta": "Horas de trabajo",
+    "min": 0,
+    "max": 120
+   },
+   {
+    "id": "descanso",
+    "etiqueta": "Ratos de descanso u ocio sin objetivo",
+    "tipo": "numero",
+    "corta": "Ratos de descanso",
+    "min": 0,
+    "max": 50
+   },
+   {
+    "id": "suficiente",
+    "etiqueta": "Cosas que dejé «suficientemente bien»",
+    "tipo": "numero",
+    "corta": "Suficientemente bien",
+    "min": 0,
+    "max": 50
+   },
+   {
+    "id": "delegadas",
+    "etiqueta": "Tareas que delegué sin corregirlas después",
+    "tipo": "numero",
+    "corta": "Delegadas",
+    "min": 0,
+    "max": 50
+   },
+   {
+    "id": "repaso",
+    "etiqueta": "Horas repasando o perfeccionando, más o menos",
+    "tipo": "numero",
+    "corta": "Horas repasando",
+    "min": 0,
+    "max": 80
+   },
+   {
+    "id": "roces",
+    "etiqueta": "Roces por querer que las cosas se hicieran a mi manera",
+    "tipo": "numero",
+    "corta": "Roces",
+    "min": 0,
+    "max": 50
+   },
+   {
+    "id": "cambios",
+    "etiqueta": "Cambios de plan que acepté",
+    "tipo": "numero",
+    "corta": "Cambios de plan",
+    "min": 0,
+    "max": 50
+   },
+   {
+    "id": "malestar",
+    "etiqueta": "Malestar general de la semana (0 = ninguno, 10 = máximo)",
+    "tipo": "escala",
+    "corta": "Malestar",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Semanas apuntadas"
+   },
+   {
+    "metrica": "malestar_ultimo",
+    "etiqueta": "Malestar, última semana"
+   }
+  ]
+ },
+ "A-FLX-OBJ": {
+  "titulo": "Mis objetivos",
+  "subtitulo": "Lo que tú querrías que cambiara.",
+  "modo": "ficha",
+  "intro": "Los objetivos son tuyos, aunque alguien te haya animado a venir. Suelen ser cosas como dormir mejor, rendir sin agotarte, discutir menos o disfrutar algo.\n- Pon algo que se pueda ver y cuánto lo has logrado hoy, de 0 a 10. Una frase basta: no hace falta que quede perfecto.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "obj1",
+    "etiqueta": "Objetivo 1",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "logro1",
+    "etiqueta": "Cuánto lo he logrado hoy (0 a 10)",
+    "tipo": "escala",
+    "corta": "Logro 1",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "obj2",
+    "etiqueta": "Objetivo 2",
+    "tipo": "texto"
+   },
+   {
+    "id": "logro2",
+    "etiqueta": "Cuánto lo he logrado hoy (0 a 10)",
+    "tipo": "escala",
+    "corta": "Logro 2",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "obj3",
+    "etiqueta": "Objetivo 3",
+    "tipo": "texto"
+   },
+   {
+    "id": "logro3",
+    "etiqueta": "Cuánto lo he logrado hoy (0 a 10)",
+    "tipo": "escala",
+    "corta": "Logro 3",
+    "min": 0,
+    "max": 10
+   }
+  ]
+ },
+ "A-FLX-EXP": {
+  "titulo": "Mi experimento",
+  "subtitulo": "Probar a hacerlo «suficientemente bien».",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Cinco pasos, en pocas líneas. Elige experimentos que te cuesten algo, pero sin coste real para nadie.\n- **Lo importante es lo que aprendes,** no hacer el experimento perfecto.\n- Si después te criticas por cómo salió, trátate como tratarías a un amigo que lo ha intentado.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Fecha",
+    "tipo": "fecha"
+   },
+   {
+    "id": "prueba",
+    "etiqueta": "1. Qué voy a probar",
+    "tipo": "texto",
+    "corta": "Experimento",
+    "requerido": true
+   },
+   {
+    "id": "tipo",
+    "etiqueta": "Tipo de experimento",
+    "tipo": "opcion",
+    "corta": "Tipo",
+    "opciones": [
+     "Tiempo limitado",
+     "Enviar sin repasar o con un repaso",
+     "Un error pequeño a propósito",
+     "Delegar sin corregir",
+     "Decidir con plazo",
+     "Empezar con una versión mala",
+     "Descansar sin compensar",
+     "Aceptar un cambio de plan",
+     "Otro"
+    ]
+   },
+   {
+    "id": "temo",
+    "etiqueta": "2. Qué temo que pase",
+    "tipo": "texto"
+   },
+   {
+    "id": "creo",
+    "etiqueta": "Cuánto me lo creo (0 a 100)",
+    "tipo": "numero",
+    "corta": "Me lo creo",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "seguridad",
+    "etiqueta": "3. Qué dejo de hacer para protegerme (repasar a escondidas, corregir después, compensar…)",
+    "tipo": "texto"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "4. Qué pasó de verdad",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "malestar",
+    "etiqueta": "Malestar en el peor momento (0 a 10)",
+    "tipo": "escala",
+    "corta": "Malestar",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "duro",
+    "etiqueta": "Cuánto duró el malestar (minutos)",
+    "tipo": "numero",
+    "corta": "Minutos",
+    "min": 0,
+    "max": 1440
+   },
+   {
+    "id": "emocion",
+    "etiqueta": "Qué sentí",
+    "tipo": "multiple",
+    "corta": "Sentí",
+    "opciones": [
+     "Ansiedad",
+     "Culpa",
+     "Vergüenza",
+     "Enfado",
+     "Alivio",
+     "Orgullo",
+     "Otra cosa"
+    ]
+   },
+   {
+    "id": "aprendi",
+    "etiqueta": "5. Qué he aprendido y qué probaré después",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Experimentos"
+   },
+   {
+    "metrica": "creo_media",
+    "etiqueta": "Cuánto me lo creía, de media"
+   },
+   {
+    "metrica": "malestar_media",
+    "etiqueta": "Malestar, de media"
+   }
+  ]
+ },
+ "A-FLX-DESC": {
+  "titulo": "Un rato para nada",
+  "subtitulo": "Descansar sin tener que ganárselo.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "intro": "Un rato que no sirva para nada útil: pasear sin rumbo, una serie, mirar por la ventana. Si aparece la culpa, quédate con ella sin compensar después trabajando más.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Fecha",
+    "tipo": "fecha"
+   },
+   {
+    "id": "que",
+    "etiqueta": "Qué hice",
+    "tipo": "texto",
+    "corta": "Qué hice",
+    "requerido": true
+   },
+   {
+    "id": "minutos",
+    "etiqueta": "Minutos",
+    "tipo": "numero",
+    "corta": "Minutos",
+    "min": 0,
+    "max": 600
+   },
+   {
+    "id": "culpa_ini",
+    "etiqueta": "Culpa al empezar (0 a 10)",
+    "tipo": "escala",
+    "corta": "Culpa al empezar",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "culpa_fin",
+    "etiqueta": "Culpa al terminar (0 a 10)",
+    "tipo": "escala",
+    "corta": "Culpa al terminar",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "compense",
+    "etiqueta": "¿Compensé después trabajando más?",
+    "tipo": "si_no",
+    "corta": "Compensé"
+   },
+   {
+    "id": "senti",
+    "etiqueta": "Qué más sentí",
+    "tipo": "texto"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Ratos apuntados"
+   },
+   {
+    "metrica": "culpa_fin_media",
+    "etiqueta": "Culpa al terminar, de media"
+   }
+  ]
+ },
+ "A-FLX-PLAN": {
+  "titulo": "Mi plan en una página",
+  "subtitulo": "Para cuando volvamos a vernos menos.",
+  "modo": "ficha",
+  "intro": "Escríbelo con tus palabras y sin repasarlo mucho: una página basta.\n- En épocas de mucha presión es normal volver a lo de antes. Para eso está el plan.\n- Si alguna vez piensas en hacerte daño: **024**, a cualquier hora; ante un peligro, **112**.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "senales",
+    "etiqueta": "Señales de que vuelvo a lo de antes",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "funciona",
+    "etiqueta": "Lo que me funciona",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "epocas",
+    "etiqueta": "Épocas de riesgo (un ascenso, un despido, la jubilación, una baja, un hijo) y qué haré",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cita",
+    "etiqueta": "Pediré cita si…",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ]
+ }
+}

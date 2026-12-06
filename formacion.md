@@ -66,6 +66,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de amnesia disociativa ([enlace](https://claude.ai/artifact/WohALn348TGshTnrmM763Z); en el repositorio, `manuales/27-amnesia-disociativa.md`)
 - [x] Manual del protocolo de pesadillas ([enlace](https://claude.ai/artifact/1ic8KxqQnQQGgKKjX6LPPZ); en el repositorio, `manuales/28-pesadillas.md`)
 - [x] Manual del protocolo de trastorno explosivo intermitente ([enlace](https://claude.ai/artifact/22Lb8FZdepMQJmJZFQpneA); en el repositorio, `manuales/29-explosivo-intermitente.md`)
+- [x] Manual del protocolo de trastorno obsesivo-compulsivo de la personalidad ([enlace](https://claude.ai/artifact/NFcsRbTmjDeu4wwtv3n81A); en el repositorio, `manuales/33-obsesivo-compulsivo-personalidad.md`)
 - [x] Manual del protocolo de trastorno de juego ([enlace](https://claude.ai/artifact/7sjuNMtHDCqupyj4j1d72Q); en el repositorio, `manuales/30-juego.md`)
 - [x] Manual del protocolo de trastorno de la personalidad dependiente ([enlace](https://claude.ai/artifact/2tfN5acndE26EGdEtvZdgN); en el repositorio, `manuales/32-dependiente.md`)
 
@@ -378,5 +379,14 @@ Los módulos se repiten entre protocolos, así que esta formación sirve para va
 - [ ] Bamelis y colaboradores (2014) y Venhuizen y colaboradores (2026, QUEST-CLC): cotejar las cifras por diagnóstico
 - [ ] Terapia de esquemas: formación acreditada solo si se quiere usar completa (hoy es variante alternativa)
 - [ ] Seguridad ante violencia de pareja en los dos sentidos y seguridad digital: formación práctica
+- [ ] Formación acreditada específica en España: no localizada
+
+### Trastorno obsesivo-compulsivo de la personalidad
+
+- [x] Manual del protocolo de trastorno obsesivo-compulsivo de la personalidad (formación propia)
+- [ ] Pinto y colaboradores (2022), revisión en *Focus*: releer como base del núcleo
+- [ ] Egan, Wade, Shafran y Antony, *Cognitive-Behavioral Treatment of Perfectionism* (Guilford, 2014): manual de los experimentos
+- [ ] Strauss y colaboradores (2006): ruptura y reparación de la alianza
+- [ ] Terapia de esquemas: formación acreditada solo si se quiere usar la variante completa
 - [ ] Formación acreditada específica en España: no localizada
 
