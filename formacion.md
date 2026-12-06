@@ -66,6 +66,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de amnesia disociativa ([enlace](https://claude.ai/artifact/WohALn348TGshTnrmM763Z); en el repositorio, `manuales/27-amnesia-disociativa.md`)
 - [x] Manual del protocolo de pesadillas ([enlace](https://claude.ai/artifact/1ic8KxqQnQQGgKKjX6LPPZ); en el repositorio, `manuales/28-pesadillas.md`)
 - [x] Manual del protocolo de trastorno explosivo intermitente ([enlace](https://claude.ai/artifact/22Lb8FZdepMQJmJZFQpneA); en el repositorio, `manuales/29-explosivo-intermitente.md`)
+- [x] Manual del protocolo de trastorno de juego ([enlace](https://claude.ai/artifact/7sjuNMtHDCqupyj4j1d72Q); en el repositorio, `manuales/30-juego.md`)
 - [x] Manual del protocolo de trastorno de la personalidad dependiente ([enlace](https://claude.ai/artifact/2tfN5acndE26EGdEtvZdgN); en el repositorio, `manuales/32-dependiente.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
@@ -357,6 +358,16 @@ Los módulos se repiten entre protocolos, así que esta formación sirve para va
 - Las obras están citadas sin búsqueda bibliográfica. Antes de comprarlas, comprueba la edición más reciente y si hay traducción al español. Las marcadas con (verificar) son las más inseguras.
 - Los manuales propios se basan en el protocolo y en su informe de investigación. Lo que el protocolo marca como pendiente de verificar sigue pendiente en el manual.
 - Esta hoja tiene copia en el repositorio (`formacion.md`), como la hoja de ruta de trastornos.
+
+### Trastorno de juego
+
+- [x] Manual del protocolo de trastorno de juego (formación propia)
+- [ ] NICE NG248 (2025), recomendaciones completas
+- [ ] Guía clínica sobre adicciones comportamentales de Socidrogalcohol (2024): leer los capítulos de juego
+- [ ] Echeburúa, Báez y Fernández-Montalvo (1996) y Echeburúa y colaboradores (2000): leer completos
+- [ ] Ladouceur y colaboradores: manual de terapia cognitiva del juego
+- [ ] Trámites de autoprohibición (registro estatal y de la Región) y nociones básicas de la exoneración de deudas, para orientar sin asesorar
+- [ ] Formación acreditada específica en España: no localizada
 
 ### Trastorno de la personalidad dependiente
 

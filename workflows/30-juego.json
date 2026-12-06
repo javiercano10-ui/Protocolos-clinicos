@@ -1,0 +1,548 @@
+{
+ "protocolo": "30-juego",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno de juego",
+ "protocolo_ref": "protocolos/30-juego.md",
+ "notas": "Un solo workflow en Trazo. Prefijo JUE. Secuencia principal: inicio (con barreras el primer día), fase 0 (línea base y deudas), fases 1 a 4 y seguimiento al mes y a los 3, 6 y 12 meses. El registro semanal va en paralelo desde la fase 0 durante 14 semanas. PHQ-9 y GAD-7 al inicio, al empezar la fase 2 (hacia la sesión 5-6) y al final; ante una recaída, se asignan sueltos. AUDIT en papel. Con un fármaco sospechoso (Parkinson, piernas inquietas, aripiprazol), el clínico pausa el workflow antes de la fase 2 hasta la valoración médica. M-MED no cuenta para el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte ante ideas de suicidio. La atención al familiar sin el jugador no usa este workflow. La G-SAS española entrará cuando se confirme el permiso de la escala original.",
+ "workflows_trazo": [
+  {
+   "nombre": "JUE · Inicio",
+   "descripcion": "Primera cita: cómo funcionan las tareas, cómo vamos a trabajar (con 024 y 112), barreras, historia en breve y PHQ-9 y GAD-7 (el PHQ-9 mejor en sesión). El AUDIT, en papel.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "pieza": "D-COM-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar con el juego",
+     "pieza": "D-JUE-01",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo poner barreras al juego",
+     "pieza": "D-JUE-BAR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis barreras",
+     "pieza": "A-JUE-BAR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "pieza": "A-COM-07",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · 0 · Punto de partida",
+   "descripcion": "Fase 0 (sesiones 2-3): último mes como línea base e inventario de deudas. El registro semanal empieza a la vez.",
+   "cuando_asignar": "inicio_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi último mes",
+     "pieza": "A-JUE-BASE",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Deudas: lo que conviene saber",
+     "pieza": "D-JUE-DEU",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis deudas",
+     "pieza": "A-JUE-DEU",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · 1 · Entender el juego y cortar las señales",
+   "descripcion": "Fase 1: para qué sirve el juego, señales y control de estímulos, alternativas con hora.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para qué te sirve el juego y cómo cortar las señales",
+     "pieza": "D-JUE-02",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Cuando llegan las ganas",
+     "pieza": "A-JUE-GANAS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Cuando llegan las ganas · semana 2",
+     "pieza": "A-JUE-GANAS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · 2 · Ideas sobre el azar",
+   "descripcion": "Fase 2 (hacia la sesión 5-6): revisión con PHQ-9 y GAD-7; cómo funcionan los juegos y las ideas que empujan. Con un fármaco sospechoso, no se activa hasta la valoración médica.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis barreras · revisión",
+     "pieza": "A-JUE-BAR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan de verdad los juegos",
+     "pieza": "D-JUE-03",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Cuando llegan las ganas",
+     "pieza": "A-JUE-GANAS",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Cuando llegan las ganas · semana 2",
+     "pieza": "A-JUE-GANAS",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · 3 · Aguantar las ganas",
+   "descripcion": "Fase 3: exposición a las ganas sin jugar (sin dinero ni acceso; con el móvil, solo con bloqueos comprobados) y deudas en marcha. Con un fármaco sospechoso, no se activa hasta la valoración médica.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Aguantar las ganas sin jugar",
+     "pieza": "D-JUE-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar aguantar las ganas",
+     "pieza": "A-JUE-EXP",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar aguantar las ganas · semana 2",
+     "pieza": "A-JUE-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Practicar aguantar las ganas · semana 3",
+     "pieza": "A-JUE-EXP",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis deudas · revisión",
+     "pieza": "A-JUE-DEU",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · 4 · Prevenir recaídas",
+   "descripcion": "Fase 4: plan escrito, riesgo tras un tropiezo, retirada gradual del control del dinero y evaluación del cierre.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Prevenir recaídas: qué hacer si tropiezas",
+     "pieza": "D-JUE-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para no volver a jugar",
+     "pieza": "A-JUE-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "test_id": "gad-7",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · Seguimiento 12 meses",
+   "descripcion": "Controles al mes y a los 3, 6 y 12 meses: semana con el juego, barreras, señales de aviso y PHQ-9. A los 3 meses se valora la remisión inicial; a los 12, la continuada.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "pieza": "D-COM-04",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · mes 1",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 30
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · mes 3",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 60
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis barreras · mes 3",
+     "pieza": "A-JUE-BAR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · mes 6",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 90
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "pieza": "A-COM-05",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · mes 12",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 180
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis barreras · mes 12",
+     "pieza": "A-JUE-BAR",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · Mi semana (14 semanas)",
+   "descripcion": "Registro semanal en paralelo desde la fase 0, por calendario, 14 semanas. Medida principal; las preguntas de amenazas, deudas nuevas e ideas de hacerse daño muestran el aviso con 112 y 024.",
+   "cuando_asignar": "inicio_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 2",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 3",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 4",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 5",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 6",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 7",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 8",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 9",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 10",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 11",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 12",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 13",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con el juego · semana 14",
+     "pieza": "A-JUE-SEM",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · M-MED · Coordinación médica",
+   "descripcion": "Activar ante un fármaco relacionado con el juego (Parkinson, piernas inquietas, aripiprazol), manía, depresión grave, consumo con riesgo de abstinencia o recaídas repetidas pese a la terapia (valorar naltrexona). No cuenta para el límite de dos módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "pieza": "A-SOM-MED",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · M-REG · Malestar que el juego tapa",
+   "descripcion": "Activar si juega sobre todo para no pensar, calmarse o no sentirse solo; puede empezar desde la fase 1. Unas 4 sesiones.",
+   "cuando_asignar": "al_activar_M-REG",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cuando el juego tapa un malestar",
+     "pieza": "D-JUE-REG",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · M-OH · Alcohol y otras sustancias",
+   "descripcion": "Activar con AUDIT de 8 o más en varones o de 6 o más en mujeres, consumo ligado al juego, o cocaína, cannabis u otras sustancias. Con dependencia, derivar o tratar a la vez con la unidad de conductas adictivas.",
+   "cuando_asignar": "al_activar_M-OH",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Alcohol, otras sustancias y juego",
+     "pieza": "D-JUE-OH",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · M-DEP · Ánimo bajo",
+   "descripcion": "Activar con un episodio depresivo que limita. Con depresión grave o ideas de suicidio con plan, el programa de juego se pausa y la depresión va primero.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "pieza": "D-MOD-ACT",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 0
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "pieza": "A-MOD-PLAN",
+     "delay_dias": 7
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "test_id": "phq-9",
+     "delay_dias": 7
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · M-FAM · Familiar que acompaña",
+   "descripcion": "Activar solo si el paciente quiere y no hay violencia, miedo ni control. La hoja es para el familiar; antes, hablar a solas con el paciente; después, sesión a solas con él.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para el familiar que acompaña",
+     "pieza": "D-JUE-FAM",
+     "delay_dias": 0
+    }
+   ]
+  },
+  {
+   "nombre": "JUE · M-APO · Apoyo entre iguales",
+   "descripcion": "Activar si lo quiere, desde el inicio, o tras una recaída. Dar los datos actualizados de la asociación en sesión.",
+   "cuando_asignar": "al_activar_M-APO",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Apoyo de otras personas que han pasado por lo mismo",
+     "pieza": "D-JUE-APO",
+     "delay_dias": 0
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad de seis puntos ante ideas de suicidio sin plan ni intención; se revisa en cada sesión."
+  },
+  {
+   "id": "recaida",
+   "tipo": "test",
+   "test_id": "phq-9",
+   "descripcion": "PHQ-9 (y GAD-7) ante una recaída o empeoramiento."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Exploración de violencia, menores y delitos",
+   "motivo": "Entrevista a solas",
+   "uso": "En sesión, al inicio y en cada revisión"
+  },
+  {
+   "id": "Firma del consentimiento",
+   "motivo": "Se comprueba la comprensión en persona",
+   "uso": "En consulta, por escrito"
+  },
+  {
+   "id": "Trámites de autoprohibición",
+   "motivo": "Los hace el paciente en la sede oficial",
+   "uso": "En sesión si quiere"
+  },
+  {
+   "id": "Comunicaciones por riesgo de menores (LOPIVI)",
+   "motivo": "Deber legal del profesional",
+   "uso": "Servicios sociales y, si el menor peligra, fuerzas de seguridad o Fiscalía"
+  },
+  {
+   "id": "AUDIT",
+   "motivo": "Licencia para Trazo pendiente de confirmar",
+   "uso": "En papel, al inicio"
+  },
+  {
+   "id": "PGSI",
+   "motivo": "Licencia no comercial",
+   "uso": "No se usa en Trazo"
+  },
+  {
+   "id": "G-SAS española",
+   "motivo": "Permiso de la escala original sin confirmar",
+   "uso": "Pendiente de permiso"
+  },
+  {
+   "id": "Atención al familiar sin el jugador",
+   "motivo": "Población distinta, con encuadre propio",
+   "uso": "Anexo del protocolo; no usa este workflow"
+  }
+ ]
+}

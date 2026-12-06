@@ -1,0 +1,606 @@
+{
+ "A-JUE-SEM": {
+  "titulo": "Mi semana con el juego",
+  "subtitulo": "Unos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Después de una pérdida grande o de una recaída el riesgo sube: no te quedes solo con ello. Llama a la persona de tu plan de seguridad.\n- Si alguien te amenaza o te presiona por dinero y temes por tu seguridad: **112**.\n- Esta noche, deja el dinero y las tarjetas lejos o en manos de alguien de confianza.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa en los siete días que terminan en la fecha que pones, y usa siempre el mismo día de la semana como cierre. Si guardas dos veces con la misma fecha, se queda el último apunte. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero.\n- **Apunta también las semanas malas.** Un tropiezo es información, no un fracaso, y es lo que más nos ayuda.\n- **Las ganas que aguantaste cuentan:** es justo lo que estamos entrenando.\n- **El dinero, con cifras reales.** Si quieres, míralo en el extracto del banco o en el historial de la casa de apuestas.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "dias",
+    "etiqueta": "Días que jugué o aposté",
+    "tipo": "numero",
+    "corta": "Días con juego",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "tipo",
+    "etiqueta": "A qué jugué",
+    "tipo": "multiple",
+    "corta": "Tipo",
+    "opciones": [
+     "No jugué",
+     "Apuestas deportivas en internet",
+     "Casino o póquer en internet",
+     "Máquinas o salones",
+     "Bingo o casino presencial",
+     "Loterías o rascas",
+     "Inversión especulativa o criptomonedas",
+     "Otro"
+    ]
+   },
+   {
+    "id": "apostado",
+    "etiqueta": "Dinero que aposté en total (€)",
+    "tipo": "numero",
+    "corta": "Apostado",
+    "min": 0,
+    "max": 1000000
+   },
+   {
+    "id": "perdida",
+    "etiqueta": "Lo que perdí en neto (€; si gané, pon 0)",
+    "tipo": "numero",
+    "corta": "Pérdida neta",
+    "min": 0,
+    "max": 1000000
+   },
+   {
+    "id": "horas",
+    "etiqueta": "Horas que dediqué al juego",
+    "tipo": "numero",
+    "corta": "Horas",
+    "min": 0,
+    "max": 168
+   },
+   {
+    "id": "ganas",
+    "etiqueta": "Las ganas más fuertes de la semana (0 = ninguna, 10 = máximas)",
+    "tipo": "escala",
+    "corta": "Ganas máximas",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "aguante",
+    "etiqueta": "Veces que tuve ganas y no jugué",
+    "tipo": "numero",
+    "corta": "Ganas aguantadas",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "creencia",
+    "etiqueta": "Cuánto me creí ideas como «esta vez sí» o «lo recupero» (0 a 10)",
+    "tipo": "escala",
+    "corta": "Me lo creí",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "deudas",
+    "etiqueta": "¿He pedido dinero o tengo deudas nuevas?",
+    "tipo": "si_no",
+    "corta": "Deudas nuevas",
+    "riesgo": {}
+   },
+   {
+    "id": "oculte",
+    "etiqueta": "¿He ocultado algo del juego a alguien?",
+    "tipo": "si_no",
+    "corta": "Oculté algo"
+   },
+   {
+    "id": "barreras",
+    "etiqueta": "¿Siguen puestas todas mis barreras?",
+    "tipo": "opcion",
+    "corta": "Barreras",
+    "opciones": [
+     "Sí, todas",
+     "Alguna se ha quitado o tiene un hueco",
+     "No tengo barreras"
+    ]
+   },
+   {
+    "id": "sustancias",
+    "etiqueta": "¿Bebí alcohol o tomé otras sustancias al jugar?",
+    "tipo": "si_no",
+    "corta": "Sustancias"
+   },
+   {
+    "id": "amenazas",
+    "etiqueta": "¿Alguien me ha amenazado o presionado por dinero?",
+    "tipo": "si_no",
+    "corta": "Amenazas",
+    "riesgo": {}
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   },
+   {
+    "id": "nota",
+    "etiqueta": "Lo que quiero comentar en la sesión",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Semanas apuntadas"
+   },
+   {
+    "metrica": "dias_ultimo",
+    "etiqueta": "Días con juego, última semana"
+   },
+   {
+    "metrica": "aguante_ultimo",
+    "etiqueta": "Ganas aguantadas, última semana"
+   }
+  ]
+ },
+ "A-JUE-BASE": {
+  "titulo": "Mi último mes",
+  "subtitulo": "Para saber desde dónde partimos.",
+  "modo": "ficha",
+  "intro": "Piensa en las cuatro semanas antes de empezar. Si te ayuda, usa un calendario y ve día por día: marca qué días jugaste y cuánto. Mejor una cifra aproximada que dejarlo en blanco, pero no inventes.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "dias",
+    "etiqueta": "Días que jugué en el último mes",
+    "tipo": "numero",
+    "corta": "Días",
+    "min": 0,
+    "max": 31,
+    "requerido": true
+   },
+   {
+    "id": "apostado",
+    "etiqueta": "Dinero que aposté en total (€, aproximado)",
+    "tipo": "numero",
+    "corta": "Apostado",
+    "min": 0,
+    "max": 10000000
+   },
+   {
+    "id": "perdida",
+    "etiqueta": "Lo que perdí en neto (€, aproximado)",
+    "tipo": "numero",
+    "corta": "Pérdida neta",
+    "min": 0,
+    "max": 10000000
+   },
+   {
+    "id": "juego",
+    "etiqueta": "A qué juego sobre todo",
+    "tipo": "texto",
+    "corta": "Juego"
+   },
+   {
+    "id": "cuando",
+    "etiqueta": "Cuándo suelo jugar (días, horas, situaciones)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "ultima",
+    "etiqueta": "Última vez que jugué",
+    "tipo": "fecha"
+   },
+   {
+    "id": "intentos",
+    "etiqueta": "Lo que ya he probado para dejarlo",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-JUE-BAR": {
+  "titulo": "Mis barreras",
+  "subtitulo": "Lo que pone distancia entre las ganas y el juego.",
+  "modo": "ficha",
+  "intro": "Las barreras hacen buena parte del trabajo, porque funcionan aunque las ganas sean fuertes. Ninguna es obligatoria: apunta en qué punto está cada una y lo revisamos juntos.\n- Si alguna se quita o tiene un hueco, dilo sin miedo: es para cerrarlo, no para juzgarte.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "rgiaj",
+    "etiqueta": "Autoprohibición estatal (registro de interdicciones de acceso al juego)",
+    "tipo": "opcion",
+    "corta": "Estatal",
+    "opciones": [
+     "Hecha",
+     "En trámite",
+     "Todavía no"
+    ]
+   },
+   {
+    "id": "region",
+    "etiqueta": "Registro de la Región de Murcia",
+    "tipo": "opcion",
+    "corta": "Región",
+    "opciones": [
+     "Hecho",
+     "En trámite",
+     "Todavía no"
+    ]
+   },
+   {
+    "id": "operadores",
+    "etiqueta": "Cuentas en casas de apuestas cerradas o autoexcluidas",
+    "tipo": "opcion",
+    "corta": "Cuentas",
+    "opciones": [
+     "Todas",
+     "Algunas",
+     "Ninguna"
+    ]
+   },
+   {
+    "id": "dispositivos",
+    "etiqueta": "Bloqueo de juego en el móvil, el ordenador y la tableta",
+    "tipo": "opcion",
+    "corta": "Dispositivos",
+    "opciones": [
+     "En todos",
+     "En algunos",
+     "En ninguno"
+    ]
+   },
+   {
+    "id": "banco",
+    "etiqueta": "Bloqueo de pagos de juego en el banco",
+    "tipo": "opcion",
+    "corta": "Banco",
+    "opciones": [
+     "Puesto",
+     "No lo ofrece mi banco",
+     "Todavía no"
+    ]
+   },
+   {
+    "id": "huecos",
+    "etiqueta": "Transferencias, Bizum y tarjetas: ¿cómo los tengo cubiertos?",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "plan_dinero",
+    "etiqueta": "Acuerdo de dinero por escrito",
+    "tipo": "opcion",
+    "corta": "Plan de dinero",
+    "opciones": [
+     "Acordado",
+     "Lo estamos hablando",
+     "No lo quiero por ahora"
+    ]
+   },
+   {
+    "id": "inversion",
+    "etiqueta": "Si invierto o tengo criptomonedas: cuentas en brókeres o exchanges cerradas",
+    "tipo": "opcion",
+    "corta": "Inversión",
+    "opciones": [
+     "No me aplica",
+     "Cerradas",
+     "Algunas abiertas"
+    ]
+   },
+   {
+    "id": "notas",
+    "etiqueta": "Notas",
+    "tipo": "texto_largo"
+   }
+  ]
+ },
+ "A-JUE-GANAS": {
+  "titulo": "Cuando llegan las ganas",
+  "subtitulo": "Apuntarlas ayuda a ver de dónde vienen.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Después de una pérdida grande o de una recaída el riesgo sube: no te quedes solo con ello. Llama a la persona de tu plan de seguridad.\n- Si alguien te amenaza o te presiona por dinero y temes por tu seguridad: **112**.\n- Esta noche, deja el dinero y las tarjetas lejos o en manos de alguien de confianza.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Apunta los momentos en que tengas ganas de jugar, las aguantes o no. Si jugaste, apúntalo igual: es información, no un fracaso.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Fecha",
+    "tipo": "fecha"
+   },
+   {
+    "id": "hora",
+    "etiqueta": "Hora",
+    "tipo": "hora"
+   },
+   {
+    "id": "situacion",
+    "etiqueta": "Dónde estaba y qué pasaba antes",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "estado",
+    "etiqueta": "Cómo me sentía",
+    "tipo": "multiple",
+    "corta": "Estado",
+    "opciones": [
+     "Aburrido",
+     "Nervioso o agobiado",
+     "Triste o solo",
+     "Enfadado",
+     "Contento o eufórico",
+     "Con dinero encima",
+     "Había bebido",
+     "Otro"
+    ]
+   },
+   {
+    "id": "ganas",
+    "etiqueta": "Fuerza de las ganas (0 a 10)",
+    "tipo": "escala",
+    "corta": "Ganas",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "idea",
+    "etiqueta": "Qué me decía por dentro",
+    "tipo": "texto"
+   },
+   {
+    "id": "hice",
+    "etiqueta": "Qué hice",
+    "tipo": "opcion",
+    "corta": "Qué hice",
+    "opciones": [
+     "Aguanté sin jugar",
+     "Hice otra cosa de mi lista",
+     "Pedí ayuda a alguien",
+     "Jugué"
+    ]
+   },
+   {
+    "id": "dinero",
+    "etiqueta": "Si jugué: dinero perdido (€)",
+    "tipo": "numero",
+    "corta": "Perdido",
+    "min": 0,
+    "max": 1000000
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Momentos apuntados"
+   },
+   {
+    "metrica": "ganas_media",
+    "etiqueta": "Fuerza de las ganas, de media"
+   }
+  ]
+ },
+ "A-JUE-EXP": {
+  "titulo": "Practicar aguantar las ganas",
+  "subtitulo": "Comprobar que suben y bajan sin jugar.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "Si las ganas siguen muy altas",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Después de una pérdida grande o de una recaída el riesgo sube: no te quedes solo con ello. Llama a la persona de tu plan de seguridad.\n- Si alguien te amenaza o te presiona por dinero y temes por tu seguridad: **112**.\n- Esta noche, deja el dinero y las tarjetas lejos o en manos de alguien de confianza.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Solo las situaciones que hayamos acordado en la sesión, de menos a más. Siempre **sin dinero ni tarjetas**, y si es con el móvil o en internet, **solo con los bloqueos comprobados** y sin acceso a cuentas de juego ni a la banca.\n- Mide las ganas al principio, en el momento más alto y al final. Quédate hasta que bajen claramente.\n- Si al terminar siguen altas: no te quedes solo con el dinero a mano, haz algo de tu lista o llama a alguien.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Fecha",
+    "tipo": "fecha"
+   },
+   {
+    "id": "situacion",
+    "etiqueta": "Situación que practiqué",
+    "tipo": "texto",
+    "corta": "Situación",
+    "requerido": true
+   },
+   {
+    "id": "bloqueos",
+    "etiqueta": "Fui sin dinero ni tarjetas y con los bloqueos comprobados",
+    "tipo": "si_no",
+    "corta": "Sin acceso"
+   },
+   {
+    "id": "inicio",
+    "etiqueta": "Ganas al empezar (0 a 10)",
+    "tipo": "escala",
+    "corta": "Al empezar",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "pico",
+    "etiqueta": "Ganas en el momento más alto (0 a 10)",
+    "tipo": "escala",
+    "corta": "Pico",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "final",
+    "etiqueta": "Ganas al terminar (0 a 10)",
+    "tipo": "escala",
+    "corta": "Al final",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "minutos",
+    "etiqueta": "Minutos que me quedé",
+    "tipo": "numero",
+    "corta": "Minutos",
+    "min": 0,
+    "max": 600
+   },
+   {
+    "id": "jugue",
+    "etiqueta": "¿Acabé jugando?",
+    "tipo": "si_no",
+    "corta": "Jugué"
+   },
+   {
+    "id": "aprendi",
+    "etiqueta": "Qué he aprendido",
+    "tipo": "texto_largo"
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Prácticas"
+   },
+   {
+    "metrica": "pico_media",
+    "etiqueta": "Pico, de media"
+   },
+   {
+    "metrica": "final_media",
+    "etiqueta": "Al final, de media"
+   }
+  ]
+ },
+ "A-JUE-DEU": {
+  "titulo": "Mis deudas",
+  "subtitulo": "Verlo todo junto, para poder planificar.",
+  "modo": "ficha",
+  "aviso_riesgo_titulo": "Tu seguridad es lo primero",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Después de una pérdida grande o de una recaída el riesgo sube: no te quedes solo con ello. Llama a la persona de tu plan de seguridad.\n- Si alguien te amenaza o te presiona por dinero y temes por tu seguridad: **112**.\n- Esta noche, deja el dinero y las tarjetas lejos o en manos de alguien de confianza.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Ver las deudas con claridad puede doler, pero es el primer paso para ordenarlas. No tienes que hacerlo solo: lo vemos en la sesión y, si hace falta, con un abogado.\n- **Mientras no hables con un abogado:** no pases bienes a familiares, no pagues a unos acreedores antes que a otros y no pidas préstamos nuevos para tapar otros.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "lista",
+    "etiqueta": "Lista de deudas: a quién, cuánto y con qué plazos",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "total",
+    "etiqueta": "Total aproximado (€)",
+    "tipo": "numero",
+    "corta": "Total",
+    "min": 0,
+    "max": 100000000
+   },
+   {
+    "id": "urgentes",
+    "etiqueta": "Las más urgentes",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "rapidos",
+    "etiqueta": "¿Tengo préstamos rápidos o de particulares?",
+    "tipo": "si_no",
+    "corta": "Préstamos rápidos"
+   },
+   {
+    "id": "amenazas",
+    "etiqueta": "¿Alguien me amenaza o me presiona por dinero?",
+    "tipo": "si_no",
+    "corta": "Amenazas",
+    "riesgo": {}
+   },
+   {
+    "id": "abogado",
+    "etiqueta": "Asesoramiento jurídico",
+    "tipo": "opcion",
+    "corta": "Abogado",
+    "opciones": [
+     "Ya lo tengo",
+     "Tengo cita",
+     "Todavía no"
+    ]
+   },
+   {
+    "id": "sabe",
+    "etiqueta": "Quién lo sabe ya",
+    "tipo": "texto"
+   }
+  ]
+ },
+ "A-JUE-PLAN": {
+  "titulo": "Mi plan para no volver a jugar",
+  "subtitulo": "Lo escribimos juntos, con tus palabras.",
+  "modo": "ficha",
+  "intro": "Este es tu plan para cuando terminemos. Un tropiezo no borra lo conseguido: si pasa, para, cuéntalo, repasa las barreras y pide cita.\n- **Después de jugar, el riesgo de pensar en hacerte daño puede ser más alto.** Si te pasa: **024**, a cualquier hora; ante un peligro, **112**; y la persona de tu plan.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "senales",
+    "etiqueta": "Mis señales de aviso",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "riesgo",
+    "etiqueta": "Mis situaciones de más riesgo",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "tropiezo",
+    "etiqueta": "Qué hago si tropiezo",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "barreras",
+    "etiqueta": "Qué barreras mantengo y hasta cuándo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "dinero",
+    "etiqueta": "Cómo voy recuperando el control de mi dinero, por pasos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "apoyos",
+    "etiqueta": "Mis apoyos (personas, asociación)",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "alternativas",
+    "etiqueta": "Lo que hago en lugar de jugar",
+    "tipo": "texto_largo"
+   }
+  ]
+ }
+}

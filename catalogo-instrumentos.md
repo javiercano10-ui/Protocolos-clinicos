@@ -66,7 +66,7 @@ Cada protocolo tiene un instrumento principal para la línea base y el seguimien
 | Excoriación | Registro propio (A-EXC-SEM y A-EXC-REG); SPS-R y SPIS solo opcionales | SPS-R: autorización de Keuthen solo para el estudio español; SPIS: artículo español CC BY 4.0; derechos de los originales por delimitar | Versiones en español validadas en Paraguay; sin muestra clínica española | No | No |
 | Adaptativo | Medidas propias, PHQ-9 y GAD-7; ADNM-20 en español solo en papel con permiso de sus autores | ADNM-20: el documento original no indica licencia; formulario español en el material adicional de Quero 2024 | Parcial (muestra no clínica) | No, hasta tener permiso | Con permiso |
 | Ansiedad por enfermedad | Índice de Whiteley o SHAI | Libre probable | Verificar | Verificar | Verificar |
-| Juego | Registro semanal propio (días con juego, dinero apostado y pérdida neta, tiempo, ganas y ganas aguantadas, deudas nuevas, barreras); PHQ-9, GAD-7 y AUDIT de apoyo. El PGSI no se usa hasta verificar su licencia | Propia; PHQ libres | Protocolo 30: PGSI validado en España en apostadores deportivos (López-González 2018), licencia sin verificar | Sí | Registro semanal sí |
+| Juego | Registro semanal propio (días con juego, dinero apostado y pérdida neta, tiempo, ganas y ganas aguantadas, creencia en «esta vez sí», deudas nuevas, barreras, amenazas e ideas de hacerse daño) y objetivos con escala de logro; PHQ-9 y GAD-7 al inicio, sesión 5–6, final y recaída; AUDIT en papel (cortes 8/6, 20). G-SAS española cuando haya permiso de la original | Propia; PHQ libres | Protocolo 30 v1.1: PGSI validado en España (López-González 2018), licencia no comercial, fuera de Trazo; G-SAS española (Díaz-Sanahuja 2023), permiso de la original sin confirmar | Sí | Registro semanal sí |
 | Insomnio | ISI (o diario de sueño propio) | © Charles M. Morin, distribuido por Mapi Research Trust; gratuidad, tarifa y versión española autorizada sin verificar; confirmar permiso para papel y para digital por separado | Comprobado | Tras pedir acceso a Mapi | Licencia de Mapi |
 | Dismórfico corporal | Sin instrumento libre comprobado | Hueco | — | — | — |
 | Conversión (trastorno neurológico funcional) | Diario de crisis y hoja semanal propios (A-TNF-CRI y A-TNF-SEM); PHQ-9 y GAD-7 de apoyo | Propios; PHQ libres | Sin medida específica validada (Pick 2020) | Sí | Sí |
@@ -480,8 +480,9 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | Registro semanal propio | Medida principal. Últimos siete días con fecha: días con juego, tipo y canal, dinero apostado y pérdida neta, tiempo, ganas más fuertes (0–10), veces que las aguantó, dinero pedido o deudas nuevas, ocultación, barreras puestas, consumo al jugar. Línea base: el último mes de memoria y una semana registrada. En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo: sin clasificación automática, cambio fiable, remisión ni escalada por puntuación | Propia | Privado (Trazo) |
 | PHQ-9 y GAD-7 | Inicio y final, en sesión | Libres | Global |
 | AUDIT | Inicio | Libre según la OMS; pendiente de confirmar para Trazo | Pendiente |
-| PGSI | 9 ítems, últimos doce meses; validado en España en apostadores deportivos (López-González 2018); no mide el cambio semanal | Sin verificar | Pendiente; no se usa |
-| SOGS, NODS, G-SAS, PG-YBOCS, GRCS | — | Licencia o validación española sin verificar | No se usan |
+| PGSI | 9 ítems, últimos doce meses; validado en España en apostadores deportivos (López-González 2018); no mide el cambio semanal | Licencia no comercial (según la auditoría) | No se usa en Trazo |
+| G-SAS (adaptación española, Díaz-Sanahuja 2023) | Síntomas y ganas de jugar en los últimos 7 días; sin cortes diagnósticos | Artículo publicado; permiso de la escala original (Kim 2009) sin confirmar | Pendiente de permiso |
+| SOGS, NODS, PG-YBOCS, GRCS | — | Licencia o validación española sin verificar | No se usan |
 
 **Añadidos desde el protocolo de trastorno de la personalidad evitativo**
 
