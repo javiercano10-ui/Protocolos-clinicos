@@ -175,12 +175,12 @@ Cifras esperadas tras cargar los 34 archivos: 39 workflows (33 «Plan de trabajo
 
 **Qué pasa.** En Trazo no se puede marcar una fase como opcional: en la secuencia principal, un paso sin hacer frena todos los siguientes. En «Plan de trabajo 31» (`31-evitativo.sql`), la **fase 3** («Intimidad, agencia y vida», 11 pasos) solo se usa si en la sesión 20 Javier decide ampliar el tratamiento. Si decide cerrar y nadie quita esos pasos, al paciente **nunca le llegan la fase 4 ni el seguimiento**.
 
-**Cómo se resuelve por ahora.** A mano, por paciente: en la ficha del paciente, «Editar en el árbol», se quitan los pasos de la fase 3 antes de que se abran. Está explicado en la descripción del bloque, en las notas de `31-evitativo.json`, en el protocolo y en el manual.
+**Cómo se resuelve.** Por paciente, con el botón **«Saltar esta fase»** de Trazo (migración `0068_saltar_fase`, 7 dic 2026): en la ficha del paciente, «Workflows asignados» → «Árbol» del plan (o «Ver árbol» en Casos), y en la fase 3 «Saltar esta fase». Quita los pasos de la fase que el paciente no ha hecho (lo completado se queda; un paso con algo enviado se da por completado), pasa a la fase siguiente las ramas en paralelo que empezaban con ella y, si el paciente ya iba por esa fase o había terminado la anterior, le abre ya la fase 4. Se puede hacer por adelantado o cuando ya le haya llegado la fase 3. No se puede deshacer. «Editar en el árbol» es solo para plantillas: no cambia lo ya asignado. Está explicado en la descripción del bloque, en las notas de `31-evitativo.json`, en el protocolo y en el manual.
 
 **Qué haces tú:**
 
 1. **No cambies el SQL ni la fuente** para esquivarlo (por ejemplo, convirtiendo la fase 3 en módulo): se descolocaría la fase 4.
-2. **Compruébalo con el paciente de prueba ficticio** del punto 5: asígnale «Plan de trabajo 31», marca como hechos los pasos hasta el final de la fase 2, quita en «Editar en el árbol» los pasos de la fase 3 y confirma que se abre la fase 4 («Cerrar y seguir»). Si el árbol no permite quitar pasos de un plan ya asignado, díselo a Javier: entonces el apaño no funciona y hay que cambiar Trazo.
+2. **Compruébalo con el paciente de prueba ficticio** del punto 5: asígnale «Plan de trabajo 31», marca como hechos los pasos hasta el final de la fase 2, pulsa «Saltar esta fase» en la fase 3 de su árbol y confirma que se abre la fase 4 («Cerrar y seguir»). Si el botón no aparece, la migración `0068_saltar_fase` no está aplicada o la web de Trazo no está actualizada: díselo a Javier.
 3. **Propuesta para Trazo, solo si Javier la aprueba** (no la hagas por tu cuenta): un campo `"opcional": true` por bloque de fase en el JSON del protocolo, que `construir.py` lleve al SQL y que Trazo muestre como «Fase opcional: ¿activar?» al llegar a ella, igual que los módulos pero en su sitio dentro de la secuencia. Si se hace, la fase 3 del 31 se marcaría así y desaparecería el paso manual.
 
 ## 6. Reglas que no se cambian

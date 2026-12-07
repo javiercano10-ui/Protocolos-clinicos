@@ -41,7 +41,7 @@ No sustituye a la formación en terapia cognitivo-conductual ni a la supervisió
 
 **Bloque corto** (fases 0, 1, 2 y 4: 20–25 sesiones) por defecto. **Ampliación** (añade la fase 3: 35–40) si en la sesión 20 hay avance parcial con buena alianza. **Módulos:** M-DX (el único que nombra el diagnóstico), M-MED, M-DEP, M-OH, M-FAM y M-IMR.
 
-**En el portal:** si en la sesión 20 se decide cerrar, quita al paciente los pasos de la fase 3 («Editar en el árbol»); si no, la fase 4 no le llegará.
+**En el portal:** si en la sesión 20 se decide cerrar, salta la fase 3 con ese paciente: en su ficha, «Árbol» del plan → «Saltar esta fase» en la fase 3. Si no, la fase 4 no le llegará.
 
 ## 4. Fichas de técnicas del núcleo
 
