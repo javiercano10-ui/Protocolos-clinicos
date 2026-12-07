@@ -484,15 +484,18 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | G-SAS (adaptación española, Díaz-Sanahuja 2023) | Síntomas y ganas de jugar en los últimos 7 días; sin cortes diagnósticos | Artículo publicado; permiso de la escala original (Kim 2009) sin confirmar | Pendiente de permiso |
 | SOGS, NODS, PG-YBOCS, GRCS | — | Licencia o validación española sin verificar | No se usan |
 
-**Añadidos desde el protocolo de trastorno de la personalidad evitativo**
+**Añadidos desde el protocolo de trastorno de la personalidad evitativo** (versión 1.1)
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |
 | --- | --- | --- | --- |
-| Registro semanal propio | Medida principal. Últimos siete días con fecha: situaciones afrontadas y evitadas, contactos iniciados, experimentos con lo esperado y lo ocurrido, vergüenza y autocrítica (0–10), un paso hacia cada objetivo de vida, consumo para afrontar, y lo que no se atrevió a decir en sesión. Línea base: el último mes de memoria y dos semanas registradas. En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo | Propia | Privado (Trazo) |
-| Objetivos de vida acordados | Funcionamiento (trabajo o estudios, amistades, pareja, autonomía), en el inicio y en cada revisión | — | — |
-| PHQ-9 y GAD-7 | Inicio y revisiones | Libres | Global |
-| PID-5-BF | Inicio y final | APA: libre para uso clínico con los propios pacientes; en aplicaciones, con permiso | Privado |
-| LPFS-BF 2.0 | Funcionamiento de la personalidad | De Viersprong: electrónica con permiso | Pendiente; no se usa |
+| Registro semanal corto | Medida principal de conducta. Últimos siete días con fecha: situaciones afrontadas (con los contactos que inició), situaciones evitadas, vergüenza más alta (0–10), paso hacia un objetivo, consumo para afrontar; espacio opcional para lo que no dijo en sesión y pregunta de riesgo. Línea base: el último mes de memoria y dos semanas registradas. En este protocolo mandan sus revisiones sobre las reglas generales de este catálogo | Propia, sin validar | Privado (Trazo) |
+| Objetivos de vida como conductas comprobables | Medida principal de funcionamiento, con logro 0–10 en cada revisión | — | Privado (Trazo) |
+| Pregunta sobre la relación | Al final de cada sesión, para detectar roces | Propia, sin validar | En sesión |
+| PHQ-9 y GAD-7 | Inicio, sesión 10, sesión 20 y final. Bandas orientativas: PHQ-9 de 10 a 19 orienta a M-DEP; 20 o más, depresión primero | Libres | Global |
+| PID-5-BF | Inicio y final, solo descripción de rasgos | APA: libre para uso clínico con los propios pacientes | Privado |
+| AUDIT | Inicio y al activar M-OH. 8 o más en varones y 6 o más en mujeres, consumo de riesgo; 20 o más, probable dependencia | Libre según la OMS; pendiente de confirmar para Trazo | En papel |
+| SCID-5-PD (sección de este trastorno) | Diagnóstico y diferencial en la fase 0, si se dispone | Con licencia de editorial | En papel |
+| LPFS-BF 2.0 | Funcionamiento de la personalidad; la medida de gravedad que falta | De Viersprong: electrónica con permiso | Pendiente; no se usa |
 | SPIN, LSAS, YSQ, SMI, IIP, escalas de vergüenza | — | Derechos de autor o licencia sin verificar | No se usan |
 
 **Añadidos desde el protocolo de trastorno de la personalidad dependiente**

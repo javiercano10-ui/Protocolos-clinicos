@@ -1,0 +1,686 @@
+{
+ "protocolo": "31-evitativo",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Trastorno de la personalidad evitativo",
+ "protocolo_ref": "protocolos/31-evitativo.md",
+ "notas": "Un solo workflow en Trazo. Diagnóstico sensible: ninguna pieza fuera de M-DX nombra la etiqueta (prefijo neutro ACE, de acercarse); D-ACE-DX solo tras hablarlo en sesión y si lo acepta. Antes de asignar: riesgo explorado y persona de contacto en el consentimiento. Secuencia principal: inicio, fase 0 (objetivos), fases 1, 2 (termina con la revisión de la sesión 20), 3 (SOLO si se amplía) y 4, y seguimiento a 3, 6 y 12 meses. LIMITACIÓN: el generador no tiene fases opcionales; si en la sesión 20 se decide cerrar, el clínico quita los pasos de la fase 3 del paciente en «Editar en el árbol» para que llegue la fase 4. El registro semanal (A-ACE-SEM) va en paralelo desde la fase 0 durante 20 semanas; si se amplía, se reasigna otro bloque. PHQ-9 y GAD-7 al inicio, al empezar la fase 2, en la revisión de la sesión 20, en la de la ampliación y al final; PID-5-BF al inicio y al final (privado, solo descripción). AUDIT y SCID-5-PD en papel. La LPFS-BF 2.0 entra cuando haya permiso. M-MED no cuenta para el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte ante ideas de suicidio.",
+ "workflows_trazo": [
+  {
+   "nombre": "ACE · Inicio",
+   "descripcion": "Primera cita: cómo funcionan las tareas, cómo vamos a trabajar (ganas de dejarlo, cómo avisar, qué pasa si falta, 024 y 112), historia en breve, PHQ-9 (mejor en sesión), GAD-7 y PID-5-BF (rasgos, solo descripción). El AUDIT, en papel.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "delay_dias": 0,
+     "pieza": "D-COM-01"
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Cómo vamos a trabajar",
+     "delay_dias": 0,
+     "pieza": "D-ACE-01"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "delay_dias": 0,
+     "pieza": "A-COM-07"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PID-5-BF",
+     "delay_dias": 0,
+     "test_id": "pid-5-bf"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · 0 · Objetivos de vida",
+   "descripcion": "Fase 0: objetivos de vida escritos como conductas comprobables, con su logro de 0 a 10. El registro semanal empieza a la vez (línea base).",
+   "cuando_asignar": "inicio_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mis objetivos de vida",
+     "delay_dias": 0,
+     "pieza": "A-ACE-OBJ"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · 1 · Entender cómo evito",
+   "descripcion": "Fase 1: cómo funciona la evitación (también la fina) y nombrar emociones; un ejemplo propio; primer experimento pequeño.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funciona la evitación",
+     "delay_dias": 0,
+     "pieza": "D-ACE-02"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Lo que alivia hoy y lo que cuesta mañana",
+     "delay_dias": 0,
+     "pieza": "A-MOD-EVIT"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · 2 · Acercarse y revisar la imagen de uno mismo",
+   "descripcion": "Fase 2 (hacia la sesión 8): PHQ-9 y GAD-7; experimentos semanales con las cuatro reglas, también hacia trabajo, estudios y relaciones; vergüenza y voz crítica (el trato amable, solo después de exponerse). Termina con la revisión de la sesión 20 (PHQ-9, GAD-7 y objetivos). Pausar ante deterioro tras una exposición.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Experimentos: acercarse para comprobar",
+     "delay_dias": 0,
+     "pieza": "D-ACE-03"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento",
+     "delay_dias": 0,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "documento",
+     "titulo": "La vergüenza y la voz crítica",
+     "delay_dias": 7,
+     "pieza": "D-ACE-VOZ"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "delay_dias": 0,
+     "pieza": "A-MOD-AC"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 4",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 5",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 6",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo · otra vez",
+     "delay_dias": 0,
+     "pieza": "A-MOD-AC"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 7",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 8",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 9",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · semana 10",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · revisión de la sesión 20",
+     "delay_dias": 7,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 · revisión de la sesión 20",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis objetivos de vida · revisión",
+     "delay_dias": 0,
+     "pieza": "A-ACE-OBJ"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · 3 · Intimidad, agencia y vida",
+   "descripcion": "Fase 3, SOLO si en la sesión 20 se decide ampliar: abrirse, decir lo que quiere, decir que no, poner límites, decisiones aplazadas y pasos hacia sus objetivos; revisión de la ampliación. Si se decide cerrar, quita estos pasos al paciente («Editar en el árbol») para que le llegue la fase 4.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Abrirse y decir lo que piensas",
+     "delay_dias": 0,
+     "pieza": "D-ACE-04"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso",
+     "delay_dias": 0,
+     "pieza": "A-AUT-LIM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-AUT-LIM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · hacia mis objetivos",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso · semana 4",
+     "delay_dias": 7,
+     "pieza": "A-AUT-LIM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · hacia mis objetivos",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Decir lo que pienso · semana 6",
+     "delay_dias": 7,
+     "pieza": "A-AUT-LIM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi experimento · hacia mis objetivos",
+     "delay_dias": 7,
+     "pieza": "A-ACE-EXP"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9 · revisión de la ampliación",
+     "delay_dias": 14,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7 · revisión de la ampliación",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis objetivos de vida · revisión",
+     "delay_dias": 0,
+     "pieza": "A-ACE-OBJ"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · 4 · Cerrar",
+   "descripcion": "Fase 4: plan en una página, objetivos al cierre, PHQ-9, GAD-7 y PID-5-BF. Los refuerzos (4 a 6) se dan en sesión.",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cerrar y seguir",
+     "delay_dias": 0,
+     "pieza": "D-ACE-05"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para seguir",
+     "delay_dias": 0,
+     "pieza": "A-ACE-PLAN"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis objetivos de vida · cierre",
+     "delay_dias": 0,
+     "pieza": "A-ACE-OBJ"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PID-5-BF",
+     "delay_dias": 0,
+     "test_id": "pid-5-bf"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · Seguimiento 12 meses",
+   "descripcion": "Controles a los 3, 6 y 12 meses del final de las sesiones semanales: semana, señales de aviso y PHQ-9.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "delay_dias": 0,
+     "pieza": "D-COM-04"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 3 meses",
+     "delay_dias": 90,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 6 meses",
+     "delay_dias": 90,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · 12 meses",
+     "delay_dias": 180,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · Mi semana (20 semanas)",
+   "descripcion": "Registro semanal corto en paralelo desde la fase 0, por calendario, 20 semanas: cinco datos, un espacio opcional para lo que no dijo y la pregunta de riesgo. Si se amplía, se reasigna otro bloque.",
+   "cuando_asignar": "inicio_fase0",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana",
+     "delay_dias": 0,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 4",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 5",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 6",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 7",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 8",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 9",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 10",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 11",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 12",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 13",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 14",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 15",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 16",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 17",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 18",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 19",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana · semana 20",
+     "delay_dias": 7,
+     "pieza": "A-ACE-SEM"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · M-DX · Psicoeducación del diagnóstico",
+   "descripcion": "Activar solo después de haber hablado el diagnóstico en sesión y si el paciente lo acepta o lo pide. Es la única pieza que lo nombra.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Lo que hemos hablado sobre el miedo al rechazo",
+     "delay_dias": 0,
+     "pieza": "D-ACE-DX"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · M-MED · Coordinación médica",
+   "descripcion": "Activar ante depresión que no cede, consumo o tranquilizantes, interés en valorar medicación o señales que piden psiquiatría. No cuenta para el límite de dos módulos.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "delay_dias": 0,
+     "pieza": "A-SOM-MED"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · M-DEP · Ánimo bajo",
+   "descripcion": "Activar con ánimo bajo leve o moderado que frena las exposiciones (orientativo: PHQ-9 de 10 a 19). De 4 a 6 sesiones. Con PHQ-9 de 20 o más o depresión grave, el núcleo se pausa y la depresión va primero.",
+   "cuando_asignar": "al_activar_M-DEP",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El ciclo del ánimo bajo: por qué empezamos por lo que haces",
+     "delay_dias": 0,
+     "pieza": "D-MOD-ACT"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "delay_dias": 0,
+     "pieza": "A-MOD-PLAN"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Plan y registro de la semana",
+     "delay_dias": 7,
+     "pieza": "A-MOD-PLAN"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 7,
+     "test_id": "phq-9"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · M-OH · Alcohol y tranquilizantes",
+   "descripcion": "Activar si bebe o toma algo para afrontar, sin dependencia (AUDIT por debajo de 20 y sin señales). El consumo se apunta en el registro y en cada experimento; AUDIT en papel a las 4-6 semanas. Con dependencia, derivar.",
+   "cuando_asignar": "al_activar_M-OH",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Beber o tomar algo para poder afrontar",
+     "delay_dias": 0,
+     "pieza": "D-ACE-OH"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · M-FAM · Familia",
+   "descripcion": "Activar solo si el paciente vive muy protegido o la familia hace por él lo que evita, y él lo quiere cambiar. Con su permiso; la hoja es para el familiar.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para la familia: cómo ayudar sin sustituir",
+     "delay_dias": 0,
+     "pieza": "D-ACE-FAM"
+    }
+   ]
+  },
+  {
+   "nombre": "ACE · M-IMR · Reescritura en imaginación",
+   "descripcion": "Activar solo si se cumplen las cuatro condiciones: formación práctica del clínico, sin disociación marcada, sin criterios de TEPT y ánimo estable sin riesgo activo. Una ficha tras cada sesión de imaginación.",
+   "cuando_asignar": "al_activar_M-IMR",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El trabajo con imaginación",
+     "delay_dias": 0,
+     "pieza": "D-ACE-IMR"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Después de la sesión de imaginación",
+     "delay_dias": 0,
+     "pieza": "A-ACE-TRAS"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Después de la sesión de imaginación · 2",
+     "delay_dias": 7,
+     "pieza": "A-ACE-TRAS"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Después de la sesión de imaginación · 3",
+     "delay_dias": 7,
+     "pieza": "A-ACE-TRAS"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad de seis puntos ante ideas de suicidio sin plan ni intención; se revisa en cada sesión."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Pregunta sobre la relación",
+   "motivo": "Se hace en persona al final de cada sesión",
+   "uso": "«¿Hay algo de hoy que te haya sentado mal o que no hayas dicho?»"
+  },
+  {
+   "id": "Cribado de disociación y de alimentación",
+   "motivo": "Se valoran en entrevista",
+   "uso": "Fase 0, y antes de activar M-IMR"
+  },
+  {
+   "id": "Consentimiento con persona de contacto",
+   "motivo": "Se comprueba la comprensión en persona",
+   "uso": "En consulta, por escrito"
+  },
+  {
+   "id": "AUDIT",
+   "motivo": "Licencia para Trazo pendiente de confirmar",
+   "uso": "En papel, al inicio y al activar M-OH"
+  },
+  {
+   "id": "SCID-5-PD (sección de este trastorno)",
+   "motivo": "Con licencia de editorial",
+   "uso": "En papel, fase 0, si se dispone"
+  },
+  {
+   "id": "LPFS-BF 2.0",
+   "motivo": "Uso electrónico solo con permiso de De Viersprong",
+   "uso": "Pendiente de permiso"
+  },
+  {
+   "id": "SPIN y LSAS",
+   "motivo": "Derechos de autor",
+   "uso": "No se usan en Trazo"
+  },
+  {
+   "id": "YSQ, SMI, IIP y escalas de vergüenza",
+   "motivo": "Licencia o versión española sin verificar",
+   "uso": "No se usan"
+  }
+ ]
+}

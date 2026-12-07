@@ -69,6 +69,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno obsesivo-compulsivo de la personalidad ([enlace](https://claude.ai/artifact/NFcsRbTmjDeu4wwtv3n81A); en el repositorio, `manuales/33-obsesivo-compulsivo-personalidad.md`)
 - [x] Manual del protocolo de trastorno de juego ([enlace](https://claude.ai/artifact/7sjuNMtHDCqupyj4j1d72Q); en el repositorio, `manuales/30-juego.md`)
 - [x] Manual del protocolo de trastorno de la personalidad dependiente ([enlace](https://claude.ai/artifact/2tfN5acndE26EGdEtvZdgN); en el repositorio, `manuales/32-dependiente.md`)
+- [x] Manual del protocolo de trastorno de la personalidad evitativo ([enlace](https://claude.ai/artifact/NTZ5mNNdCsGBCbH5wucFTk); en el repositorio, `manuales/31-evitativo.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 

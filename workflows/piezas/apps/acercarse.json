@@ -1,0 +1,390 @@
+{
+ "A-ACE-SEM": {
+  "titulo": "Mi semana",
+  "subtitulo": "Cinco datos, en dos minutos.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Un rechazo o una semana encerrado en casa pueden pesar mucho. No te quedes solo con ello: llama a una persona de tu plan.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa en los **últimos siete días** y apunta cinco datos. Cifras aproximadas: no hace falta contar con exactitud.\n- **Los pasos cuentan aunque salgan mal.** Lo que entrenamos es acercarte, no el resultado.\n- Si una semana no lo rellenas, no pasa nada: en blanco no es cero. Si te cuesta rellenarlo, también es útil hablarlo.\n- El último espacio es para lo que no te atreviste a decir en la sesión. Es opcional.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "afrontadas",
+    "etiqueta": "Situaciones que afronté (también contactos que empecé yo)",
+    "tipo": "numero",
+    "corta": "Afrontadas",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "evitadas",
+    "etiqueta": "Situaciones que evité",
+    "tipo": "numero",
+    "corta": "Evitadas",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "verguenza",
+    "etiqueta": "La vergüenza más alta de la semana (0 = nada, 10 = la peor que recuerdo)",
+    "tipo": "escala",
+    "corta": "Vergüenza",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "paso",
+    "etiqueta": "¿Di algún paso hacia uno de mis objetivos?",
+    "tipo": "si_no",
+    "corta": "Paso hacia objetivo"
+   },
+   {
+    "id": "consumo",
+    "etiqueta": "¿Bebí o tomé algo para poder afrontar una situación?",
+    "tipo": "si_no",
+    "corta": "Algo para afrontar"
+   },
+   {
+    "id": "callado",
+    "etiqueta": "Algo de la sesión que me sentó mal o que no dije (opcional)",
+    "tipo": "texto_largo",
+    "corta": "Lo que no dije"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Semanas apuntadas"
+   },
+   {
+    "metrica": "afrontadas_ultimo",
+    "etiqueta": "Afrontadas, última semana"
+   },
+   {
+    "metrica": "verguenza_ultimo",
+    "etiqueta": "Vergüenza, última semana"
+   }
+  ]
+ },
+ "A-ACE-OBJ": {
+  "titulo": "Mis objetivos de vida",
+  "subtitulo": "Lo que querrías que cambiara fuera de aquí.",
+  "modo": "ficha",
+  "intro": "Escribe hasta tres objetivos con tus palabras: trabajo o estudios, amistades, pareja, vivir por tu cuenta, lo que sea importante para ti.\n- Escríbelos como **algo que se pueda ver**: «ir a dos entrevistas», «quedar una vez al mes con alguien», mejor que «sentirme más seguro».\n- Para empezar, mejor pequeños. Luego marca cuánto lo has logrado hoy, de 0 a 10.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "obj1",
+    "etiqueta": "Objetivo 1",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "ver1",
+    "etiqueta": "Cómo sabré que lo he conseguido",
+    "tipo": "texto"
+   },
+   {
+    "id": "logro1",
+    "etiqueta": "Cuánto lo he logrado hoy (0 a 10)",
+    "tipo": "escala",
+    "corta": "Logro 1",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "obj2",
+    "etiqueta": "Objetivo 2",
+    "tipo": "texto"
+   },
+   {
+    "id": "ver2",
+    "etiqueta": "Cómo sabré que lo he conseguido",
+    "tipo": "texto"
+   },
+   {
+    "id": "logro2",
+    "etiqueta": "Cuánto lo he logrado hoy (0 a 10)",
+    "tipo": "escala",
+    "corta": "Logro 2",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "obj3",
+    "etiqueta": "Objetivo 3",
+    "tipo": "texto"
+   },
+   {
+    "id": "ver3",
+    "etiqueta": "Cómo sabré que lo he conseguido",
+    "tipo": "texto"
+   },
+   {
+    "id": "logro3",
+    "etiqueta": "Cuánto lo he logrado hoy (0 a 10)",
+    "tipo": "escala",
+    "corta": "Logro 3",
+    "min": 0,
+    "max": 10
+   }
+  ]
+ },
+ "A-ACE-EXP": {
+  "titulo": "Mi experimento",
+  "subtitulo": "Comprobar qué pasa de verdad.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "Si el experimento te ha dejado muy mal",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Un rechazo o una semana encerrado en casa pueden pesar mucho. No te quedes solo con ello: llama a una persona de tu plan.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Cuatro pasos: el que hemos elegido juntos, qué esperas que pase, hacerlo sin tus protecciones de siempre y ver qué pasó.\n- **Escribe la predicción antes.** Después comparas.\n- Si bebiste o tomaste algo antes, apúntalo sin culparte: lo repetiremos en un paso más pequeño.\n- Si sale mal o te deja muy tocado, para. Puedes escribir para adelantar la sesión.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Fecha",
+    "tipo": "fecha"
+   },
+   {
+    "id": "paso",
+    "etiqueta": "Qué voy a hacer",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "id": "prediccion",
+    "etiqueta": "Qué temo que pase",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "creo",
+    "etiqueta": "Cuánto me lo creo antes (0 a 100)",
+    "tipo": "numero",
+    "corta": "Lo creo antes",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "protecciones",
+    "etiqueta": "Qué protecciones voy a soltar (callar, complacer, prepararme de más, no mirar…)",
+    "tipo": "texto"
+   },
+   {
+    "id": "lo_hice",
+    "etiqueta": "¿Lo hice?",
+    "tipo": "opcion",
+    "opciones": [
+     "Sí",
+     "En parte",
+     "No"
+    ]
+   },
+   {
+    "id": "consumo",
+    "etiqueta": "¿Bebí o tomé algo antes para afrontarlo?",
+    "tipo": "si_no",
+    "corta": "Algo para afrontar"
+   },
+   {
+    "id": "que_paso",
+    "etiqueta": "Qué pasó de verdad",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "creo_tras",
+    "etiqueta": "Cuánto me lo creo ahora (0 a 100)",
+    "tipo": "numero",
+    "corta": "Lo creo después",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "id": "verguenza",
+    "etiqueta": "Vergüenza que me quedó después (0 a 10)",
+    "tipo": "escala",
+    "corta": "Vergüenza después",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "aprendo",
+    "etiqueta": "Qué aprendo",
+    "tipo": "texto"
+   },
+   {
+    "id": "animo",
+    "etiqueta": "¿Cómo me ha dejado?",
+    "tipo": "opcion",
+    "corta": "Cómo me dejó",
+    "opciones": [
+     "Bien o igual",
+     "Más bajo, pero lo llevo",
+     "Muy mal, con ganas de encerrarme o de hacerme daño"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Muy mal, con ganas de encerrarme o de hacerme daño"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Experimentos apuntados"
+   },
+   {
+    "metrica": "creo_media",
+    "etiqueta": "Lo creo antes, media"
+   },
+   {
+    "metrica": "creo_tras_media",
+    "etiqueta": "Lo creo después, media"
+   }
+  ]
+ },
+ "A-ACE-TRAS": {
+  "titulo": "Después de la sesión de imaginación",
+  "subtitulo": "Cómo te has quedado.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "aviso_riesgo_titulo": "Si te sientes muy mal",
+  "aviso_riesgo": "- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\n- Un rechazo o una semana encerrado en casa pueden pesar mucho. No te quedes solo con ello: llama a una persona de tu plan.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Rellénalo esa tarde o al día siguiente. Sirve para ver cómo te sienta este trabajo y ajustarlo.\n- Si notas que «te vas» o te desconectas, vuelve al presente: nombra cinco cosas que ves, apoya los pies en el suelo, habla con alguien.\n- Puedes pedir parar este trabajo cuando quieras.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Fecha",
+    "tipo": "fecha"
+   },
+   {
+    "id": "malestar",
+    "etiqueta": "Malestar después (0 a 10)",
+    "tipo": "escala",
+    "corta": "Malestar",
+    "min": 0,
+    "max": 10
+   },
+   {
+    "id": "desconexion",
+    "etiqueta": "¿Me he sentido desconectado o «fuera de mí»?",
+    "tipo": "opcion",
+    "corta": "Desconexión",
+    "opciones": [
+     "No",
+     "Un rato",
+     "Mucho tiempo"
+    ]
+   },
+   {
+    "id": "recuerdo",
+    "etiqueta": "¿El recuerdo me ha venido sin querer?",
+    "tipo": "opcion",
+    "corta": "Recuerdo sin querer",
+    "opciones": [
+     "No",
+     "Alguna vez",
+     "Muchas veces"
+    ]
+   },
+   {
+    "id": "ayudo",
+    "etiqueta": "Qué me ayudó",
+    "tipo": "texto"
+   },
+   {
+    "id": "nota",
+    "etiqueta": "Algo que quiera contar en la sesión",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "malestar_ultimo",
+    "etiqueta": "Malestar, última vez"
+   }
+  ]
+ },
+ "A-ACE-PLAN": {
+  "titulo": "Mi plan para seguir",
+  "subtitulo": "Lo que me llevo, en una página.",
+  "modo": "ficha",
+  "intro": "Escríbelo con tus palabras. Lo revisamos juntos antes de terminar.\n- No tiene que quedar perfecto: lo importante es que te sirva cuando vuelva la vergüenza.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "evitaba",
+    "etiqueta": "Cómo evitaba (también las formas finas)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "id": "comprobado",
+    "etiqueta": "Qué he comprobado al acercarme",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "verguenza",
+    "etiqueta": "Qué hago cuando vuelve la vergüenza o la voz crítica",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pendiente",
+    "etiqueta": "Qué me queda por hacer, en pasos",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "cuento",
+    "etiqueta": "Con quién cuento",
+    "tipo": "texto"
+   },
+   {
+    "id": "senales",
+    "etiqueta": "Señales de que me estoy volviendo a encerrar",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "volver",
+    "etiqueta": "Qué haré si aparecen (por ejemplo, pedir una sesión de refuerzo)",
+    "tipo": "texto"
+   }
+  ]
+ }
+}
