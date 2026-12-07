@@ -371,6 +371,17 @@ Los módulos se repiten entre protocolos, así que esta formación sirve para va
 - [ ] Trámites de autoprohibición (registro estatal y de la Región) y nociones básicas de la exoneración de deudas, para orientar sin asesorar
 - [ ] Formación acreditada específica en España: no localizada
 
+### Trastorno de la personalidad evitativo
+
+- [x] Manual del protocolo de trastorno de la personalidad evitativo (formación propia)
+- [ ] Emmelkamp y colaboradores (2006) y Alden (1989): leer completos (base del núcleo de exposición)
+- [ ] Baljé y colaboradores (2024 y 2025) y Venhuizen y colaboradores (2026, QUEST-CLC): leer completos y cotejar las cifras por diagnóstico
+- [ ] Safran y Muran, *Negotiating the Therapeutic Alliance* (Guilford): reparar roces de retirada
+- [ ] Strauss y colaboradores (2006): alianza y reparación en el grupo ansioso
+- [ ] SCID-5-PD (sección de este trastorno): manual de la entrevista, si se adquiere la licencia
+- [ ] Terapia de esquemas: formación acreditada (ISST) si se quiere usar la alternativa completa o la reescritura en imaginación (M-IMR); sin ella, M-IMR no se usa
+- [ ] Formación acreditada específica en España para este trastorno: no localizada
+
 ### Trastorno de la personalidad dependiente
 
 - [x] Manual del protocolo de trastorno de la personalidad dependiente (formación propia)
