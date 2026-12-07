@@ -171,6 +171,18 @@ Cifras esperadas tras cargar los 34 archivos: 39 workflows (33 «Plan de trabajo
    - en `respuestas.contenido.progreso` se guarda el estado con `pieza`, `entradas` y `metricas` (en el diario de sueño, `eficiencia_sueno` aparece solo con 4 noches completas o más).
 4. Al terminar, pregunta a Javier si quiere borrar el paciente de prueba y sus respuestas.
 
+## 5 bis. Limitación conocida: fases que solo se usan a veces
+
+**Qué pasa.** En Trazo no se puede marcar una fase como opcional: en la secuencia principal, un paso sin hacer frena todos los siguientes. En «Plan de trabajo 31» (`31-evitativo.sql`), la **fase 3** («Intimidad, agencia y vida», 11 pasos) solo se usa si en la sesión 20 Javier decide ampliar el tratamiento. Si decide cerrar y nadie quita esos pasos, al paciente **nunca le llegan la fase 4 ni el seguimiento**.
+
+**Cómo se resuelve por ahora.** A mano, por paciente: en la ficha del paciente, «Editar en el árbol», se quitan los pasos de la fase 3 antes de que se abran. Está explicado en la descripción del bloque, en las notas de `31-evitativo.json`, en el protocolo y en el manual.
+
+**Qué haces tú:**
+
+1. **No cambies el SQL ni la fuente** para esquivarlo (por ejemplo, convirtiendo la fase 3 en módulo): se descolocaría la fase 4.
+2. **Compruébalo con el paciente de prueba ficticio** del punto 5: asígnale «Plan de trabajo 31», marca como hechos los pasos hasta el final de la fase 2, quita en «Editar en el árbol» los pasos de la fase 3 y confirma que se abre la fase 4 («Cerrar y seguir»). Si el árbol no permite quitar pasos de un plan ya asignado, díselo a Javier: entonces el apaño no funciona y hay que cambiar Trazo.
+3. **Propuesta para Trazo, solo si Javier la aprueba** (no la hagas por tu cuenta): un campo `"opcional": true` por bloque de fase en el JSON del protocolo, que `construir.py` lleve al SQL y que Trazo muestre como «Fase opcional: ¿activar?» al llegar a ella, igual que los módulos pero en su sitio dentro de la secuencia. Si se hace, la fase 3 del 31 se marcaría así y desaparecería el paso manual.
+
 ## 6. Reglas que no se cambian
 
 - `publicado = false` en todos estos workflows. No se publican, no se venden y no van a la biblioteca común.
@@ -185,4 +197,5 @@ Cifras esperadas tras cargar los 34 archivos: 39 workflows (33 «Plan de trabajo
 - Qué archivos se cargaron y cuántos workflows tiene ahora.
 - Si hubo algún nombre repetido o algún error.
 - Qué tests quedaron cargados y cuáles siguen sin fuente oficial, y qué workflows muestran aún «Test no disponible».
+- Si la prueba del punto 5 bis funcionó: si al quitar la fase 3 del «Plan de trabajo 31» se abre la fase 4.
 - Que cada vez que cambie una pieza o el motor en el repositorio de protocolos, hay que volver a ejecutar el SQL de los protocolos afectados (no duplica; sustituye).
