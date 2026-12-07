@@ -323,7 +323,6 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Krakow y Zadra (2006), descripción de la técnica por sus autores
 - [ ] Morgenthaler y colaboradores (2018), documento de posición de la AASM
 - [ ] Lancee y colaboradores (2021), Kunze y colaboradores (2017) y van Schagen y colaboradores (2015): leer completos
-- [ ] Formación acreditada específica en España: no localizada
 - [ ] OMS, requisitos diagnósticos de la CIE-11 (2024), 6B61 y su diferencial
 - [ ] Formación acreditada específica en España: no localizada
 
@@ -336,30 +335,6 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Desescalada verbal en consulta y valoración del riesgo para terceros: formación práctica (no localizada una acreditada específica)
 - [ ] HCR-20 V3 y SARA-v3: solo con formación, si se quieren usar como guía de entrevista
 - [ ] Formación acreditada específica en España: no localizada
-
-## Formación transversal de los módulos compartidos
-
-Los módulos se repiten entre protocolos, así que esta formación sirve para varios a la vez. Conviene un manual propio por módulo con la misma estructura de fichas, que los manuales de cada protocolo citan en lugar de repetir.
-
-| Módulo | Lectura de referencia | Formación acreditada | Manual propio |
-| --- | --- | --- | --- |
-| Autocompasión (M-AC) | Gilbert, *Compassion Focused Therapy: Distinctive Features* (Routledge); Neff y Germer, *The Mindful Self-Compassion Workbook* (Guilford) | No obligatoria | [ ] |
-| Aceptación y valores (M-EE) | Hayes, Strosahl y Wilson, *Acceptance and Commitment Therapy* (2.ª ed., Guilford) | No obligatoria | [ ] |
-| Habilidades DBT (M-DBT, M-DE, M-REG) | Linehan, *DBT Skills Training Manual* (2.ª ed.) | No para habilidades sueltas; sí para DBT completa | [ ] |
-| EMDR (M-EMDR) | Shapiro, *Eye Movement Desensitization and Reprocessing (EMDR) Therapy* (3.ª ed., Guilford); protocolo DeprEND para depresión (verificar dónde está publicado) | Sí: formación acreditada en EMDR | [ ] |
-| Lenguaje de partes (IFS) | Schwartz y Sweezy, *Internal Family Systems Therapy* (2.ª ed., Guilford) | No, mientras se use solo como lenguaje | [ ] |
-| Rumiación (M-RUM, M-PR) | Watkins, *Rumination-Focused CBT for Depression* (Guilford) | No | [ ] |
-| Insomnio (M-INS) | Perlis et al., *Cognitive Behavioral Treatment of Insomnia: A Session-by-Session Guide* (Springer) | No | [ ] |
-| Resolución de problemas | Nezu, Nezu y D’Zurilla, *Problem-Solving Therapy: A Treatment Manual* (Springer) | No | [ ] |
-| Prevención de recaídas con MBCT | Segal, Williams y Teasdale, *Mindfulness-Based Cognitive Therapy for Depression* (2.ª ed., Guilford) | Para impartirla en grupo, sí | [ ] |
-| Rupturas de alianza (M-RA) | Safran y Muran, *Negotiating the Therapeutic Alliance* (Guilford) | No | [ ] |
-| Plan de seguridad | Stanley y Brown (2012), *Safety Planning Intervention* | No | [ ] |
-
-## Notas sobre ediciones y verificación
-
-- Las obras están citadas sin búsqueda bibliográfica. Antes de comprarlas, comprueba la edición más reciente y si hay traducción al español. Las marcadas con (verificar) son las más inseguras.
-- Los manuales propios se basan en el protocolo y en su informe de investigación. Lo que el protocolo marca como pendiente de verificar sigue pendiente en el manual.
-- Esta hoja tiene copia en el repositorio (`formacion.md`), como la hoja de ruta de trastornos.
 
 ### Trastorno de juego
 
@@ -402,3 +377,26 @@ Los módulos se repiten entre protocolos, así que esta formación sirve para va
 - [ ] Terapia de esquemas: formación acreditada solo si se quiere usar la variante completa
 - [ ] Formación acreditada específica en España: no localizada
 
+## Formación transversal de los módulos compartidos
+
+Los módulos se repiten entre protocolos, así que esta formación sirve para varios a la vez. Conviene un manual propio por módulo con la misma estructura de fichas, que los manuales de cada protocolo citan en lugar de repetir.
+
+| Módulo | Lectura de referencia | Formación acreditada | Manual propio |
+| --- | --- | --- | --- |
+| Autocompasión (M-AC) | Gilbert, *Compassion Focused Therapy: Distinctive Features* (Routledge); Neff y Germer, *The Mindful Self-Compassion Workbook* (Guilford) | No obligatoria | [ ] |
+| Aceptación y valores (M-EE) | Hayes, Strosahl y Wilson, *Acceptance and Commitment Therapy* (2.ª ed., Guilford) | No obligatoria | [ ] |
+| Habilidades DBT (M-DBT, M-DE, M-REG) | Linehan, *DBT Skills Training Manual* (2.ª ed.) | No para habilidades sueltas; sí para DBT completa | [ ] |
+| EMDR (M-EMDR) | Shapiro, *Eye Movement Desensitization and Reprocessing (EMDR) Therapy* (3.ª ed., Guilford); protocolo DeprEND para depresión (verificar dónde está publicado) | Sí: formación acreditada en EMDR | [ ] |
+| Lenguaje de partes (IFS) | Schwartz y Sweezy, *Internal Family Systems Therapy* (2.ª ed., Guilford) | No, mientras se use solo como lenguaje | [ ] |
+| Rumiación (M-RUM, M-PR) | Watkins, *Rumination-Focused CBT for Depression* (Guilford) | No | [ ] |
+| Insomnio (M-INS) | Perlis et al., *Cognitive Behavioral Treatment of Insomnia: A Session-by-Session Guide* (Springer) | No | [ ] |
+| Resolución de problemas | Nezu, Nezu y D’Zurilla, *Problem-Solving Therapy: A Treatment Manual* (Springer) | No | [ ] |
+| Prevención de recaídas con MBCT | Segal, Williams y Teasdale, *Mindfulness-Based Cognitive Therapy for Depression* (2.ª ed., Guilford) | Para impartirla en grupo, sí | [ ] |
+| Rupturas de alianza (M-RA) | Safran y Muran, *Negotiating the Therapeutic Alliance* (Guilford) | No | [ ] |
+| Plan de seguridad | Stanley y Brown (2012), *Safety Planning Intervention* | No | [ ] |
+
+## Notas sobre ediciones y verificación
+
+- Las obras están citadas sin búsqueda bibliográfica. Antes de comprarlas, comprueba la edición más reciente y si hay traducción al español. Las marcadas con (verificar) son las más inseguras.
+- Los manuales propios se basan en el protocolo y en su informe de investigación. Lo que el protocolo marca como pendiente de verificar sigue pendiente en el manual.
+- Esta hoja tiene copia en el repositorio (`formacion.md`), como la hoja de ruta de trastornos.
