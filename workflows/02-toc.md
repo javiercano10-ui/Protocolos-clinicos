@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 El registro de rituales va en un workflow paralelo de 12 semanas, con el DOCS cada 4. La Y-BOCS se pasa en sesión con licencia. Las tareas de exposición se diseñan en sesión; el workflow solo recoge el registro.
 
-## Workflow único: «Plan de trabajo 02» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno obsesivo-compulsivo» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

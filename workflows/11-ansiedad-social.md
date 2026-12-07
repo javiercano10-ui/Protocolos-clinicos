@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Menos es más: una tarea nueva por semana más el registro semanal. Experimentos y práctica de atención se repiten (dosis). La SPIN y la LSAS-SR tienen copyright y quedan fuera de Trazo: en papel solo con permiso. El vídeo-feedback se hace en sesión y no pasa por Trazo. M-HHSS y M-SUST se trabajan en sesión con A-SOC-EXP.
 
-## Workflow único: «Plan de trabajo 11» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno de ansiedad social» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 La autoexposición usa piezas propias (D-FOB-EXP y A-FOB-EXP), que distinguen los apoyos que se mantienen (tensión aplicada indicada, protección física, medicación prescrita) de las neutralizaciones que se retiran por acuerdo. La sesión única prolongada se hace en consulta y no tiene pieza propia; lo importante va después (D-FOB-03). Menos es más: una tarea nueva por semana más el registro; la tensión aplicada es de seguridad y no cuenta en el límite. M-MED es coordinación en sesión, sin pieza.
 
-## Workflow único: «Plan de trabajo 13» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Fobia específica» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

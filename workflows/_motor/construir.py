@@ -177,8 +177,21 @@ def rol_de(w):
 
 
 def nombre_visible(p):
-    """Nombre que ve el paciente: «Plan de trabajo NN», sin diagnóstico."""
-    return f"Plan de trabajo {p['_num']}"
+    """Nombre del workflow en Trazo: «Protocolo · <nombre del protocolo>».
+
+    Solo lo ve el clínico: la tabla `workflows` solo la lee su clínico (RLS), las
+    actividades del paciente no copian el nombre y el portal solo muestra los
+    títulos de los pasos. Por eso puede llevar el diagnóstico (decisión de Javier,
+    7 dic 2026). Lo que sí ve el paciente, los títulos y el contenido de los
+    pasos, sigue sin nombrar diagnósticos sensibles fuera de M-DX."""
+    return f"Protocolo · {p['nombre']}"
+
+
+def nombres_antiguos(p, sesion):
+    """Nombres de versiones anteriores, que cada SQL borra para no dejar duplicados."""
+    viejos = [f"Plan de trabajo {p['_num']}"]
+    viejos += [f"Plan de trabajo {p['_num']} · {w['nombre'].split(' · ', 1)[-1]}" for w in sesion]
+    return viejos
 
 
 def unificar(p, pasos_de):
@@ -230,11 +243,10 @@ def unificar(p, pasos_de):
                    + (f"; {n_par} registro{'s' if n_par != 1 else ''} en paralelo por semanas" if n_par else "")
                    + (f"; {n_mod} módulo{'s' if n_mod != 1 else ''} que llegan apagados y se activan por paciente" if n_mod else "")
                    + ".")
-    # El paciente ve el nombre del workflow en su portal: no lleva la etiqueta
-    # diagnóstica, solo el número del protocolo (la tabla de README.md dice cuál es).
+    # El nombre solo lo ve el clínico (ver nombre_visible).
     visible = nombre_visible(p)
     unico = {"nombre": visible, "descripcion": descripcion, "pasos": pasos}
-    sesion = [{**w, "nombre": f"{visible} · {w['nombre'].split(' · ', 1)[-1]}"} for w in bloques["sesion"]]
+    sesion = [{**w, "nombre": f"{p['nombre']} · {w['nombre'].split(' · ', 1)[-1]}"} for w in bloques["sesion"]]
     return unico, sesion, resumen
 
 
@@ -301,7 +313,7 @@ def main():
             a_cargar = [unico] + [{**w, "pasos": pasos_de(w)} for w in sesion]
         nombres_viejos = [w["nombre"] for w in p["workflows_trazo"]]
         if not f.stem.startswith("00-"):
-            nombres_viejos.append(f"Protocolo · {p['nombre']}")  # nombre anterior, con el diagnóstico
+            nombres_viejos += nombres_antiguos(p, [w for w in p["workflows_trazo"] if rol_de(w) == "sesion"])
         for nombre in dict.fromkeys(nombres_viejos + [w["nombre"] for w in a_cargar]):
             sql.append(f"delete from public.workflows w using auth.users u where u.email = '__EMAIL_CLINICO__' and w.clinico_id = u.id and w.nombre = {sql_literal(nombre, 'n')};")
         for w in a_cargar:
@@ -340,7 +352,7 @@ def escribir_md(f, p, apps, docs, resumen=None, externas=None):
         donde = {"principal": "Secuencia principal (al completar el anterior)",
                  "paralelo": "En paralelo, por tiempo (empieza con la primera fase)",
                  "modulo": "Módulo: llega apagado; se activa por paciente"}
-        out += ["", f"## Workflow único: «{nombre_visible(p)}» (nombre visible para el paciente, sin el diagnóstico)", "",
+        out += ["", f"## Workflow único: «{nombre_visible(p)}» (ese nombre solo lo ve el clínico)", "",
                 "Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:", "",
                 "| Bloque | Dónde va | Pasos (demora en días) |", "| --- | --- | --- |"]
         for tipo, etiqueta, w in resumen:

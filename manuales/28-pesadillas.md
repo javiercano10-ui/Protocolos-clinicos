@@ -54,7 +54,7 @@ Los casos son ficticios. Las cifras de los estudios son de grupos: no predicen l
 
 **Módulos (máximo dos; M-MED no cuenta).** M-MED, M-INS, M-DEP, M-PAN, M-CONS y M-PAR. El TEPT no es un módulo: es una derivación a su protocolo.
 
-**El paciente ve «Plan de trabajo 28».** Ninguna pieza nombra el diagnóstico; se habla de pesadillas.
+**En Trazo el workflow se llama «Protocolo · Trastorno de pesadillas»**, pero ese nombre solo lo ves tú. El paciente ve los títulos y el contenido de los pasos: ninguna pieza nombra el diagnóstico; se habla de pesadillas.
 
 ## 4. Fichas de técnicas del núcleo
 

@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 La tarjeta diaria va en un workflow paralelo de 12 semanas que se vuelve a asignar mientras dure el tratamiento. La medida principal (lista propia de criterios y CGI) la puntúa el clínico en el Kit, no va por workflow. Al marcar un dato de riesgo, la tarjeta muestra al paciente el 112 y el 024; las alertas al clínico siguen desactivadas.
 
-## Workflow único: «Plan de trabajo 04» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno límite de la personalidad» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

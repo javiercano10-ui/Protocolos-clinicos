@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 El PHQ-9 de cada sesión va como asignación suelta hasta que Trazo permita tests anclados a las citas (requisito R1). M-EJ no tiene workflow propio: el ejercicio se apunta en el plan semanal y en el registro de actividad.
 
-## Workflow único: «Plan de trabajo 07» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno depresivo mayor» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

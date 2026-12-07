@@ -11,7 +11,7 @@ Un workflow **no** es un archivo suelto ni un bloque por fase. Es **una secuenci
 de piezas (documentos, apps y tests). Cada pieza se envía al paciente en orden, cuando se
 cumple un disparo: el paciente termina la anterior, o pasa un tiempo.
 
-- Cada protocolo se carga en Trazo como **un solo workflow**, llamado «Plan de trabajo NN» (el número del archivo, sin el diagnóstico: el paciente ve ese nombre en su portal). Qué protocolo es cada número está en `README.md`.
+- Cada protocolo se carga en Trazo como **un solo workflow**, llamado «Protocolo · <nombre del protocolo>». **El paciente no ve ese nombre**: la tabla de workflows solo la lee el clínico, las actividades del paciente no lo copian y su portal solo muestra los títulos y el contenido de los pasos. Por eso el nombre puede llevar el diagnóstico (decisión de Javier, 7 dic 2026). Los títulos y el contenido de los pasos sí los ve el paciente: ahí siguen valiendo las reglas de diagnósticos sensibles. Los tests de sesión se llaman «<nombre del protocolo> · <test> de la sesión».
 - Se asigna **una vez** al paciente, al darle la primera cita.
 - Dentro van todos los bloques del protocolo, cada uno en su **carril**.
 - Error que ya se corrigió: la primera carga creó 188 workflows sueltos, uno por bloque.

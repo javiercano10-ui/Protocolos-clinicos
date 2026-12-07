@@ -158,12 +158,12 @@ where clinico_id = (select id from auth.users where email = '<correo de Javier>'
 group by 1 order by 1;
 ```
 
-Cifras esperadas tras cargar los 34 archivos: 39 workflows (33 «Plan de trabajo NN», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
+Cifras esperadas tras cargar los 34 archivos: 39 workflows (33 «Protocolo · …», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
 
 ## 5. Prueba en el portal con un paciente ficticio
 
 1. Pide a Javier que cree (o crea tú con su permiso, si el repositorio tiene una forma segura de hacerlo) un **paciente de prueba ficticio** en su cuenta, con un correo de prueba. **Nunca un paciente real.**
-2. Asígnale «Plan de trabajo 15» (insomnio) o «Plan de trabajo 14» (ansiedad por enfermedad). Completa el Inicio y comprueba que se abren la Fase 1 y el diario en paralelo, y que los módulos no se ven hasta activarlos.
+2. Asígnale «Protocolo · Insomnio» (insomnio) o «Protocolo · Ansiedad por enfermedad» (ansiedad por enfermedad). Completa el Inicio y comprueba que se abren la Fase 1 y el diario en paralelo, y que los módulos no se ven hasta activarlos.
 3. Entra al portal como ese paciente y comprueba:
    - el documento se lee bien;
    - la app se abre, guarda una entrada y al recargar sigue ahí;
@@ -173,14 +173,14 @@ Cifras esperadas tras cargar los 34 archivos: 39 workflows (33 «Plan de trabajo
 
 ## 5 bis. Limitación conocida: fases que solo se usan a veces
 
-**Qué pasa.** En Trazo no se puede marcar una fase como opcional: en la secuencia principal, un paso sin hacer frena todos los siguientes. En «Plan de trabajo 31» (`31-evitativo.sql`), la **fase 3** («Intimidad, agencia y vida», 11 pasos) solo se usa si en la sesión 20 Javier decide ampliar el tratamiento. Si decide cerrar y nadie quita esos pasos, al paciente **nunca le llegan la fase 4 ni el seguimiento**.
+**Qué pasa.** En Trazo no se puede marcar una fase como opcional: en la secuencia principal, un paso sin hacer frena todos los siguientes. En «Protocolo · Trastorno de la personalidad evitativo» (`31-evitativo.sql`), la **fase 3** («Intimidad, agencia y vida», 11 pasos) solo se usa si en la sesión 20 Javier decide ampliar el tratamiento. Si decide cerrar y nadie quita esos pasos, al paciente **nunca le llegan la fase 4 ni el seguimiento**.
 
 **Cómo se resuelve.** Por paciente, con el botón **«Saltar esta fase»** de Trazo (migración `0068_saltar_fase`, 7 dic 2026): en la ficha del paciente, «Workflows asignados» → «Árbol» del plan (o «Ver árbol» en Casos), y en la fase 3 «Saltar esta fase». Quita los pasos de la fase que el paciente no ha hecho (lo completado se queda; un paso con algo enviado se da por completado), pasa a la fase siguiente las ramas en paralelo que empezaban con ella y, si el paciente ya iba por esa fase o había terminado la anterior, le abre ya la fase 4. Se puede hacer por adelantado o cuando ya le haya llegado la fase 3. No se puede deshacer. «Editar en el árbol» es solo para plantillas: no cambia lo ya asignado. Está explicado en la descripción del bloque, en las notas de `31-evitativo.json`, en el protocolo y en el manual.
 
 **Qué haces tú:**
 
 1. **No cambies el SQL ni la fuente** para esquivarlo (por ejemplo, convirtiendo la fase 3 en módulo): se descolocaría la fase 4.
-2. **Compruébalo con el paciente de prueba ficticio** del punto 5: asígnale «Plan de trabajo 31», marca como hechos los pasos hasta el final de la fase 2, pulsa «Saltar esta fase» en la fase 3 de su árbol y confirma que se abre la fase 4 («Cerrar y seguir»). Si el botón no aparece, la migración `0068_saltar_fase` no está aplicada o la web de Trazo no está actualizada: díselo a Javier.
+2. **Compruébalo con el paciente de prueba ficticio** del punto 5: asígnale «Protocolo · Trastorno de la personalidad evitativo», marca como hechos los pasos hasta el final de la fase 2, pulsa «Saltar esta fase» en la fase 3 de su árbol y confirma que se abre la fase 4 («Cerrar y seguir»). Si el botón no aparece, la migración `0068_saltar_fase` no está aplicada o la web de Trazo no está actualizada: díselo a Javier.
 3. **Propuesta para Trazo, solo si Javier la aprueba** (no la hagas por tu cuenta): un campo `"opcional": true` por bloque de fase en el JSON del protocolo, que `construir.py` lleve al SQL y que Trazo muestre como «Fase opcional: ¿activar?» al llegar a ella, igual que los módulos pero en su sitio dentro de la secuencia. Si se hace, la fase 3 del 31 se marcaría así y desaparecería el paso manual.
 
 ## 6. Reglas que no se cambian
@@ -197,5 +197,5 @@ Cifras esperadas tras cargar los 34 archivos: 39 workflows (33 «Plan de trabajo
 - Qué archivos se cargaron y cuántos workflows tiene ahora.
 - Si hubo algún nombre repetido o algún error.
 - Qué tests quedaron cargados y cuáles siguen sin fuente oficial, y qué workflows muestran aún «Test no disponible».
-- Si la prueba del punto 5 bis funcionó: si al quitar la fase 3 del «Plan de trabajo 31» se abre la fase 4.
+- Si la prueba del punto 5 bis funcionó: si al quitar la fase 3 del «Protocolo · Trastorno de la personalidad evitativo» se abre la fase 4.
 - Que cada vez que cambie una pieza o el motor en el repositorio de protocolos, hay que volver a ejecutar el SQL de los protocolos afectados (no duplica; sustituye).

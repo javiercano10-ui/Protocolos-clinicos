@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Diagnóstico sensible: ninguna pieza fuera de M-DX nombra la etiqueta (prefijo neutro FLX, de flexibilidad); D-FLX-DX solo tras hablarlo en sesión y si lo acepta como hipótesis. Antes de asignar: riesgo, ira, control coercitivo y violencia explorados a solas, y cribado de alimentación; con una contraindicación temporal no se asigna. Secuencia principal: inicio, fase 0 (objetivos), fases 1 a 4 y seguimiento a 6 y 12 meses. El registro semanal corto (3 o 4 datos elegidos en sesión, el malestar y la pregunta de riesgo) va en paralelo desde la fase 0 durante 16 semanas; en la línea estándar se reasigna otro bloque. PHQ-9 y GAD-7 al inicio, al empezar las fases 2 y 3 y al final. AUDIT en papel. Sin PID-5-BF (no mide la anancastia). La LPFS-BF 2.0 entra cuando haya permiso. Línea breve (16-24 sesiones): el clínico acorta los pasos repetidos al asignar. M-MED no cuenta para el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte ante ideas de suicidio.
 
-## Workflow único: «Plan de trabajo 33» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno obsesivo-compulsivo de la personalidad» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

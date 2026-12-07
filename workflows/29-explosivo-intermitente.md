@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Requisito previo (auditoría #49, Gemini Neon): no se asigna a ningún paciente hasta tener el dictamen escrito del Colegio y de un jurista sanitario y el texto final del consentimiento. Secuencia principal: fase 0, bajar la activación, otra lectura, ensayar (en sesión), mantener y seguimiento a 3 y 6 meses. La hoja semanal va en paralelo 12 semanas. Ninguna pieza nombra el diagnóstico: se habla de «arrebatos» (prefijo ARR). El consentimiento (D-ARR-CONS) se lee en el portal y se firma en consulta; sus excepciones concretas se explican por escrito en consulta cuando haya dictamen. Las provocaciones imaginadas se hacen solo en sesión, con cierre seguro (activación de 2 o 3 sobre 10 como máximo antes de salir): no hay pieza. PHQ-9 y GAD-7 al inicio, al empezar la fase 2 (hacia la sesión 6) y al final. El AUDIT no está en Trazo (licencia pendiente): se pasa en papel. M-CONV: solo arrebatos verbales o contra objetos, nunca violencia física hacia la conviviente ni indicadores de control; la hoja D-ARR-CONV es para la persona que convive, con 112, 016 y CAVI. M-MOT: una o dos sesiones; si no reconoce ninguna responsabilidad, no se activa el núcleo. M-MED no espera por el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte, siempre que haya riesgo para otros o para sí.
 
-## Workflow único: «Plan de trabajo 29» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno explosivo intermitente» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

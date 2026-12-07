@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Diagnóstico sensible: ninguna pieza fuera de M-DX nombra la etiqueta (prefijo neutro AUT, de autonomía); D-AUT-DX solo tras hablarlo en sesión y si lo acepta. Antes de asignar: violencia y control explorados a solas en los dos sentidos; si se sospecha que alguien revisa su móvil o su casa, NO se asigna el workflow ni se dan registros en papel (seguridad digital, auditoría #50). Secuencia principal: inicio, fase 0 (objetivos), fases 1 a 4 y seguimiento a 6 y 12 meses. El registro semanal (medida principal) va en paralelo desde la fase 0 durante 16 semanas; si el tratamiento sigue, se reasigna otro bloque de semanas desde la ficha. PHQ-9 y GAD-7 al inicio, al empezar las fases 2 y 3 y al final; PID-5-BF al inicio y al final (test privado). El AUDIT no está en Trazo (licencia pendiente): papel. La LPFS-BF 2.0 entra cuando haya permiso de De Viersprong. Versión breve (20-25 sesiones): mismas fases, el clínico acorta los pasos repetidos al asignar. M-MED no cuenta para el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte ante ideas de suicidio.
 
-## Workflow único: «Plan de trabajo 32» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno de la personalidad dependiente» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

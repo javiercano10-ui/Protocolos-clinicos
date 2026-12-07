@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Tratamiento breve: secuencia principal con inicio, tres fases que se solapan, cierre y seguimiento; el registro semanal va en paralelo e incluye las dos preguntas propias (preocupación e interferencia), la actividad de rol y el paso de la semana. El primer paso se pide ya en la fase 1. Menos es más: una tarea nueva por semana. M-LAB prepara la vuelta en terapia; no autoriza trabajar durante la baja, que gestiona quien sea competente. No se usa como adaptación ante un peligro actual. Limitación de Trazo: las fases avanzan al completar, así que el solapamiento clínico lo lleva el terapeuta en sesión; el seguimiento espera a que el paciente complete cada control. M-MED es coordinación en sesión, sin pieza.
 
-## Workflow único: «Plan de trabajo 17» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno adaptativo» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

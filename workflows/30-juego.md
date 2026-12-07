@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Prefijo JUE. Secuencia principal: inicio (con barreras el primer día), fase 0 (línea base y deudas), fases 1 a 4 y seguimiento al mes y a los 3, 6 y 12 meses. El registro semanal va en paralelo desde la fase 0 durante 14 semanas. PHQ-9 y GAD-7 al inicio, al empezar la fase 2 (hacia la sesión 5-6) y al final; ante una recaída, se asignan sueltos. AUDIT en papel. Con un fármaco sospechoso (Parkinson, piernas inquietas, aripiprazol), el clínico pausa el workflow antes de la fase 2 hasta la valoración médica. M-MED no cuenta para el límite de dos módulos. El plan de seguridad (A-COM-02) se asigna aparte ante ideas de suicidio. La atención al familiar sin el jugador no usa este workflow. La G-SAS española entrará cuando se confirme el permiso de la escala original.
 
-## Workflow único: «Plan de trabajo 30» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno de juego» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

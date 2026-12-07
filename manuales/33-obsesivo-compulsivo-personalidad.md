@@ -4,7 +4,7 @@ Documento editable: https://claude.ai/artifact/NFcsRbTmjDeu4wwtv3n81A
 
 ## 1. Para qué sirve y cómo leerlo
 
-Este manual acompaña al protocolo de trastorno obsesivo-compulsivo de la personalidad (versión 1.1) y a su workflow, «Plan de trabajo 33». El protocolo dice qué se hace, en qué orden y con qué reglas; el workflow, qué recibe el paciente en su portal. El manual explica de dónde viene cada técnica, por qué se espera que funcione y cómo se hace en sesión, con frases de ejemplo.
+Este manual acompaña al protocolo de trastorno obsesivo-compulsivo de la personalidad (versión 1.1) y a su workflow, «Protocolo · Trastorno obsesivo-compulsivo de la personalidad». El protocolo dice qué se hace, en qué orden y con qué reglas; el workflow, qué recibe el paciente en su portal. El manual explica de dónde viene cada técnica, por qué se espera que funcione y cómo se hace en sesión, con frases de ejemplo.
 
 No sustituye a la formación en terapia cognitivo-conductual ni a la supervisión. El núcleo no es terapia de esquemas: quien quiera aplicarla completa necesita formación acreditada. Lo que el protocolo marca como pendiente de verificar sigue pendiente aquí.
 

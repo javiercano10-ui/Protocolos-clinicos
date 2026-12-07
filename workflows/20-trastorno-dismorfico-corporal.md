@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Secuencia principal con inicio, cuatro bloques, cierre y seguimiento de 6 meses; el registro semanal va en paralelo y es la medida principal. Ninguna pieza opina sobre el aspecto ni pide fotos. Los ejercicios de espejo se ensayan en sesión antes de asignarse. M-IMG (rescripción de imágenes) y M-MED (coordinación) se hacen en sesión, sin pieza. Cada módulo conserva su indicación, medida, revisión y salida de la tabla del protocolo. Limitación de Trazo: las fases avanzan al completar, así que el solapamiento de las fases 2 y 3 lo lleva el terapeuta (para adelantar el espejo se asigna A-TDC-ESP suelta); el seguimiento cuenta desde el alta y espera a que el paciente complete cada control. La BDD-YBOCS y el DCQ quedan fuera de Trazo.
 
-## Workflow único: «Plan de trabajo 20» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno dismórfico corporal» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

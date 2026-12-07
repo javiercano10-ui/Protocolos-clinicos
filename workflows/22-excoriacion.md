@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Un solo workflow en Trazo. Secuencia principal con inicio, tres fases, cierre y seguimiento de 6 meses; el registro semanal va en paralelo y es la medida principal, con ventana fija de siete días, días con dato y unidades fijas (protocolo, «Hoja semanal mínima»). El registro de episodios es un apunte al día sobre el primer episodio, con «Sin episodio» y «No lo recuerdo» separados, un apunte por fecha y un resumen que da numerador y denominador (días con impulso o rascado que responden); ante la duda, se revisan los apuntes o el papel. Ninguna pieza pide contar heridas, enseñar zonas ni hacer fotos. La respuesta incompatible y el ejercicio con el impulso se ensayan en sesión antes de asignarse; el ejercicio con irregularidades no pide explorar ni manipular costras o heridas, y las curas siguen la pauta sanitaria, no cada impulso. M-MED (coordinación) se hace en sesión, sin pieza. M-DERM y M-MED son seguridad y coordinación: no esperan por el límite de dos módulos. Cada módulo conserva su indicación, medida, revisión y salida de la tabla del protocolo. Limitación de Trazo: las fases avanzan al completar, así que una tarea sin completar no debe frenar la decisión clínica de avanzar (se asigna el bloque siguiente a mano); para adelantar la aceptación se asigna A-EXC-IMP suelta; el seguimiento cuenta desde el alta y espera a que se complete cada control. La SPS-R y la SPIS quedan fuera de Trazo.
 
-## Workflow único: «Plan de trabajo 22» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno de excoriación» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

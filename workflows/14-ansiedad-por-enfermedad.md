@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Reutiliza A-PAN-EXP, D-PAN-SA, A-TAG-EXPI (guion de preocupación) y los módulos compartidos (A-MOD-EXP, ACT, EMDR, autocompasión, depresión). Menos es más: una tarea nueva por semana más el registro; los registros de exposición se repiten porque son la dosis. M-AP (coordinación con atención primaria) es trabajo del clínico, sin pieza. La regla de síntomas nuevos se escribe en sesión; A-SAL-SEM muestra el aviso médico en el momento.
 
-## Workflow único: «Plan de trabajo 14» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Ansiedad por enfermedad» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

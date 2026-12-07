@@ -6,7 +6,7 @@ Para uso clínico propio en la cuenta privada de Trazo (`publicado: false`). El 
 
 Registro de preocupaciones en paralelo. GAD-7 de cada sesión como workflow de un paso hasta R1. Mientras el PSWQ no esté cargado, se pasa en papel. Experimentos y exposición se repiten (dosis).
 
-## Workflow único: «Plan de trabajo 10» (nombre visible para el paciente, sin el diagnóstico)
+## Workflow único: «Protocolo · Trastorno de ansiedad generalizada» (ese nombre solo lo ve el clínico)
 
 Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 

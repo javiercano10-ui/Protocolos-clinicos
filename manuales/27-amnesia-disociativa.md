@@ -4,7 +4,7 @@ Documento editable: https://claude.ai/artifact/WohALn348TGshTnrmM763Z
 
 ## 1. Para qué sirve y cómo leerlo
 
-Este manual acompaña al protocolo de amnesia disociativa (versión 1.1) y a su workflow de Trazo (workflow 27, visible para el paciente como «Plan de trabajo 27»). El protocolo dice qué hacer y en qué orden; el workflow es lo que recibe el paciente; este manual explica el porqué y el cómo, con frases de ejemplo.
+Este manual acompaña al protocolo de amnesia disociativa (versión 1.1) y a su workflow de Trazo (workflow 27, «Protocolo · Amnesia disociativa» en Trazo; ese nombre solo lo ves tú). El protocolo dice qué hacer y en qué orden; el workflow es lo que recibe el paciente; este manual explica el porqué y el cómo, con frases de ejemplo.
 
 Cuatro avisos:
 
