@@ -1,65 +1,238 @@
 {
+  "esquema": "kit-2",
   "trastorno": "distimia",
-  "version": 1,
+  "version": "1",
   "nombre": "Trastorno depresivo persistente",
-  "codigo": "F34.1",
-  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
-  "subtipos": ["distimia_pura", "depresion_doble", "depresion_mayor_cronica"],
-  "nucleo": { "modelo": "CBASP", "alternativa_sin_formacion": "TCC_cronicidad_con_SOH_y_AS", "requiere_formacion": ["DPI", "IDE"] },
-  "dosis": { "sesiones_minimas_antes_de_juzgar": 18, "fase_aguda": 24, "extension": 8, "semanas_totales": 48, "mantenimiento": { "frecuencia": "mensual", "meses_min": 12 } },
-  "farmaco": { "ofrecer_derivacion": "siempre", "decision": "compartida" },
-  "instrumentos": {
-    "seguimiento": { "id": "PHQ-9", "ambito": "global", "frecuencia": "cada_sesion" },
-    "principal": { "id": "QIDS-SR16", "ambito": "pendiente", "alternativa": { "id": "BDI-II", "ambito": "fuera_de_trazo", "cambio_fiable": 11 }, "frecuencia": "cada_4_sesiones" },
-    "funcionalidad": { "id": "WSAS", "ambito": "pendiente", "cambio_fiable": 14, "frecuencia": "cada_4_sesiones" },
-    "linea_base": ["RRS", "FSCRS", "AAQ-II", "CTQ"]
+  "codigo": ["F34.1"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"],
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+    "remision_diagnostica_solo_si_completo_al_inicio": true
   },
+  "decisiones": null,
+  "seguridad": null,
   "sintomas_probables": [
-    { "prioridad": 1, "sintoma": "riesgo_suicida", "instrumento": ["PHQ-9_item9", "evaluacion_estructurada"], "accion": "valoracion_en_sesion_y_atencion_el_mismo_dia_si_plan_o_intencion" },
-    { "prioridad": 2, "sintoma": "bipolaridad_psicosis", "instrumento": "entrevista", "accion": "psiquiatria_inmediata" },
-    { "prioridad": 3, "sintoma": "gravedad_alta", "instrumento": "PHQ-9", "regla": { "op": ">=", "valor": 20 }, "accion": "psiquiatria_preferente" },
-    { "prioridad": 4, "sintoma": "maltrato_infantil", "instrumento": ["CTQ", "entrevista"], "accion": "priorizar_CBASP" },
-    { "prioridad": 5, "sintoma": "no_respuesta_farmacos", "instrumento": "entrevista", "accion": "psiquiatria_preferente" },
-    { "prioridad": 6, "sintoma": "anhedonia_inactividad", "instrumento": ["entrevista", "registro_actividad"], "accion": "activacion_conductual_en_nucleo" },
-    { "prioridad": 7, "sintoma": "ansiedad", "instrumento": "GAD-7", "ambito": "global", "regla": { "op": ">=", "valor": 10 }, "accion": "reforzar_combinacion" },
-    { "prioridad": 8, "sintoma": "autocritica", "instrumento": "FSCRS", "ambito": "pendiente", "regla": "persiste_tras_8_10_sesiones", "modulo": "M-AC" },
-    { "prioridad": 9, "sintoma": "rumiacion", "instrumento": "RRS", "ambito": "pendiente", "modulo": "M-PR" },
-    { "prioridad": 10, "sintoma": "evitacion_experiencial", "instrumento": "escala_disposicion", "modulo": "M-EE" },
-    { "prioridad": 11, "sintoma": "sobrecontrol", "instrumento": "entrevista", "modulo": "M-SOC" },
-    { "prioridad": 12, "sintoma": "autolesion_impulsividad", "instrumento": "entrevista", "modulo": "M-DE" },
-    { "prioridad": 13, "sintoma": "trastorno_personalidad", "instrumento": "entrevista", "accion": "ampliar_hasta_1_ano" },
-    { "prioridad": 14, "sintoma": "tept_recuerdos_intrusivos", "instrumento": ["PCL-5", "entrevista"], "modulo": "M-EMDR" },
-    { "prioridad": 15, "sintoma": "disociacion", "instrumento": "criterio_clinico_funcional", "modulo": "M-VT" }
+    {
+      "prioridad": 1,
+      "sintoma": "riesgo_suicida",
+      "instrumento": ["PHQ-9_item9", "evaluacion_estructurada"],
+      "accion": "valoracion_en_sesion_y_atencion_el_mismo_dia_si_plan_o_intencion"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "bipolaridad_psicosis",
+      "instrumento": "entrevista",
+      "accion": "psiquiatria_inmediata"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "gravedad_alta",
+      "instrumento": "PHQ-9",
+      "regla": {"op": ">=", "valor": 20},
+      "accion": "psiquiatria_preferente"
+    },
+    {
+      "prioridad": 4,
+      "sintoma": "maltrato_infantil",
+      "instrumento": ["CTQ", "entrevista"],
+      "accion": "priorizar_CBASP"
+    },
+    {
+      "prioridad": 5,
+      "sintoma": "no_respuesta_farmacos",
+      "instrumento": "entrevista",
+      "accion": "psiquiatria_preferente"
+    },
+    {
+      "prioridad": 6,
+      "sintoma": "anhedonia_inactividad",
+      "instrumento": ["entrevista", "registro_actividad"],
+      "accion": "activacion_conductual_en_nucleo"
+    },
+    {
+      "prioridad": 7,
+      "sintoma": "ansiedad",
+      "instrumento": "GAD-7",
+      "ambito": "global",
+      "regla": {"op": ">=", "valor": 10},
+      "accion": "reforzar_combinacion"
+    },
+    {
+      "prioridad": 8,
+      "sintoma": "autocritica",
+      "instrumento": "FSCRS",
+      "ambito": "pendiente",
+      "regla": "persiste_tras_8_10_sesiones",
+      "modulo": "M-AC"
+    },
+    {
+      "prioridad": 9,
+      "sintoma": "rumiacion",
+      "instrumento": "RRS",
+      "ambito": "pendiente",
+      "modulo": "M-PR"
+    },
+    {
+      "prioridad": 10,
+      "sintoma": "evitacion_experiencial",
+      "instrumento": "escala_disposicion",
+      "modulo": "M-EE"
+    },
+    {"prioridad": 11, "sintoma": "sobrecontrol", "instrumento": "entrevista", "modulo": "M-SOC"},
+    {
+      "prioridad": 12,
+      "sintoma": "autolesion_impulsividad",
+      "instrumento": "entrevista",
+      "modulo": "M-DE"
+    },
+    {
+      "prioridad": 13,
+      "sintoma": "trastorno_personalidad",
+      "instrumento": "entrevista",
+      "accion": "ampliar_hasta_1_ano"
+    },
+    {
+      "prioridad": 14,
+      "sintoma": "tept_recuerdos_intrusivos",
+      "instrumento": ["PCL-5", "entrevista"],
+      "modulo": "M-EMDR"
+    },
+    {
+      "prioridad": 15,
+      "sintoma": "disociacion",
+      "instrumento": "criterio_clinico_funcional",
+      "modulo": "M-VT"
+    }
   ],
   "fases": [
-    { "n": 1, "nombre": "evaluacion", "sesiones_estimadas": [1, 3] },
-    { "n": 2, "nombre": "formulacion_cbasp", "sesiones_estimadas": [2, 3] },
-    { "n": 3, "nombre": "fase_aguda", "sesiones_estimadas": [18, 20], "insercion": ["M-AC", "M-PR", "M-EE", "M-SOC", "M-DE", "M-VT", "M-IFS", "M-EMDR"] },
-    { "n": 4, "nombre": "extension", "sesiones_estimadas": [8, 8], "frecuencia": "cada_3_4_semanas" },
-    { "n": 5, "nombre": "mantenimiento", "frecuencia": "mensual", "meses_min": 12 }
+    {"n": 1, "nombre": "evaluacion", "sesiones_estimadas": [1, 3], "minimos_salida": null},
+    {"n": 2, "nombre": "formulacion_cbasp", "sesiones_estimadas": [2, 3], "minimos_salida": null},
+    {
+      "n": 3,
+      "nombre": "fase_aguda",
+      "sesiones_estimadas": [18, 20],
+      "minimos_salida": null,
+      "insercion": ["M-AC", "M-PR", "M-EE", "M-SOC", "M-DE", "M-VT", "M-IFS", "M-EMDR"]
+    },
+    {
+      "n": 4,
+      "nombre": "extension",
+      "sesiones_estimadas": [8, 8],
+      "minimos_salida": null,
+      "frecuencia": "cada_3_4_semanas"
+    },
+    {
+      "n": 5,
+      "nombre": "mantenimiento",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "frecuencia": "mensual",
+      "meses_min": 12
+    }
   ],
-  "jerarquia_formulacion": ["dosis_frecuencia", "fidelidad_AS", "farmaco", "modulos_indicados", "M-IFS", "M-EMDR"],
-  "progreso": { "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"], "aprendizaje_mide": "dominio_autonomo_AS", "regla": { "min_dimensiones": 2, "obligatoria": "conducta" } },
-  "criterios": { "respuesta_reduccion_pct": 50, "remision": { "PHQ-9_max": 4, "QIDS-SR16_max": 5, "BDI-II_max": 13, "mediciones": 2 } },
-  "reentrada": { "si": "PHQ-9_>=10_dos_mediciones_o_empeoramiento_fiable", "accion": "volver_a_semanal_o_quincenal" },
+  "complementos": null,
+  "max_modulos_activos": {"n": 2, "cuentan": null, "no_cuentan": []},
+  "instrumentos": {
+    "seguimiento": {"id": "PHQ-9", "ambito": "global", "frecuencia": "cada_sesion"},
+    "principal": {
+      "id": "QIDS-SR16",
+      "ambito": "pendiente",
+      "alternativa": {"id": "BDI-II", "ambito": "fuera_de_trazo", "cambio_fiable": 11},
+      "frecuencia": "cada_4_sesiones"
+    },
+    "funcionalidad": {
+      "id": "WSAS",
+      "ambito": "pendiente",
+      "cambio_fiable": 14,
+      "frecuencia": "cada_4_sesiones"
+    },
+    "linea_base": ["RRS", "FSCRS", "AAQ-II", "CTQ"]
+  },
   "checkpoints": [
-    { "id": "C0", "evento": "fase1", "instrumentos": ["PHQ-9", "QIDS-SR16", "WSAS", "RRS", "FSCRS", "AAQ-II", "CTQ"] },
-    { "id": "cada_sesion", "instrumentos": ["PHQ-9"] },
-    { "id": "cada_4_sesiones", "instrumentos": ["QIDS-SR16", "WSAS"] },
-    { "id": "C1", "sesion": 12, "decision": "sin_cambio_fiable_jerarquia_y_psiquiatria" },
-    { "id": "C2", "sesion": 24, "decision": "sin_respuesta_psiquiatria" },
-    { "id": "C3", "semana": 48, "instrumentos": ["QIDS-SR16", "WSAS"], "objetivos": true },
-    { "id": "mantenimiento", "frecuencia": "mensual", "instrumentos": ["PHQ-9"], "trimestral": ["QIDS-SR16", "WSAS"] }
+    {
+      "id": "C0",
+      "evento": "fase1",
+      "instrumentos": ["PHQ-9", "QIDS-SR16", "WSAS", "RRS", "FSCRS", "AAQ-II", "CTQ"]
+    },
+    {"id": "cada_sesion", "instrumentos": ["PHQ-9"]},
+    {"id": "cada_4_sesiones", "instrumentos": ["QIDS-SR16", "WSAS"]},
+    {"id": "C1", "sesion": 12, "decision": "sin_cambio_fiable_jerarquia_y_psiquiatria"},
+    {"id": "C2", "sesion": 24, "decision": "sin_respuesta_psiquiatria"},
+    {"id": "C3", "semana": 48, "instrumentos": ["QIDS-SR16", "WSAS"], "objetivos": true},
+    {
+      "id": "mantenimiento",
+      "frecuencia": "mensual",
+      "instrumentos": ["PHQ-9"],
+      "trimestral": ["QIDS-SR16", "WSAS"]
+    }
   ],
-  "registro_semanal": { "id": "hoja_analisis_situacional", "campos": ["situacion", "interpretaciones", "conducta", "resultado_real", "resultado_deseado"] },
-  "grafico_paciente": ["PHQ-9", "WSAS", "objetivos"],
-  "publicacion_paciente": "tras_revision_clinico",
+  "criterios": {
+    "respuesta_reduccion_pct": 50,
+    "remision": {"PHQ-9_max": 4, "QIDS-SR16_max": 5, "BDI-II_max": 13, "mediciones": 2}
+  },
   "alertas": [
-    { "si": "PHQ-9.item9 > 0", "accion": ["valoracion_clinica_en_la_misma_sesion", "mostrar_recursos_crisis_al_paciente"] },
-    { "si": "empeoramiento_fiable", "accion": ["alerta_clinico"] },
-    { "si": "dos_sesiones_sin_AS", "accion": ["aviso_deriva_apoyo"] }
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": [
+        "valoracion_clinica_en_la_misma_sesion",
+        "mostrar_recursos_crisis_al_paciente"
+      ]
+    },
+    {"si": "empeoramiento_fiable", "accion": ["alerta_clinico"]},
+    {"si": "dos_sesiones_sin_AS", "accion": ["aviso_deriva_apoyo"]}
   ],
-  "fuera_del_protocolo": ["TFP", "somatico_polivagal", "terapia_esquemas", "IPT_sola", "CBASP_corto_como_rescate"],
-  "reglas": { "max_modulos_activos": 2, "minutos_por_tramo": [15, 20], "modulo_pausa_fase": true },
+  "reentrada": {
+    "si": "PHQ-9_>=10_dos_mediciones_o_empeoramiento_fiable",
+    "accion": "volver_a_semanal_o_quincenal"
+  },
+  "revision_sin_cambio": null,
+  "derivaciones": null,
+  "fuera_del_protocolo": [
+    "TFP",
+    "somatico_polivagal",
+    "terapia_esquemas",
+    "IPT_sola",
+    "CBASP_corto_como_rescate"
+  ],
+  "grafico_paciente": ["PHQ-9", "WSAS", "objetivos"],
+  "lenguaje_formulacion": null,
+  "nucleo_protegido": null,
+  "subtipos": ["distimia_pura", "depresion_doble", "depresion_mayor_cronica"],
+  "nucleo": {
+    "modelo": "CBASP",
+    "alternativa_sin_formacion": "TCC_cronicidad_con_SOH_y_AS",
+    "requiere_formacion": ["DPI", "IDE"]
+  },
+  "dosis": {
+    "sesiones_minimas_antes_de_juzgar": 18,
+    "fase_aguda": 24,
+    "extension": 8,
+    "semanas_totales": 48,
+    "mantenimiento": {"frecuencia": "mensual", "meses_min": 12}
+  },
+  "farmaco": {"ofrecer_derivacion": "siempre", "decision": "compartida"},
+  "jerarquia_formulacion": [
+    "dosis_frecuencia",
+    "fidelidad_AS",
+    "farmaco",
+    "modulos_indicados",
+    "M-IFS",
+    "M-EMDR"
+  ],
+  "progreso": {
+    "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
+    "aprendizaje_mide": "dominio_autonomo_AS",
+    "regla": {"min_dimensiones": 2, "obligatoria": "conducta"}
+  },
+  "registro_semanal": {
+    "id": "hoja_analisis_situacional",
+    "campos": ["situacion", "interpretaciones", "conducta", "resultado_real", "resultado_deseado"]
+  },
+  "publicacion_paciente": "tras_revision_clinico",
+  "reglas": {"minutos_por_tramo": [15, 20], "modulo_pausa_fase": true},
   "transversales": ["M-RA"]
 }

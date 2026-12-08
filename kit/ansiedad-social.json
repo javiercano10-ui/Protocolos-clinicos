@@ -1,743 +1,524 @@
 {
- "trastorno": "ansiedad_social",
- "version": "1.1",
- "nombre": "Trastorno de ansiedad social",
- "codigo": [
-  "F40.10 (CIE-10-MC)",
-  "6B04 (CIE-11)",
-  "300.23 (DSM-5-TR)"
- ],
- "especificador": [
-  "solo_actuacion"
- ],
- "poblacion": {
-  "edad": "adultos",
-  "ambito": "ambulatorio_privado",
-  "terapeutas": 1
- },
- "asignacion": {
-  "decide": "clinico",
-  "por": "encaje_clinico",
-  "requiere_diagnostico_completo": false,
-  "estado_diagnostico": [
-   "completo",
-   "subumbral",
-   "pendiente_de_aclarar"
-  ],
-  "registrar": [
-   "estado_diagnostico",
-   "motivo_encaje"
-  ],
-  "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
-  "remision_diagnostica_solo_si_completo_al_inicio": true,
-  "encaje": [
-   {
-    "si": "TAS_completo",
-    "protocolo": "ansiedad_social",
-    "version": "nucleo_completo"
-   },
-   {
-    "si": "subumbral_con_deterioro",
-    "protocolo": "ansiedad_social",
-    "version": "objetivos_y_dosis_individuales",
-    "hereda_resultados_ensayos": false,
-    "revision": "C1"
-   },
-   {
-    "si": "solo_actuacion",
-    "protocolo": "ansiedad_social",
-    "version": "experimentos_de_actuacion_objetivos_individuales",
-    "evidencia": "extrapolacion"
-   },
-   {
-    "si": "diagnostico_pendiente",
-    "accion": "formulacion_y_experimento_atencion_mientras_se_aclara"
-   }
-  ],
-  "diferenciales": [
-   "autismo",
-   "dismorfico_corporal",
-   "TDAH",
-   "depresion",
-   "panico",
-   "TAG",
-   "personalidad_evitativa_no_excluye"
-  ],
-  "derivaciones_por_encaje": [
-   {
-    "si": "depresion_grave_o_predominante",
-    "decision": "prioridad_por_relacion_funcional_capacidad_preferencia_no_etiqueta",
-    "protocolo": "depresion_mayor"
-   },
-   {
-    "si": "defecto_fisico_concreto",
-    "protocolo": "dismorfico_corporal"
-   },
-   {
-    "si": "TEPT_por_humillacion",
-    "protocolo": "tept"
-   },
-   {
-    "si": "consumo_perjudicial_o_dependencia",
-    "accion": "intervencion_breve_o_derivacion_y_mantener_TAS_si_viable",
-    "exigir_remision": false,
-    "abstinencia_brusca": false
-   }
-  ]
- },
- "precedencia": {
-  "sobre": "catalogo_instrumentos",
-  "campos": [
-   "principal",
-   "modalidad",
-   "cadencia",
-   "criterios",
-   "alertas"
-  ],
-  "no_importar": [
-   "alerta_inmediata_item9_catalogo",
-   "criterios_genericos_cambio_fiable_catalogo"
-  ]
- },
- "decisiones": {
-  "modo": "propuesta_pendiente_aprobacion_clinica",
-  "registrar": [
-   "motivo",
-   "aprobado_por",
-   "fecha_revision"
-  ],
-  "excepcion_seguridad": true
- },
- "derecho_a_parar": {
-  "en_cualquier_momento": true,
-  "sesion_cierre_obligatoria": false,
-  "ofrecer": [
-   "sesion_final_opcional",
-   "informe_con_plan_seguridad_y_como_volver"
-  ]
- },
- "seguridad": {
-  "estratificacion_por_escalas": false,
-  "formulacion_riesgo_cada_valoracion": true,
-  "preguntar_directo": [
-   "ideacion",
-   "intencion",
-   "planes",
-   "intentos",
-   "autolesion",
-   "acceso_medios_incluida_medicacion",
-   "consumo",
-   "agitacion_inicio_antidepresivo",
-   "psicosis",
-   "hipomania",
-   "riesgo_a_otros",
-   "hijos_a_cargo"
-  ],
-  "item9_PHQ9": {
-   "si": "> 0",
-   "accion": "valoracion_misma_sesion",
-   "es_puntuacion_riesgo": false,
-   "cero_descarta": false
-  },
-  "C-SSRS": {
-   "uso": "opcional_orienta_entrevista",
-   "ambito": "papel_o_historia_propia",
-   "kit": "pendiente_Columbia_Clario"
-  },
-  "plan_seguridad": {
-   "modelo": "Stanley_Brown",
-   "cuando": "primera_sesion_si_ideacion_o_autolesion",
-   "incluye_medicacion_en_casa": true
-  },
-  "tras_autolesion": {
-   "si_preocupacion_persistente": {
-    "seguimiento_max_horas": 48,
-    "fuente": "NICE_NG225"
-   },
-   "atencion_fisica_urgente": "la_necesaria_112_si_procede",
-   "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
-   "urgencia_no_espera_48h": true
-  },
-  "recursos": {
-   "emergencia": "112",
-   "apoyo": "024"
-  },
-  "no_excluir_ni_derivar_por_etiqueta": true,
-  "circuito_alertas": "comun_TLP_v3.1",
-  "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
-  "mientras_desactivadas": {
-   "PHQ9_workflow": "dia_sesion_o_vispera",
-   "paciente_ve_recursos_al_marcar_item9": true,
-   "aviso_no_canal_crisis": true
-  },
-  "consentimiento": [
-   "diagnostico_y_estado",
-   "alternativas",
-   "duracion_estimada",
-   "resultado_no_garantizado",
-   "coordinacion_medico",
-   "que_hace_el_kit",
-   "derecho_a_parar"
-  ],
-  "registro_efectos_adversos": [
-   "empeoramiento_TAS_por_instrumento_disponible_funcion_entrevista_eventos",
-   "autolesion",
-   "urgencias",
-   "malestar_intenso_tras_experimento",
-   "abandono_con_motivo"
-  ],
-  "diferencial_medico": [
-   "sustancias_y_farmacos_antes_de_situaciones_sociales"
-  ],
-  "farmacos": "coordinar_con_prescriptor_retirada_no_la_pauta_el_psicologo",
-  "deterioro_no_espera_umbral": true,
-  "menores_30_inicio_ISRS": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1"
- },
- "nucleo": {
-  "por_defecto": "CT-SAD_Clark_Wells_individual",
-  "motivo": "primera_linea_mejor_respaldada_y_TCC_dominada",
-  "alternativas": [
-   {
-    "id": "ACT_ansiedad_social",
-    "si": [
-     "preferencia_informada_o_rechazo_CT-SAD",
-     "encaje_formulacion",
-     "sin_respuesta_con_dosis_y_fidelidad"
+  "esquema": "kit-2",
+  "trastorno": "ansiedad-social",
+  "version": "1.1",
+  "nombre": "Trastorno de ansiedad social",
+  "codigo": ["F40.10 (CIE-10-MC)", "6B04 (CIE-11)", "300.23 (DSM-5-TR)"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "estado_diagnostico": ["completo", "subumbral", "pendiente_de_aclarar"],
+    "registrar": ["estado_diagnostico", "motivo_encaje"],
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+    "remision_diagnostica_solo_si_completo_al_inicio": true,
+    "encaje": [
+      {"si": "TAS_completo", "protocolo": "ansiedad_social", "version": "nucleo_completo"},
+      {
+        "si": "subumbral_con_deterioro",
+        "protocolo": "ansiedad_social",
+        "version": "objetivos_y_dosis_individuales",
+        "hereda_resultados_ensayos": false,
+        "revision": "C1"
+      },
+      {
+        "si": "solo_actuacion",
+        "protocolo": "ansiedad_social",
+        "version": "experimentos_de_actuacion_objetivos_individuales",
+        "evidencia": "extrapolacion"
+      },
+      {
+        "si": "diagnostico_pendiente",
+        "accion": "formulacion_y_experimento_atencion_mientras_se_aclara"
+      }
     ],
-    "respaldo": "un_ECA_100_aleatorizados_87_analizados_TCC_Hope_Heimberg_sin_equivalencia",
-    "depresion_moderador": false,
-    "evitacion_alta": "moderador_exploratorio_a_favor_TCC_no_algoritmo"
-   }
-  ],
-  "formato": [
-   "presencial",
-   "video_guia_clinica_no_ensayo"
-  ],
-  "reescritura_imagenes": "dentro_del_nucleo"
- },
- "gravedad": {
-  "instrumento": "SPIN_o_LSAS-SR_papel_con_permiso",
-  "diagnostico_por_escala": false,
-  "sin_permiso": "describir_por_entrevista_y_registro_semanal"
- },
- "dosis": {
-  "tipo": "horizonte_organizativo",
-  "referencia_NICE": "hasta_14_sesiones_90_min_en_4_meses",
-  "si_sesiones_50_60": "adaptacion_no_validada_registrar_minutos_contenido_aprendizaje",
-  "refuerzos": "hasta_3_en_3_meses",
-  "minimo_obligatorio": false,
-  "sesiones_ampliadas": "cuando_cumplen_funcion_no_por_principio"
- },
- "farmaco": {
-  "NICE": "ISRS_escitalopram_o_sertralina_si_rechaza_TCC",
-  "respuesta_parcial_10_12_semanas": "anadir_TCC_individual",
-  "combinacion": "sin_ventaja_demostrada",
-  "benzodiacepinas_betabloqueantes_por_si_acaso": "conducta_de_seguridad_coordinar_con_prescriptor",
-  "menores_30": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1",
-  "decide": "prescriptor_y_paciente"
- },
- "instrumentos": {
-  "principal": {
-   "id": "SPIN",
-   "ambito": "fuera_de_Trazo",
-   "uso": "papel_solo_con_permiso_Davidson",
-   "frecuencia": [
-    "C0",
-    "C1",
-    "C2",
-    "seguimientos"
-   ],
-   "no_autorizado": "registrar_no_disponible"
-  },
-  "principal_alternativo": {
-   "id": "LSAS-SR",
-   "ambito": "fuera_de_Trazo",
-   "uso": "papel_solo_con_permiso_Liebowitz",
-   "validacion_espanola": "Bobes_1999_entrevista_CCI_0.82_0.89;Caballo_2019_LSAS-SR_164_espanoles"
-  },
-  "proceso": {
-   "id": "A-SOC-SEM",
-   "tipo": "registro_propio_no_validado",
-   "frecuencia": "semanal",
-   "total": false
-  },
-  "depresion": {
-   "id": "PHQ-9",
-   "ambito": "global",
-   "frecuencia": "cada_2_sesiones_o_cada_sesion_si_depresion"
-  },
-  "funcion": {
-   "id": "WSAS",
-   "estado": "permiso_pendiente"
-  },
-  "mecanismo_opcional": {
-   "id": [
-    "SPWSS",
-    "SBQ",
-    "SCQ"
-   ],
-   "estado": "condiciones_pendientes_papel"
-  },
-  "reglas": {
-   "total_solo_completo": true,
-   "faltante_no_es_cero": true,
-   "no_empalmar_SPIN_LSAS": true,
-   "registrar": [
-    "instrumento",
-    "version",
-    "idioma",
-    "modalidad",
-    "completitud"
-   ]
-  }
- },
- "sintomas_probables": [
-  {
-   "prioridad": 0,
-   "sintoma": "riesgo_suicida",
-   "accion": "puerta_seguridad"
-  },
-  {
-   "prioridad": 1,
-   "sintoma": "consumo_automedicacion",
-   "accion": "M-SUST_o_tratar_derivar_si_dependencia"
-  },
-  {
-   "prioridad": 2,
-   "sintoma": "depresion_mayor",
-   "activa_si": "PHQ9_>=10_no_baja_o_anhedonia_impide_experimentos",
-   "accion": "M-DEP_o_protocolo_depresion"
-  },
-  {
-   "prioridad": 3,
-   "sintoma": "autoimagen_y_atencion_autofocalizada",
-   "accion": "nucleo"
-  },
-  {
-   "prioridad": 4,
-   "sintoma": "conductas_seguridad",
-   "accion": "nucleo"
-  },
-  {
-   "prioridad": 5,
-   "sintoma": "repaso_antes_y_despues",
-   "accion": "nucleo"
-  },
-  {
-   "prioridad": 6,
-   "sintoma": "imagen_ligada_a_recuerdo",
-   "accion": "reescritura_nucleo_o_M-EMDR"
-  },
-  {
-   "prioridad": 7,
-   "sintoma": "autocritica_bloquea_video_o_alimenta_repaso",
-   "accion": "M-AC"
-  },
-  {
-   "prioridad": 8,
-   "sintoma": "deficit_real_observado_en_video",
-   "accion": "M-HHSS"
-  },
-  {
-   "prioridad": 9,
-   "sintoma": "rechazo_experimentos_evitacion_experiencial",
-   "accion": "ACT_nucleo_alternativo"
-  }
- ],
- "fases": [
-  {
-   "n": 1,
-   "nombre": "evaluacion_formulacion_psicoeducacion",
-   "sesiones_estimadas": [
-    1,
-    2
-   ]
-  },
-  {
-   "n": 2,
-   "nombre": "experimento_atencion_conductas_seguridad_video_feedback",
-   "sesiones_estimadas": [
-    1,
-    2
-   ]
-  },
-  {
-   "n": 3,
-   "nombre": "atencion_externa",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "practica": "diaria"
-  },
-  {
-   "n": 4,
-   "nombre": "experimentos_conductuales",
-   "sesiones_estimadas": [
-    4,
-    6
-   ],
-   "insercion": [
-    "M-AC",
-    "M-SUST"
-   ],
-   "sesiones_dobles": "si_hace_falta"
-  },
-  {
-   "n": 5,
-   "nombre": "repaso_antes_despues_y_reescritura",
-   "sesiones_estimadas": [
-    1,
-    3
-   ],
-   "insercion": [
-    "M-EMDR"
-   ]
-  },
-  {
-   "n": 6,
-   "nombre": "creencias_nucleares_y_prevencion",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "refuerzos": 3
-  }
- ],
- "regla_inicio_modulos": {
-  "tras_sesiones_nucleo": 4,
-  "excepciones": [
-   "puerta_seguridad",
-   "barrera_funcional_temprana_con_objetivo_dosis_y_revision"
-  ]
- },
- "max_modulos_activos": {
-  "n": 2,
-  "nota": "activos_no_simultaneos_alternar",
-  "minutos_por_tramo": [
-   15,
-   20
-  ]
- },
- "nucleo_protegido": {
-  "registrar": [
-   "dosis_real_minutos",
-   "experimentos_fuera_consulta",
-   "modulo_activo_vs_aplicado"
-  ],
-  "sesiones_seguidas_sin_nucleo_para_revisar": 3
- },
- "complementos": [
-  {
-   "id": "M-EMDR",
-   "indicacion": "recuerdo_humillante_reescritura_no_basta_o_rasgos_postraumaticos_o_preferencia",
-   "procedimiento": "EMDR_sobre_recuerdo_con_competencia",
-   "medida": {
-    "id": [
-     "malestar_0_10",
-     "credibilidad_significado_0_100"
+    "diferenciales": [
+      "autismo",
+      "dismorfico_corporal",
+      "TDAH",
+      "depresion",
+      "panico",
+      "TAG",
+      "personalidad_evitativa_no_excluye"
+    ],
+    "derivaciones_por_encaje": [
+      {
+        "si": "depresion_grave_o_predominante",
+        "decision": "prioridad_por_relacion_funcional_capacidad_preferencia_no_etiqueta",
+        "protocolo": "depresion_mayor"
+      },
+      {"si": "defecto_fisico_concreto", "protocolo": "dismorfico_corporal"},
+      {"si": "TEPT_por_humillacion", "protocolo": "tept"},
+      {
+        "si": "consumo_perjudicial_o_dependencia",
+        "accion": "intervencion_breve_o_derivacion_y_mantener_TAS_si_viable",
+        "exigir_remision": false,
+        "abstinencia_brusca": false
+      }
     ]
-   },
-   "primera_revision": "2_sesiones",
-   "salida": [
-    "malestar_bajo_y_significado_actualizado",
-    "sin_cambio_tras_2"
-   ],
-   "evidencia": "exploratorio_Endhoven_flashforwards_no_significativo_no_prueba_ineficacia",
-   "si_TEPT": "protocolo_TEPT",
-   "responsable": "clinico",
-   "naturaleza": "adjunto_exploratorio",
-   "revisar": [
-    "malestar_recuerdo",
-    "conducta",
-    "funcion"
-   ],
-   "despues": "volver_a_experimentos"
   },
-  {
-   "id": "M-AC",
-   "indicacion": "autocritica_bloquea_video_o_repaso",
-   "procedimiento": "autocompasion_breve_al_servicio_experimentos",
-   "medida": {
-    "id": [
-     "autocritica_0_10"
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
+  "seguridad": {
+    "evaluar": [
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios_incluida_medicacion",
+      "consumo",
+      "agitacion_inicio_antidepresivo",
+      "psicosis",
+      "hipomania",
+      "riesgo_a_otros",
+      "hijos_a_cargo"
+    ],
+    "estratificacion_por_escalas": false,
+    "formulacion_riesgo_cada_valoracion": true,
+    "item9_PHQ9": {
+      "si": "> 0",
+      "accion": "valoracion_misma_sesion",
+      "es_puntuacion_riesgo": false,
+      "cero_descarta": false
+    },
+    "C-SSRS": {
+      "uso": "opcional_orienta_entrevista",
+      "ambito": "papel_o_historia_propia",
+      "kit": "pendiente_Columbia_Clario"
+    },
+    "plan_seguridad": {
+      "modelo": "Stanley_Brown",
+      "cuando": "primera_sesion_si_ideacion_o_autolesion",
+      "incluye_medicacion_en_casa": true
+    },
+    "tras_autolesion": {
+      "si_preocupacion_persistente": {"seguimiento_max_horas": 48, "fuente": "NICE_NG225"},
+      "atencion_fisica_urgente": "la_necesaria_112_si_procede",
+      "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
+      "urgencia_no_espera_48h": true
+    },
+    "recursos": {"emergencia": "112", "apoyo": "024"},
+    "no_excluir_ni_derivar_por_etiqueta": true,
+    "circuito_alertas": "comun_TLP_v3.1",
+    "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
+    "mientras_desactivadas": {
+      "PHQ9_workflow": "dia_sesion_o_vispera",
+      "paciente_ve_recursos_al_marcar_item9": true,
+      "aviso_no_canal_crisis": true
+    },
+    "consentimiento": [
+      "diagnostico_y_estado",
+      "alternativas",
+      "duracion_estimada",
+      "resultado_no_garantizado",
+      "coordinacion_medico",
+      "que_hace_el_kit",
+      "derecho_a_parar"
+    ],
+    "registro_efectos_adversos": [
+      "empeoramiento_TAS_por_instrumento_disponible_funcion_entrevista_eventos",
+      "autolesion",
+      "urgencias",
+      "malestar_intenso_tras_experimento",
+      "abandono_con_motivo"
+    ],
+    "diferencial_medico": ["sustancias_y_farmacos_antes_de_situaciones_sociales"],
+    "farmacos": "coordinar_con_prescriptor_retirada_no_la_pauta_el_psicologo",
+    "deterioro_no_espera_umbral": true,
+    "menores_30_inicio_ISRS": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1"
+  },
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida", "accion": "puerta_seguridad"},
+    {
+      "prioridad": 1,
+      "sintoma": "consumo_automedicacion",
+      "accion": "M-SUST_o_tratar_derivar_si_dependencia"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "depresion_mayor",
+      "activa_si": "PHQ9_>=10_no_baja_o_anhedonia_impide_experimentos",
+      "accion": "M-DEP_o_protocolo_depresion"
+    },
+    {"prioridad": 3, "sintoma": "autoimagen_y_atencion_autofocalizada", "accion": "nucleo"},
+    {"prioridad": 4, "sintoma": "conductas_seguridad", "accion": "nucleo"},
+    {"prioridad": 5, "sintoma": "repaso_antes_y_despues", "accion": "nucleo"},
+    {"prioridad": 6, "sintoma": "imagen_ligada_a_recuerdo", "accion": "reescritura_nucleo_o_M-EMDR"},
+    {"prioridad": 7, "sintoma": "autocritica_bloquea_video_o_alimenta_repaso", "accion": "M-AC"},
+    {"prioridad": 8, "sintoma": "deficit_real_observado_en_video", "accion": "M-HHSS"},
+    {
+      "prioridad": 9,
+      "sintoma": "rechazo_experimentos_evitacion_experiencial",
+      "accion": "ACT_nucleo_alternativo"
+    }
+  ],
+  "fases": [
+    {
+      "n": 1,
+      "nombre": "evaluacion_formulacion_psicoeducacion",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null
+    },
+    {
+      "n": 2,
+      "nombre": "experimento_atencion_conductas_seguridad_video_feedback",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null
+    },
+    {
+      "n": 3,
+      "nombre": "atencion_externa",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "practica": "diaria"
+    },
+    {
+      "n": 4,
+      "nombre": "experimentos_conductuales",
+      "sesiones_estimadas": [4, 6],
+      "minimos_salida": null,
+      "insercion": ["M-AC", "M-SUST"],
+      "sesiones_dobles": "si_hace_falta"
+    },
+    {
+      "n": 5,
+      "nombre": "repaso_antes_despues_y_reescritura",
+      "sesiones_estimadas": [1, 3],
+      "minimos_salida": null,
+      "insercion": ["M-EMDR"]
+    },
+    {
+      "n": 6,
+      "nombre": "creencias_nucleares_y_prevencion",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "refuerzos": 3
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-EMDR",
+      "indicacion": "recuerdo_humillante_reescritura_no_basta_o_rasgos_postraumaticos_o_preferencia",
+      "medida": {"id": ["malestar_0_10", "credibilidad_significado_0_100"]},
+      "salida": ["malestar_bajo_y_significado_actualizado", "sin_cambio_tras_2"],
+      "cuenta_en_max": true,
+      "procedimiento": "EMDR_sobre_recuerdo_con_competencia",
+      "primera_revision": "2_sesiones",
+      "evidencia": "exploratorio_Endhoven_flashforwards_no_significativo_no_prueba_ineficacia",
+      "si_TEPT": "protocolo_TEPT",
+      "responsable": "clinico",
+      "naturaleza": "adjunto_exploratorio",
+      "revisar": ["malestar_recuerdo", "conducta", "funcion"],
+      "despues": "volver_a_experimentos"
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "autocritica_bloquea_video_o_repaso",
+      "medida": {"id": ["autocritica_0_10"]},
+      "salida": ["mira_video_y_repasa_menos"],
+      "cuenta_en_max": true,
+      "procedimiento": "autocompasion_breve_al_servicio_experimentos",
+      "primera_revision": "3_sesiones",
+      "evidencia": "ECA_pequenos_frente_no_tratamiento",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-HHSS",
+      "indicacion": "deficit_observable_en_video_valorado_por_terapeuta",
+      "medida": {"id": ["habilidad_observada"]},
+      "salida": ["habilidad_en_situaciones_reales"],
+      "cuenta_en_max": true,
+      "procedimiento": "modelado_ensayo_feedback",
+      "primera_revision": "3_sesiones",
+      "evidencia": "extrapolacion",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-DEP",
+      "indicacion": "PHQ9_>=10_no_baja_o_anhedonia",
+      "medida": {"id": ["PHQ-9", "actividades"]},
+      "salida": ["PHQ9_<10", "cambio_protocolo"],
+      "cuenta_en_max": true,
+      "procedimiento": "activacion_conductual_modulo_compartido",
+      "primera_revision": "4_sesiones",
+      "evidencia": "extrapolacion",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-SUST",
+      "indicacion": "consumo_antes_o_durante_situaciones_sociales",
+      "medida": {"id": ["dias", "cantidad"]},
+      "salida": ["experimentos_sin_sustancia"],
+      "cuenta_en_max": true,
+      "procedimiento": "conducta_de_seguridad_experimentos_sin_sustancia",
+      "primera_revision": "4_semanas",
+      "evidencia": "extrapolacion",
+      "si_dependencia": "intervencion_breve_o_derivacion_mantener_TAS_si_viable_sin_abstinencia_brusca",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-LAB",
+      "indicacion": "baja_o_rendimiento_muy_deteriorado",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "fase_4_burnout",
+      "condicion": "confirmar_alta_o_habilitacion_antes_de_escalones",
+      "evidencia": "extrapolacion",
+      "responsable": "clinico"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": [],
+    "nota": "activos_no_simultaneos_alternar",
+    "minutos_por_tramo": [15, 20]
+  },
+  "instrumentos": {
+    "principal": {
+      "id": "SPIN",
+      "ambito": "fuera_de_Trazo",
+      "uso": "papel_solo_con_permiso_Davidson",
+      "frecuencia": ["C0", "C1", "C2", "seguimientos"],
+      "no_autorizado": "registrar_no_disponible"
+    },
+    "principal_alternativo": {
+      "id": "LSAS-SR",
+      "ambito": "fuera_de_Trazo",
+      "uso": "papel_solo_con_permiso_Liebowitz",
+      "validacion_espanola": "Bobes_1999_entrevista_CCI_0.82_0.89;Caballo_2019_LSAS-SR_164_espanoles"
+    },
+    "proceso": {
+      "id": "A-SOC-SEM",
+      "tipo": "registro_propio_no_validado",
+      "frecuencia": "semanal",
+      "total": false
+    },
+    "depresion": {
+      "id": "PHQ-9",
+      "ambito": "global",
+      "frecuencia": "cada_2_sesiones_o_cada_sesion_si_depresion"
+    },
+    "funcion": {"id": "WSAS", "estado": "permiso_pendiente"},
+    "mecanismo_opcional": {"id": ["SPWSS", "SBQ", "SCQ"], "estado": "condiciones_pendientes_papel"},
+    "reglas": {
+      "total_solo_completo": true,
+      "faltante_no_es_cero": true,
+      "no_empalmar_SPIN_LSAS": true,
+      "registrar": ["instrumento", "version", "idioma", "modalidad", "completitud"]
+    }
+  },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "instrumentos": [
+        "estado_diagnostico",
+        "SPIN_o_LSAS-SR_si_permiso",
+        "PHQ-9",
+        "objetivos_funcionales",
+        "situaciones_evitadas",
+        "A-SOC-SEM"
+      ]
+    },
+    {"id": "semanal", "instrumentos": ["A-SOC-SEM", "PHQ-9_cada_2_o_cada_sesion_si_depresion"]},
+    {"id": "C1", "semanas": [4, 6], "revisa": ["cuatro_dimensiones", "dosis_recibida"]},
+    {
+      "id": "C2",
+      "cuando": "hacia_14_sesiones",
+      "instrumentos": [
+        "SPIN_o_LSAS-SR_autorizado_o_no_disponible",
+        "PHQ-9",
+        "A-SOC-SEM",
+        "objetivos_funcionales",
+        "situaciones_evitadas"
+      ]
+    },
+    {"id": "C3", "cuando": "modulo"},
+    {
+      "id": "C4_C7",
+      "meses": [1, 3, 6, 12],
+      "instrumentos": [
+        "SPIN_o_LSAS-SR_autorizado_o_no_disponible",
+        "PHQ-9",
+        "A-SOC-SEM",
+        "objetivos_funcionales"
+      ]
+    }
+  ],
+  "criterios": {
+    "tipo": "convenciones_locales_no_RCI_espanol",
+    "SPIN_cambio_descriptivo": 10,
+    "SPIN_salida_umbral": "de_>=19_a_<19",
+    "SPIN_senal_empeoramiento": 10,
+    "LSAS_remision": "umbral_externo_<=30_SOPHO-NET_entrevistador_extrapolado_a_LSAS-SR",
+    "LSAS_respuesta": "reduccion_>=31_pct",
+    "RCI_propio": "no_calculado_DE_pendiente",
+    "respuesta": "cambio_descriptivo_y_mejora_funcional",
+    "resultado_mixto": true,
+    "sin_instrumento": "descripcion_sin_etiquetas",
+    "remision_diagnostica": {"metodo": "entrevista", "solo_si_completo_al_inicio": true},
+    "NHS_version": "v8_2026_mantiene_19_y_10"
+  },
+  "alertas": [
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": "valoracion_misma_sesion",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "C1_estancamiento_empeoramiento_o_preferencia",
+      "accion": "revisar_dosis_fidelidad_y_ofrecer_ACT_o_coordinacion_con_motivo",
+      "progreso_parcial": "mantener_o_ajustar",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {"si": "tres_sesiones_sin_nucleo", "accion": "revisar_plan"}
+  ],
+  "reentrada": {
+    "si": ["vuelve_a_evitar_dos_semanas", "SPIN_>=19_tras_salir"],
+    "accion": "sesion_refuerzo",
+    "naturaleza": "convencion_de_apoyo_no_obligacion"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad",
+      "dosis",
+      "fidelidad_video_conductas_sutiles_atencion",
+      "diseno_experimentos",
+      "depresion_consumo_personalidad_autismo",
+      "cambio_ACT",
+      "farmaco"
     ]
-   },
-   "primera_revision": "3_sesiones",
-   "salida": [
-    "mira_video_y_repasa_menos"
-   ],
-   "evidencia": "ECA_pequenos_frente_no_tratamiento",
-   "responsable": "clinico"
   },
-  {
-   "id": "M-HHSS",
-   "indicacion": "deficit_observable_en_video_valorado_por_terapeuta",
-   "procedimiento": "modelado_ensayo_feedback",
-   "medida": {
-    "id": [
-     "habilidad_observada"
+  "derivaciones": [
+    {"id": "medico_familia_o_psiquiatria", "si": ["preferencia_farmaco", "respuesta_parcial"]},
+    {
+      "id": "prescriptor",
+      "si": ["benzodiacepinas_o_betabloqueantes_en_uso", "inicio_ISRS_menor_30"]
+    },
+    {
+      "id": "salud_mental_o_adicciones",
+      "si": ["depresion_grave", "ideacion_con_plan", "dependencia"]
+    },
+    {"id": "evaluacion_especializada", "si": ["sospecha_autismo", "sospecha_TDAH"]}
+  ],
+  "fuera_del_protocolo": [
+    "mindfulness_como_tratamiento",
+    "ABM",
+    "psicodinamica",
+    "DBT",
+    "TFP",
+    "polivagal_somatico_como_tratamiento",
+    "IFS_como_tratamiento",
+    "TCC_grupo",
+    "tranquilizar_reafirmar",
+    "benzodiacepinas_betabloqueantes_por_si_acaso"
+  ],
+  "grafico_paciente": ["A-SOC-SEM.credibilidad_temor"],
+  "lenguaje_formulacion": {
+    "id": "partes_IFS",
+    "horas_propias": 0,
+    "veto_sobre_nucleo_o_plan_seguridad": false,
+    "permiso_a_partes": false,
+    "busqueda_dirigida_recuerdos": false
+  },
+  "nucleo_protegido": {
+    "registrar": [
+      "dosis_real_minutos",
+      "experimentos_fuera_consulta",
+      "modulo_activo_vs_aplicado"
+    ],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "especificador": ["solo_actuacion"],
+  "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
+  "precedencia": {
+    "sobre": "catalogo_instrumentos",
+    "campos": ["principal", "modalidad", "cadencia", "criterios", "alertas"],
+    "no_importar": [
+      "alerta_inmediata_item9_catalogo",
+      "criterios_genericos_cambio_fiable_catalogo"
     ]
-   },
-   "primera_revision": "3_sesiones",
-   "salida": [
-    "habilidad_en_situaciones_reales"
-   ],
-   "evidencia": "extrapolacion",
-   "responsable": "clinico"
   },
-  {
-   "id": "M-DEP",
-   "indicacion": "PHQ9_>=10_no_baja_o_anhedonia",
-   "procedimiento": "activacion_conductual_modulo_compartido",
-   "medida": {
-    "id": [
-     "PHQ-9",
-     "actividades"
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "ofrecer": ["sesion_final_opcional", "informe_con_plan_seguridad_y_como_volver"]
+  },
+  "nucleo": {
+    "por_defecto": "CT-SAD_Clark_Wells_individual",
+    "motivo": "primera_linea_mejor_respaldada_y_TCC_dominada",
+    "alternativas": [
+      {
+        "id": "ACT_ansiedad_social",
+        "si": [
+          "preferencia_informada_o_rechazo_CT-SAD",
+          "encaje_formulacion",
+          "sin_respuesta_con_dosis_y_fidelidad"
+        ],
+        "respaldo": "un_ECA_100_aleatorizados_87_analizados_TCC_Hope_Heimberg_sin_equivalencia",
+        "depresion_moderador": false,
+        "evitacion_alta": "moderador_exploratorio_a_favor_TCC_no_algoritmo"
+      }
+    ],
+    "formato": ["presencial", "video_guia_clinica_no_ensayo"],
+    "reescritura_imagenes": "dentro_del_nucleo"
+  },
+  "gravedad": {
+    "instrumento": "SPIN_o_LSAS-SR_papel_con_permiso",
+    "diagnostico_por_escala": false,
+    "sin_permiso": "describir_por_entrevista_y_registro_semanal"
+  },
+  "dosis": {
+    "tipo": "horizonte_organizativo",
+    "referencia_NICE": "hasta_14_sesiones_90_min_en_4_meses",
+    "si_sesiones_50_60": "adaptacion_no_validada_registrar_minutos_contenido_aprendizaje",
+    "refuerzos": "hasta_3_en_3_meses",
+    "minimo_obligatorio": false,
+    "sesiones_ampliadas": "cuando_cumplen_funcion_no_por_principio"
+  },
+  "farmaco": {
+    "NICE": "ISRS_escitalopram_o_sertralina_si_rechaza_TCC",
+    "respuesta_parcial_10_12_semanas": "anadir_TCC_individual",
+    "combinacion": "sin_ventaja_demostrada",
+    "benzodiacepinas_betabloqueantes_por_si_acaso": "conducta_de_seguridad_coordinar_con_prescriptor",
+    "menores_30": "pedir_contacto_semana_1_y_vigilancia_semanal_mes_1",
+    "decide": "prescriptor_y_paciente"
+  },
+  "regla_inicio_modulos": {
+    "tras_sesiones_nucleo": 4,
+    "excepciones": [
+      "puerta_seguridad",
+      "barrera_funcional_temprana_con_objetivo_dosis_y_revision"
     ]
-   },
-   "primera_revision": "4_sesiones",
-   "salida": [
-    "PHQ9_<10",
-    "cambio_protocolo"
-   ],
-   "evidencia": "extrapolacion",
-   "responsable": "clinico"
   },
-  {
-   "id": "M-SUST",
-   "indicacion": "consumo_antes_o_durante_situaciones_sociales",
-   "procedimiento": "conducta_de_seguridad_experimentos_sin_sustancia",
-   "medida": {
-    "id": [
-     "dias",
-     "cantidad"
-    ]
-   },
-   "primera_revision": "4_semanas",
-   "salida": [
-    "experimentos_sin_sustancia"
-   ],
-   "evidencia": "extrapolacion",
-   "si_dependencia": "intervencion_breve_o_derivacion_mantener_TAS_si_viable_sin_abstinencia_brusca",
-   "responsable": "clinico"
+  "video_feedback": {
+    "consentimiento": "explicito_y_aparte",
+    "dispositivo": "consulta_sin_nube",
+    "borrado": "al_terminar_la_sesion_salvo_peticion_escrita_con_fecha",
+    "terceros": "consentimiento_propio",
+    "alternativa_sin_video": "valoracion_colaboradores_y_predicciones"
   },
-  {
-   "id": "M-LAB",
-   "indicacion": "baja_o_rendimiento_muy_deteriorado",
-   "procedimiento": "fase_4_burnout",
-   "condicion": "confirmar_alta_o_habilitacion_antes_de_escalones",
-   "evidencia": "extrapolacion",
-   "responsable": "clinico"
-  }
- ],
- "video_feedback": {
-  "consentimiento": "explicito_y_aparte",
-  "dispositivo": "consulta_sin_nube",
-  "borrado": "al_terminar_la_sesion_salvo_peticion_escrita_con_fecha",
-  "terceros": "consentimiento_propio",
-  "alternativa_sin_video": "valoracion_colaboradores_y_predicciones"
- },
- "experimentos_con_terceros": {
-  "engano": false,
-  "riesgo_reputacion_empleo": false,
-  "colaboradores_aceptan": true
- },
- "lenguaje_formulacion": {
-  "id": "partes_IFS",
-  "horas_propias": 0,
-  "veto_sobre_nucleo_o_plan_seguridad": false,
-  "permiso_a_partes": false,
-  "busqueda_dirigida_recuerdos": false
- },
- "progreso": {
-  "dimensiones": [
-   "aprendizaje",
-   "conducta",
-   "sintomas",
-   "funcionalidad"
-  ],
-  "aprendizaje_mide": [
-   "credibilidad_prediccion_0_100"
-  ],
-  "conducta_mide": [
-   "conductas_seguridad_semana",
-   "situaciones_evitadas"
-  ],
-  "sintomas_mide": [
-   "SPIN_o_LSAS-SR",
-   "A-SOC-SEM",
-   "PHQ-9"
-  ],
-  "funcionalidad_mide": [
-   "objetivos_funcionales",
-   "WSAS_si_permiso"
-  ]
- },
- "criterios": {
-  "tipo": "convenciones_locales_no_RCI_espanol",
-  "SPIN_cambio_descriptivo": 10,
-  "SPIN_salida_umbral": "de_>=19_a_<19",
-  "SPIN_senal_empeoramiento": 10,
-  "LSAS_remision": "umbral_externo_<=30_SOPHO-NET_entrevistador_extrapolado_a_LSAS-SR",
-  "LSAS_respuesta": "reduccion_>=31_pct",
-  "RCI_propio": "no_calculado_DE_pendiente",
-  "respuesta": "cambio_descriptivo_y_mejora_funcional",
-  "resultado_mixto": true,
-  "sin_instrumento": "descripcion_sin_etiquetas",
-  "remision_diagnostica": {
-   "metodo": "entrevista",
-   "solo_si_completo_al_inicio": true
+  "experimentos_con_terceros": {
+    "engano": false,
+    "riesgo_reputacion_empleo": false,
+    "colaboradores_aceptan": true
   },
-  "NHS_version": "v8_2026_mantiene_19_y_10"
- },
- "revision_sin_cambio": {
-  "orden": [
-   "seguridad",
-   "dosis",
-   "fidelidad_video_conductas_sutiles_atencion",
-   "diseno_experimentos",
-   "depresion_consumo_personalidad_autismo",
-   "cambio_ACT",
-   "farmaco"
-  ]
- },
- "reentrada": {
-  "si": [
-   "vuelve_a_evitar_dos_semanas",
-   "SPIN_>=19_tras_salir"
-  ],
-  "accion": "sesion_refuerzo",
-  "naturaleza": "convencion_de_apoyo_no_obligacion"
- },
- "checkpoints": [
-  {
-   "id": "C0",
-   "instrumentos": [
-    "estado_diagnostico",
-    "SPIN_o_LSAS-SR_si_permiso",
-    "PHQ-9",
-    "objetivos_funcionales",
-    "situaciones_evitadas",
-    "A-SOC-SEM"
-   ]
+  "progreso": {
+    "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
+    "aprendizaje_mide": ["credibilidad_prediccion_0_100"],
+    "conducta_mide": ["conductas_seguridad_semana", "situaciones_evitadas"],
+    "sintomas_mide": ["SPIN_o_LSAS-SR", "A-SOC-SEM", "PHQ-9"],
+    "funcionalidad_mide": ["objetivos_funcionales", "WSAS_si_permiso"]
   },
-  {
-   "id": "semanal",
-   "instrumentos": [
-    "A-SOC-SEM",
-    "PHQ-9_cada_2_o_cada_sesion_si_depresion"
-   ]
-  },
-  {
-   "id": "C1",
-   "semanas": [
-    4,
-    6
-   ],
-   "revisa": [
-    "cuatro_dimensiones",
-    "dosis_recibida"
-   ]
-  },
-  {
-   "id": "C2",
-   "cuando": "hacia_14_sesiones",
-   "instrumentos": [
-    "SPIN_o_LSAS-SR_autorizado_o_no_disponible",
-    "PHQ-9",
-    "A-SOC-SEM",
-    "objetivos_funcionales",
-    "situaciones_evitadas"
-   ]
-  },
-  {
-   "id": "C3",
-   "cuando": "modulo"
-  },
-  {
-   "id": "C4_C7",
-   "meses": [
-    1,
-    3,
-    6,
-    12
-   ],
-   "instrumentos": [
-    "SPIN_o_LSAS-SR_autorizado_o_no_disponible",
-    "PHQ-9",
-    "A-SOC-SEM",
-    "objetivos_funcionales"
-   ]
-  }
- ],
- "grafico_paciente": [
-  "A-SOC-SEM.credibilidad_temor"
- ],
- "publicacion_paciente": "tras_revision_clinico",
- "alertas": [
-  {
-   "si": "PHQ-9.item9 > 0",
-   "accion": "valoracion_misma_sesion",
-   "circuito": "comun_TLP_v3.1",
-   "estado": "desactivada_hasta_simulaciones"
-  },
-  {
-   "si": "C1_estancamiento_empeoramiento_o_preferencia",
-   "accion": "revisar_dosis_fidelidad_y_ofrecer_ACT_o_coordinacion_con_motivo",
-   "progreso_parcial": "mantener_o_ajustar",
-   "estado": "desactivada_hasta_simulaciones"
-  },
-  {
-   "si": "tres_sesiones_sin_nucleo",
-   "accion": "revisar_plan"
-  }
- ],
- "portal_no_vigilado_visible": true,
- "derivaciones": [
-  {
-   "id": "medico_familia_o_psiquiatria",
-   "si": [
-    "preferencia_farmaco",
-    "respuesta_parcial"
-   ]
-  },
-  {
-   "id": "prescriptor",
-   "si": [
-    "benzodiacepinas_o_betabloqueantes_en_uso",
-    "inicio_ISRS_menor_30"
-   ]
-  },
-  {
-   "id": "salud_mental_o_adicciones",
-   "si": [
-    "depresion_grave",
-    "ideacion_con_plan",
-    "dependencia"
-   ]
-  },
-  {
-   "id": "evaluacion_especializada",
-   "si": [
-    "sospecha_autismo",
-    "sospecha_TDAH"
-   ]
-  }
- ],
- "fuera_del_protocolo": [
-  "mindfulness_como_tratamiento",
-  "ABM",
-  "psicodinamica",
-  "DBT",
-  "TFP",
-  "polivagal_somatico_como_tratamiento",
-  "IFS_como_tratamiento",
-  "TCC_grupo",
-  "tranquilizar_reafirmar",
-  "benzodiacepinas_betabloqueantes_por_si_acaso"
- ],
- "experimentos_repeticion": "consolidar_generalizar_o_nueva_prediccion_con_finalidad",
- "repaso_posterior": "desengancharse_revisar_datos_breve_no_prohibir"
+  "publicacion_paciente": "tras_revision_clinico",
+  "portal_no_vigilado_visible": true,
+  "experimentos_repeticion": "consolidar_generalizar_o_nueva_prediccion_con_finalidad",
+  "repaso_posterior": "desengancharse_revisar_datos_breve_no_prohibir"
 }

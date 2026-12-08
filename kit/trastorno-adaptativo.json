@@ -1,802 +1,586 @@
 {
- "trastorno": "trastorno_adaptativo",
- "version": "1.1",
- "nombre": "Trastorno adaptativo",
- "codigo": [
-  "6B43 (CIE-11)",
-  "F43.2x (CIE-10-ES, el que usa el INSS)"
- ],
- "investigacion": "investigacion_avanzada_2026-12-03; v1.1_aplica_H01-H06_auditoria_29",
- "poblacion": {
-  "edad": "adultos",
-  "ambito": "ambulatorio_privado",
-  "terapeutas": 1
- },
- "evidencia_global": "escasa; O'Donnell_2018_busqueda_hasta_2016_calidad_baja_o_muy_baja_en_esa_revision_no_valoracion_actualizada; decirlo_al_paciente",
- "asignacion": {
-  "decide": "clinico",
-  "por": "encaje_clinico",
-  "requiere_diagnostico_completo": false,
-  "estado_diagnostico": [
-   "completo",
-   "subumbral",
-   "reaccion_esperable",
-   "pendiente_de_aclarar",
-   "peligro_actual"
-  ],
-  "registrar": [
-   "estado_diagnostico",
-   "sistema",
-   "estresor",
-   "fecha_estresor",
-   "estresor_activo",
-   "motivo_encaje"
-  ],
-  "codigo_para_informes_y_bajas": "F43.2x_CIE-10-ES",
-  "modelo_para_formular_y_medir": "CIE-11_preocupacion_y_fracaso_de_adaptacion",
-  "plazos": {
-   "inicio": "1_mes_CIE-11_o_3_meses_DSM-5-TR",
-   "resolucion": "unos_6_meses_tras_cesar_el_estresor",
-   "son_puerta_de_exclusion": false
+  "esquema": "kit-2",
+  "trastorno": "trastorno-adaptativo",
+  "version": "1.1",
+  "nombre": "Trastorno adaptativo",
+  "codigo": ["6B43 (CIE-11)", "F43.2x (CIE-10-ES, el que usa el INSS)"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "estado_diagnostico": [
+      "completo",
+      "subumbral",
+      "reaccion_esperable",
+      "pendiente_de_aclarar",
+      "peligro_actual"
+    ],
+    "registrar": [
+      "estado_diagnostico",
+      "sistema",
+      "estresor",
+      "fecha_estresor",
+      "estresor_activo",
+      "motivo_encaje"
+    ],
+    "codigo_para_informes_y_bajas": "F43.2x_CIE-10-ES",
+    "modelo_para_formular_y_medir": "CIE-11_preocupacion_y_fracaso_de_adaptacion",
+    "plazos": {
+      "inicio": "1_mes_CIE-11_o_3_meses_DSM-5-TR",
+      "resolucion": "unos_6_meses_tras_cesar_el_estresor",
+      "son_puerta_de_exclusion": false
+    },
+    "reaccion_esperable": {
+      "criterio": "malestar_proporcionado_sin_deterioro_relevante_por_valoracion_clinica_no_por_corte_de_escala",
+      "hacer": ["1_2_sesiones_informacion_y_organizacion", "nueva_valoracion_2_4_semanas"],
+      "es": "vigilancia_activa_no_negativa_a_atender"
+    },
+    "peligro_actual": {
+      "ejemplos": ["violencia_de_pareja", "acoso_con_amenaza", "desproteccion"],
+      "primero": "proteccion_y_recursos",
+      "no_trabajar": ["adaptacion", "aceptacion_del_peligro"]
+    },
+    "cambio_de_protocolo": {
+      "depresion_mayor": "protocolo_depresion",
+      "TAG": "protocolo_TAG",
+      "TEPT": "protocolo_TEPT",
+      "duelo_prolongado": "protocolo_duelo",
+      "personalidad_dominante": "su_protocolo",
+      "sintomas_6_meses_tras_cesar_estresor": "revisar_diagnostico",
+      "agotamiento_laboral": {
+        "por_duracion_sola": false,
+        "evaluar": [
+          "perfil_ocupacional_agotamiento_distancia_cinismo_menor_eficacia",
+          "diagnostico_diferencial"
+        ],
+        "elegir_ruta_por": ["problema_predominante", "preferencias", "necesidades"],
+        "conservar_tareas_utiles": true
+      }
+    },
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "subumbral_no_convierte_criterios_en_cumplidos": true,
+    "separar": ["sistema_diagnostico", "codigo", "acceso_a_la_atencion"]
   },
-  "reaccion_esperable": {
-   "criterio": "malestar_proporcionado_sin_deterioro_relevante_por_valoracion_clinica_no_por_corte_de_escala",
-   "hacer": [
-    "1_2_sesiones_informacion_y_organizacion",
-    "nueva_valoracion_2_4_semanas"
-   ],
-   "es": "vigilancia_activa_no_negativa_a_atender"
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
   },
-  "peligro_actual": {
-   "ejemplos": [
-    "violencia_de_pareja",
-    "acoso_con_amenaza",
-    "desproteccion"
-   ],
-   "primero": "proteccion_y_recursos",
-   "no_trabajar": [
-    "adaptacion",
-    "aceptacion_del_peligro"
-   ]
-  },
-  "cambio_de_protocolo": {
-   "depresion_mayor": "protocolo_depresion",
-   "TAG": "protocolo_TAG",
-   "TEPT": "protocolo_TEPT",
-   "duelo_prolongado": "protocolo_duelo",
-   "personalidad_dominante": "su_protocolo",
-   "sintomas_6_meses_tras_cesar_estresor": "revisar_diagnostico",
-   "agotamiento_laboral": {
-    "por_duracion_sola": false,
+  "seguridad": {
     "evaluar": [
-     "perfil_ocupacional_agotamiento_distancia_cinismo_menor_eficacia",
-     "diagnostico_diferencial"
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios",
+      "consumo"
     ],
-    "elegir_ruta_por": [
-     "problema_predominante",
-     "preferencias",
-     "necesidades"
+    "estratificacion_por_escalas": false,
+    "formulacion_riesgo_cada_valoracion": true,
+    "no_es_diagnostico_menor": {
+      "Gradus_2010_2015": "tasa_suicidio_ajustada_x12_registro_danes_diagnosticos_psiquiatricos",
+      "Portzky_2005": "19_suicidios_adolescentes_4_con_TA_proceso_medio_3_meses",
+      "no_es_riesgo_individual_ni_dato_espanol_ni_de_consulta_privada": true
+    },
+    "cuando_preguntar": [
+      "primera_sesion",
+      "cada_sesion_mientras_este_presente",
+      "empeoramiento_del_estresor"
     ],
-    "conservar_tareas_utiles": true
-   }
+    "item9_PHQ9": {"mayor_que_0": "valoracion_misma_sesion", "cero_no_descarta": true},
+    "tras_autolesion": {
+      "evaluacion_psicosocial": "sin_demora",
+      "siguiente_atencion_horas": 48,
+      "nota": "decision_propia_mas_amplia_que_NICE"
+    },
+    "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+    "consumo": "preguntar_inicio_y_revision_coordinar_o_derivar",
+    "enfermedad_medica": "coordinar_con_medico_responsable",
+    "baja_laboral": {
+      "gestiona": "facultativo_o_entidad_competente_segun_contingencia_y_fase_SPS_mutua_o_empresa_colaboradora_RD_625_2014",
+      "psicologo_decide_baja_o_alta": false,
+      "psicologo_autoriza_trabajar_durante_IT": false,
+      "preparacion_terapeutica_no_es_actividad_laboral": true,
+      "hablar_con_un_medico_no_equivale_a_autorizacion_para_trabajar": true
+    },
+    "telefonos": ["112", "024", "016"],
+    "telefonos_uso": {
+      "112": "emergencias",
+      "024": "conducta_suicida_no_sustituye_atencion_sanitaria",
+      "016": "violencia_contra_las_mujeres_no_todo_conflicto_o_acoso_laboral"
+    },
+    "seguridad_y_proteccion_fuera_del_limite_de_modulos": true
   },
-  "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "subumbral_no_convierte_criterios_en_cumplidos": true,
-  "separar": [
-   "sistema_diagnostico",
-   "codigo",
-   "acceso_a_la_atencion"
-  ]
- },
- "precedencia": {
-  "sobre": "catalogo_instrumentos",
-  "campos": [
-   "principal",
-   "modalidad",
-   "cadencia",
-   "criterios",
-   "alertas"
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida", "accion": "puerta_seguridad"},
+    {"prioridad": 1, "sintoma": "peligro_actual", "accion": "proteccion_y_recursos_antes_que_nucleo"},
+    {"prioridad": 2, "sintoma": "otro_trastorno_explica_mejor", "accion": "cambio_de_protocolo"},
+    {"prioridad": 3, "sintoma": "consumo", "accion": "coordinacion_M-MED"},
+    {"prioridad": 4, "sintoma": "baja_o_riesgo_de_baja", "accion": "M-LAB_y_medico"},
+    {
+      "prioridad": 5,
+      "sintoma": "preocupacion_rumiacion_por_estresor",
+      "accion": "nucleo_M-RUM_si_persiste"
+    },
+    {"prioridad": 6, "sintoma": "retirada_actividades", "accion": "nucleo_activacion"},
+    {"prioridad": 7, "sintoma": "insomnio", "accion": "M-SUENO"},
+    {"prioridad": 8, "sintoma": "evitacion_recordatorios_gestiones", "accion": "nucleo_M-EXP"},
+    {"prioridad": 9, "sintoma": "estresor_no_modificable", "accion": "M-ACT"},
+    {"prioridad": 10, "sintoma": "autocritica_verguenza", "accion": "M-AUTOC"},
+    {"prioridad": 11, "sintoma": "impulsividad_riesgo_autolesion", "accion": "M-DBT_seguridad"},
+    {
+      "prioridad": 12,
+      "sintoma": "recuerdo_concreto_con_intrusiones",
+      "accion": "M-EMDR_tres_criterios_TEPT_si_cumple"
+    }
   ],
-  "no_importar": [
-   "alerta_inmediata_item9_catalogo",
-   "criterios_genericos_cambio_fiable_catalogo"
-  ]
- },
- "decisiones": {
-  "modo": "propuesta_pendiente_aprobacion_clinica",
-  "registrar": [
-   "motivo",
-   "aprobado_por",
-   "fecha_revision"
+  "fases": [
+    {
+      "n": 1,
+      "nombre": "crisis_entender_y_estructura",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "insercion": ["M-MED", "M-LAB", "M-SUENO", "M-DBT"],
+      "progresion": "nombra_el_problema_y_acepta_trabajar_en_soluciones",
+      "incluye": "primer_paso_si_procede"
+    },
+    {
+      "n": 2,
+      "nombre": "solucion_ordenar_y_elegir",
+      "sesiones_estimadas": [2, 4],
+      "minimos_salida": null,
+      "insercion": ["M-ACT", "M-RUM", "M-AUTOC"],
+      "progresion": "al_menos_un_plan_de_accion_concreto"
+    },
+    {
+      "n": "C1",
+      "nombre": "revision",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "sesion": 6,
+      "nota": "revisa_lo_practicado_no_inaugura_la_accion"
+    },
+    {
+      "n": 3,
+      "nombre": "aplicacion_hacer_y_volver_a_roles",
+      "sesiones_estimadas": [2, 5],
+      "minimos_salida": null,
+      "insercion": ["M-EXP", "M-LAB", "M-EMDR"],
+      "progresion": "planes_en_marcha_y_roles_recuperados_o_encaminados"
+    },
+    {
+      "n": "cierre",
+      "nombre": null,
+      "sesiones_estimadas": [1, 1],
+      "minimos_salida": null,
+      "progresion": "plan_escrito"
+    },
+    {
+      "n": "seguimiento",
+      "nombre": null,
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "meses": [1, 3]
+    }
   ],
-  "excepcion_seguridad": true
- },
- "derecho_a_parar": {
-  "en_cualquier_momento": true,
-  "sesion_cierre_obligatoria": false,
-  "ofrecer": [
-   "sesion_final_opcional",
-   "informe_con_plan_seguridad_y_como_volver"
-  ]
- },
- "seguridad": {
-  "estratificacion_por_escalas": false,
-  "formulacion_riesgo_cada_valoracion": true,
-  "no_es_diagnostico_menor": {
-   "Gradus_2010_2015": "tasa_suicidio_ajustada_x12_registro_danes_diagnosticos_psiquiatricos",
-   "Portzky_2005": "19_suicidios_adolescentes_4_con_TA_proceso_medio_3_meses",
-   "no_es_riesgo_individual_ni_dato_espanol_ni_de_consulta_privada": true
-  },
-  "preguntar_directo": [
-   "ideacion",
-   "intencion",
-   "planes",
-   "intentos",
-   "autolesion",
-   "acceso_medios",
-   "consumo"
+  "complementos": [
+    {
+      "id": "M-LAB",
+      "indicacion": "baja_riesgo_de_baja_o_evitacion_del_trabajo",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "mapa_laboral; contacto_con_consentimiento_con_quien_gestione_la_baja_y_prevencion_si_procede; preparacion_gradual_en_terapia_no_actividad_laboral; informe_si_lo_pide",
+      "autoriza_trabajar_durante_IT": false,
+      "evidencia": "van_der_Klink_2003_Cochrane_2012_guias_holandesas_extrapolacion_a_Espana"
+    },
+    {
+      "id": "M-ACT",
+      "indicacion": "estresor_no_modificable_o_lucha_central",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "no_si": "peligro_actual",
+      "compartido": true,
+      "evidencia": "sin_ensayos_localizados_en_TA_extrapolacion"
+    },
+    {
+      "id": "M-RUM",
+      "indicacion": "preocupacion_no_baja_pese_a_planes",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "compartido": true,
+      "evidencia": "extrapolacion"
+    },
+    {
+      "id": "M-SUENO",
+      "indicacion": "insomnio_que_impide_funcionar_o_persiste",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "compartido": true,
+      "evidencia": "extrapolacion"
+    },
+    {
+      "id": "M-AUTOC",
+      "indicacion": "autocritica_o_verguenza_bloquean_accion",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "compartido": true,
+      "evidencia": "extrapolacion"
+    },
+    {
+      "id": "M-EXP",
+      "indicacion": "evita_gestiones_lugares_personas_recordatorios",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "pasos_graduados_como_experimentos",
+      "evidencia": "componente_TCC_sin_ensayo_que_lo_aisle"
+    },
+    {
+      "id": "M-DBT",
+      "indicacion": "impulsividad_riesgo_autolesion",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "compartido": true,
+      "evidencia": "extrapolacion",
+      "alcance": "apoyo_de_habilidades_no_tratamiento_completo_de_la_autolesion"
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": {
+        "las_tres": [
+          "recuerdo_concreto_con_intrusiones_y_perturbacion_alta",
+          "trabajo_del_nucleo_sobre_ese_recuerdo_no_ha_bastado",
+          "estresor_ya_no_activo"
+        ]
+      },
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "si_cumple_TEPT": "protocolo_TEPT",
+      "sesiones": "1_3_horizonte_local",
+      "evidencia": "sin_ensayos_localizados_en_TA_diagnosticado; Cvetek_2008_n90_estudiantes_sin_trastorno; serie_9_casos; criterios_locales_prudentes_no_contraindicacion_demostrada"
+    },
+    {
+      "id": "M-MED",
+      "indicacion": [
+        "ideacion_con_plan",
+        "depresion_grave",
+        "insomnio_grave",
+        "consumo",
+        "enfermedad_medica",
+        "baja",
+        "sin_respuesta"
+      ],
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "coordinar_con_consentimiento"
+    }
   ],
-  "cuando_preguntar": [
-   "primera_sesion",
-   "cada_sesion_mientras_este_presente",
-   "empeoramiento_del_estresor"
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": [],
+    "nota": "activos_no_simultaneos_alternar"
+  },
+  "instrumentos": {
+    "principal": {
+      "id": ["lista_de_problemas", "objetivos", "pasos_de_la_semana", "actividades_de_rol"],
+      "tipo": "propio",
+      "ambito": "privado_Trazo"
+    },
+    "sintomas_generales": {
+      "id": ["PHQ-9", "gad-7"],
+      "especificos_del_trastorno": false,
+      "frecuencia": ["C0", "cada_2_sesiones", "C2", "seguimientos"],
+      "validacion_espanola": "cribado_depresion_Munoz-Navarro_2017_y_TAG_Garcia-Campayo_2010_no_validan_respuesta_ni_remision_en_TA"
+    },
+    "sintomas_especificos": {
+      "id": "adnm-20",
+      "items": 20,
+      "rango": [20, 80],
+      "ventana": "original_ultima_semana; formulario_espanol_no_lo_explicita_aclarar_con_autores",
+      "validacion_espanola": "Quero_2024_n203_general_mas_grupo_alto_riesgo_n46_sin_entrevista_diagnostica_independiente",
+      "cortes": {
+        "espanol": 52.5,
+        "derivado_de": "agrupacion_por_PHQ_GAD_no_patron_diagnostico",
+        "Lorenz_2016_n80": 47.5,
+        "uso": "dato_no_diagnostico_ni_criterio_de_reaccion_esperable_ni_respuesta"
+      },
+      "licencia": "documento_original_sin_licencia; articulo_CC_BY-NC-ND_4.0_no_autoriza_uso_comercial_ni_materiales_de_terceros; permiso_autores_pendiente",
+      "ambito": "papel_tras_permiso_fuera_de_Trazo",
+      "frecuencia": ["C0", "C1", "C2"],
+      "test_retest_y_sensibilidad_al_cambio_Espana": false
+    },
+    "fuera": [
+      "IADQ_autores_piden_no_usar_en_clinica_sin_validar",
+      "PSS_condiciones_sin_verificar",
+      "WSAS_permiso_pendiente",
+      "DASS-21_sin_verificar"
+    ],
+    "entrevista_estructurada_espanol_verificada": false,
+    "reglas": {
+      "faltante_no_es_cero": true,
+      "no_empalmar": true,
+      "registrar": ["version", "idioma", "ventana", "denominador"],
+      "si_ADNM_no_habilitado": "entrevista_PHQ-9_GAD-7_y_medidas_propias_sin_paralizar",
+      "documentar": ["titular", "formulario_espanol", "permiso", "modalidad"]
+    },
+    "seguimiento_especifico_propio": {
+      "preguntas": [
+        "tiempo_que_ocupa_la_preocupacion_0_10",
+        "cuanto_impide_hacer_su_vida_0_10"
+      ],
+      "rol_concreto": "elegido_al_inicio",
+      "mismas_preguntas_y_ejemplo_en": ["C0", "C1", "C2", "seguimientos"],
+      "semanal": "solo_si_ayuda_a_decidir",
+      "se_suman": false,
+      "corte": null,
+      "indice_de_cambio": null,
+      "naturaleza": "seguimiento_asistencial_no_medida_validada",
+      "pieza": "A-ADA-SEM"
+    }
+  },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "instrumentos": [
+        "estado_diagnostico_y_sistema",
+        "estresor_fecha_activo",
+        "PHQ-9",
+        "gad-7",
+        "adnm-20_papel_si_habilitado",
+        "lista_de_problemas",
+        "funcionamiento_y_situacion_laboral",
+        "consumo",
+        "dos_preguntas_propias_y_rol"
+      ]
+    },
+    {"id": "cada_sesion", "instrumentos": ["pasos_de_la_semana", "actividades_de_rol"]},
+    {"id": "cada_2_sesiones", "instrumentos": ["PHQ-9", "gad-7"]},
+    {"id": "C1", "cuando": "sesion_6_aprox", "instrumentos": ["como_C0", "dosis_real"]},
+    {
+      "id": "C2",
+      "instrumentos": [
+        "estado_diagnostico_entrevista",
+        "PHQ-9",
+        "gad-7",
+        "adnm-20_si_habilitado",
+        "objetivos",
+        "funcionamiento",
+        "dos_preguntas_propias_y_rol"
+      ]
+    },
+    {"id": "C3", "cuando": "modulo"},
+    {
+      "id": "C4-C5",
+      "cuando": ["+1m", "+3m"],
+      "instrumentos": [
+        "entrevista_breve",
+        "PHQ-9",
+        "gad-7",
+        "estado_del_estresor",
+        "funcionamiento",
+        "dos_preguntas_propias_y_rol"
+      ]
+    }
   ],
-  "item9_PHQ9": {
-   "mayor_que_0": "valoracion_misma_sesion",
-   "cero_no_descarta": true
+  "criterios": {
+    "tipo": "convenciones_locales",
+    "respuesta": "mejoria_clara_valoracion_clinica_con_plan_ejecutado_y_roles_recuperados_o_encaminados",
+    "resultado_mixto": true,
+    "vigilar": "sintomas_bajan_sin_mejorar_funcionamiento",
+    "escala": "descriptiva_en_bruto_sin_RCI",
+    "bajo_corte_no_es_remision": true,
+    "deterioro": "atender_sin_esperar_umbral",
+    "remision_diagnostica": {
+      "metodo": "entrevista",
+      "mismo_sistema": true,
+      "solo_si_cumplia_al_inicio": true
+    }
   },
-  "tras_autolesion": {
-   "evaluacion_psicosocial": "sin_demora",
-   "siguiente_atencion_horas": 48,
-   "nota": "decision_propia_mas_amplia_que_NICE"
-  },
-  "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
-  "consumo": "preguntar_inicio_y_revision_coordinar_o_derivar",
-  "enfermedad_medica": "coordinar_con_medico_responsable",
-  "baja_laboral": {
-   "gestiona": "facultativo_o_entidad_competente_segun_contingencia_y_fase_SPS_mutua_o_empresa_colaboradora_RD_625_2014",
-   "psicologo_decide_baja_o_alta": false,
-   "psicologo_autoriza_trabajar_durante_IT": false,
-   "preparacion_terapeutica_no_es_actividad_laboral": true,
-   "hablar_con_un_medico_no_equivale_a_autorizacion_para_trabajar": true
-  },
-  "telefonos": [
-   "112",
-   "024",
-   "016"
+  "alertas": [
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": "valoracion_misma_sesion",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
   ],
-  "telefonos_uso": {
-   "112": "emergencias",
-   "024": "conducta_suicida_no_sustituye_atencion_sanitaria",
-   "016": "violencia_contra_las_mujeres_no_todo_conflicto_o_acoso_laboral"
+  "reentrada": {
+    "si": ["estresor_nuevo_con_deterioro", "preocupacion_y_deterioro_varias_semanas"],
+    "accion": "sesion_refuerzo",
+    "sintomas_6_meses_tras_cesar_estresor": "revisar_diagnostico",
+    "ideacion_activa": "puerta_seguridad_sin_esperar",
+    "naturaleza": "convencion_de_apoyo_no_obligacion"
   },
-  "seguridad_y_proteccion_fuera_del_limite_de_modulos": true
- },
- "nucleo": {
-  "por_defecto": "TCC_breve_centrada_en_el_estresor_tres_fases",
-  "nucleo_alternativo": null,
-  "componentes": [
-   {
-    "id": "estructura_y_manejo_del_estres",
-    "fase": 1,
-    "respaldo": "componente_guias_NVAB_y_programas_TCC"
-   },
-   {
-    "id": "resolucion_de_problemas_activadora",
-    "fase": 2,
-    "respaldo": "van_der_Klink_2003_n192_cluster_bajas_mas_cortas_recurrencia_no_significativa_al_considerar_conglomerados; Cochrane_Arends_2012_reincorporacion_parcial_-17_dias_IC_-26.48_-7.52_mismo_ensayo; completa_no_demostrada_-17.73_IC_-37.35_1.90; Brouwers_2006_n194_sin_efecto_en_AP_no_contrastado"
-   },
-   {
-    "id": "activacion_conductual",
-    "fase": "desde_1",
-    "respaldo": "componente_sin_ensayo_que_lo_aisle"
-   },
-   {
-    "id": "reestructuracion_ligera",
-    "fase": 3,
-    "respaldo": "componente_sin_ensayo_que_lo_aisle"
-   }
-  ],
-  "respaldo": {
-   "Cowansage_2025": "16_ECA_3027_entre_todas_las_intervenciones_no_de_este_paquete; TCC_e_iTCC_pueden_ser_eficaces; efectos_agrupados_sin_verificar",
-   "O'Donnell_2018": "29_estudios_busqueda_hasta_2016_calidad_baja_o_muy_baja",
-   "TAO_Rachyla_2021": "68_aleatorizados_34_34_lista_espera_26_de_34_completaron_ITT_modelos_mixtos_d_0.54_1.21_BAI_ns_seguimiento_sin_control_10_de_26_respondian_a_12m_no_disponible_en_consulta",
-   "alcance": "adaptacion_local_no_validacion_del_paquete_ni_de_la_dosis"
-  },
-  "guias_especificas_localizadas": "holandesas_medicina_del_trabajo; NICE_y_espanolas_no",
-  "modelo_de_trabajo_es_hipotesis": true,
-  "fases_se_solapan": true,
-  "primer_paso_desde_sesion_1": "pequeno_seguro_realizable_cuando_proceda_revisado_en_la_siguiente",
-  "no_exige_calma_ni_motivacion_para_actuar": true
- },
- "dosis": {
-  "tipo": "horizonte_extrapolado",
-  "sesiones": [
-   6,
-   12
-  ],
-  "incluye_cierre": true,
-  "fases_orientativas_no_cuotas": {
-   "crisis": [
-    1,
-    2
-   ],
-   "solucion": [
-    2,
-    4
-   ],
-   "aplicacion": [
-    2,
-    5
-   ],
-   "cierre": [
-    1,
-    1
-   ]
-  },
-  "revision_sesion": 6,
-  "revision_antes_si_empeora": true,
-  "progresion": "por_objetivos_con_fases_solapadas"
- },
- "farmaco": {
-  "decide": "prescriptor",
-  "indicacion_primera_linea_verificada": false,
-  "benzodiacepinas_hipnoticos": "OMS_2013_desaconseja_en_reacciones_agudas",
-  "etifoxina_antidepresivos": "ensayos_limitados_situacion_en_Espana_sin_verificar"
- },
- "instrumentos": {
-  "principal": {
-   "id": [
-    "lista_de_problemas",
-    "objetivos",
-    "pasos_de_la_semana",
-    "actividades_de_rol"
-   ],
-   "tipo": "propio",
-   "ambito": "privado_Trazo"
-  },
-  "sintomas_generales": {
-   "id": [
-    "PHQ-9",
-    "gad-7"
-   ],
-   "especificos_del_trastorno": false,
-   "frecuencia": [
-    "C0",
-    "cada_2_sesiones",
-    "C2",
-    "seguimientos"
-   ],
-   "validacion_espanola": "cribado_depresion_Munoz-Navarro_2017_y_TAG_Garcia-Campayo_2010_no_validan_respuesta_ni_remision_en_TA"
-  },
-  "sintomas_especificos": {
-   "id": "adnm-20",
-   "items": 20,
-   "rango": [
-    20,
-    80
-   ],
-   "ventana": "original_ultima_semana; formulario_espanol_no_lo_explicita_aclarar_con_autores",
-   "validacion_espanola": "Quero_2024_n203_general_mas_grupo_alto_riesgo_n46_sin_entrevista_diagnostica_independiente",
-   "cortes": {
-    "espanol": 52.5,
-    "derivado_de": "agrupacion_por_PHQ_GAD_no_patron_diagnostico",
-    "Lorenz_2016_n80": 47.5,
-    "uso": "dato_no_diagnostico_ni_criterio_de_reaccion_esperable_ni_respuesta"
-   },
-   "licencia": "documento_original_sin_licencia; articulo_CC_BY-NC-ND_4.0_no_autoriza_uso_comercial_ni_materiales_de_terceros; permiso_autores_pendiente",
-   "ambito": "papel_tras_permiso_fuera_de_Trazo",
-   "frecuencia": [
-    "C0",
-    "C1",
-    "C2"
-   ],
-   "test_retest_y_sensibilidad_al_cambio_Espana": false
-  },
-  "fuera": [
-   "IADQ_autores_piden_no_usar_en_clinica_sin_validar",
-   "PSS_condiciones_sin_verificar",
-   "WSAS_permiso_pendiente",
-   "DASS-21_sin_verificar"
-  ],
-  "entrevista_estructurada_espanol_verificada": false,
-  "reglas": {
-   "faltante_no_es_cero": true,
-   "no_empalmar": true,
-   "registrar": [
-    "version",
-    "idioma",
-    "ventana",
-    "denominador"
-   ],
-   "si_ADNM_no_habilitado": "entrevista_PHQ-9_GAD-7_y_medidas_propias_sin_paralizar",
-   "documentar": [
-    "titular",
-    "formulario_espanol",
-    "permiso",
-    "modalidad"
-   ]
-  },
-  "seguimiento_especifico_propio": {
-   "preguntas": [
-    "tiempo_que_ocupa_la_preocupacion_0_10",
-    "cuanto_impide_hacer_su_vida_0_10"
-   ],
-   "rol_concreto": "elegido_al_inicio",
-   "mismas_preguntas_y_ejemplo_en": [
-    "C0",
-    "C1",
-    "C2",
-    "seguimientos"
-   ],
-   "semanal": "solo_si_ayuda_a_decidir",
-   "se_suman": false,
-   "corte": null,
-   "indice_de_cambio": null,
-   "naturaleza": "seguimiento_asistencial_no_medida_validada",
-   "pieza": "A-ADA-SEM"
-  }
- },
- "sintomas_probables": [
-  {
-   "prioridad": 0,
-   "sintoma": "riesgo_suicida",
-   "accion": "puerta_seguridad"
-  },
-  {
-   "prioridad": 1,
-   "sintoma": "peligro_actual",
-   "accion": "proteccion_y_recursos_antes_que_nucleo"
-  },
-  {
-   "prioridad": 2,
-   "sintoma": "otro_trastorno_explica_mejor",
-   "accion": "cambio_de_protocolo"
-  },
-  {
-   "prioridad": 3,
-   "sintoma": "consumo",
-   "accion": "coordinacion_M-MED"
-  },
-  {
-   "prioridad": 4,
-   "sintoma": "baja_o_riesgo_de_baja",
-   "accion": "M-LAB_y_medico"
-  },
-  {
-   "prioridad": 5,
-   "sintoma": "preocupacion_rumiacion_por_estresor",
-   "accion": "nucleo_M-RUM_si_persiste"
-  },
-  {
-   "prioridad": 6,
-   "sintoma": "retirada_actividades",
-   "accion": "nucleo_activacion"
-  },
-  {
-   "prioridad": 7,
-   "sintoma": "insomnio",
-   "accion": "M-SUENO"
-  },
-  {
-   "prioridad": 8,
-   "sintoma": "evitacion_recordatorios_gestiones",
-   "accion": "nucleo_M-EXP"
-  },
-  {
-   "prioridad": 9,
-   "sintoma": "estresor_no_modificable",
-   "accion": "M-ACT"
-  },
-  {
-   "prioridad": 10,
-   "sintoma": "autocritica_verguenza",
-   "accion": "M-AUTOC"
-  },
-  {
-   "prioridad": 11,
-   "sintoma": "impulsividad_riesgo_autolesion",
-   "accion": "M-DBT_seguridad"
-  },
-  {
-   "prioridad": 12,
-   "sintoma": "recuerdo_concreto_con_intrusiones",
-   "accion": "M-EMDR_tres_criterios_TEPT_si_cumple"
-  }
- ],
- "fases": [
-  {
-   "n": 1,
-   "nombre": "crisis_entender_y_estructura",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "insercion": [
-    "M-MED",
-    "M-LAB",
-    "M-SUENO",
-    "M-DBT"
-   ],
-   "progresion": "nombra_el_problema_y_acepta_trabajar_en_soluciones",
-   "incluye": "primer_paso_si_procede"
-  },
-  {
-   "n": 2,
-   "nombre": "solucion_ordenar_y_elegir",
-   "sesiones_estimadas": [
-    2,
-    4
-   ],
-   "insercion": [
-    "M-ACT",
-    "M-RUM",
-    "M-AUTOC"
-   ],
-   "progresion": "al_menos_un_plan_de_accion_concreto"
-  },
-  {
-   "n": "C1",
-   "nombre": "revision",
-   "sesion": 6,
-   "nota": "revisa_lo_practicado_no_inaugura_la_accion"
-  },
-  {
-   "n": 3,
-   "nombre": "aplicacion_hacer_y_volver_a_roles",
-   "sesiones_estimadas": [
-    2,
-    5
-   ],
-   "insercion": [
-    "M-EXP",
-    "M-LAB",
-    "M-EMDR"
-   ],
-   "progresion": "planes_en_marcha_y_roles_recuperados_o_encaminados"
-  },
-  {
-   "n": "cierre",
-   "sesiones_estimadas": [
-    1,
-    1
-   ],
-   "progresion": "plan_escrito"
-  },
-  {
-   "n": "seguimiento",
-   "meses": [
-    1,
-    3
-   ]
-  }
- ],
- "decisiones_importantes_en_crisis": "ordenar_e_informar_decide_el_paciente_no_precipitar",
- "rutas_por_estresor": {
-  "evidencia_comparativa": false,
-  "laboral": [
-   "M-LAB",
-   "burnout_solo_tras_evaluar_perfil_no_por_duracion"
-  ],
-  "acoso_litigio": [
-   "vias_existentes",
-   "no_aceptacion_del_acoso"
-  ],
-  "ruptura": [
-   "estructura_red_decisiones_practicas",
-   "proteccion_si_violencia"
-  ],
-  "enfermedad_cuidado": [
-   "coordinacion_medica",
-   "M-ACT"
-  ],
-  "economico_desempleo_migracion_jubilacion": [
-   "recursos_concretos"
-  ],
-  "muerte": [
-   "duelo_esperable_no_es_trastorno",
-   "protocolo_duelo_si_cumple"
-  ]
- },
- "regla_inicio_modulos": {
-  "desde_inicio_sin_revision_de_dosis": [
-   "M-MED",
-   "M-LAB_si_baja",
-   "M-SUENO_si_impide_funcionar",
-   "M-DBT_si_autolesion_o_impulsividad"
-  ],
-  "resto": "cuando_aparece_su_indicacion",
-  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal"
- },
- "max_modulos_activos": {
-  "n": 2,
-  "nota": "activos_no_simultaneos_alternar"
- },
- "complementos": [
-  {
-   "id": "M-LAB",
-   "indicacion": "baja_riesgo_de_baja_o_evitacion_del_trabajo",
-   "procedimiento": "mapa_laboral; contacto_con_consentimiento_con_quien_gestione_la_baja_y_prevencion_si_procede; preparacion_gradual_en_terapia_no_actividad_laboral; informe_si_lo_pide",
-   "autoriza_trabajar_durante_IT": false,
-   "evidencia": "van_der_Klink_2003_Cochrane_2012_guias_holandesas_extrapolacion_a_Espana"
-  },
-  {
-   "id": "M-ACT",
-   "indicacion": "estresor_no_modificable_o_lucha_central",
-   "no_si": "peligro_actual",
-   "compartido": true,
-   "evidencia": "sin_ensayos_localizados_en_TA_extrapolacion"
-  },
-  {
-   "id": "M-RUM",
-   "indicacion": "preocupacion_no_baja_pese_a_planes",
-   "compartido": true,
-   "evidencia": "extrapolacion"
-  },
-  {
-   "id": "M-SUENO",
-   "indicacion": "insomnio_que_impide_funcionar_o_persiste",
-   "compartido": true,
-   "evidencia": "extrapolacion"
-  },
-  {
-   "id": "M-AUTOC",
-   "indicacion": "autocritica_o_verguenza_bloquean_accion",
-   "compartido": true,
-   "evidencia": "extrapolacion"
-  },
-  {
-   "id": "M-EXP",
-   "indicacion": "evita_gestiones_lugares_personas_recordatorios",
-   "procedimiento": "pasos_graduados_como_experimentos",
-   "evidencia": "componente_TCC_sin_ensayo_que_lo_aisle"
-  },
-  {
-   "id": "M-DBT",
-   "indicacion": "impulsividad_riesgo_autolesion",
-   "compartido": true,
-   "evidencia": "extrapolacion",
-   "alcance": "apoyo_de_habilidades_no_tratamiento_completo_de_la_autolesion"
-  },
-  {
-   "id": "M-EMDR",
-   "indicacion": {
-    "las_tres": [
-     "recuerdo_concreto_con_intrusiones_y_perturbacion_alta",
-     "trabajo_del_nucleo_sobre_ese_recuerdo_no_ha_bastado",
-     "estresor_ya_no_activo"
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad_peligro_consumo",
+      "diagnostico",
+      "dosis",
+      "fidelidad",
+      "diseno",
+      "modulos_coordinacion_o_derivacion"
     ]
-   },
-   "si_cumple_TEPT": "protocolo_TEPT",
-   "sesiones": "1_3_horizonte_local",
-   "evidencia": "sin_ensayos_localizados_en_TA_diagnosticado; Cvetek_2008_n90_estudiantes_sin_trastorno; serie_9_casos; criterios_locales_prudentes_no_contraindicacion_demostrada"
   },
-  {
-   "id": "M-MED",
-   "indicacion": [
-    "ideacion_con_plan",
-    "depresion_grave",
-    "insomnio_grave",
-    "consumo",
-    "enfermedad_medica",
-    "baja",
-    "sin_respuesta"
-   ],
-   "procedimiento": "coordinar_con_consentimiento"
-  }
- ],
- "lenguaje_formulacion": {
-  "id": "partes_IFS",
-  "horas_propias": 0,
-  "veto_sobre_nucleo_o_plan_seguridad": false,
-  "permiso_a_partes": false,
-  "busqueda_dirigida_recuerdos": false
- },
- "progreso": {
-  "dimensiones": [
-   "aprendizaje",
-   "conducta",
-   "sintomas",
-   "funcionalidad"
+  "derivaciones": [
+    {
+      "id": "gestor_de_la_baja_y_atencion_primaria",
+      "si": ["baja", "hipnoticos", "enfermedad_medica"],
+      "nota": "tiempo_estandar_INSS_F43.2x_15_dias_edicion_2017_vigencia_sin_confirmar_referencia_de_gestion_no_pronostico"
+    },
+    {"id": "psiquiatria", "si": ["ideacion_con_plan", "depresion_grave", "sin_respuesta"]},
+    {
+      "id": "prevencion_o_medico_del_trabajo",
+      "si": ["conflicto", "adaptacion_puesto", "vuelta"],
+      "condicion": "consentimiento_e_iniciativa_del_paciente"
+    },
+    {
+      "id": "asesoria_legal_sindicato_servicios_sociales_016",
+      "si": ["acoso", "despido", "violencia", "economico"]
+    },
+    {"id": "otros_protocolos", "si": ["criterios_de_otro_trastorno"]}
   ],
-  "aprendizaje_mide": [
-   "lista_de_problemas_clasificada",
-   "aprendizaje_referido"
+  "fuera_del_protocolo": [
+    "tratar_como_trastorno_reaccion_esperable_sin_deterioro",
+    "adaptacion_o_aceptacion_ante_peligro_actual",
+    "decidir_baja_o_alta_o_autorizar_trabajar_en_IT",
+    "somatico_polivagal",
+    "TFP",
+    "IFS_como_tratamiento",
+    "realidad_virtual",
+    "psicodinamica_breve_o_interpersonal_como_nucleo",
+    "decisiones_farmacologicas"
   ],
-  "conducta_mide": [
-   "pasos_de_la_semana",
-   "actividades"
-  ],
-  "sintomas_mide": [
-   "dos_preguntas_propias_y_rol",
-   "PHQ-9",
-   "gad-7",
-   "adnm-20_si_habilitado",
-   "entrevista"
-  ],
-  "funcionalidad_mide": [
-   "actividades_de_rol",
-   "situacion_laboral"
-  ]
- },
- "criterios": {
-  "tipo": "convenciones_locales",
-  "respuesta": "mejoria_clara_valoracion_clinica_con_plan_ejecutado_y_roles_recuperados_o_encaminados",
-  "resultado_mixto": true,
-  "vigilar": "sintomas_bajan_sin_mejorar_funcionamiento",
-  "escala": "descriptiva_en_bruto_sin_RCI",
-  "bajo_corte_no_es_remision": true,
-  "deterioro": "atender_sin_esperar_umbral",
-  "remision_diagnostica": {
-   "metodo": "entrevista",
-   "mismo_sistema": true,
-   "solo_si_cumplia_al_inicio": true
+  "grafico_paciente": ["preocupacion", "interferencia", "PHQ-9", "gad-7", "pasos_hechos"],
+  "lenguaje_formulacion": {
+    "id": "partes_IFS",
+    "horas_propias": 0,
+    "veto_sobre_nucleo_o_plan_seguridad": false,
+    "permiso_a_partes": false,
+    "busqueda_dirigida_recuerdos": false
+  },
+  "nucleo_protegido": null,
+  "investigacion": "investigacion_avanzada_2026-12-03; v1.1_aplica_H01-H06_auditoria_29",
+  "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
+  "evidencia_global": "escasa; O'Donnell_2018_busqueda_hasta_2016_calidad_baja_o_muy_baja_en_esa_revision_no_valoracion_actualizada; decirlo_al_paciente",
+  "precedencia": {
+    "sobre": "catalogo_instrumentos",
+    "campos": ["principal", "modalidad", "cadencia", "criterios", "alertas"],
+    "no_importar": [
+      "alerta_inmediata_item9_catalogo",
+      "criterios_genericos_cambio_fiable_catalogo"
+    ]
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "ofrecer": ["sesion_final_opcional", "informe_con_plan_seguridad_y_como_volver"]
+  },
+  "nucleo": {
+    "por_defecto": "TCC_breve_centrada_en_el_estresor_tres_fases",
+    "nucleo_alternativo": null,
+    "componentes": [
+      {
+        "id": "estructura_y_manejo_del_estres",
+        "fase": 1,
+        "respaldo": "componente_guias_NVAB_y_programas_TCC"
+      },
+      {
+        "id": "resolucion_de_problemas_activadora",
+        "fase": 2,
+        "respaldo": "van_der_Klink_2003_n192_cluster_bajas_mas_cortas_recurrencia_no_significativa_al_considerar_conglomerados; Cochrane_Arends_2012_reincorporacion_parcial_-17_dias_IC_-26.48_-7.52_mismo_ensayo; completa_no_demostrada_-17.73_IC_-37.35_1.90; Brouwers_2006_n194_sin_efecto_en_AP_no_contrastado"
+      },
+      {
+        "id": "activacion_conductual",
+        "fase": "desde_1",
+        "respaldo": "componente_sin_ensayo_que_lo_aisle"
+      },
+      {
+        "id": "reestructuracion_ligera",
+        "fase": 3,
+        "respaldo": "componente_sin_ensayo_que_lo_aisle"
+      }
+    ],
+    "respaldo": {
+      "Cowansage_2025": "16_ECA_3027_entre_todas_las_intervenciones_no_de_este_paquete; TCC_e_iTCC_pueden_ser_eficaces; efectos_agrupados_sin_verificar",
+      "O'Donnell_2018": "29_estudios_busqueda_hasta_2016_calidad_baja_o_muy_baja",
+      "TAO_Rachyla_2021": "68_aleatorizados_34_34_lista_espera_26_de_34_completaron_ITT_modelos_mixtos_d_0.54_1.21_BAI_ns_seguimiento_sin_control_10_de_26_respondian_a_12m_no_disponible_en_consulta",
+      "alcance": "adaptacion_local_no_validacion_del_paquete_ni_de_la_dosis"
+    },
+    "guias_especificas_localizadas": "holandesas_medicina_del_trabajo; NICE_y_espanolas_no",
+    "modelo_de_trabajo_es_hipotesis": true,
+    "fases_se_solapan": true,
+    "primer_paso_desde_sesion_1": "pequeno_seguro_realizable_cuando_proceda_revisado_en_la_siguiente",
+    "no_exige_calma_ni_motivacion_para_actuar": true
+  },
+  "dosis": {
+    "tipo": "horizonte_extrapolado",
+    "sesiones": [6, 12],
+    "incluye_cierre": true,
+    "fases_orientativas_no_cuotas": {
+      "crisis": [1, 2],
+      "solucion": [2, 4],
+      "aplicacion": [2, 5],
+      "cierre": [1, 1]
+    },
+    "revision_sesion": 6,
+    "revision_antes_si_empeora": true,
+    "progresion": "por_objetivos_con_fases_solapadas"
+  },
+  "farmaco": {
+    "decide": "prescriptor",
+    "indicacion_primera_linea_verificada": false,
+    "benzodiacepinas_hipnoticos": "OMS_2013_desaconseja_en_reacciones_agudas",
+    "etifoxina_antidepresivos": "ensayos_limitados_situacion_en_Espana_sin_verificar"
+  },
+  "decisiones_importantes_en_crisis": "ordenar_e_informar_decide_el_paciente_no_precipitar",
+  "rutas_por_estresor": {
+    "evidencia_comparativa": false,
+    "laboral": ["M-LAB", "burnout_solo_tras_evaluar_perfil_no_por_duracion"],
+    "acoso_litigio": ["vias_existentes", "no_aceptacion_del_acoso"],
+    "ruptura": ["estructura_red_decisiones_practicas", "proteccion_si_violencia"],
+    "enfermedad_cuidado": ["coordinacion_medica", "M-ACT"],
+    "economico_desempleo_migracion_jubilacion": ["recursos_concretos"],
+    "muerte": ["duelo_esperable_no_es_trastorno", "protocolo_duelo_si_cumple"]
+  },
+  "regla_inicio_modulos": {
+    "desde_inicio_sin_revision_de_dosis": [
+      "M-MED",
+      "M-LAB_si_baja",
+      "M-SUENO_si_impide_funcionar",
+      "M-DBT_si_autolesion_o_impulsividad"
+    ],
+    "resto": "cuando_aparece_su_indicacion",
+    "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal"
+  },
+  "progreso": {
+    "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
+    "aprendizaje_mide": ["lista_de_problemas_clasificada", "aprendizaje_referido"],
+    "conducta_mide": ["pasos_de_la_semana", "actividades"],
+    "sintomas_mide": [
+      "dos_preguntas_propias_y_rol",
+      "PHQ-9",
+      "gad-7",
+      "adnm-20_si_habilitado",
+      "entrevista"
+    ],
+    "funcionalidad_mide": ["actividades_de_rol", "situacion_laboral"]
+  },
+  "publicacion_paciente": "tras_revision_clinico",
+  "portal_no_vigilado_visible": true,
+  "piezas": {
+    "registro_semanal": "A-ADA-SEM",
+    "lista_de_problemas": "A-ADA-PROB",
+    "plan_final": "A-ADA-PLAN",
+    "laboral": "D-ADA-LAB_y_A-BRN-RTW"
   }
- },
- "revision_sin_cambio": {
-  "orden": [
-   "seguridad_peligro_consumo",
-   "diagnostico",
-   "dosis",
-   "fidelidad",
-   "diseno",
-   "modulos_coordinacion_o_derivacion"
-  ]
- },
- "reentrada": {
-  "si": [
-   "estresor_nuevo_con_deterioro",
-   "preocupacion_y_deterioro_varias_semanas"
-  ],
-  "accion": "sesion_refuerzo",
-  "sintomas_6_meses_tras_cesar_estresor": "revisar_diagnostico",
-  "ideacion_activa": "puerta_seguridad_sin_esperar",
-  "naturaleza": "convencion_de_apoyo_no_obligacion"
- },
- "checkpoints": [
-  {
-   "id": "C0",
-   "instrumentos": [
-    "estado_diagnostico_y_sistema",
-    "estresor_fecha_activo",
-    "PHQ-9",
-    "gad-7",
-    "adnm-20_papel_si_habilitado",
-    "lista_de_problemas",
-    "funcionamiento_y_situacion_laboral",
-    "consumo",
-    "dos_preguntas_propias_y_rol"
-   ]
-  },
-  {
-   "id": "cada_sesion",
-   "instrumentos": [
-    "pasos_de_la_semana",
-    "actividades_de_rol"
-   ]
-  },
-  {
-   "id": "cada_2_sesiones",
-   "instrumentos": [
-    "PHQ-9",
-    "gad-7"
-   ]
-  },
-  {
-   "id": "C1",
-   "cuando": "sesion_6_aprox",
-   "instrumentos": [
-    "como_C0",
-    "dosis_real"
-   ]
-  },
-  {
-   "id": "C2",
-   "instrumentos": [
-    "estado_diagnostico_entrevista",
-    "PHQ-9",
-    "gad-7",
-    "adnm-20_si_habilitado",
-    "objetivos",
-    "funcionamiento",
-    "dos_preguntas_propias_y_rol"
-   ]
-  },
-  {
-   "id": "C3",
-   "cuando": "modulo"
-  },
-  {
-   "id": "C4-C5",
-   "cuando": [
-    "+1m",
-    "+3m"
-   ],
-   "instrumentos": [
-    "entrevista_breve",
-    "PHQ-9",
-    "gad-7",
-    "estado_del_estresor",
-    "funcionamiento",
-    "dos_preguntas_propias_y_rol"
-   ]
-  }
- ],
- "grafico_paciente": [
-  "preocupacion",
-  "interferencia",
-  "PHQ-9",
-  "gad-7",
-  "pasos_hechos"
- ],
- "publicacion_paciente": "tras_revision_clinico",
- "alertas": [
-  {
-   "si": "PHQ-9.item9 > 0",
-   "accion": "valoracion_misma_sesion",
-   "circuito": "comun_TLP_v3.1",
-   "estado": "desactivada_hasta_simulaciones"
-  }
- ],
- "portal_no_vigilado_visible": true,
- "derivaciones": [
-  {
-   "id": "gestor_de_la_baja_y_atencion_primaria",
-   "si": [
-    "baja",
-    "hipnoticos",
-    "enfermedad_medica"
-   ],
-   "nota": "tiempo_estandar_INSS_F43.2x_15_dias_edicion_2017_vigencia_sin_confirmar_referencia_de_gestion_no_pronostico"
-  },
-  {
-   "id": "psiquiatria",
-   "si": [
-    "ideacion_con_plan",
-    "depresion_grave",
-    "sin_respuesta"
-   ]
-  },
-  {
-   "id": "prevencion_o_medico_del_trabajo",
-   "si": [
-    "conflicto",
-    "adaptacion_puesto",
-    "vuelta"
-   ],
-   "condicion": "consentimiento_e_iniciativa_del_paciente"
-  },
-  {
-   "id": "asesoria_legal_sindicato_servicios_sociales_016",
-   "si": [
-    "acoso",
-    "despido",
-    "violencia",
-    "economico"
-   ]
-  },
-  {
-   "id": "otros_protocolos",
-   "si": [
-    "criterios_de_otro_trastorno"
-   ]
-  }
- ],
- "fuera_del_protocolo": [
-  "tratar_como_trastorno_reaccion_esperable_sin_deterioro",
-  "adaptacion_o_aceptacion_ante_peligro_actual",
-  "decidir_baja_o_alta_o_autorizar_trabajar_en_IT",
-  "somatico_polivagal",
-  "TFP",
-  "IFS_como_tratamiento",
-  "realidad_virtual",
-  "psicodinamica_breve_o_interpersonal_como_nucleo",
-  "decisiones_farmacologicas"
- ],
- "piezas": {
-  "registro_semanal": "A-ADA-SEM",
-  "lista_de_problemas": "A-ADA-PROB",
-  "plan_final": "A-ADA-PLAN",
-  "laboral": "D-ADA-LAB_y_A-BRN-RTW"
- }
 }

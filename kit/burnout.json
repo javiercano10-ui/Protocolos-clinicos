@@ -1,949 +1,606 @@
 {
- "trastorno": "burnout",
- "version": "1.1",
- "nombre": "Síndrome de burnout (agotamiento por estrés laboral)",
- "codigo": [
-  "QD85 (CIE-11, factor)",
-  "Z73.0 (CIE-10)"
- ],
- "naturaleza": "fenomeno_ocupacional_no_trastorno_mental",
- "poblacion": {
-  "edad": "adultos",
-  "ambito": "ambulatorio_privado",
-  "terapeutas": 1
- },
- "asignacion": {
-  "decide": "clinico",
-  "por": "encaje_clinico",
-  "requiere_diagnostico_completo": false,
-  "estado_diagnostico": [
-   "completo",
-   "subumbral",
-   "pendiente_de_aclarar"
-  ],
-  "registrar": [
-   "estado_diagnostico",
-   "motivo_encaje"
-  ],
-  "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
-  "remision_diagnostica_solo_si_completo_al_inicio": true,
-  "encaje": [
-   {
-    "si": "cumple_TDM",
-    "protocolo": "depresion_mayor",
-    "modulo": "M-LAB"
-   },
-   {
-    "si": "trastorno_adaptativo_o_cuadro_agotamiento",
-    "protocolo": "burnout"
-   },
-   {
-    "si": "subumbral_en_activo",
-    "protocolo": "burnout",
-    "version": "breve_fases_1_3_5",
-    "sesiones": [
-     4,
-     8
+  "esquema": "kit-2",
+  "trastorno": "burnout",
+  "version": "1.1",
+  "nombre": "Síndrome de burnout (agotamiento por estrés laboral)",
+  "codigo": ["QD85 (CIE-11, factor)", "Z73.0 (CIE-10)"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "estado_diagnostico": ["completo", "subumbral", "pendiente_de_aclarar"],
+    "registrar": ["estado_diagnostico", "motivo_encaje"],
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+    "remision_diagnostica_solo_si_completo_al_inicio": true,
+    "encaje": [
+      {"si": "cumple_TDM", "protocolo": "depresion_mayor", "modulo": "M-LAB"},
+      {"si": "trastorno_adaptativo_o_cuadro_agotamiento", "protocolo": "burnout"},
+      {
+        "si": "subumbral_en_activo",
+        "protocolo": "burnout",
+        "version": "breve_fases_1_3_5",
+        "sesiones": [4, 8]
+      },
+      {"si": "pendiente_estudio_medico", "protocolo": "burnout", "fases_permitidas": [1, 2]},
+      {"si": "trastorno_ansiedad", "protocolo": "el_suyo", "modulo": "M-LAB"}
     ]
-   },
-   {
-    "si": "pendiente_estudio_medico",
-    "protocolo": "burnout",
-    "fases_permitidas": [
-     1,
-     2
-    ]
-   },
-   {
-    "si": "trastorno_ansiedad",
-    "protocolo": "el_suyo",
-    "modulo": "M-LAB"
-   }
-  ]
- },
- "precedencia": {
-  "sobre": "catalogo_instrumentos",
-  "no_importar": [
-   "alerta_inmediata_item9_catalogo"
-  ]
- },
- "decisiones": {
-  "modo": "propuesta_pendiente_aprobacion_clinica",
-  "registrar": [
-   "motivo",
-   "aprobado_por",
-   "fecha_revision"
-  ],
-  "excepcion_seguridad": true
- },
- "derecho_a_parar": {
-  "en_cualquier_momento": true,
-  "sesion_cierre_obligatoria": false,
-  "ofrecer": [
-   "sesion_final_opcional",
-   "informe_con_plan_seguridad_y_como_volver"
-  ]
- },
- "seguridad": {
-  "estratificacion_por_escalas": false,
-  "formulacion_riesgo_cada_valoracion": true,
-  "preguntar_directo": [
-   "ideacion",
-   "intencion",
-   "planes",
-   "intentos",
-   "autolesion",
-   "acceso_medios_incluida_medicacion",
-   "consumo",
-   "agitacion_inicio_antidepresivo",
-   "psicosis",
-   "hipomania",
-   "riesgo_a_otros",
-   "hijos_a_cargo",
-   "perdida_empleo",
-   "conflicto_o_acoso",
-   "verguenza_profesional",
-   "acceso_farmacos_sanitarios"
-  ],
-  "item9_PHQ9": {
-   "si": "> 0",
-   "accion": "valoracion_clinica_misma_sesion",
-   "es_puntuacion_riesgo": false,
-   "cero_descarta": false
   },
-  "C-SSRS": {
-   "uso": "opcional_orienta_entrevista",
-   "ambito": "papel_o_historia_propia",
-   "kit": "pendiente_Columbia_Clario"
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
   },
-  "plan_seguridad": {
-   "modelo": "Stanley_Brown",
-   "cuando": "primera_sesion_si_ideacion_o_autolesion",
-   "incluye_medicacion_en_casa": true
-  },
-  "tras_autolesion": {
-   "si_preocupacion_persistente": {
-    "seguimiento_max_horas": 48,
-    "fuente": "NICE_NG225"
-   },
-   "atencion_fisica_urgente": "la_necesaria_112_si_procede",
-   "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
-   "urgencia_no_espera_48h": true
-  },
-  "recursos": {
-   "emergencia": "112",
-   "apoyo": "024"
-  },
-  "antidepresivo_menor_25_o_riesgo": "pedir_revision_prescriptor_a_la_semana",
-  "no_excluir_ni_derivar_por_etiqueta": true,
-  "circuito_alertas": "comun_TLP_v3.1",
-  "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
-  "mientras_desactivadas": {
-   "PHQ9_workflow": "dia_sesion_o_vispera",
-   "paciente_ve_recursos_al_marcar_item9": true,
-   "aviso_no_canal_crisis": true
-  },
-  "consentimiento": [
-   "diagnostico_y_estado",
-   "burnout_no_es_trastorno_mental",
-   "recuperacion_lenta_no_garantizada",
-   "coordinacion_y_que_se_comparte",
-   "alternativas",
-   "que_hace_el_kit",
-   "derecho_a_parar"
-  ],
-  "registro_efectos_adversos": [
-   "empeoramiento_fiable",
-   "empeoramiento_al_volver_al_trabajo",
-   "conflicto_empresa",
-   "perdida_empleo",
-   "autolesion",
-   "urgencias",
-   "abandono_con_motivo"
-  ],
-  "pregunta_ideacion_cada_sesion": true,
-  "seguridad_medica": {
-   "valoracion_fatiga_medico_familia": "antes_o_en_paralelo_a_fase3",
-   "causas": [
-    "hipotiroidismo",
-    "anemia_ferropenia",
-    "diabetes",
-    "apnea",
-    "infecciones",
-    "farmacos_sustancias"
-   ]
-  },
-  "pausa_medica": "sintomas_nuevos_o_progresivos_detienen_aumentos_y_valoracion_sanitaria",
-  "portal_no_vigilado_visible": true
- },
- "nucleo": {
-  "modelo": "TCC_estres_laboral_y_agotamiento_con_retorno_laboral",
-  "componentes": [
-   "psicoeducacion",
-   "dosificacion_energia_y_recuperacion",
-   "reestructuracion_exigencia_y_sobrecompromiso",
-   "limites",
-   "resolucion_problemas_barreras_retorno",
-   "plan_graduado",
-   "coordinacion"
-  ],
-  "acorta_baja_demostrado": false,
-  "formulacion_contexto_laboral": "obligatoria"
- },
- "gravedad": {
-  "instrumento": "BAT-12",
-  "complemento": "PHQ-9",
-  "diagnostico_por_escala": false
- },
- "dosis": {
-  "tipo": "horizonte_organizativo_no_validado",
-  "completa": {
-   "sesiones": [
-    10,
-    20
-   ],
-   "meses_max": 6
-  },
-  "breve": {
-   "sesiones": [
-    4,
-    8
-   ]
-  },
-  "fase4_intercalada_desde": 2,
-  "frecuencia": "semanal_fases_1_3_luego_quincenal"
- },
- "farmaco": {
-  "burnout_sin_comorbilidad": "sin_indicacion",
-  "comorbilidad": "segun_su_protocolo",
-  "decide": "prescriptor_y_paciente"
- },
- "instrumentos": {
-  "principal": {
-   "id": "bat-12",
-   "ambito": "privado",
-   "frecuencia": "cada_sesion",
-   "total_solo_items_completos": true,
-   "global": "pendiente_confirmar_uso_comercial",
-   "mientras_no_cargado": [
-    "PHQ-9",
-    "registro_energia"
-   ],
-   "puntuacion_interpretada": "media",
-   "suma": "derivada",
-   "registrar": [
-    "version",
-    "idioma",
-    "modalidad",
-    "completitud"
-   ],
-   "no_administrado": "no_disponible_nunca_cero",
-   "propiedades_espanolas": "pendientes_no_BAT23"
-  },
-  "depresion": {
-   "id": "PHQ-9",
-   "ambito": "global",
-   "frecuencia": "cada_2_sesiones_y_si_empeora_BAT"
-  },
-  "ansiedad": {
-   "id": "GAD-7",
-   "ambito": "global",
-   "frecuencia": "opcional_C0_C4_seguimiento"
-  },
-  "funcionamiento_kit": {
-   "id": [
-    "situacion_laboral",
-    "horas_trabajadas",
-    "pct_jornada",
-    "dias_baja",
-    "objetivos_funcionales"
-   ],
-   "ambito": "global"
-  },
-  "funcionamiento": {
-   "id": "WSAS",
-   "ambito": "papel_o_historia_propia",
-   "kit": "pendiente_licencia"
-  },
-  "pendientes": [
-   "KEDS",
-   "CBI",
-   "ERI",
-   "OLBI",
-   "SMBM",
-   "PSS-10"
-  ],
-  "fuera": [
-   "MBI",
-   "CESQT"
-  ],
-  "registros_propios": [
-   "registro_energia_y_trabajo",
-   "mapa_exigencias",
-   "diario_sueno",
-   "registro_limites",
-   "minutos_rumiacion",
-   "intrusiones_semana"
-  ],
-  "no_empalmar_instrumentos": true
- },
- "sintomas_probables": [
-  {
-   "prioridad": 0,
-   "sintoma": "riesgo_suicida_autolesion",
-   "instrumento": [
-    "pregunta_directa",
-    "PHQ-9_item9"
-   ],
-   "accion": "puerta_seguridad_misma_sesion"
-  },
-  {
-   "prioridad": 1,
-   "sintoma": "causa_medica_fatiga",
-   "instrumento": "historia",
-   "accion": "valoracion_medico_familia_antes_fase3"
-  },
-  {
-   "prioridad": 2,
-   "sintoma": "depresion_mayor",
-   "instrumento": [
-    "entrevista",
-    "PHQ-9"
-   ],
-   "accion": "protocolo_depresion_mayor_con_M-LAB"
-  },
-  {
-   "prioridad": 3,
-   "sintoma": "insomnio",
-   "instrumento": "diario_sueno",
-   "modulo": "M-INS"
-  },
-  {
-   "prioridad": 4,
-   "sintoma": "trauma_laboral",
-   "instrumento": [
-    "entrevista",
-    "PCL-5"
-   ],
-   "modulo": "M-EMDR",
-   "con_TEPT": "protocolo_TEPT"
-  },
-  {
-   "prioridad": 5,
-   "sintoma": "consumo_alcohol_hipnoticos",
-   "instrumento": "entrevista",
-   "accion": "coordinar_derivar_si_dependencia"
-  },
-  {
-   "prioridad": 6,
-   "sintoma": "perfeccionismo_sobrecompromiso",
-   "instrumento": [
-    "entrevista",
-    "mapa_exigencias"
-   ],
-   "modulo": "M-PERF"
-  },
-  {
-   "prioridad": 7,
-   "sintoma": "dificultad_limites",
-   "instrumento": [
-    "entrevista",
-    "registro_limites"
-   ],
-   "modulo": "M-ASER"
-  },
-  {
-   "prioridad": 8,
-   "sintoma": "rumiacion_laboral_o_rechazo_reestructuracion",
-   "instrumento": [
-    "entrevista",
-    "registro_energia"
-   ],
-   "modulo": "M-EE"
-  },
-  {
-   "prioridad": 9,
-   "sintoma": "autocritica_verguenza_profesional",
-   "instrumento": "entrevista",
-   "modulo": "M-AC"
-  },
-  {
-   "prioridad": 10,
-   "sintoma": "ansiedad",
-   "instrumento": "GAD-7",
-   "regla": {
-    "op": ">=",
-    "valor": 10
-   },
-   "accion": "protocolo_ansiedad_si_trastorno"
-  },
-  {
-   "prioridad": 11,
-   "sintoma": "rasgos_personalidad",
-   "instrumento": "entrevista",
-   "accion": "valorar_TLP_o_TNP"
-  }
- ],
- "fases": [
-  {
-   "n": 1,
-   "nombre": "evaluacion_y_diferencial",
-   "sesiones_estimadas": [
-    1,
-    3
-   ],
-   "minimos_salida": [
-    "formulacion_persona_y_trabajo",
-    "linea_base",
-    "valoracion_medica_pedida",
-    "plan_seguridad_si_riesgo"
-   ]
-  },
-  {
-   "n": 2,
-   "nombre": "recuperacion_y_estabilizacion",
-   "sesiones_estimadas": [
-    2,
-    4
-   ],
-   "insercion": [
-    "M-INS"
-   ],
-   "progresion": "rutina_con_pausas_y_recuperacion_diaria"
-  },
-  {
-   "n": 3,
-   "nombre": "trabajo_cognitivo_conductual",
-   "sesiones_estimadas": [
-    4,
-    8
-   ],
-   "insercion": [
-    "M-PERF",
-    "M-ASER",
-    "M-EE",
-    "M-AC"
-   ],
-   "requiere": "causa_medica_descartada",
-   "progresion": "habilidad_fuera_sesion_2_situaciones"
-  },
-  {
-   "n": 4,
-   "nombre": "retorno_o_cambio_laboral",
-   "sesiones_estimadas": [
-    2,
-    4
-   ],
-   "intercalada_desde_fase": 2,
-   "insercion": [
-    "M-EMDR"
-   ],
-   "progresion": "plan_escrito_y_primer_escalon"
-  },
-  {
-   "n": 5,
-   "nombre": "prevencion_recaidas",
-   "sesiones_estimadas": [
-    1,
-    2
-   ]
-  },
-  {
-   "n": "seguimiento",
-   "meses": [
-    1,
-    3,
-    6,
-    12
-   ]
-  }
- ],
- "regla_inicio_modulos": {
-  "tras_sesiones_nucleo": 4,
-  "excepciones": [
-   "M-INS_si_impide_recuperarse",
-   "puerta_seguridad"
-  ]
- },
- "max_modulos_activos": {
-  "n": 2,
-  "no_cuentan": [
-   "M-RA",
-   "M-VT",
-   "lenguaje_partes",
-   "derivacion_externa"
-  ],
-  "minutos_por_tramo": [
-   15,
-   20
-  ]
- },
- "nucleo_protegido": {
-  "registrar": [
-   "revision_PHQ9_y_registro",
-   "trabajo_nucleo",
-   "tarea"
-  ],
-  "sesiones_seguidas_sin_nucleo_para_revisar": 3
- },
- "complementos": [
-  {
-   "id": "M-INS",
-   "indicacion": "insomnio_>=3_noches_impide_recuperarse",
-   "procedimiento": "TCC-I_restriccion_solo_en_sesion",
-   "tiempo": {
-    "minutos": [
-     15,
-     20
+  "seguridad": {
+    "evaluar": [
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios_incluida_medicacion",
+      "consumo",
+      "agitacion_inicio_antidepresivo",
+      "psicosis",
+      "hipomania",
+      "riesgo_a_otros",
+      "hijos_a_cargo",
+      "perdida_empleo",
+      "conflicto_o_acoso",
+      "verguenza_profesional",
+      "acceso_farmacos_sanitarios"
     ],
-    "sesiones": [
-     4,
-     6
-    ]
-   },
-   "medida": {
-    "id": "diario_sueno"
-   },
-   "primera_revision_semanas": 4,
-   "salida": [
-    "eficiencia_recuperada",
-    "derivar_medicina_sueno"
-   ],
-   "responsable": "clinico",
-   "evidencia": "mediador_en_ensayos_suecos"
-  },
-  {
-   "id": "M-PERF",
-   "indicacion": "autoexigencia_mantiene_sobrecarga_2_situaciones",
-   "procedimiento": "experimentos_con_reglas_de_rendimiento",
-   "tiempo": {
-    "minutos": [
-     15,
-     20
+    "estratificacion_por_escalas": false,
+    "formulacion_riesgo_cada_valoracion": true,
+    "item9_PHQ9": {
+      "si": "> 0",
+      "accion": "valoracion_clinica_misma_sesion",
+      "es_puntuacion_riesgo": false,
+      "cero_descarta": false
+    },
+    "C-SSRS": {
+      "uso": "opcional_orienta_entrevista",
+      "ambito": "papel_o_historia_propia",
+      "kit": "pendiente_Columbia_Clario"
+    },
+    "plan_seguridad": {
+      "modelo": "Stanley_Brown",
+      "cuando": "primera_sesion_si_ideacion_o_autolesion",
+      "incluye_medicacion_en_casa": true
+    },
+    "tras_autolesion": {
+      "si_preocupacion_persistente": {"seguimiento_max_horas": 48, "fuente": "NICE_NG225"},
+      "atencion_fisica_urgente": "la_necesaria_112_si_procede",
+      "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
+      "urgencia_no_espera_48h": true
+    },
+    "recursos": {"emergencia": "112", "apoyo": "024"},
+    "antidepresivo_menor_25_o_riesgo": "pedir_revision_prescriptor_a_la_semana",
+    "no_excluir_ni_derivar_por_etiqueta": true,
+    "circuito_alertas": "comun_TLP_v3.1",
+    "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
+    "mientras_desactivadas": {
+      "PHQ9_workflow": "dia_sesion_o_vispera",
+      "paciente_ve_recursos_al_marcar_item9": true,
+      "aviso_no_canal_crisis": true
+    },
+    "consentimiento": [
+      "diagnostico_y_estado",
+      "burnout_no_es_trastorno_mental",
+      "recuperacion_lenta_no_garantizada",
+      "coordinacion_y_que_se_comparte",
+      "alternativas",
+      "que_hace_el_kit",
+      "derecho_a_parar"
     ],
-    "sesiones": [
-     4,
-     6
-    ]
-   },
-   "medida": {
-    "id": [
-     "experimentos_hechos",
-     "credibilidad_regla_0_100"
-    ]
-   },
-   "primera_revision_sesiones": 4,
-   "salida": [
-    "regla_flexibilizada"
-   ],
-   "responsable": "clinico",
-   "evidencia": "extrapolacion"
-  },
-  {
-   "id": "M-ASER",
-   "indicacion": "no_puede_negarse_ni_negociar",
-   "procedimiento": "derechos_asertivos_guion_ensayo_practica_graduada",
-   "tiempo": {
-    "minutos": [
-     15,
-     20
+    "registro_efectos_adversos": [
+      "empeoramiento_fiable",
+      "empeoramiento_al_volver_al_trabajo",
+      "conflicto_empresa",
+      "perdida_empleo",
+      "autolesion",
+      "urgencias",
+      "abandono_con_motivo"
     ],
-    "sesiones": 4
-   },
-   "medida": {
-    "id": "registro_limites"
-   },
-   "primera_revision_sesiones": 4,
-   "salida": [
-    "limites_en_2_situaciones_reales"
-   ],
-   "responsable": "clinico",
-   "evidencia": "consenso"
+    "pregunta_ideacion_cada_sesion": true,
+    "seguridad_medica": {
+      "valoracion_fatiga_medico_familia": "antes_o_en_paralelo_a_fase3",
+      "causas": [
+        "hipotiroidismo",
+        "anemia_ferropenia",
+        "diabetes",
+        "apnea",
+        "infecciones",
+        "farmacos_sustancias"
+      ]
+    },
+    "pausa_medica": "sintomas_nuevos_o_progresivos_detienen_aumentos_y_valoracion_sanitaria",
+    "portal_no_vigilado_visible": true
   },
-  {
-   "id": "M-EE",
-   "indicacion": "rumiacion_laboral_persistente_o_rechazo_reestructuracion",
-   "procedimiento": "ACT_y_practicas_breves_de_atencion",
-   "tiempo": {
-    "minutos": [
-     15,
-     20
-    ],
-    "sesiones": [
-     4,
-     6
-    ]
-   },
-   "medida": {
-    "id": [
-     "minutos_rumiacion",
-     "acciones_hechas"
-    ]
-   },
-   "primera_revision_sesiones": 4,
-   "salida": [
-    "acciones_con_valor",
-    "rumiacion_mas_baja"
-   ],
-   "responsable": "clinico",
-   "evidencia": "ECA_en_trabajadores_activos_extrapolacion"
-  },
-  {
-   "id": "M-AC",
-   "indicacion": "autocritica_bloquea_tareas_2_sesiones",
-   "procedimiento": "piezas_CFT_voluntarias",
-   "tiempo": {
-    "minutos": [
-     15,
-     20
-    ],
-    "sesiones": 4
-   },
-   "medida": {
-    "id": [
-     "tarea_bloqueada",
-     "interferencia_0_10"
-    ]
-   },
-   "primera_revision_sesiones": 4,
-   "salida": [
-    "tarea_hecha"
-   ],
-   "responsable": "clinico",
-   "evidencia": "extrapolacion"
-  },
-  {
-   "id": "M-EMDR",
-   "indicacion": "acontecimiento_laboral_traumatico_con_intrusiones_y_estabilidad",
-   "procedimiento": "EMDR_estandar_o_protocolo_TEPT",
-   "tiempo": "sesiones_propias",
-   "medida": {
-    "id": [
-     "intrusiones_semana",
-     "PCL-5"
-    ]
-   },
-   "primera_revision_sesiones": 4,
-   "salida": [
-    "recuerdos_diana_desactivados",
-    "sin_utilidad"
-   ],
-   "responsable": "clinico_con_formacion_EMDR",
-   "evidencia": "sin_ensayos_en_burnout"
-  },
-  {
-   "id": "M-LAB",
-   "para": "otros_protocolos",
-   "indicacion": "baja_o_trabajo_como_mantenedor",
-   "procedimiento": "fase4_de_este_protocolo",
-   "tiempo": {
-    "minutos": [
-     15,
-     20
-    ],
-    "sesiones": [
-     3,
-     6
-    ]
-   },
-   "medida": {
-    "id": [
-     "situacion_laboral",
-     "horas",
-     "dias_baja"
-    ]
-   },
-   "primera_revision_sesiones": 4,
-   "salida": [
-    "plan_en_marcha",
-    "decision_tomada"
-   ],
-   "responsable": "clinico",
-   "evidencia": "Cochrane_RTW_trastorno_adaptativo_y_depresion"
-  }
- ],
- "transversales": [
-  "M-RA",
-  "M-VT"
- ],
- "lenguaje_formulacion": {
-  "id": "partes_IFS",
-  "horas_propias": 0,
-  "veto_sobre_nucleo_o_plan_seguridad": false,
-  "permiso_a_partes": false,
-  "busqueda_dirigida_recuerdos": false
- },
- "jerarquia_formulacion": [
-  "seguridad",
-  "diagnostico_depresion_o_causa_medica",
-  "dosis_recuperacion_y_adherencia",
-  "diseno_nucleo_retorno",
-  "factores_laborales_inmodificables",
-  "modulos_indicados",
-  "recursos_menor_evidencia"
- ],
- "progreso": {
-  "dimensiones": [
-   "aprendizaje",
-   "conducta",
-   "sintomas",
-   "funcionalidad"
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_suicida_autolesion",
+      "instrumento": ["pregunta_directa", "PHQ-9_item9"],
+      "accion": "puerta_seguridad_misma_sesion"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "causa_medica_fatiga",
+      "instrumento": "historia",
+      "accion": "valoracion_medico_familia_antes_fase3"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "depresion_mayor",
+      "instrumento": ["entrevista", "PHQ-9"],
+      "accion": "protocolo_depresion_mayor_con_M-LAB"
+    },
+    {"prioridad": 3, "sintoma": "insomnio", "instrumento": "diario_sueno", "modulo": "M-INS"},
+    {
+      "prioridad": 4,
+      "sintoma": "trauma_laboral",
+      "instrumento": ["entrevista", "PCL-5"],
+      "modulo": "M-EMDR",
+      "con_TEPT": "protocolo_TEPT"
+    },
+    {
+      "prioridad": 5,
+      "sintoma": "consumo_alcohol_hipnoticos",
+      "instrumento": "entrevista",
+      "accion": "coordinar_derivar_si_dependencia"
+    },
+    {
+      "prioridad": 6,
+      "sintoma": "perfeccionismo_sobrecompromiso",
+      "instrumento": ["entrevista", "mapa_exigencias"],
+      "modulo": "M-PERF"
+    },
+    {
+      "prioridad": 7,
+      "sintoma": "dificultad_limites",
+      "instrumento": ["entrevista", "registro_limites"],
+      "modulo": "M-ASER"
+    },
+    {
+      "prioridad": 8,
+      "sintoma": "rumiacion_laboral_o_rechazo_reestructuracion",
+      "instrumento": ["entrevista", "registro_energia"],
+      "modulo": "M-EE"
+    },
+    {
+      "prioridad": 9,
+      "sintoma": "autocritica_verguenza_profesional",
+      "instrumento": "entrevista",
+      "modulo": "M-AC"
+    },
+    {
+      "prioridad": 10,
+      "sintoma": "ansiedad",
+      "instrumento": "GAD-7",
+      "regla": {"op": ">=", "valor": 10},
+      "accion": "protocolo_ansiedad_si_trastorno"
+    },
+    {
+      "prioridad": 11,
+      "sintoma": "rasgos_personalidad",
+      "instrumento": "entrevista",
+      "accion": "valorar_TLP_o_TNP"
+    }
   ],
-  "aprendizaje_mide": "lista_habilidades_local",
-  "conducta_mide": "registro_energia_y_trabajo",
-  "sintomas_mide": [
-   "BAT-12",
-   "PHQ-9"
+  "fases": [
+    {
+      "n": 1,
+      "nombre": "evaluacion_y_diferencial",
+      "sesiones_estimadas": [1, 3],
+      "minimos_salida": [
+        "formulacion_persona_y_trabajo",
+        "linea_base",
+        "valoracion_medica_pedida",
+        "plan_seguridad_si_riesgo"
+      ]
+    },
+    {
+      "n": 2,
+      "nombre": "recuperacion_y_estabilizacion",
+      "sesiones_estimadas": [2, 4],
+      "minimos_salida": null,
+      "insercion": ["M-INS"],
+      "progresion": "rutina_con_pausas_y_recuperacion_diaria"
+    },
+    {
+      "n": 3,
+      "nombre": "trabajo_cognitivo_conductual",
+      "sesiones_estimadas": [4, 8],
+      "minimos_salida": null,
+      "insercion": ["M-PERF", "M-ASER", "M-EE", "M-AC"],
+      "requiere": "causa_medica_descartada",
+      "progresion": "habilidad_fuera_sesion_2_situaciones"
+    },
+    {
+      "n": 4,
+      "nombre": "retorno_o_cambio_laboral",
+      "sesiones_estimadas": [2, 4],
+      "minimos_salida": null,
+      "intercalada_desde_fase": 2,
+      "insercion": ["M-EMDR"],
+      "progresion": "plan_escrito_y_primer_escalon"
+    },
+    {"n": 5, "nombre": "prevencion_recaidas", "sesiones_estimadas": [1, 2], "minimos_salida": null},
+    {
+      "n": "seguimiento",
+      "nombre": null,
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "meses": [1, 3, 6, 12]
+    }
   ],
-  "funcionalidad_mide": [
-   "situacion_laboral",
-   "horas",
-   "dias_baja",
-   "WSAS_papel",
-   "objetivos_funcionales"
-  ]
- },
- "criterios": {
-  "tipo": "convencion_local_descriptiva",
-  "BAT12_cambio_fiable": "pendiente_DE_clinica_y_test_retest",
-  "BAT12_cambio_relevante": "banda_solo_dato_auxiliar",
-  "KEDS_cambio_fiable": "convencion_exploratoria_5",
-  "KEDS_fuente": "calculo_propio_DE_6.6_alfa_0.94",
-  "cambio_fiable_PHQ9": 5,
-  "respuesta": "mejora_gravedad_y_funcionalidad",
-  "resultado_mixto": "una_mejora_otra_empeora",
-  "remision_diagnostica": {
-   "metodo": "entrevista",
-   "solo_si_completo_al_inicio": true
-  }
- },
- "revisiones": [
-  {
-   "sesiones": [
-    6,
-    8
-   ],
-   "si": "sin_cambio_en_ninguna_dimension",
-   "revisar": [
-    "depresion",
-    "causa_medica",
-    "adherencia",
-    "factores_laborales",
-    "consumo",
-    "psiquiatria"
-   ]
-  },
-  {
-   "sesiones": [
-    12,
-    16
-   ]
-  }
- ],
- "reentrada": {
-  "si": [
-   "BAT12_sube_de_banda",
-   "PHQ9_sube_5_o_>=10_dos_veces",
-   "nueva_baja_o_caida_horas",
-   "senal_aviso_plan"
+  "complementos": [
+    {
+      "id": "M-INS",
+      "indicacion": "insomnio_>=3_noches_impide_recuperarse",
+      "medida": {"id": "diario_sueno"},
+      "salida": ["eficiencia_recuperada", "derivar_medicina_sueno"],
+      "cuenta_en_max": true,
+      "procedimiento": "TCC-I_restriccion_solo_en_sesion",
+      "tiempo": {"minutos": [15, 20], "sesiones": [4, 6]},
+      "primera_revision_semanas": 4,
+      "responsable": "clinico",
+      "evidencia": "mediador_en_ensayos_suecos"
+    },
+    {
+      "id": "M-PERF",
+      "indicacion": "autoexigencia_mantiene_sobrecarga_2_situaciones",
+      "medida": {"id": ["experimentos_hechos", "credibilidad_regla_0_100"]},
+      "salida": ["regla_flexibilizada"],
+      "cuenta_en_max": true,
+      "procedimiento": "experimentos_con_reglas_de_rendimiento",
+      "tiempo": {"minutos": [15, 20], "sesiones": [4, 6]},
+      "primera_revision_sesiones": 4,
+      "responsable": "clinico",
+      "evidencia": "extrapolacion"
+    },
+    {
+      "id": "M-ASER",
+      "indicacion": "no_puede_negarse_ni_negociar",
+      "medida": {"id": "registro_limites"},
+      "salida": ["limites_en_2_situaciones_reales"],
+      "cuenta_en_max": true,
+      "procedimiento": "derechos_asertivos_guion_ensayo_practica_graduada",
+      "tiempo": {"minutos": [15, 20], "sesiones": 4},
+      "primera_revision_sesiones": 4,
+      "responsable": "clinico",
+      "evidencia": "consenso"
+    },
+    {
+      "id": "M-EE",
+      "indicacion": "rumiacion_laboral_persistente_o_rechazo_reestructuracion",
+      "medida": {"id": ["minutos_rumiacion", "acciones_hechas"]},
+      "salida": ["acciones_con_valor", "rumiacion_mas_baja"],
+      "cuenta_en_max": true,
+      "procedimiento": "ACT_y_practicas_breves_de_atencion",
+      "tiempo": {"minutos": [15, 20], "sesiones": [4, 6]},
+      "primera_revision_sesiones": 4,
+      "responsable": "clinico",
+      "evidencia": "ECA_en_trabajadores_activos_extrapolacion"
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "autocritica_bloquea_tareas_2_sesiones",
+      "medida": {"id": ["tarea_bloqueada", "interferencia_0_10"]},
+      "salida": ["tarea_hecha"],
+      "cuenta_en_max": true,
+      "procedimiento": "piezas_CFT_voluntarias",
+      "tiempo": {"minutos": [15, 20], "sesiones": 4},
+      "primera_revision_sesiones": 4,
+      "responsable": "clinico",
+      "evidencia": "extrapolacion"
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "acontecimiento_laboral_traumatico_con_intrusiones_y_estabilidad",
+      "medida": {"id": ["intrusiones_semana", "PCL-5"]},
+      "salida": ["recuerdos_diana_desactivados", "sin_utilidad"],
+      "cuenta_en_max": true,
+      "procedimiento": "EMDR_estandar_o_protocolo_TEPT",
+      "tiempo": "sesiones_propias",
+      "primera_revision_sesiones": 4,
+      "responsable": "clinico_con_formacion_EMDR",
+      "evidencia": "sin_ensayos_en_burnout"
+    },
+    {
+      "id": "M-LAB",
+      "indicacion": "baja_o_trabajo_como_mantenedor",
+      "medida": {"id": ["situacion_laboral", "horas", "dias_baja"]},
+      "salida": ["plan_en_marcha", "decision_tomada"],
+      "cuenta_en_max": true,
+      "para": "otros_protocolos",
+      "procedimiento": "fase4_de_este_protocolo",
+      "tiempo": {"minutos": [15, 20], "sesiones": [3, 6]},
+      "primera_revision_sesiones": 4,
+      "responsable": "clinico",
+      "evidencia": "Cochrane_RTW_trastorno_adaptativo_y_depresion"
+    }
   ],
-  "accion": "proponer_revision"
- },
- "checkpoints": [
-  {
-   "id": "C0",
-   "evento": "fase1",
-   "instrumentos": [
-    "estado_diagnostico",
-    "valoracion_medica_pedida",
-    "BAT-12",
-    "PHQ-9",
-    "GAD-7",
-    "WSAS_papel",
-    "situacion_laboral",
-    "objetivos_funcionales",
-    "mapa_exigencias",
-    "registro_energia_7_dias"
-   ]
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": ["M-RA", "M-VT", "lenguaje_partes", "derivacion_externa"],
+    "minutos_por_tramo": [15, 20]
   },
-  {
-   "id": "cada_sesion",
-   "instrumentos": [
-    "BAT-12",
-    "pregunta_ideacion",
-    "registro_energia_y_trabajo"
-   ]
+  "instrumentos": {
+    "principal": {
+      "id": "bat-12",
+      "ambito": "privado",
+      "frecuencia": "cada_sesion",
+      "total_solo_items_completos": true,
+      "global": "pendiente_confirmar_uso_comercial",
+      "mientras_no_cargado": ["PHQ-9", "registro_energia"],
+      "puntuacion_interpretada": "media",
+      "suma": "derivada",
+      "registrar": ["version", "idioma", "modalidad", "completitud"],
+      "no_administrado": "no_disponible_nunca_cero",
+      "propiedades_espanolas": "pendientes_no_BAT23"
+    },
+    "depresion": {
+      "id": "PHQ-9",
+      "ambito": "global",
+      "frecuencia": "cada_2_sesiones_y_si_empeora_BAT"
+    },
+    "ansiedad": {"id": "GAD-7", "ambito": "global", "frecuencia": "opcional_C0_C4_seguimiento"},
+    "funcionamiento_kit": {
+      "id": [
+        "situacion_laboral",
+        "horas_trabajadas",
+        "pct_jornada",
+        "dias_baja",
+        "objetivos_funcionales"
+      ],
+      "ambito": "global"
+    },
+    "funcionamiento": {
+      "id": "WSAS",
+      "ambito": "papel_o_historia_propia",
+      "kit": "pendiente_licencia"
+    },
+    "pendientes": ["KEDS", "CBI", "ERI", "OLBI", "SMBM", "PSS-10"],
+    "fuera": ["MBI", "CESQT"],
+    "registros_propios": [
+      "registro_energia_y_trabajo",
+      "mapa_exigencias",
+      "diario_sueno",
+      "registro_limites",
+      "minutos_rumiacion",
+      "intrusiones_semana"
+    ],
+    "no_empalmar_instrumentos": true
   },
-  {
-   "id": "cada_2_sesiones",
-   "instrumentos": [
-    "PHQ-9"
-   ]
-  },
-  {
-   "id": "C1",
-   "sesiones": [
-    6,
-    8
-   ]
-  },
-  {
-   "id": "C2",
-   "sesiones": [
-    12,
-    16
-   ]
-  },
-  {
-   "id": "C3",
-   "evento": "modulo"
-  },
-  {
-   "id": "C4",
-   "evento": "fin_fase_activa",
-   "instrumentos": [
-    "BAT-12",
-    "PHQ-9",
-    "GAD-7",
-    "WSAS_papel",
-    "situacion_laboral",
-    "estado_diagnostico"
-   ]
-  },
-  {
-   "id": "C5_C8",
-   "meses": [
-    1,
-    3,
-    6,
-    12
-   ],
-   "instrumentos": [
-    "BAT-12",
-    "PHQ-9",
-    "WSAS_papel",
-    "situacion_laboral",
-    "senales_aviso"
-   ],
-   "regla": "reentrada"
-  }
- ],
- "registro_semanal": {
-  "id": "registro_energia_y_trabajo",
-  "campos": [
-   "fecha",
-   "situacion_laboral",
-   "horas_trabajadas",
-   "energia_manana",
-   "energia_noche",
-   "pausas",
-   "recuperacion",
-   "desconexion"
-  ]
- },
- "grafico_paciente": [
-  "BAT-12",
-  "horas_trabajadas"
- ],
- "publicacion_paciente": "tras_revision_clinico",
- "alertas": [
-  {
-   "si": "PHQ-9.item9 > 0",
-   "accion": "valoracion_misma_sesion",
-   "circuito": "comun_TLP_v3.1",
-   "estado": "desactivada_hasta_simulaciones"
-  },
-  {
-   "si": "empeoramiento_fiable",
-   "accion": "proponer_revision",
-   "estado": "desactivada_hasta_simulaciones"
-  },
-  {
-   "si": "C1_sin_cambio",
-   "accion": "proponer_revision_estructurada"
-  },
-  {
-   "si": "tres_sesiones_sin_nucleo",
-   "accion": "proponer_revisar_plan"
-  },
-  {
-   "si": "seguimiento_cumple_reentrada",
-   "accion": "proponer_revision_reentrada"
-  }
- ],
- "derivaciones": [
-  {
-   "id": "medico_familia",
-   "si": [
-    "siempre_fase1",
-    "baja_o_retorno"
-   ]
-  },
-  {
-   "id": "servicio_prevencion",
-   "si": "adaptacion_puesto",
-   "requiere": "consentimiento"
-  },
-  {
-   "id": "mutua_o_asesoria_laboral",
-   "si": "contingencia"
-  },
-  {
-   "id": "asesoria_juridica",
-   "si": "acoso_o_conflicto_grave"
-  },
-  {
-   "id": "psiquiatria",
-   "si": [
-    "depresion_grave",
-    "ideacion_con_plan",
-    "psicosis",
-    "bipolaridad",
-    "consumo_grave",
-    "sin_respuesta_C2"
-   ]
-  },
-  {
-   "id": "adicciones",
-   "si": "dependencia",
-   "cerrar_tratamiento": false
-  },
-  {
-   "id": "protocolo_depresion_mayor",
-   "si": "cumple_TDM"
-  },
-  {
-   "id": "protocolo_TEPT",
-   "si": "TEPT_por_trauma_laboral"
-  }
- ],
- "informes": {
-  "puede": [
-   "diagnostico",
-   "relacion_temporal_con_trabajo",
-   "capacidad_funcional"
+  "checkpoints": [
+    {
+      "id": "C0",
+      "evento": "fase1",
+      "instrumentos": [
+        "estado_diagnostico",
+        "valoracion_medica_pedida",
+        "BAT-12",
+        "PHQ-9",
+        "GAD-7",
+        "WSAS_papel",
+        "situacion_laboral",
+        "objetivos_funcionales",
+        "mapa_exigencias",
+        "registro_energia_7_dias"
+      ]
+    },
+    {
+      "id": "cada_sesion",
+      "instrumentos": ["BAT-12", "pregunta_ideacion", "registro_energia_y_trabajo"]
+    },
+    {"id": "cada_2_sesiones", "instrumentos": ["PHQ-9"]},
+    {"id": "C1", "sesiones": [6, 8]},
+    {"id": "C2", "sesiones": [12, 16]},
+    {"id": "C3", "evento": "modulo"},
+    {
+      "id": "C4",
+      "evento": "fin_fase_activa",
+      "instrumentos": [
+        "BAT-12",
+        "PHQ-9",
+        "GAD-7",
+        "WSAS_papel",
+        "situacion_laboral",
+        "estado_diagnostico"
+      ]
+    },
+    {
+      "id": "C5_C8",
+      "meses": [1, 3, 6, 12],
+      "instrumentos": ["BAT-12", "PHQ-9", "WSAS_papel", "situacion_laboral", "senales_aviso"],
+      "regla": "reentrada"
+    }
   ],
-  "no_puede": [
-   "afirmar_causa_laboral_exclusiva_no_probada",
-   "emitir_o_fijar_baja"
-  ]
- },
- "fuera_del_protocolo": [
-  "TFP",
-  "polivagal_como_tratamiento",
-  "tecnicas_IFS",
-  "DBT_completa",
-  "coaching_retiros_suplementos",
-  "activacion_sin_dosificar",
-  "esperar_remision_para_hablar_del_trabajo",
-  "tratar_solo_al_individuo",
-  "decisiones_medicas_y_laborales"
- ],
- "retorno_laboral": {
-  "IT_trabajo_parcial_presumido": false,
-  "antes_de_escalones": "confirmar_alta_o_habilitacion_con_recurso_competente",
-  "psicologo_autoriza": false,
-  "comunicacion_empresa": "capacidades_limitaciones_adaptaciones_con_consentimiento_separado"
- }
+  "criterios": {
+    "tipo": "convencion_local_descriptiva",
+    "BAT12_cambio_fiable": "pendiente_DE_clinica_y_test_retest",
+    "BAT12_cambio_relevante": "banda_solo_dato_auxiliar",
+    "KEDS_cambio_fiable": "convencion_exploratoria_5",
+    "KEDS_fuente": "calculo_propio_DE_6.6_alfa_0.94",
+    "cambio_fiable_PHQ9": 5,
+    "respuesta": "mejora_gravedad_y_funcionalidad",
+    "resultado_mixto": "una_mejora_otra_empeora",
+    "remision_diagnostica": {"metodo": "entrevista", "solo_si_completo_al_inicio": true}
+  },
+  "alertas": [
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": "valoracion_misma_sesion",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "empeoramiento_fiable",
+      "accion": "proponer_revision",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {"si": "C1_sin_cambio", "accion": "proponer_revision_estructurada"},
+    {"si": "tres_sesiones_sin_nucleo", "accion": "proponer_revisar_plan"},
+    {"si": "seguimiento_cumple_reentrada", "accion": "proponer_revision_reentrada"}
+  ],
+  "reentrada": {
+    "si": [
+      "BAT12_sube_de_banda",
+      "PHQ9_sube_5_o_>=10_dos_veces",
+      "nueva_baja_o_caida_horas",
+      "senal_aviso_plan"
+    ],
+    "accion": "proponer_revision"
+  },
+  "revision_sin_cambio": null,
+  "derivaciones": [
+    {"id": "medico_familia", "si": ["siempre_fase1", "baja_o_retorno"]},
+    {"id": "servicio_prevencion", "si": "adaptacion_puesto", "requiere": "consentimiento"},
+    {"id": "mutua_o_asesoria_laboral", "si": "contingencia"},
+    {"id": "asesoria_juridica", "si": "acoso_o_conflicto_grave"},
+    {
+      "id": "psiquiatria",
+      "si": [
+        "depresion_grave",
+        "ideacion_con_plan",
+        "psicosis",
+        "bipolaridad",
+        "consumo_grave",
+        "sin_respuesta_C2"
+      ]
+    },
+    {"id": "adicciones", "si": "dependencia", "cerrar_tratamiento": false},
+    {"id": "protocolo_depresion_mayor", "si": "cumple_TDM"},
+    {"id": "protocolo_TEPT", "si": "TEPT_por_trauma_laboral"}
+  ],
+  "fuera_del_protocolo": [
+    "TFP",
+    "polivagal_como_tratamiento",
+    "tecnicas_IFS",
+    "DBT_completa",
+    "coaching_retiros_suplementos",
+    "activacion_sin_dosificar",
+    "esperar_remision_para_hablar_del_trabajo",
+    "tratar_solo_al_individuo",
+    "decisiones_medicas_y_laborales"
+  ],
+  "grafico_paciente": ["BAT-12", "horas_trabajadas"],
+  "lenguaje_formulacion": {
+    "id": "partes_IFS",
+    "horas_propias": 0,
+    "veto_sobre_nucleo_o_plan_seguridad": false,
+    "permiso_a_partes": false,
+    "busqueda_dirigida_recuerdos": false
+  },
+  "nucleo_protegido": {
+    "registrar": ["revision_PHQ9_y_registro", "trabajo_nucleo", "tarea"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "naturaleza": "fenomeno_ocupacional_no_trastorno_mental",
+  "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
+  "precedencia": {
+    "sobre": "catalogo_instrumentos",
+    "no_importar": ["alerta_inmediata_item9_catalogo"]
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "ofrecer": ["sesion_final_opcional", "informe_con_plan_seguridad_y_como_volver"]
+  },
+  "nucleo": {
+    "modelo": "TCC_estres_laboral_y_agotamiento_con_retorno_laboral",
+    "componentes": [
+      "psicoeducacion",
+      "dosificacion_energia_y_recuperacion",
+      "reestructuracion_exigencia_y_sobrecompromiso",
+      "limites",
+      "resolucion_problemas_barreras_retorno",
+      "plan_graduado",
+      "coordinacion"
+    ],
+    "acorta_baja_demostrado": false,
+    "formulacion_contexto_laboral": "obligatoria"
+  },
+  "gravedad": {"instrumento": "BAT-12", "complemento": "PHQ-9", "diagnostico_por_escala": false},
+  "dosis": {
+    "tipo": "horizonte_organizativo_no_validado",
+    "completa": {"sesiones": [10, 20], "meses_max": 6},
+    "breve": {"sesiones": [4, 8]},
+    "fase4_intercalada_desde": 2,
+    "frecuencia": "semanal_fases_1_3_luego_quincenal"
+  },
+  "farmaco": {
+    "burnout_sin_comorbilidad": "sin_indicacion",
+    "comorbilidad": "segun_su_protocolo",
+    "decide": "prescriptor_y_paciente"
+  },
+  "regla_inicio_modulos": {
+    "tras_sesiones_nucleo": 4,
+    "excepciones": ["M-INS_si_impide_recuperarse", "puerta_seguridad"]
+  },
+  "transversales": ["M-RA", "M-VT"],
+  "jerarquia_formulacion": [
+    "seguridad",
+    "diagnostico_depresion_o_causa_medica",
+    "dosis_recuperacion_y_adherencia",
+    "diseno_nucleo_retorno",
+    "factores_laborales_inmodificables",
+    "modulos_indicados",
+    "recursos_menor_evidencia"
+  ],
+  "progreso": {
+    "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
+    "aprendizaje_mide": "lista_habilidades_local",
+    "conducta_mide": "registro_energia_y_trabajo",
+    "sintomas_mide": ["BAT-12", "PHQ-9"],
+    "funcionalidad_mide": [
+      "situacion_laboral",
+      "horas",
+      "dias_baja",
+      "WSAS_papel",
+      "objetivos_funcionales"
+    ]
+  },
+  "revisiones": [
+    {
+      "sesiones": [6, 8],
+      "si": "sin_cambio_en_ninguna_dimension",
+      "revisar": [
+        "depresion",
+        "causa_medica",
+        "adherencia",
+        "factores_laborales",
+        "consumo",
+        "psiquiatria"
+      ]
+    },
+    {"sesiones": [12, 16]}
+  ],
+  "registro_semanal": {
+    "id": "registro_energia_y_trabajo",
+    "campos": [
+      "fecha",
+      "situacion_laboral",
+      "horas_trabajadas",
+      "energia_manana",
+      "energia_noche",
+      "pausas",
+      "recuperacion",
+      "desconexion"
+    ]
+  },
+  "publicacion_paciente": "tras_revision_clinico",
+  "informes": {
+    "puede": ["diagnostico", "relacion_temporal_con_trabajo", "capacidad_funcional"],
+    "no_puede": ["afirmar_causa_laboral_exclusiva_no_probada", "emitir_o_fijar_baja"]
+  },
+  "retorno_laboral": {
+    "IT_trabajo_parcial_presumido": false,
+    "antes_de_escalones": "confirmar_alta_o_habilitacion_con_recurso_competente",
+    "psicologo_autoriza": false,
+    "comunicacion_empresa": "capacidades_limitaciones_adaptaciones_con_consentimiento_separado"
+  }
 }

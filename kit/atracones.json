@@ -1,1053 +1,780 @@
 {
- "trastorno": "atracones",
- "version": "1.1",
- "nombre": "Trastorno por atracón",
- "codigo": [
-  "6B82 (CIE-11)",
-  "trastorno_por_atracon_DSM-5-TR"
- ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_fuentes_secundarias_no_del_original; auditoria_inicial_39_aplicada_2026-12-04",
- "poblacion": {
-  "edad": "adultos",
-  "ambito": "ambulatorio_privado",
-  "terapeutas": 1,
-  "menores": "derivar_a_salud_mental_infanto_juvenil"
- },
- "evidencia_global": "TCC_y_su_autoayuda_guiada_reducen_atracones_frente_a_no_tratar_Hilbert_2019_efectos_grandes_frente_a_controles_inactivos_calidad_muy_baja; frente_a_tratamientos_activos_diferencias_pequenas_o_nulas; a_12_y_24_meses_mejor_que_perdida_de_peso_conductual_Grilo_2011_Wilson_2010; el_peso_cambia_poco; sin_desmantelamiento; ningun_ensayo_en_Espana; decirlo_al_paciente",
- "asignacion": {
-  "decide": "clinico",
-  "por": "encaje_clinico",
-  "requiere_diagnostico_completo": false,
-  "estado_diagnostico": [
-   "riesgo_u_otro_problema_manda",
-   "completo",
-   "presentacion_con_interferencia_sin_criterios",
-   "conductas_compensatorias_regulares",
-   "bajo_peso",
-   "comer_de_noche_como_problema_central",
-   "comer_en_exceso_sin_perdida_de_control",
-   "pendiente_de_aclarar"
-  ],
-  "registrar": [
-   "estado_diagnostico",
-   "sistema",
-   "atracones_objetivos_y_subjetivos_por_separado",
-   "conductas_compensatorias",
-   "patron_de_comidas",
-   "dietas",
-   "peso_e_historia",
-   "medicacion_incluidos_farmacos_para_adelgazar",
-   "cirugia_bariatrica",
-   "enfermedades_medicas",
-   "motivo_encaje"
-  ],
-  "riesgo_u_otro_problema_manda": {
-   "ejemplos": [
-    "ideacion_con_plan",
-    "senales_de_alarma_medicas",
-    "depresion_grave",
-    "consumo_que_domina",
-    "omision_de_insulina"
-   ],
-   "hacer": "seguridad_y_coordinacion_primero",
-   "atracon": "en_paralelo_o_despues"
+  "esquema": "kit-2",
+  "trastorno": "atracones",
+  "version": "1.1",
+  "nombre": "Trastorno por atracón",
+  "codigo": ["6B82 (CIE-11)", "trastorno_por_atracon_DSM-5-TR"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "estado_diagnostico": [
+      "riesgo_u_otro_problema_manda",
+      "completo",
+      "presentacion_con_interferencia_sin_criterios",
+      "conductas_compensatorias_regulares",
+      "bajo_peso",
+      "comer_de_noche_como_problema_central",
+      "comer_en_exceso_sin_perdida_de_control",
+      "pendiente_de_aclarar"
+    ],
+    "registrar": [
+      "estado_diagnostico",
+      "sistema",
+      "atracones_objetivos_y_subjetivos_por_separado",
+      "conductas_compensatorias",
+      "patron_de_comidas",
+      "dietas",
+      "peso_e_historia",
+      "medicacion_incluidos_farmacos_para_adelgazar",
+      "cirugia_bariatrica",
+      "enfermedades_medicas",
+      "motivo_encaje"
+    ],
+    "riesgo_u_otro_problema_manda": {
+      "ejemplos": [
+        "ideacion_con_plan",
+        "senales_de_alarma_medicas",
+        "depresion_grave",
+        "consumo_que_domina",
+        "omision_de_insulina"
+      ],
+      "hacer": "seguridad_y_coordinacion_primero",
+      "atracon": "en_paralelo_o_despues"
+    },
+    "conductas_compensatorias_regulares": "no_es_este_cuadro_reevaluar_bulimia_valoracion_medica_derivar_o_coordinar_sin_protocolo_propio_todavia",
+    "bajo_peso": "protocolo_de_anorexia",
+    "comer_de_noche": "otro_trastorno_especificado_adaptar_comida_regular_y_M-NOCHE",
+    "sin_perdida_de_control": "fuera",
+    "criterios": {
+      "referencia": "DSM-5-TR_o_CIE-11_anotar_el_sistema_usado",
+      "CIE-11": "traduccion_espanola_autorizada_2026_6B82_pp_343_345_admite_episodios_subjetivos_y_no_exige_obesidad_duracion_pendiente_de_cotejar_con_el_ingles",
+      "DSM-5-TR": "texto_primario_no_cotejado",
+      "verificados_en_fuente": "solo_CIE-11_en_traduccion"
+    },
+    "comorbilidad": "primero_el_cuadro_mas_grave",
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "subumbral_no_convierte_criterios_en_cumplidos": true,
+    "consentimiento_subumbral": "decir_que_los_ensayos_se_hicieron_con_el_cuadro_completo"
   },
-  "conductas_compensatorias_regulares": "no_es_este_cuadro_reevaluar_bulimia_valoracion_medica_derivar_o_coordinar_sin_protocolo_propio_todavia",
-  "bajo_peso": "protocolo_de_anorexia",
-  "comer_de_noche": "otro_trastorno_especificado_adaptar_comida_regular_y_M-NOCHE",
-  "sin_perdida_de_control": "fuera",
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
+  "seguridad": {
+    "evaluar": null,
+    "estratificacion_por_escalas": false,
+    "formulacion_riesgo_cada_valoracion": true,
+    "item9_PHQ9": {
+      "mayor_que_0": "valoracion_misma_sesion",
+      "cero_no_descarta": true,
+      "nota": "no_promete_vigilancia_entre_citas"
+    },
+    "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+    "item9_negativo_no_descarta_riesgo": true,
+    "riesgo_suicida": {
+      "dato": "cifras_especificas_no_verificadas_no_se_usan",
+      "preguntar_directo": [
+        "ideacion",
+        "intencion",
+        "planes",
+        "intentos",
+        "autolesion",
+        "acceso_medios",
+        "consumo"
+      ],
+      "cuando_preguntar": [
+        "primera_sesion",
+        "empeora_el_animo",
+        "recaida_vivida_como_fracaso",
+        "cambio_de_estado"
+      ]
+    },
+    "valoracion_medica_inicial": {
+      "pedir_a": "atencion_primaria_por_escrito",
+      "contenido": "valoracion_fisica_y_analitica_la_indica_el_medico_APA_hemograma_y_perfil_metabolico",
+      "bloquea_el_inicio": false,
+      "nota": "electrolitos_o_ECG_segun_riesgo_los_valora_el_medico; sin_alarma_se_puede_empezar_mientras_llega; con_riesgo_no_se_retrasa"
+    },
+    "senales_de_alarma": {
+      "urgencias_sin_esperar": [
+        "dolor_abdominal_intenso_con_hinchazon_sin_poder_vomitar_tras_atracon_muy_grande"
+      ],
+      "medico_mismo_dia": ["vomitos_repetidos", "debilidad", "palpitaciones", "mareo_o_desmayo"],
+      "origen": "criterio_clinico_general_no_ensayo"
+    },
+    "conductas_compensatorias": {
+      "preguntar": "cada_revision",
+      "si_aparecen_o_son_regulares": "reevaluar_diagnostico_y_valoracion_medica_electrolitos"
+    },
+    "restriccion": "saltarse_comidas_ayuno_o_dieta_es_mantenedor_no_logro; perdida_rapida_de_peso_valorar_con_medico",
+    "diabetes": {
+      "tipo_1": "preguntar_por_omision_o_reduccion_de_insulina_endocrinologia_sin_esperar",
+      "tipo_2": "pauta_de_comidas_acordada_con_quien_la_trata"
+    },
+    "GLP1_y_cirugia_bariatrica": {
+      "preguntar": [
+        "quien_prescribe_y_desde_cuando",
+        "se_salta_comidas",
+        "atracones_desaparecidos_o_menores",
+        "nauseas_o_vomitos_y_si_son_provocados"
+      ],
+      "hacer": "coordinar_con_quien_prescribe_u_opera",
+      "evidencia": "preliminar_sin_indicacion"
+    },
+    "medicacion": {
+      "decide": "medico",
+      "evidencia": "limitada",
+      "lisdexanfetamina": "ficha_tecnica_espanola_consultada_solo_TDAH_uso_fuera_de_ficha_lo_decide_un_medico_no_es_contraindicacion_por_si_mismo",
+      "antidepresivos": "apoyo_modesto",
+      "NICE": "no_como_unico_tratamiento",
+      "psicologo": "informa_y_deriva_no_recomienda"
+    },
+    "peso_y_estigma": "el_peso_no_es_medida_de_exito_sin_comentarios_sobre_el_cuerpo_no_proponer_adelgazar",
+    "pesaje": "semanal_en_sesion_pactado_viendo_el_dato; si_no_lo_acepta_al_inicio_es_objetivo_y_no_bloquea; no_pesarse_en_casa",
+    "abstinencia_de_alimentos": "no_se_pauta",
+    "embarazo": "sin_datos_no_restringir_coordinar_con_obstetricia",
+    "menores": "infanto_juvenil",
+    "efectos_adversos": [
+      "aparicion_de_conductas_compensatorias",
+      "restriccion_creciente_o_perdida_rapida_de_peso",
+      "mas_preocupacion_por_el_peso_al_pesarse_o_registrar",
+      "malestar_intenso_con_imagen_corporal",
+      "ideacion_nueva_o_mas_intensa",
+      "abandono_tras_recaida"
+    ],
+    "tres_salidas": {
+      "1_urgencia_o_riesgo_inmediato": "112_urgencias_o_mismo_dia_segun_gravedad_la_gravedad_clinica_manda_sobre_cualquier_lista",
+      "2_valoracion_medica_diferencial_y_coordinacion": "compensaciones_insulina_farmacos_perdida_rapida_de_peso_duda_diagnostica_antes_de_decidir_mas_sesiones",
+      "3_intensificacion_psicologica": "solo_si_el_encaje_sigue_siendo_este_protocolo",
+      "aplican_en": ["nucleo", "ruta_breve", "seguimiento"]
+    }
+  },
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida_y_autolesion", "accion": "puerta_seguridad"},
+    {"prioridad": 0, "sintoma": "senales_de_alarma_medicas", "accion": "urgencias_o_medico_y_M-MED"},
+    {"prioridad": 1, "sintoma": "conductas_compensatorias", "accion": "M-COMP_reevaluar_diagnostico"},
+    {"prioridad": 2, "sintoma": "diabetes_e_insulina", "accion": "endocrinologia_M-MED"},
+    {"prioridad": 3, "sintoma": "farmacos_para_adelgazar_o_cirugia_bariatrica", "accion": "M-FARM"},
+    {
+      "prioridad": 4,
+      "sintoma": "bajo_peso_o_restriccion_intensa",
+      "accion": "protocolo_de_anorexia_medico"
+    },
+    {"prioridad": 5, "sintoma": "depresion_grave", "accion": "psiquiatria_y_M-ACTIV"},
+    {"prioridad": 6, "sintoma": "patron_de_comidas_y_dietas", "accion": "nucleo"},
+    {
+      "prioridad": 7,
+      "sintoma": "sobrevaloracion_de_peso_y_figura",
+      "accion": "nucleo_M-ACEPT_si_no_cede"
+    },
+    {"prioridad": 8, "sintoma": "emociones_y_sucesos", "accion": "nucleo_M-REG_si_persisten"},
+    {"prioridad": 9, "sintoma": "verguenza_y_secreto", "accion": "nucleo_M-AUTOC_si_bloquea"},
+    {"prioridad": 10, "sintoma": "trauma", "accion": "protocolo_TEPT_M-EMDR"},
+    {"prioridad": 11, "sintoma": "comer_de_noche_y_sueno", "accion": "M-NOCHE"},
+    {"prioridad": 12, "sintoma": "entorno", "accion": "M-FAM_M-NUT"},
+    {"prioridad": 13, "sintoma": "TDAH_consumo_bipolar", "accion": "coordinacion"}
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_y_acuerdo",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "insercion": ["M-MED", "M-COMP", "M-FARM"],
+      "progresion": "estado_anotado_y_acuerdo_para_probar"
+    },
+    {
+      "n": 1,
+      "nombre": "empezar_bien",
+      "sesiones_estimadas": [4, 6],
+      "minimos_salida": null,
+      "semanas": [1, 4],
+      "insercion": ["M-NUT", "M-FAM", "M-AUTOC"],
+      "progresion": "registra_la_mayoria_de_los_dias_y_comida_regular_casi_todos"
+    },
+    {
+      "n": "C1",
+      "nombre": "revision_temprana",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "semana": 4,
+      "regla": "decision_compartida_sin_umbral_automatico; ruta_breve_seguir_o_pasar_al_nucleo; nucleo_revisar_fidelidad_y_dosis"
+    },
+    {
+      "n": 2,
+      "nombre": "lo_que_mantiene_los_atracones",
+      "sesiones_estimadas": [8, 10],
+      "minimos_salida": null,
+      "orden": "segun_formulacion",
+      "insercion": ["M-REG", "M-ACEPT", "M-EMDR", "M-NOCHE", "M-ACTIV"],
+      "progresion": "menos_atracones_menos_reglas_y_mas_vida_fuera_del_peso"
+    },
+    {
+      "n": "C2",
+      "nombre": "revision",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "cuando": "hacia_la_mitad",
+      "regla": "revision_no_examen"
+    },
+    {
+      "n": 3,
+      "nombre": "cierre",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "espaciadas": true,
+      "progresion": "plan_escrito"
+    },
+    {
+      "n": "seguimiento",
+      "nombre": null,
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "cuando_meses": [3, 6, 12]
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "inicio_senales_de_alarma_diabetes_depresion_grave_riesgo_duda_diagnostica_quiere_valorar_medicacion_sin_respuesta",
+      "medida": "contacto_hecho_y_anotado",
+      "salida": "via_abierta",
+      "cuenta_en_max": false,
+      "procedimiento": "informe_y_contacto_con_consentimiento_describe_no_propone_farmacos",
+      "revision": "no_aplica",
+      "evidencia": "buena_practica_analitica_inicial_APA",
+      "seguridad_no_espera_por_el_limite": true
+    },
+    {
+      "id": "M-COMP",
+      "indicacion": "vomitos_laxantes_diureticos_ayunos_o_ejercicio_compensatorio_aunque_ocasionales",
+      "medida": "dias_con_conducta_compensatoria",
+      "salida": "sin_conductas_4_semanas_el_cierre_no_elimina_la_pregunta_periodica",
+      "cuenta_en_max": false,
+      "procedimiento": "valoracion_medica_reevaluar_diagnostico_si_regulares_informacion_incluir_en_registro_y_formulacion",
+      "revision": "cada_sesion",
+      "evidencia": "criterio_clinico_manuales",
+      "seguridad_no_espera_por_el_limite": true
+    },
+    {
+      "id": "M-FARM",
+      "indicacion": "agonista_GLP1_u_otro_farmaco_para_el_peso_o_cirugia_bariatrica",
+      "medida": "comidas_saltadas_atracones_y_perdida_de_control_vomitos",
+      "salida": "pauta_acordada_y_estable",
+      "cuenta_en_max": false,
+      "procedimiento": "coordinacion_preguntas_de_seguridad_comida_regular_adaptada_y_acordada",
+      "revision": "cada_3_sesiones",
+      "evidencia": "preliminar_criterio_clinico",
+      "seguridad_no_espera_por_el_limite": true
+    },
+    {
+      "id": "M-NUT",
+      "indicacion": "trabaja_con_dietista_nutricionista_o_lo_pide_o_pauta_compleja_por_enfermedad",
+      "medida": "pauta_compatible_con_comida_regular",
+      "salida": "mensaje_comun_en_marcha",
+      "cuenta_en_max": true,
+      "procedimiento": "mensaje_comun_comida_regular_sin_dieta_restrictiva_ni_objetivos_de_peso_durante_el_nucleo_reparto_de_papeles",
+      "revision": "cada_4_sesiones",
+      "evidencia": "criterio_clinico_intervencion_dietetica_aislada_sin_verificar"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "comentarios_sobre_el_peso_vigilancia_de_la_comida_dieta_impuesta_o_comida_escondida",
+      "medida": "acuerdos_cumplidos",
+      "salida": "acuerdos_en_marcha",
+      "cuenta_en_max": true,
+      "procedimiento": "una_sesion_conjunta_apoyo_que_quiere_el_paciente",
+      "revision": "3_semanas",
+      "evidencia": "hipotesis_clinica_sin_datos"
+    },
+    {
+      "id": "M-REG",
+      "indicacion": "atracones_para_calmar_emociones_intensas_que_persisten_con_el_nucleo_bien_aplicado",
+      "medida": "atracones_precedidos_de_emocion_intensa_uso_de_la_habilidad_y_si_retoma_lo_que_hacia",
+      "salida": "usa_la_habilidad_sin_que_sea_requisito_y_bajan_esos_atracones",
+      "cuenta_en_max": true,
+      "procedimiento": "habilidades_del_modulo_compartido_y_vuelta_al_nucleo",
+      "revision": "3_sesiones",
+      "evidencia": "DBT_en_grupo_40_horas_Safer_2010_64_vs_36_por_ciento_al_final_sin_diferencia_en_seguimiento_formato_breve_individual_extrapolacion",
+      "sesiones": [4, 6]
+    },
+    {
+      "id": "M-AUTOC",
+      "indicacion": "verguenza_o_autocritica_que_impiden_registrar_pesarse_o_volver_tras_un_atracon",
+      "medida": "dias_de_registro_por_semana",
+      "salida": "registra_5_o_mas_dias_por_semana",
+      "cuenta_en_max": true,
+      "procedimiento": "breve_y_vuelta_a_la_tarea",
+      "revision": "2_sesiones",
+      "evidencia": "piloto_Kelly_y_Carter_2015_41_personas_y_extrapolacion",
+      "sesiones": [2, 4]
+    },
+    {
+      "id": "M-ACEPT",
+      "indicacion": "evitacion_del_cuerpo_o_fusion_con_pensamientos_sobre_el_peso_que_no_ceden_con_la_exposicion",
+      "medida": "conductas_de_evitacion_y_chequeo",
+      "salida": "hace_lo_que_evitaba_con_el_malestar_presente",
+      "cuenta_en_max": true,
+      "procedimiento": "disposicion_distancia_y_valores_con_el_modulo_compartido",
+      "revision": "3_sesiones",
+      "evidencia": "ensayos_pequenos_extrapolacion",
+      "sesiones": [4, 6]
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "TEPT_diagnosticado_que_interfiere_o_recuerdos_concretos_de_humillacion_por_el_cuerpo_que_bloquean_la_fase_2",
+      "medida": "PCL-5_segun_su_protocolo_y_evitacion_corporal",
+      "salida": "recuerdo_sin_interferencia",
+      "cuenta_en_max": true,
+      "procedimiento": "TEPT_su_protocolo; recuerdos_concretos_EMDR_estandar_con_el_nucleo_en_marcha",
+      "revision": "segun_TEPT",
+      "evidencia": "Hatoum_2026_piloto_38_adultos_vs_lista_de_espera_sin_seguimiento; Bloomgarden_2008_sin_beneficio_en_imagen_corporal; no_primera_linea",
+      "no_usar_para": ["antojos", "atasco"]
+    },
+    {
+      "id": "M-NOCHE",
+      "indicacion": "come_tras_la_cena_o_de_madrugada_o_insomnio",
+      "medida": "noches_con_ingesta_y_diario_de_sueno",
+      "salida": "reducido_o_estable",
+      "cuenta_en_max": true,
+      "procedimiento": "cena_y_tentempie_suficientes_y_modulo_de_sueno",
+      "revision": "3_semanas",
+      "evidencia": "extrapolacion"
+    },
+    {
+      "id": "M-ACTIV",
+      "indicacion": "animo_bajo_o_aislamiento",
+      "medida": "actividades_por_semana",
+      "salida": "puede_seguir_el_nucleo",
+      "cuenta_en_max": true,
+      "procedimiento": "actividades_programadas",
+      "revision": "2_sesiones",
+      "evidencia": "extrapolacion"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": ["M-MED", "M-COMP", "M-FARM", "acciones_de_seguridad"],
+    "no_cuentan_ni_esperan": true,
+    "nota": "activos_no_simultaneos_alternar"
+  },
+  "instrumentos": {
+    "principal": {
+      "id": ["A-ATR-SEM", "A-ATR-REG"],
+      "contenido": [
+        "dias_con_dato_0_7",
+        "atracones_objetivos_numero",
+        "atracones_subjetivos_numero",
+        "dias_con_atracon_0_7",
+        "dias_de_comida_regular_0_7",
+        "dias_con_conducta_compensatoria_0_7",
+        "dias_de_registro_0_7",
+        "objetivo_funcional_si_en_parte_no"
+      ],
+      "tipo": "propio",
+      "sin_suma_corte_ni_indice": true,
+      "ambito": "privado_Trazo",
+      "ventana": "7_dias_siempre_la_misma",
+      "faltante": "ausente_no_cero",
+      "papel": "la_misma_hoja_sirve_en_papel",
+      "peso": "se_anota_en_sesion_no_en_la_hoja_del_paciente",
+      "registro_de_comidas": "para_la_sesion_no_se_resume_en_porcentajes",
+      "C0_alta_y_seguimientos": "a_mano_o_en_papel_si_el_workflow_no_los_entrega"
+    },
+    "psicopatologia_alimentaria": {
+      "id": "ede-q",
+      "version": "6.0",
+      "items": 28,
+      "ventana": "28_dias",
+      "frecuencia": ["C0", "C2", "C3", "seguimientos"],
+      "version_en_espanol": "antecedentes_indirectos_Pelaez-Fernandez_2012_1543_estudiantes_12_21_anos_adaptacion_de_version_anterior_ventanas_mixtas; Villarroel_2011_708_universitarias_EDE-Q-4_de_38_items; no_son_validaciones_directas_del_formulario_6.0",
+      "muestra_clinica_espanola_con_atracon": "no_verificada_aqui",
+      "RCI": "sin_datos_espanoles",
+      "licencia": "CBT-E_CREDO_uso_clinico_o_de_investigacion_no_comercial_tambien_digital_con_condiciones_no_cubre_integracion_en_servicios_o_productos_comerciales_o_de_pago",
+      "ambito": "test_privado_cuenta_de_Javier_decision_2026-12-03",
+      "uso": "descriptivo_sin_normas_de_estudiantes_como_cortes",
+      "formulario_espanol_6.0": "procedencia_y_autoria_por_identificar",
+      "cobertura_del_uso_concreto_en_Trazo": "pendiente_de_acreditar_documentar_licencia_o_consultar_a_CREDO_privado_no_autoriza_por_si_solo_papel_no_es_exencion_automatica",
+      "sin_instrumento": "hoja_propia_y_entrevista"
+    },
+    "deterioro": {
+      "id": "cia",
+      "version": "3.0",
+      "items": 16,
+      "rango": [0, 48],
+      "ventana": "28_dias",
+      "corte": "16_referencia_de_caso_del_original_no_criterio_de_alta_ni_remision",
+      "version_en_espanol": "Martin_2015_178_pacientes_con_TCA_resumen_sin_corte_ni_sensibilidad_al_cambio_para_este_subgrupo",
+      "licencia": "mismas_condiciones_que_EDE-Q",
+      "ambito": "privado_cuenta_de_Javier",
+      "frecuencia": ["C0", "C3", "seguimientos"],
+      "administracion": "justo_despues_del_EDE-Q",
+      "total": "solo_con_al_menos_12_de_16_respuestas_prorrateado_si_no_no_se_calcula",
+      "cobertura_del_uso_concreto_en_Trazo": "pendiente_de_acreditar"
+    },
+    "sintomas_generales": {
+      "id": ["PHQ-9", "gad-7"],
+      "frecuencia": ["C0", "C2", "C3"],
+      "nota": "apoyo_para_animo_y_ansiedad_no_gravedad_del_atracon_ni_diagnostico_por_puntuacion"
+    },
+    "no_usar": {
+      "BES": "copyright_sin_aclarar",
+      "BEDS-7": "Takeda_sin_version_espanola",
+      "YFAS_2.0": "constructo_discutido_no_diagnostica_ni_justifica_abstinencia",
+      "LOCES": "sin_validacion_espanola",
+      "EDE-QS": "sin_validacion_espanola",
+      "EDE_entrevista": "medida_de_ensayos"
+    },
+    "reglas": [
+      "registrar_version_idioma_ventana_denominador",
+      "ausente_no_es_cero",
+      "no_empalmar_instrumentos",
+      "sin_cambio_fiable"
+    ]
+  },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "instrumentos": [
+        "entrevista",
+        "A-ATR-SEM",
+        "ede-q",
+        "cia",
+        "PHQ-9",
+        "gad-7",
+        "peso_en_sesion_pactado",
+        "valoracion_medica_pedida"
+      ]
+    },
+    {
+      "id": "cada_sesion",
+      "instrumentos": ["A-ATR-SEM", "A-ATR-REG", "peso_semanal", "conductas_compensatorias"]
+    },
+    {
+      "id": "C1",
+      "semana": 4,
+      "instrumentos": [
+        "atracones_objetivos_y_subjetivos_frente_a_linea_base",
+        "dias_de_registro",
+        "dias_de_comida_regular",
+        "funcion",
+        "preferencia",
+        "seguridad"
+      ]
+    },
+    {
+      "id": "C2",
+      "cuando": "hacia_la_mitad",
+      "instrumentos": ["entrevista", "A-ATR-SEM", "ede-q", "PHQ-9", "gad-7", "dosis_real"]
+    },
+    {
+      "id": "C3",
+      "instrumentos": [
+        "entrevista",
+        "A-ATR-SEM_4_ultimas_semanas",
+        "ede-q",
+        "cia",
+        "PHQ-9",
+        "gad-7",
+        "objetivos"
+      ]
+    },
+    {"id": "C4", "instrumentos": ["medida_de_la_ficha"]},
+    {
+      "id": "C5_C7",
+      "cuando_meses": [3, 6, 12],
+      "instrumentos": ["A-ATR-SEM", "ede-q", "cia", "entrevista_breve"]
+    }
+  ],
   "criterios": {
-   "referencia": "DSM-5-TR_o_CIE-11_anotar_el_sistema_usado",
-   "CIE-11": "traduccion_espanola_autorizada_2026_6B82_pp_343_345_admite_episodios_subjetivos_y_no_exige_obesidad_duracion_pendiente_de_cotejar_con_el_ingles",
-   "DSM-5-TR": "texto_primario_no_cotejado",
-   "verificados_en_fuente": "solo_CIE-11_en_traduccion"
+    "tipo": "convenciones_locales",
+    "respuesta_rapida": "indicador_exploratorio_65_a_70_por_ciento_en_semana_4_ni_necesario_ni_suficiente; formula_100x(basal-semana4)/basal_solo_con_basal_mayor_que_cero_y_ventanas_comparables_si_no_no_calculable_sin_imputar_ceros; con_predominio_subjetivo_revisar_esos_episodios_control_y_funcion_sin_otro_corte",
+    "sin_atracones": "ningun_atracon_objetivo_en_4_semanas_por_registro_propio_se_anota_aparte_de_EDE-Q_CIA_y_criterios; en_presentaciones_subjetivas_o_subumbral_no_basta_describir_tambien_subjetivos_perdida_de_control_y_funcion",
+    "respuesta": "mejoria_clara_valoracion_clinica_menos_atracones_comida_regular_estable_y_un_objetivo_de_vida",
+    "resultado_mixto": true,
+    "nota_mixto": "menos_atracones_con_la_misma_preocupacion_por_el_peso_es_avance_y_riesgo_de_recaida",
+    "peso_es_criterio": false,
+    "desliz_no_es_recaida": true,
+    "alta": "objetivos_acordados_autonomia_y_plan",
+    "escala": "definiciones_de_remision_de_ensayos_no_se_adoptan_tal_cual_sin_RCI",
+    "deterioro": "atender_sin_esperar_umbral"
   },
-  "comorbilidad": "primero_el_cuadro_mas_grave",
-  "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "subumbral_no_convierte_criterios_en_cumplidos": true,
-  "consentimiento_subumbral": "decir_que_los_ensayos_se_hicieron_con_el_cuadro_completo"
- },
- "precedencia": {
-  "sobre": "catalogo_instrumentos",
-  "campos": [
-   "principal",
-   "modalidad",
-   "cadencia",
-   "criterios",
-   "alertas"
+  "alertas": [
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": "valoracion_misma_sesion",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones",
+      "nota": "valoracion_cuando_el_clinico_lo_ve_en_sesion_no_hay_vigilancia_entre_citas"
+    }
   ],
-  "no_importar": [
-   "alerta_inmediata_item9_catalogo",
-   "criterios_genericos_cambio_fiable_catalogo"
-  ]
- },
- "decisiones": {
-  "modo": "propuesta_pendiente_aprobacion_clinica",
-  "registrar": [
-   "motivo",
-   "aprobado_por",
-   "fecha_revision"
+  "reentrada": {
+    "primero": "reevaluar_riesgo_y_diagnostico_con_las_tres_salidas",
+    "compensaciones_insulina_perdida_rapida_o_alarma": "valoracion_medica_y_reevaluacion_antes_de_decidir_refuerzos_urgencia_si_la_gravedad_lo_pide",
+    "si_el_encaje_sigue": [
+      "al_menos_un_atracon_objetivo_por_semana_durante_4_semanas",
+      "vuelta_a_la_dieta_o_a_saltarse_comidas"
+    ],
+    "accion": "3_o_4_sesiones_de_refuerzo_registro_y_comida_regular_si_no_basta_nuevo_ciclo",
+    "no_esperar_4_semanas_si": "interferencia_o_riesgo_ya_justifican_actuar",
+    "naturaleza": "convencion_de_apoyo_sin_ensayo"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad_y_animo",
+      "diagnostico_purgas_restriccion_farmaco_enfermedad_depresion_TDAH_consumo",
+      "dosis_sesiones_y_tareas",
+      "fidelidad_registro_en_el_momento_comida_regular_real_sin_dieta",
+      "diseno_formulacion_completa_situaciones_entorno",
+      "modulo_que_corresponda",
+      "valoracion_medica_o_unidad_especializada"
+    ],
+    "EMDR_o_IFS_como_salida": false
+  },
+  "derivaciones": [
+    {"id": "atencion_primaria", "si": ["inicio", "senales_de_alarma", "conductas_compensatorias"]},
+    {
+      "id": "urgencias",
+      "si": ["dolor_abdominal_intenso_con_hinchazon_tras_atracon", "ideacion_con_plan"]
+    },
+    {
+      "id": "endocrinologia_y_nutricion",
+      "si": ["diabetes", "omision_de_insulina", "GLP1", "cirugia_bariatrica"]
+    },
+    {
+      "id": "dietista_nutricionista",
+      "si": ["ya_trabaja_con_uno", "lo_pide"],
+      "nota": "comida_regular_sin_dieta_restrictiva"
+    },
+    {
+      "id": "psiquiatria",
+      "si": [
+        "riesgo_suicida",
+        "depresion_grave",
+        "bipolar",
+        "TDAH",
+        "quiere_valorar_medicacion",
+        "sin_respuesta"
+      ],
+      "informe": "describe_no_propone_farmacos"
+    },
+    {
+      "id": "unidad_de_TCA",
+      "si": [
+        "purgas_regulares",
+        "bajo_peso",
+        "riesgo_medico",
+        "sin_respuesta_tras_nucleo_y_modulo"
+      ],
+      "nota": "recursos_de_Murcia_por_localizar"
+    },
+    {"id": "terapeuta_de_terapia_interpersonal", "si": ["preferencia", "no_tolera_TCC"]},
+    {"id": "otros_protocolos", "si": ["anorexia", "TLP", "TEPT", "depresion", "TDAH", "insomnio"]}
   ],
-  "excepcion_seguridad": true
- },
- "derecho_a_parar": {
-  "en_cualquier_momento": true,
-  "sesion_cierre_obligatoria": false,
-  "ofrecer": [
-   "sesion_final_opcional",
-   "informe_con_plan_seguridad_y_como_volver"
+  "fuera_del_protocolo": [
+    "prometer_perdida_de_peso_o_usar_el_peso_como_exito",
+    "dietas_ayunos_calorias_o_abstinencia_de_alimentos",
+    "perdida_de_peso_conductual_como_tratamiento",
+    "recomendar_farmacos_complementos_o_GLP1",
+    "pesaje_diario_en_casa",
+    "vigilancia_familiar_sin_acuerdo",
+    "IFS_TFP_somatico_como_tratamiento",
+    "EMDR_para_impulsos_o_atasco",
+    "terapia_interpersonal_se_deriva",
+    "bulimia_con_purgas_regulares_anorexia_o_menores",
+    "traducir_cuestionarios_o_cargar_BES_BEDS-7_YFAS"
   ],
-  "parar_cualquier_ejercicio": true
- },
- "seguridad": {
-  "estratificacion_por_escalas": false,
-  "formulacion_riesgo_cada_valoracion": true,
-  "item9_PHQ9": {
-   "mayor_que_0": "valoracion_misma_sesion",
-   "cero_no_descarta": true,
-   "nota": "no_promete_vigilancia_entre_citas"
+  "grafico_paciente": ["atracones_objetivos_por_semana", "dias_de_comida_regular"],
+  "lenguaje_formulacion": {
+    "IFS": "solo_lenguaje_sin_horas_propias",
+    "veto": "ninguno_sobre_comida_regular_registro_pesaje_pactado_ni_plan_de_seguridad"
   },
-  "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
-  "item9_negativo_no_descarta_riesgo": true,
-  "riesgo_suicida": {
-   "dato": "cifras_especificas_no_verificadas_no_se_usan",
-   "preguntar_directo": [
-    "ideacion",
-    "intencion",
-    "planes",
-    "intentos",
-    "autolesion",
-    "acceso_medios",
-    "consumo"
-   ],
-   "cuando_preguntar": [
-    "primera_sesion",
-    "empeora_el_animo",
-    "recaida_vivida_como_fracaso",
-    "cambio_de_estado"
-   ]
+  "nucleo_protegido": null,
+  "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_fuentes_secundarias_no_del_original; auditoria_inicial_39_aplicada_2026-12-04",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar_a_salud_mental_infanto_juvenil"
   },
-  "valoracion_medica_inicial": {
-   "pedir_a": "atencion_primaria_por_escrito",
-   "contenido": "valoracion_fisica_y_analitica_la_indica_el_medico_APA_hemograma_y_perfil_metabolico",
-   "bloquea_el_inicio": false,
-   "nota": "electrolitos_o_ECG_segun_riesgo_los_valora_el_medico; sin_alarma_se_puede_empezar_mientras_llega; con_riesgo_no_se_retrasa"
+  "evidencia_global": "TCC_y_su_autoayuda_guiada_reducen_atracones_frente_a_no_tratar_Hilbert_2019_efectos_grandes_frente_a_controles_inactivos_calidad_muy_baja; frente_a_tratamientos_activos_diferencias_pequenas_o_nulas; a_12_y_24_meses_mejor_que_perdida_de_peso_conductual_Grilo_2011_Wilson_2010; el_peso_cambia_poco; sin_desmantelamiento; ningun_ensayo_en_Espana; decirlo_al_paciente",
+  "precedencia": {
+    "sobre": "catalogo_instrumentos",
+    "campos": ["principal", "modalidad", "cadencia", "criterios", "alertas"],
+    "no_importar": [
+      "alerta_inmediata_item9_catalogo",
+      "criterios_genericos_cambio_fiable_catalogo"
+    ]
   },
-  "senales_de_alarma": {
-   "urgencias_sin_esperar": [
-    "dolor_abdominal_intenso_con_hinchazon_sin_poder_vomitar_tras_atracon_muy_grande"
-   ],
-   "medico_mismo_dia": [
-    "vomitos_repetidos",
-    "debilidad",
-    "palpitaciones",
-    "mareo_o_desmayo"
-   ],
-   "origen": "criterio_clinico_general_no_ensayo"
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "ofrecer": ["sesion_final_opcional", "informe_con_plan_seguridad_y_como_volver"],
+    "parar_cualquier_ejercicio": true
   },
-  "conductas_compensatorias": {
-   "preguntar": "cada_revision",
-   "si_aparecen_o_son_regulares": "reevaluar_diagnostico_y_valoracion_medica_electrolitos"
+  "nucleo": {
+    "por_defecto": "TCC_centrada_en_el_trastorno_alimentario_individual_presencial_manuales_de_Fairburn",
+    "ruta_breve": "autoayuda_guiada_basada_en_TCC_4_a_9_contactos_de_20_30_min_en_16_semanas_con_materiales_propios",
+    "ruta_breve_cuando": "preferencia_sin_comorbilidad_grave_ni_riesgo; autoestima_y_gravedad_son_factores_de_formulacion_no_asignadores_automaticos",
+    "ruta_breve_escalada": "semana_4_decision_compartida_segun_episodios_comida_regular_adherencia_funcion_y_preferencia_sin_umbral_automatico",
+    "ruta_breve_nota": "materiales_propios_que_siguen_el_orden_de_programas_reconocidos_adaptacion_local_declarada_la_evidencia_de_los_ensayos_no_se_le_atribuye_tal_cual; sin_materiales_no_se_ofrece",
+    "por_que": [
+      "tratamiento_psicologico_mejor_estudiado_y_recomendado_por_NICE_APA_y_S3",
+      "encaje_con_la_formacion_del_clinico",
+      "viabilidad_individual"
+    ],
+    "limites": [
+      "efectos_grandes_solo_frente_a_controles_inactivos",
+      "frente_a_activos_diferencias_pequenas_o_no_halladas_no_demuestra_equivalencia",
+      "NICE_la_situa_tercera_y_la_ofrece_si_el_grupo_no_esta_disponible_o_se_rechaza",
+      "sin_desmantelamiento"
+    ],
+    "componentes": [
+      {"id": "evaluacion_y_acuerdo", "fase": 0},
+      {"id": "formulacion", "fase": 1},
+      {"id": "registro_en_tiempo_real", "fase": 1},
+      {"id": "pesaje_semanal_en_sesion_pactado", "fase": 1},
+      {
+        "id": "comida_regular_3_comidas_2_3_tentempies_sin_mas_de_unas_4_horas",
+        "fase": 1,
+        "no_es_dieta": true
+      },
+      {
+        "id": "alternativas_a_los_atracones",
+        "fase": 1,
+        "regla": "nunca_para_aplazar_una_comida_necesaria"
+      },
+      {"id": "restriccion_y_reglas_dieteticas", "fase": 2},
+      {"id": "sobrevaloracion_de_peso_y_figura_chequeo_y_evitacion", "fase": 2},
+      {"id": "emociones_sucesos_y_resolucion_de_problemas", "fase": 2},
+      {"id": "prevencion_de_recaidas_desliz_no_es_recaida", "fase": 3}
+    ],
+    "desmantelamiento": "ningun_estudio_localizado",
+    "respaldo": {
+      "NICE_NG69": "autoayuda_guiada_4_9_sesiones_20_min_16_semanas; grupo_16_sesiones_90_min; individual_16_20_sesiones",
+      "APA_2023": "TCC_o_terapia_interpersonal_individual_o_grupo_1C",
+      "Hilbert_2019": "metaanalisis_efectos_grandes_frente_a_inactivos_calidad_muy_baja_resumen",
+      "Grilo_2011": "tres_tratamientos_en_grupo_adultos_con_obesidad_TCC_vs_perdida_de_peso_conductual_vs_secuencia_remision_ITT_12_meses_51_36_40_por_ciento_resumen",
+      "Wilson_2010": "205_personas_TIP_vs_autoayuda_guiada_vs_perdida_de_peso_a_2_anos_mejor_TIP_y_autoayuda_moderadores_exploratorios",
+      "Wilfley_2002": "162_personas_TCC_grupo_vs_TIP_grupo_parecidos_fuente_secundaria",
+      "Grilo_2012": "respuesta_rapida_70_por_ciento_prediccion_no_prueba_de_escalada_en_TCC_los_no_respondedores_evolucionan_de_forma_comparable",
+      "Hilbert_2015": "no_prueba_estrategia_de_escalada_ROC_propia_no_significativa",
+      "van_Beers_2025": "187_adultos_un_centro_neerlandes_videollamada_autoayuda_guiada_estructurada_no_inferior_a_TCC_individual_al_final_y_20_semanas_no_valida_materiales_locales"
+    },
+    "secuencia_local": "cadencia_semanal_del_primer_mes_dos_revisiones_materiales_propios_y_controles_son_adaptacion_local",
+    "es": "diseno_operativo_no_manual_validado",
+    "ruta_breve_materiales": [
+      "D-ATR-01",
+      "D-ATR-02",
+      "D-ATR-03",
+      "D-ATR-04",
+      "D-ATR-05",
+      "A-ATR-SEM",
+      "A-ATR-REG"
+    ],
+    "ruta_breve_seguridad": "una_senal_de_seguridad_sigue_las_tres_salidas_no_lleva_al_nucleo"
   },
-  "restriccion": "saltarse_comidas_ayuno_o_dieta_es_mantenedor_no_logro; perdida_rapida_de_peso_valorar_con_medico",
-  "diabetes": {
-   "tipo_1": "preguntar_por_omision_o_reduccion_de_insulina_endocrinologia_sin_esperar",
-   "tipo_2": "pauta_de_comidas_acordada_con_quien_la_trata"
+  "no_se_ofrecen": {
+    "terapia_interpersonal": "respaldo_comparable_se_deriva_clinico_no_formado",
+    "perdida_de_peso_conductual_y_dietas": "menos_efecto_sobre_atracones_a_12_meses",
+    "IFS_TFP_somatico_como_tratamiento": "sin_ensayos_localizados",
+    "EMDR_para_antojos_o_atasco": "sin_datos"
   },
-  "GLP1_y_cirugia_bariatrica": {
-   "preguntar": [
-    "quien_prescribe_y_desde_cuando",
-    "se_salta_comidas",
-    "atracones_desaparecidos_o_menores",
-    "nauseas_o_vomitos_y_si_son_provocados"
-   ],
-   "hacer": "coordinar_con_quien_prescribe_u_opera",
-   "evidencia": "preliminar_sin_indicacion"
+  "dosis": {
+    "tipo": "horizonte",
+    "sesiones": [16, 20],
+    "semanas": 20,
+    "minutos": [50, 60],
+    "cadencia": "semanal; dos_por_semana_el_primer_mes_si_es_viable_segun_manual",
+    "nota": "NICE_16_20_sesiones; no_cuotas",
+    "fases_orientativas_no_cuotas": {
+      "evaluacion": [1, 2],
+      "empezar_bien": [4, 6],
+      "mantenedores": [8, 10],
+      "cierre": [2, 3]
+    },
+    "revision_temprana_semana": 4,
+    "revision_mitad": true,
+    "controles_meses": [3, 6, 12],
+    "controles_evidencia": "decision_asistencial_sin_ensayos_de_refuerzo_localizados",
+    "ruta_breve": {"contactos": [4, 9], "minutos": [20, 30], "semanas": 16},
+    "ampliar_o_espaciar": "anotar_motivo",
+    "modulos": "anaden_sesiones_acordarlo",
+    "progresion": "por_objetivos_orden_orientativo"
   },
-  "medicacion": {
-   "decide": "medico",
-   "evidencia": "limitada",
-   "lisdexanfetamina": "ficha_tecnica_espanola_consultada_solo_TDAH_uso_fuera_de_ficha_lo_decide_un_medico_no_es_contraindicacion_por_si_mismo",
-   "antidepresivos": "apoyo_modesto",
-   "NICE": "no_como_unico_tratamiento",
-   "psicologo": "informa_y_deriva_no_recomienda"
+  "farmaco": {
+    "decide": "medico",
+    "evidencia": "modesta",
+    "lisdexanfetamina": "Hilbert_2019_efecto_medio_en_episodios_y_abstinencia_en_su_analisis_especifico_el_conjunto_de_farmacos_pequeno; fuera_de_ficha_en_Espana; no_es_recomendacion",
+    "antidepresivos": "apoyo_modesto",
+    "semaglutida": "ensayo_de_120_personas_solo_18_con_atracon_fuente_secundaria_preliminar",
+    "topiramato": "sin_verificar",
+    "psicologo": "informa_deriva_no_prescribe_ni_recomienda"
   },
-  "peso_y_estigma": "el_peso_no_es_medida_de_exito_sin_comentarios_sobre_el_cuerpo_no_proponer_adelgazar",
-  "pesaje": "semanal_en_sesion_pactado_viendo_el_dato; si_no_lo_acepta_al_inicio_es_objetivo_y_no_bloquea; no_pesarse_en_casa",
-  "abstinencia_de_alimentos": "no_se_pauta",
-  "embarazo": "sin_datos_no_restringir_coordinar_con_obstetricia",
-  "menores": "infanto_juvenil",
-  "efectos_adversos": [
-   "aparicion_de_conductas_compensatorias",
-   "restriccion_creciente_o_perdida_rapida_de_peso",
-   "mas_preocupacion_por_el_peso_al_pesarse_o_registrar",
-   "malestar_intenso_con_imagen_corporal",
-   "ideacion_nueva_o_mas_intensa",
-   "abandono_tras_recaida"
-  ],
-  "tres_salidas": {
-   "1_urgencia_o_riesgo_inmediato": "112_urgencias_o_mismo_dia_segun_gravedad_la_gravedad_clinica_manda_sobre_cualquier_lista",
-   "2_valoracion_medica_diferencial_y_coordinacion": "compensaciones_insulina_farmacos_perdida_rapida_de_peso_duda_diagnostica_antes_de_decidir_mas_sesiones",
-   "3_intensificacion_psicologica": "solo_si_el_encaje_sigue_siendo_este_protocolo",
-   "aplican_en": [
-    "nucleo",
-    "ruta_breve",
-    "seguimiento"
-   ]
+  "rutas_por_presentacion": {
+    "autoestima_baja_o_psicopatologia_alta": "factores_de_formulacion_que_inclinan_al_nucleo_completo_no_asignan_de_forma_automatica_Wilson_2010_exploratorio",
+    "sobre_todo_atracones_subjetivos": "mismo_nucleo",
+    "obesidad_y_peticion_de_adelgazar": "primero_atracones_coordinar_sin_dieta",
+    "GLP1_o_cirugia": "M-FARM_desde_el_inicio",
+    "diabetes": "pauta_acordada_con_quien_la_trata",
+    "depresion": "psiquiatria_si_grave_M-ACTIV",
+    "TEPT": "su_protocolo_antes_o_en_paralelo",
+    "base": "criterio_clinico_salvo_donde_se_indica",
+    "preferencia_breve_sin_comorbilidad_grave_ni_riesgo": "ruta_breve_con_revision_compartida_en_semana_4"
+  },
+  "regla_inicio_modulos": {
+    "desde_inicio_sin_revision_de_dosis": [
+      "M-MED",
+      "M-COMP_si_conductas_compensatorias",
+      "M-FARM_si_farmaco_para_el_peso_o_cirugia",
+      "M-NUT_si_trabaja_con_dietista",
+      "M-FAM_si_vigilancia_o_comentarios_sobre_el_peso"
+    ],
+    "resto": "cuando_aparece_su_indicacion_y_tras_revisar_dosis_fidelidad_y_diseno",
+    "M-AUTOC": "cualquier_fase",
+    "una_intervencion_por_diana": "regulacion_aceptacion_o_autocompasion_no_acumular",
+    "tarea_digital_incompleta_no_bloquea_avance_clinico": true
+  },
+  "progreso": {
+    "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
+    "aprendizaje_mide": ["formulacion_con_sus_palabras", "registro"],
+    "conducta_mide": ["A-ATR-SEM", "A-ATR-REG"],
+    "sintomas_mide": ["A-ATR-SEM", "ede-q"],
+    "funcionalidad_mide": ["objetivos", "cia"]
+  },
+  "publicacion_paciente": "tras_revision_clinico",
+  "portal_no_vigilado_visible": true,
+  "piezas": {
+    "informacion": "D-ATR-01",
+    "registro_y_comida_regular": "D-ATR-02",
+    "dietas_y_reglas": "D-ATR-03",
+    "cuerpo_y_peso": "D-ATR-04",
+    "mantener_y_deslices": "D-ATR-05",
+    "diagnostico_M-DX": "D-ATR-DX",
+    "registro_semanal": "A-ATR-SEM",
+    "registro_de_comidas": "A-ATR-REG",
+    "reglas": "A-ATR-REGLAS",
+    "cuerpo": "A-ATR-CUERPO",
+    "plan_final": "A-ATR-PLAN",
+    "modulos": {
+      "M-DX": "D-ATR-DX",
+      "M-COMP": "D-ATR-COMP",
+      "M-FARM": "A-ATR-FARM",
+      "M-FAM": ["D-ATR-FAM", "A-ATR-FAM"],
+      "M-REG": ["D-MOD-DBT", "A-MOD-DBT"],
+      "M-AUTOC": ["D-MOD-AC", "A-MOD-AC"],
+      "M-ACEPT": ["D-MOD-EE", "A-MOD-EE"],
+      "M-NOCHE": ["D-MOD-INS", "A-MOD-INS"],
+      "M-ACTIV": "A-MOD-PLAN",
+      "M-MED": "en_sesion_sin_pieza",
+      "M-NUT": "en_sesion_sin_pieza",
+      "M-EMDR": "en_sesion_segun_protocolo_de_TEPT"
+    },
+    "diagnostico_sensible": "el_nombre_del_diagnostico_solo_en_M-DX",
+    "workflow": "workflows/23-atracones.json",
+    "estado": "creadas_en_workflows_23_tras_la_revision_39"
   }
- },
- "nucleo": {
-  "por_defecto": "TCC_centrada_en_el_trastorno_alimentario_individual_presencial_manuales_de_Fairburn",
-  "ruta_breve": "autoayuda_guiada_basada_en_TCC_4_a_9_contactos_de_20_30_min_en_16_semanas_con_materiales_propios",
-  "ruta_breve_cuando": "preferencia_sin_comorbilidad_grave_ni_riesgo; autoestima_y_gravedad_son_factores_de_formulacion_no_asignadores_automaticos",
-  "ruta_breve_escalada": "semana_4_decision_compartida_segun_episodios_comida_regular_adherencia_funcion_y_preferencia_sin_umbral_automatico",
-  "ruta_breve_nota": "materiales_propios_que_siguen_el_orden_de_programas_reconocidos_adaptacion_local_declarada_la_evidencia_de_los_ensayos_no_se_le_atribuye_tal_cual; sin_materiales_no_se_ofrece",
-  "por_que": [
-   "tratamiento_psicologico_mejor_estudiado_y_recomendado_por_NICE_APA_y_S3",
-   "encaje_con_la_formacion_del_clinico",
-   "viabilidad_individual"
-  ],
-  "limites": [
-   "efectos_grandes_solo_frente_a_controles_inactivos",
-   "frente_a_activos_diferencias_pequenas_o_no_halladas_no_demuestra_equivalencia",
-   "NICE_la_situa_tercera_y_la_ofrece_si_el_grupo_no_esta_disponible_o_se_rechaza",
-   "sin_desmantelamiento"
-  ],
-  "componentes": [
-   {
-    "id": "evaluacion_y_acuerdo",
-    "fase": 0
-   },
-   {
-    "id": "formulacion",
-    "fase": 1
-   },
-   {
-    "id": "registro_en_tiempo_real",
-    "fase": 1
-   },
-   {
-    "id": "pesaje_semanal_en_sesion_pactado",
-    "fase": 1
-   },
-   {
-    "id": "comida_regular_3_comidas_2_3_tentempies_sin_mas_de_unas_4_horas",
-    "fase": 1,
-    "no_es_dieta": true
-   },
-   {
-    "id": "alternativas_a_los_atracones",
-    "fase": 1,
-    "regla": "nunca_para_aplazar_una_comida_necesaria"
-   },
-   {
-    "id": "restriccion_y_reglas_dieteticas",
-    "fase": 2
-   },
-   {
-    "id": "sobrevaloracion_de_peso_y_figura_chequeo_y_evitacion",
-    "fase": 2
-   },
-   {
-    "id": "emociones_sucesos_y_resolucion_de_problemas",
-    "fase": 2
-   },
-   {
-    "id": "prevencion_de_recaidas_desliz_no_es_recaida",
-    "fase": 3
-   }
-  ],
-  "desmantelamiento": "ningun_estudio_localizado",
-  "respaldo": {
-   "NICE_NG69": "autoayuda_guiada_4_9_sesiones_20_min_16_semanas; grupo_16_sesiones_90_min; individual_16_20_sesiones",
-   "APA_2023": "TCC_o_terapia_interpersonal_individual_o_grupo_1C",
-   "Hilbert_2019": "metaanalisis_efectos_grandes_frente_a_inactivos_calidad_muy_baja_resumen",
-   "Grilo_2011": "tres_tratamientos_en_grupo_adultos_con_obesidad_TCC_vs_perdida_de_peso_conductual_vs_secuencia_remision_ITT_12_meses_51_36_40_por_ciento_resumen",
-   "Wilson_2010": "205_personas_TIP_vs_autoayuda_guiada_vs_perdida_de_peso_a_2_anos_mejor_TIP_y_autoayuda_moderadores_exploratorios",
-   "Wilfley_2002": "162_personas_TCC_grupo_vs_TIP_grupo_parecidos_fuente_secundaria",
-   "Grilo_2012": "respuesta_rapida_70_por_ciento_prediccion_no_prueba_de_escalada_en_TCC_los_no_respondedores_evolucionan_de_forma_comparable",
-   "Hilbert_2015": "no_prueba_estrategia_de_escalada_ROC_propia_no_significativa",
-   "van_Beers_2025": "187_adultos_un_centro_neerlandes_videollamada_autoayuda_guiada_estructurada_no_inferior_a_TCC_individual_al_final_y_20_semanas_no_valida_materiales_locales"
-  },
-  "secuencia_local": "cadencia_semanal_del_primer_mes_dos_revisiones_materiales_propios_y_controles_son_adaptacion_local",
-  "es": "diseno_operativo_no_manual_validado",
-  "ruta_breve_materiales": [
-   "D-ATR-01",
-   "D-ATR-02",
-   "D-ATR-03",
-   "D-ATR-04",
-   "D-ATR-05",
-   "A-ATR-SEM",
-   "A-ATR-REG"
-  ],
-  "ruta_breve_seguridad": "una_senal_de_seguridad_sigue_las_tres_salidas_no_lleva_al_nucleo"
- },
- "no_se_ofrecen": {
-  "terapia_interpersonal": "respaldo_comparable_se_deriva_clinico_no_formado",
-  "perdida_de_peso_conductual_y_dietas": "menos_efecto_sobre_atracones_a_12_meses",
-  "IFS_TFP_somatico_como_tratamiento": "sin_ensayos_localizados",
-  "EMDR_para_antojos_o_atasco": "sin_datos"
- },
- "dosis": {
-  "tipo": "horizonte",
-  "sesiones": [
-   16,
-   20
-  ],
-  "semanas": 20,
-  "minutos": [
-   50,
-   60
-  ],
-  "cadencia": "semanal; dos_por_semana_el_primer_mes_si_es_viable_segun_manual",
-  "nota": "NICE_16_20_sesiones; no_cuotas",
-  "fases_orientativas_no_cuotas": {
-   "evaluacion": [
-    1,
-    2
-   ],
-   "empezar_bien": [
-    4,
-    6
-   ],
-   "mantenedores": [
-    8,
-    10
-   ],
-   "cierre": [
-    2,
-    3
-   ]
-  },
-  "revision_temprana_semana": 4,
-  "revision_mitad": true,
-  "controles_meses": [
-   3,
-   6,
-   12
-  ],
-  "controles_evidencia": "decision_asistencial_sin_ensayos_de_refuerzo_localizados",
-  "ruta_breve": {
-   "contactos": [
-    4,
-    9
-   ],
-   "minutos": [
-    20,
-    30
-   ],
-   "semanas": 16
-  },
-  "ampliar_o_espaciar": "anotar_motivo",
-  "modulos": "anaden_sesiones_acordarlo",
-  "progresion": "por_objetivos_orden_orientativo"
- },
- "farmaco": {
-  "decide": "medico",
-  "evidencia": "modesta",
-  "lisdexanfetamina": "Hilbert_2019_efecto_medio_en_episodios_y_abstinencia_en_su_analisis_especifico_el_conjunto_de_farmacos_pequeno; fuera_de_ficha_en_Espana; no_es_recomendacion",
-  "antidepresivos": "apoyo_modesto",
-  "semaglutida": "ensayo_de_120_personas_solo_18_con_atracon_fuente_secundaria_preliminar",
-  "topiramato": "sin_verificar",
-  "psicologo": "informa_deriva_no_prescribe_ni_recomienda"
- },
- "instrumentos": {
-  "principal": {
-   "id": [
-    "A-ATR-SEM",
-    "A-ATR-REG"
-   ],
-   "contenido": [
-    "dias_con_dato_0_7",
-    "atracones_objetivos_numero",
-    "atracones_subjetivos_numero",
-    "dias_con_atracon_0_7",
-    "dias_de_comida_regular_0_7",
-    "dias_con_conducta_compensatoria_0_7",
-    "dias_de_registro_0_7",
-    "objetivo_funcional_si_en_parte_no"
-   ],
-   "tipo": "propio",
-   "sin_suma_corte_ni_indice": true,
-   "ambito": "privado_Trazo",
-   "ventana": "7_dias_siempre_la_misma",
-   "faltante": "ausente_no_cero",
-   "papel": "la_misma_hoja_sirve_en_papel",
-   "peso": "se_anota_en_sesion_no_en_la_hoja_del_paciente",
-   "registro_de_comidas": "para_la_sesion_no_se_resume_en_porcentajes",
-   "C0_alta_y_seguimientos": "a_mano_o_en_papel_si_el_workflow_no_los_entrega"
-  },
-  "psicopatologia_alimentaria": {
-   "id": "ede-q",
-   "version": "6.0",
-   "items": 28,
-   "ventana": "28_dias",
-   "frecuencia": [
-    "C0",
-    "C2",
-    "C3",
-    "seguimientos"
-   ],
-   "version_en_espanol": "antecedentes_indirectos_Pelaez-Fernandez_2012_1543_estudiantes_12_21_anos_adaptacion_de_version_anterior_ventanas_mixtas; Villarroel_2011_708_universitarias_EDE-Q-4_de_38_items; no_son_validaciones_directas_del_formulario_6.0",
-   "muestra_clinica_espanola_con_atracon": "no_verificada_aqui",
-   "RCI": "sin_datos_espanoles",
-   "licencia": "CBT-E_CREDO_uso_clinico_o_de_investigacion_no_comercial_tambien_digital_con_condiciones_no_cubre_integracion_en_servicios_o_productos_comerciales_o_de_pago",
-   "ambito": "test_privado_cuenta_de_Javier_decision_2026-12-03",
-   "uso": "descriptivo_sin_normas_de_estudiantes_como_cortes",
-   "formulario_espanol_6.0": "procedencia_y_autoria_por_identificar",
-   "cobertura_del_uso_concreto_en_Trazo": "pendiente_de_acreditar_documentar_licencia_o_consultar_a_CREDO_privado_no_autoriza_por_si_solo_papel_no_es_exencion_automatica",
-   "sin_instrumento": "hoja_propia_y_entrevista"
-  },
-  "deterioro": {
-   "id": "cia",
-   "version": "3.0",
-   "items": 16,
-   "rango": [
-    0,
-    48
-   ],
-   "ventana": "28_dias",
-   "corte": "16_referencia_de_caso_del_original_no_criterio_de_alta_ni_remision",
-   "version_en_espanol": "Martin_2015_178_pacientes_con_TCA_resumen_sin_corte_ni_sensibilidad_al_cambio_para_este_subgrupo",
-   "licencia": "mismas_condiciones_que_EDE-Q",
-   "ambito": "privado_cuenta_de_Javier",
-   "frecuencia": [
-    "C0",
-    "C3",
-    "seguimientos"
-   ],
-   "administracion": "justo_despues_del_EDE-Q",
-   "total": "solo_con_al_menos_12_de_16_respuestas_prorrateado_si_no_no_se_calcula",
-   "cobertura_del_uso_concreto_en_Trazo": "pendiente_de_acreditar"
-  },
-  "sintomas_generales": {
-   "id": [
-    "PHQ-9",
-    "gad-7"
-   ],
-   "frecuencia": [
-    "C0",
-    "C2",
-    "C3"
-   ],
-   "nota": "apoyo_para_animo_y_ansiedad_no_gravedad_del_atracon_ni_diagnostico_por_puntuacion"
-  },
-  "no_usar": {
-   "BES": "copyright_sin_aclarar",
-   "BEDS-7": "Takeda_sin_version_espanola",
-   "YFAS_2.0": "constructo_discutido_no_diagnostica_ni_justifica_abstinencia",
-   "LOCES": "sin_validacion_espanola",
-   "EDE-QS": "sin_validacion_espanola",
-   "EDE_entrevista": "medida_de_ensayos"
-  },
-  "reglas": [
-   "registrar_version_idioma_ventana_denominador",
-   "ausente_no_es_cero",
-   "no_empalmar_instrumentos",
-   "sin_cambio_fiable"
-  ]
- },
- "sintomas_probables": [
-  {
-   "prioridad": 0,
-   "sintoma": "riesgo_suicida_y_autolesion",
-   "accion": "puerta_seguridad"
-  },
-  {
-   "prioridad": 0,
-   "sintoma": "senales_de_alarma_medicas",
-   "accion": "urgencias_o_medico_y_M-MED"
-  },
-  {
-   "prioridad": 1,
-   "sintoma": "conductas_compensatorias",
-   "accion": "M-COMP_reevaluar_diagnostico"
-  },
-  {
-   "prioridad": 2,
-   "sintoma": "diabetes_e_insulina",
-   "accion": "endocrinologia_M-MED"
-  },
-  {
-   "prioridad": 3,
-   "sintoma": "farmacos_para_adelgazar_o_cirugia_bariatrica",
-   "accion": "M-FARM"
-  },
-  {
-   "prioridad": 4,
-   "sintoma": "bajo_peso_o_restriccion_intensa",
-   "accion": "protocolo_de_anorexia_medico"
-  },
-  {
-   "prioridad": 5,
-   "sintoma": "depresion_grave",
-   "accion": "psiquiatria_y_M-ACTIV"
-  },
-  {
-   "prioridad": 6,
-   "sintoma": "patron_de_comidas_y_dietas",
-   "accion": "nucleo"
-  },
-  {
-   "prioridad": 7,
-   "sintoma": "sobrevaloracion_de_peso_y_figura",
-   "accion": "nucleo_M-ACEPT_si_no_cede"
-  },
-  {
-   "prioridad": 8,
-   "sintoma": "emociones_y_sucesos",
-   "accion": "nucleo_M-REG_si_persisten"
-  },
-  {
-   "prioridad": 9,
-   "sintoma": "verguenza_y_secreto",
-   "accion": "nucleo_M-AUTOC_si_bloquea"
-  },
-  {
-   "prioridad": 10,
-   "sintoma": "trauma",
-   "accion": "protocolo_TEPT_M-EMDR"
-  },
-  {
-   "prioridad": 11,
-   "sintoma": "comer_de_noche_y_sueno",
-   "accion": "M-NOCHE"
-  },
-  {
-   "prioridad": 12,
-   "sintoma": "entorno",
-   "accion": "M-FAM_M-NUT"
-  },
-  {
-   "prioridad": 13,
-   "sintoma": "TDAH_consumo_bipolar",
-   "accion": "coordinacion"
-  }
- ],
- "fases": [
-  {
-   "n": 0,
-   "nombre": "evaluacion_y_acuerdo",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "insercion": [
-    "M-MED",
-    "M-COMP",
-    "M-FARM"
-   ],
-   "progresion": "estado_anotado_y_acuerdo_para_probar"
-  },
-  {
-   "n": 1,
-   "nombre": "empezar_bien",
-   "sesiones_estimadas": [
-    4,
-    6
-   ],
-   "semanas": [
-    1,
-    4
-   ],
-   "insercion": [
-    "M-NUT",
-    "M-FAM",
-    "M-AUTOC"
-   ],
-   "progresion": "registra_la_mayoria_de_los_dias_y_comida_regular_casi_todos"
-  },
-  {
-   "n": "C1",
-   "nombre": "revision_temprana",
-   "semana": 4,
-   "regla": "decision_compartida_sin_umbral_automatico; ruta_breve_seguir_o_pasar_al_nucleo; nucleo_revisar_fidelidad_y_dosis"
-  },
-  {
-   "n": 2,
-   "nombre": "lo_que_mantiene_los_atracones",
-   "sesiones_estimadas": [
-    8,
-    10
-   ],
-   "orden": "segun_formulacion",
-   "insercion": [
-    "M-REG",
-    "M-ACEPT",
-    "M-EMDR",
-    "M-NOCHE",
-    "M-ACTIV"
-   ],
-   "progresion": "menos_atracones_menos_reglas_y_mas_vida_fuera_del_peso"
-  },
-  {
-   "n": "C2",
-   "nombre": "revision",
-   "cuando": "hacia_la_mitad",
-   "regla": "revision_no_examen"
-  },
-  {
-   "n": 3,
-   "nombre": "cierre",
-   "sesiones_estimadas": [
-    2,
-    3
-   ],
-   "espaciadas": true,
-   "progresion": "plan_escrito"
-  },
-  {
-   "n": "seguimiento",
-   "cuando_meses": [
-    3,
-    6,
-    12
-   ]
-  }
- ],
- "rutas_por_presentacion": {
-  "autoestima_baja_o_psicopatologia_alta": "factores_de_formulacion_que_inclinan_al_nucleo_completo_no_asignan_de_forma_automatica_Wilson_2010_exploratorio",
-  "sobre_todo_atracones_subjetivos": "mismo_nucleo",
-  "obesidad_y_peticion_de_adelgazar": "primero_atracones_coordinar_sin_dieta",
-  "GLP1_o_cirugia": "M-FARM_desde_el_inicio",
-  "diabetes": "pauta_acordada_con_quien_la_trata",
-  "depresion": "psiquiatria_si_grave_M-ACTIV",
-  "TEPT": "su_protocolo_antes_o_en_paralelo",
-  "base": "criterio_clinico_salvo_donde_se_indica",
-  "preferencia_breve_sin_comorbilidad_grave_ni_riesgo": "ruta_breve_con_revision_compartida_en_semana_4"
- },
- "regla_inicio_modulos": {
-  "desde_inicio_sin_revision_de_dosis": [
-   "M-MED",
-   "M-COMP_si_conductas_compensatorias",
-   "M-FARM_si_farmaco_para_el_peso_o_cirugia",
-   "M-NUT_si_trabaja_con_dietista",
-   "M-FAM_si_vigilancia_o_comentarios_sobre_el_peso"
-  ],
-  "resto": "cuando_aparece_su_indicacion_y_tras_revisar_dosis_fidelidad_y_diseno",
-  "M-AUTOC": "cualquier_fase",
-  "una_intervencion_por_diana": "regulacion_aceptacion_o_autocompasion_no_acumular",
-  "tarea_digital_incompleta_no_bloquea_avance_clinico": true
- },
- "max_modulos_activos": {
-  "n": 2,
-  "nota": "activos_no_simultaneos_alternar",
-  "no_cuentan_ni_esperan": [
-   "M-MED",
-   "M-COMP",
-   "M-FARM",
-   "acciones_de_seguridad"
-  ]
- },
- "complementos": [
-  {
-   "id": "M-MED",
-   "indicacion": "inicio_senales_de_alarma_diabetes_depresion_grave_riesgo_duda_diagnostica_quiere_valorar_medicacion_sin_respuesta",
-   "procedimiento": "informe_y_contacto_con_consentimiento_describe_no_propone_farmacos",
-   "medida": "contacto_hecho_y_anotado",
-   "revision": "no_aplica",
-   "salida": "via_abierta",
-   "evidencia": "buena_practica_analitica_inicial_APA",
-   "seguridad_no_espera_por_el_limite": true
-  },
-  {
-   "id": "M-COMP",
-   "indicacion": "vomitos_laxantes_diureticos_ayunos_o_ejercicio_compensatorio_aunque_ocasionales",
-   "procedimiento": "valoracion_medica_reevaluar_diagnostico_si_regulares_informacion_incluir_en_registro_y_formulacion",
-   "medida": "dias_con_conducta_compensatoria",
-   "revision": "cada_sesion",
-   "salida": "sin_conductas_4_semanas_el_cierre_no_elimina_la_pregunta_periodica",
-   "evidencia": "criterio_clinico_manuales",
-   "seguridad_no_espera_por_el_limite": true
-  },
-  {
-   "id": "M-FARM",
-   "indicacion": "agonista_GLP1_u_otro_farmaco_para_el_peso_o_cirugia_bariatrica",
-   "procedimiento": "coordinacion_preguntas_de_seguridad_comida_regular_adaptada_y_acordada",
-   "medida": "comidas_saltadas_atracones_y_perdida_de_control_vomitos",
-   "revision": "cada_3_sesiones",
-   "salida": "pauta_acordada_y_estable",
-   "evidencia": "preliminar_criterio_clinico",
-   "seguridad_no_espera_por_el_limite": true
-  },
-  {
-   "id": "M-NUT",
-   "indicacion": "trabaja_con_dietista_nutricionista_o_lo_pide_o_pauta_compleja_por_enfermedad",
-   "procedimiento": "mensaje_comun_comida_regular_sin_dieta_restrictiva_ni_objetivos_de_peso_durante_el_nucleo_reparto_de_papeles",
-   "medida": "pauta_compatible_con_comida_regular",
-   "revision": "cada_4_sesiones",
-   "salida": "mensaje_comun_en_marcha",
-   "evidencia": "criterio_clinico_intervencion_dietetica_aislada_sin_verificar"
-  },
-  {
-   "id": "M-FAM",
-   "indicacion": "comentarios_sobre_el_peso_vigilancia_de_la_comida_dieta_impuesta_o_comida_escondida",
-   "procedimiento": "una_sesion_conjunta_apoyo_que_quiere_el_paciente",
-   "medida": "acuerdos_cumplidos",
-   "revision": "3_semanas",
-   "salida": "acuerdos_en_marcha",
-   "evidencia": "hipotesis_clinica_sin_datos"
-  },
-  {
-   "id": "M-REG",
-   "indicacion": "atracones_para_calmar_emociones_intensas_que_persisten_con_el_nucleo_bien_aplicado",
-   "procedimiento": "habilidades_del_modulo_compartido_y_vuelta_al_nucleo",
-   "medida": "atracones_precedidos_de_emocion_intensa_uso_de_la_habilidad_y_si_retoma_lo_que_hacia",
-   "revision": "3_sesiones",
-   "salida": "usa_la_habilidad_sin_que_sea_requisito_y_bajan_esos_atracones",
-   "evidencia": "DBT_en_grupo_40_horas_Safer_2010_64_vs_36_por_ciento_al_final_sin_diferencia_en_seguimiento_formato_breve_individual_extrapolacion",
-   "sesiones": [
-    4,
-    6
-   ]
-  },
-  {
-   "id": "M-AUTOC",
-   "indicacion": "verguenza_o_autocritica_que_impiden_registrar_pesarse_o_volver_tras_un_atracon",
-   "procedimiento": "breve_y_vuelta_a_la_tarea",
-   "medida": "dias_de_registro_por_semana",
-   "revision": "2_sesiones",
-   "salida": "registra_5_o_mas_dias_por_semana",
-   "evidencia": "piloto_Kelly_y_Carter_2015_41_personas_y_extrapolacion",
-   "sesiones": [
-    2,
-    4
-   ]
-  },
-  {
-   "id": "M-ACEPT",
-   "indicacion": "evitacion_del_cuerpo_o_fusion_con_pensamientos_sobre_el_peso_que_no_ceden_con_la_exposicion",
-   "procedimiento": "disposicion_distancia_y_valores_con_el_modulo_compartido",
-   "medida": "conductas_de_evitacion_y_chequeo",
-   "revision": "3_sesiones",
-   "salida": "hace_lo_que_evitaba_con_el_malestar_presente",
-   "evidencia": "ensayos_pequenos_extrapolacion",
-   "sesiones": [
-    4,
-    6
-   ]
-  },
-  {
-   "id": "M-EMDR",
-   "indicacion": "TEPT_diagnosticado_que_interfiere_o_recuerdos_concretos_de_humillacion_por_el_cuerpo_que_bloquean_la_fase_2",
-   "procedimiento": "TEPT_su_protocolo; recuerdos_concretos_EMDR_estandar_con_el_nucleo_en_marcha",
-   "medida": "PCL-5_segun_su_protocolo_y_evitacion_corporal",
-   "revision": "segun_TEPT",
-   "salida": "recuerdo_sin_interferencia",
-   "evidencia": "Hatoum_2026_piloto_38_adultos_vs_lista_de_espera_sin_seguimiento; Bloomgarden_2008_sin_beneficio_en_imagen_corporal; no_primera_linea",
-   "no_usar_para": [
-    "antojos",
-    "atasco"
-   ]
-  },
-  {
-   "id": "M-NOCHE",
-   "indicacion": "come_tras_la_cena_o_de_madrugada_o_insomnio",
-   "procedimiento": "cena_y_tentempie_suficientes_y_modulo_de_sueno",
-   "medida": "noches_con_ingesta_y_diario_de_sueno",
-   "revision": "3_semanas",
-   "salida": "reducido_o_estable",
-   "evidencia": "extrapolacion"
-  },
-  {
-   "id": "M-ACTIV",
-   "indicacion": "animo_bajo_o_aislamiento",
-   "procedimiento": "actividades_programadas",
-   "medida": "actividades_por_semana",
-   "revision": "2_sesiones",
-   "salida": "puede_seguir_el_nucleo",
-   "evidencia": "extrapolacion"
-  }
- ],
- "lenguaje_formulacion": {
-  "IFS": "solo_lenguaje_sin_horas_propias",
-  "veto": "ninguno_sobre_comida_regular_registro_pesaje_pactado_ni_plan_de_seguridad"
- },
- "progreso": {
-  "dimensiones": [
-   "aprendizaje",
-   "conducta",
-   "sintomas",
-   "funcionalidad"
-  ],
-  "aprendizaje_mide": [
-   "formulacion_con_sus_palabras",
-   "registro"
-  ],
-  "conducta_mide": [
-   "A-ATR-SEM",
-   "A-ATR-REG"
-  ],
-  "sintomas_mide": [
-   "A-ATR-SEM",
-   "ede-q"
-  ],
-  "funcionalidad_mide": [
-   "objetivos",
-   "cia"
-  ]
- },
- "criterios": {
-  "tipo": "convenciones_locales",
-  "respuesta_rapida": "indicador_exploratorio_65_a_70_por_ciento_en_semana_4_ni_necesario_ni_suficiente; formula_100x(basal-semana4)/basal_solo_con_basal_mayor_que_cero_y_ventanas_comparables_si_no_no_calculable_sin_imputar_ceros; con_predominio_subjetivo_revisar_esos_episodios_control_y_funcion_sin_otro_corte",
-  "sin_atracones": "ningun_atracon_objetivo_en_4_semanas_por_registro_propio_se_anota_aparte_de_EDE-Q_CIA_y_criterios; en_presentaciones_subjetivas_o_subumbral_no_basta_describir_tambien_subjetivos_perdida_de_control_y_funcion",
-  "respuesta": "mejoria_clara_valoracion_clinica_menos_atracones_comida_regular_estable_y_un_objetivo_de_vida",
-  "resultado_mixto": true,
-  "nota_mixto": "menos_atracones_con_la_misma_preocupacion_por_el_peso_es_avance_y_riesgo_de_recaida",
-  "peso_es_criterio": false,
-  "desliz_no_es_recaida": true,
-  "alta": "objetivos_acordados_autonomia_y_plan",
-  "escala": "definiciones_de_remision_de_ensayos_no_se_adoptan_tal_cual_sin_RCI",
-  "deterioro": "atender_sin_esperar_umbral"
- },
- "revision_sin_cambio": {
-  "orden": [
-   "seguridad_y_animo",
-   "diagnostico_purgas_restriccion_farmaco_enfermedad_depresion_TDAH_consumo",
-   "dosis_sesiones_y_tareas",
-   "fidelidad_registro_en_el_momento_comida_regular_real_sin_dieta",
-   "diseno_formulacion_completa_situaciones_entorno",
-   "modulo_que_corresponda",
-   "valoracion_medica_o_unidad_especializada"
-  ],
-  "EMDR_o_IFS_como_salida": false
- },
- "reentrada": {
-  "primero": "reevaluar_riesgo_y_diagnostico_con_las_tres_salidas",
-  "compensaciones_insulina_perdida_rapida_o_alarma": "valoracion_medica_y_reevaluacion_antes_de_decidir_refuerzos_urgencia_si_la_gravedad_lo_pide",
-  "si_el_encaje_sigue": [
-   "al_menos_un_atracon_objetivo_por_semana_durante_4_semanas",
-   "vuelta_a_la_dieta_o_a_saltarse_comidas"
-  ],
-  "accion": "3_o_4_sesiones_de_refuerzo_registro_y_comida_regular_si_no_basta_nuevo_ciclo",
-  "no_esperar_4_semanas_si": "interferencia_o_riesgo_ya_justifican_actuar",
-  "naturaleza": "convencion_de_apoyo_sin_ensayo"
- },
- "checkpoints": [
-  {
-   "id": "C0",
-   "instrumentos": [
-    "entrevista",
-    "A-ATR-SEM",
-    "ede-q",
-    "cia",
-    "PHQ-9",
-    "gad-7",
-    "peso_en_sesion_pactado",
-    "valoracion_medica_pedida"
-   ]
-  },
-  {
-   "id": "cada_sesion",
-   "instrumentos": [
-    "A-ATR-SEM",
-    "A-ATR-REG",
-    "peso_semanal",
-    "conductas_compensatorias"
-   ]
-  },
-  {
-   "id": "C1",
-   "semana": 4,
-   "instrumentos": [
-    "atracones_objetivos_y_subjetivos_frente_a_linea_base",
-    "dias_de_registro",
-    "dias_de_comida_regular",
-    "funcion",
-    "preferencia",
-    "seguridad"
-   ]
-  },
-  {
-   "id": "C2",
-   "cuando": "hacia_la_mitad",
-   "instrumentos": [
-    "entrevista",
-    "A-ATR-SEM",
-    "ede-q",
-    "PHQ-9",
-    "gad-7",
-    "dosis_real"
-   ]
-  },
-  {
-   "id": "C3",
-   "instrumentos": [
-    "entrevista",
-    "A-ATR-SEM_4_ultimas_semanas",
-    "ede-q",
-    "cia",
-    "PHQ-9",
-    "gad-7",
-    "objetivos"
-   ]
-  },
-  {
-   "id": "C4",
-   "instrumentos": [
-    "medida_de_la_ficha"
-   ]
-  },
-  {
-   "id": "C5_C7",
-   "cuando_meses": [
-    3,
-    6,
-    12
-   ],
-   "instrumentos": [
-    "A-ATR-SEM",
-    "ede-q",
-    "cia",
-    "entrevista_breve"
-   ]
-  }
- ],
- "grafico_paciente": [
-  "atracones_objetivos_por_semana",
-  "dias_de_comida_regular"
- ],
- "publicacion_paciente": "tras_revision_clinico",
- "alertas": [
-  {
-   "si": "PHQ-9.item9 > 0",
-   "accion": "valoracion_misma_sesion",
-   "circuito": "comun_TLP_v3.1",
-   "estado": "desactivada_hasta_simulaciones",
-   "nota": "valoracion_cuando_el_clinico_lo_ve_en_sesion_no_hay_vigilancia_entre_citas"
-  }
- ],
- "portal_no_vigilado_visible": true,
- "derivaciones": [
-  {
-   "id": "atencion_primaria",
-   "si": [
-    "inicio",
-    "senales_de_alarma",
-    "conductas_compensatorias"
-   ]
-  },
-  {
-   "id": "urgencias",
-   "si": [
-    "dolor_abdominal_intenso_con_hinchazon_tras_atracon",
-    "ideacion_con_plan"
-   ]
-  },
-  {
-   "id": "endocrinologia_y_nutricion",
-   "si": [
-    "diabetes",
-    "omision_de_insulina",
-    "GLP1",
-    "cirugia_bariatrica"
-   ]
-  },
-  {
-   "id": "dietista_nutricionista",
-   "si": [
-    "ya_trabaja_con_uno",
-    "lo_pide"
-   ],
-   "nota": "comida_regular_sin_dieta_restrictiva"
-  },
-  {
-   "id": "psiquiatria",
-   "si": [
-    "riesgo_suicida",
-    "depresion_grave",
-    "bipolar",
-    "TDAH",
-    "quiere_valorar_medicacion",
-    "sin_respuesta"
-   ],
-   "informe": "describe_no_propone_farmacos"
-  },
-  {
-   "id": "unidad_de_TCA",
-   "si": [
-    "purgas_regulares",
-    "bajo_peso",
-    "riesgo_medico",
-    "sin_respuesta_tras_nucleo_y_modulo"
-   ],
-   "nota": "recursos_de_Murcia_por_localizar"
-  },
-  {
-   "id": "terapeuta_de_terapia_interpersonal",
-   "si": [
-    "preferencia",
-    "no_tolera_TCC"
-   ]
-  },
-  {
-   "id": "otros_protocolos",
-   "si": [
-    "anorexia",
-    "TLP",
-    "TEPT",
-    "depresion",
-    "TDAH",
-    "insomnio"
-   ]
-  }
- ],
- "fuera_del_protocolo": [
-  "prometer_perdida_de_peso_o_usar_el_peso_como_exito",
-  "dietas_ayunos_calorias_o_abstinencia_de_alimentos",
-  "perdida_de_peso_conductual_como_tratamiento",
-  "recomendar_farmacos_complementos_o_GLP1",
-  "pesaje_diario_en_casa",
-  "vigilancia_familiar_sin_acuerdo",
-  "IFS_TFP_somatico_como_tratamiento",
-  "EMDR_para_impulsos_o_atasco",
-  "terapia_interpersonal_se_deriva",
-  "bulimia_con_purgas_regulares_anorexia_o_menores",
-  "traducir_cuestionarios_o_cargar_BES_BEDS-7_YFAS"
- ],
- "piezas": {
-  "informacion": "D-ATR-01",
-  "registro_y_comida_regular": "D-ATR-02",
-  "dietas_y_reglas": "D-ATR-03",
-  "cuerpo_y_peso": "D-ATR-04",
-  "mantener_y_deslices": "D-ATR-05",
-  "diagnostico_M-DX": "D-ATR-DX",
-  "registro_semanal": "A-ATR-SEM",
-  "registro_de_comidas": "A-ATR-REG",
-  "reglas": "A-ATR-REGLAS",
-  "cuerpo": "A-ATR-CUERPO",
-  "plan_final": "A-ATR-PLAN",
-  "modulos": {
-   "M-DX": "D-ATR-DX",
-   "M-COMP": "D-ATR-COMP",
-   "M-FARM": "A-ATR-FARM",
-   "M-FAM": [
-    "D-ATR-FAM",
-    "A-ATR-FAM"
-   ],
-   "M-REG": [
-    "D-MOD-DBT",
-    "A-MOD-DBT"
-   ],
-   "M-AUTOC": [
-    "D-MOD-AC",
-    "A-MOD-AC"
-   ],
-   "M-ACEPT": [
-    "D-MOD-EE",
-    "A-MOD-EE"
-   ],
-   "M-NOCHE": [
-    "D-MOD-INS",
-    "A-MOD-INS"
-   ],
-   "M-ACTIV": "A-MOD-PLAN",
-   "M-MED": "en_sesion_sin_pieza",
-   "M-NUT": "en_sesion_sin_pieza",
-   "M-EMDR": "en_sesion_segun_protocolo_de_TEPT"
-  },
-  "diagnostico_sensible": "el_nombre_del_diagnostico_solo_en_M-DX",
-  "workflow": "workflows/23-atracones.json",
-  "estado": "creadas_en_workflows_23_tras_la_revision_39"
- }
 }

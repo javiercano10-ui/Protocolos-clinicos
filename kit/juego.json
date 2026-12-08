@@ -1,4 +1,5 @@
 {
+  "esquema": "kit-2",
   "trastorno": "juego",
   "version": "1.1",
   "nombre": "Trastorno de juego",
@@ -6,74 +7,12 @@
     "F63.0 (DSM-5-TR, por fuente secundaria; especificadores de curso episodico o persistente y de remision inicial 3-12 meses o continuada 12+)",
     "CIE-11: 6C50.0 predominantemente presencial, 6C50.1 predominantemente en linea; QE21 juego o apuestas peligrosos (subumbral)"
   ],
-  "investigacion": "investigacion_avanzada_2026-12-05; revision_unica_Gemini_Neon_issue_51",
-  "alcance": "juego_de_apuestas_con_dinero_presencial_o_en_linea_en_adultos; no_cubre_trastorno_por_videojuegos; inversion_especulativa_o_criptomonedas_como_problema_principal_fuera_de_v1.1; si_acompanan_al_juego_barreras_financieras_propias",
-  "poblacion": {
-    "edad": "adultos",
-    "ambito": "ambulatorio_privado",
-    "terapeutas": 1,
-    "menores": "derivar"
-  },
-  "evidencia_global": "moderada_al_final_del_tratamiento_baja_a_6_12_meses_muy_baja_a_24_meses",
-  "evidencia_por_poblacion": {
-    "al_final_frente_a_no_tratar_o_control_minimo": "Pfund_2023_revision_de_metaanalisis_gravedad_g-0.91_frecuencia_-0.52_dinero_-0.32_con_sesgo_de_publicacion",
-    "seguimiento": "sin_efecto_significativo_demostrado; Cochrane_2012_no_apoya_durabilidad",
-    "dosis": "Pfund_2020_14_ensayos_mas_sesiones_mejor_resultado_al_final",
-    "practica_espanola_grupo_sin_control": "Bellvitge_n194_abandono_33_recaida_24.5_por_ciento_riesgo_baja_tras_la_quinta_sesion; Jimenez-Murcia_2015_n440_menor_edad_y_educacion_predicen_abandono_implicacion_de_la_pareja_asociada_a_mas_recaidas_no_causal",
-    "ensayos_espanoles_en_maquinas": "Echeburua_1996_control_de_estimulos_con_exposicion_69_frente_a_38_por_ciento_a_12_meses_fuente_secundaria; Echeburua_2000_prevencion_de_recaidas_mejor_que_nada",
-    "entrevista_motivacional": "reduce_frecuencia_efecto_sobre_gravedad_incierto_NICE",
-    "internet": "GamblingLess_n206_un_tercio_completo_alguna_actividad_perdidas_muy_altas",
-    "familiares": "NICE_sin_pruebas_de_beneficio_de_una_intervencion_concreta",
-    "sin_ensayos": [
-      "apuestas_deportivas_en_linea_casi_ninguno",
-      "inversion_especulativa_y_criptomonedas"
-    ],
-    "no_trasladar_cifras_entre_poblaciones": true
-  },
-  "guias": {
-    "NICE_NG248_2025": "entrevista_motivacional_considerar; TCC_grupo_8_10_o_individual_6_8; sesiones_adicionales_y_apoyo_entre_iguales_tras_recaida; atender_danos_persistentes",
-    "espanolas_y_otras": "no_localizadas"
-  },
-  "lenguaje_con_el_paciente": {
-    "terminos": [
-      "juego",
-      "apuestas"
-    ],
-    "evitar": [
-      "ludopatia",
-      "ludopata"
-    ],
-    "tropiezo": "informacion_no_fracaso",
-    "honestidad": "ayuda_a_muchas_personas_mientras_dura_los_tropiezos_son_frecuentes_a_largo_plazo_se_sabe_menos_por_eso_seguimiento_un_ano",
-    "no_prometer": [
-      "que_no_volvera_a_jugar"
-    ],
-    "lenguaje_de_partes": false
-  },
-  "objetivo": {
-    "por_defecto": "no_jugar",
-    "reducir": "paso_intermedio_si_rechaza_no_jugar_por_escrito_y_con_fecha_de_revision",
-    "reducir_no_recomendable_con": [
-      "deudas_graves",
-      "delitos",
-      "otro_trastorno",
-      "intentos_previos_fallidos"
-    ],
-    "base": "decision_clinica_estudios_comparativos_no_verificados"
-  },
   "asignacion": {
     "decide": "clinico",
     "por": "presentacion_y_encaje",
     "estado_diagnostico": {
-      "sistema": [
-        "DSM-5-TR",
-        "CIE-11_6C50.0_6C50.1_QE21"
-      ],
-      "estado": [
-        "confirmado",
-        "provisional",
-        "por_debajo_del_umbral"
-      ],
+      "sistema": ["DSM-5-TR", "CIE-11_6C50.0_6C50.1_QE21"],
+      "estado": ["confirmado", "provisional", "por_debajo_del_umbral"],
       "registrar": [
         "quien_y_cuando",
         "tipos_de_juego_y_canal",
@@ -83,10 +22,7 @@
         "deudas",
         "mapa_de_seguridad"
       ],
-      "provisional_si": [
-        "farmaco_sin_revisar",
-        "sintomas_de_mania"
-      ],
+      "provisional_si": ["farmaco_sin_revisar", "sintomas_de_mania"],
       "por_debajo_del_umbral": "no_excluye_si_hay_perdida_de_control_y_dano"
     },
     "solo_en_episodio_maniaco_o_hipomaniaco": "psiquiatria_no_es_este_trastorno",
@@ -130,30 +66,9 @@
     ],
     "excepcion_seguridad": true
   },
-  "derecho_a_parar": {
-    "en_cualquier_momento": true,
-    "parar_cualquier_ejercicio": true,
-    "si_lo_deja": "recordar_que_las_barreras_sirven_sin_terapia_y_a_quien_acudir"
-  },
-  "consentimiento_informado": {
-    "por_escrito_desde_la_primera_sesion": true,
-    "contenido": [
-      "que_se_propone_y_respaldo_incluido_poco_a_largo_plazo",
-      "alternativas",
-      "confidencialidad_y_sus_limites_riesgo_vital_menores_obligaciones_legales",
-      "que_se_hara_si_falta_tras_hablar_de_suicidio",
-      "que_se_habla_con_la_familia",
-      "que_recoge_el_registro_sin_vigilancia_en_tiempo_real",
-      "derecho_a_parar"
-    ],
-    "alcance_legal": "pendiente_de_consulta_con_el_Colegio_y_un_jurista"
-  },
   "seguridad": {
-    "previo_y_continuo": [
-      "seguridad",
-      "barreras_externas",
-      "consentimiento_escrito"
-    ],
+    "evaluar": null,
+    "previo_y_continuo": ["seguridad", "barreras_externas", "consentimiento_escrito"],
     "revisar": [
       "primera_sesion",
       "cada_revision",
@@ -286,6 +201,397 @@
       "no_prestar_dinero": true
     }
   },
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida_y_autolesion", "accion": "puerta_seguridad"},
+    {"prioridad": 0, "sintoma": "amenazas_o_crisis_de_dinero", "accion": "puerta_seguridad"},
+    {"prioridad": 0, "sintoma": "senales_medicas", "accion": "puerta_seguridad_M-MED"},
+    {
+      "prioridad": 1,
+      "sintoma": "jugar_mas_dinero_o_tiempo_del_previsto",
+      "accion": "nucleo_barreras"
+    },
+    {"prioridad": 1, "sintoma": "volver_para_recuperar_lo_perdido", "accion": "fase_2"},
+    {
+      "prioridad": 1,
+      "sintoma": "ganas_fuertes_de_jugar",
+      "accion": "fase_1_control_de_estimulos_y_fase_3_exposicion"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "deudas_y_prestamos",
+      "accion": "inventario_en_fase_0_o_1_plan_de_dinero_asesoramiento_juridico_cautela_concursal"
+    },
+    {"prioridad": 2, "sintoma": "pensar_mucho_en_el_juego", "accion": "nucleo"},
+    {"prioridad": 2, "sintoma": "irritabilidad_al_intentar_dejarlo", "accion": "nucleo"},
+    {"prioridad": 2, "sintoma": "jugar_para_no_pensar_o_cuando_se_esta_mal", "accion": "M-REG"},
+    {"prioridad": 2, "sintoma": "ocultar_o_mentir", "accion": "nucleo"},
+    {"prioridad": 2, "sintoma": "pedir_dinero_a_otros", "accion": "plan_de_dinero"},
+    {"prioridad": 3, "sintoma": "discusiones_en_casa", "accion": "M-FAM_si_procede"},
+    {"prioridad": 3, "sintoma": "descuidar_trabajo_o_estudios", "accion": "objetivos"},
+    {
+      "prioridad": 3,
+      "sintoma": "culpa_y_verguenza",
+      "accion": "fases_1_y_4_separar_conducta_de_persona_y_reparar"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "dormir_mal",
+      "accion": "descartar_mania_hipomania_abstinencia_o_insomnio_M-MED_si_procede"
+    }
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_seguridad_y_barreras",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "contenido": [
+        "historia_del_juego",
+        "criterios_en_entrevista",
+        "AUDIT_otras_sustancias_PHQ-9_GAD-7",
+        "inventario_de_deudas",
+        "plan_de_dinero",
+        "linea_base_dia_a_dia",
+        "objetivos_con_escala_0_10"
+      ],
+      "progresion": "mapa_de_seguridad_hecho_sin_riesgo_que_pida_otro_recurso_consentimiento_firmado; con_farmaco_sospechoso_puede_pasar_a_fase_1_pero_fases_2_y_3_esperan_valoracion_medica",
+      "primera_sesion": [
+        "mapa_de_seguridad",
+        "encaje_farmacos_mania_consumo",
+        "consentimiento_escrito",
+        "barreras_inmediatas",
+        "plan_para_esta_semana"
+      ]
+    },
+    {
+      "n": 1,
+      "nombre": "entender_el_juego_y_control_de_estimulos",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "contenido": [
+        "para_que_le_sirve_el_juego",
+        "situaciones_de_riesgo_incluida_publicidad_y_bonos",
+        "control_de_estimulos",
+        "alternativas_con_hora",
+        "motivacion_solo_si_ambivalencia",
+        "culpa_y_verguenza"
+      ],
+      "progresion": "conoce_sus_situaciones_de_riesgo_y_ha_cambiado_alguna_se_mantiene_en_el_programa"
+    },
+    {
+      "n": 2,
+      "nombre": "ideas_sobre_el_azar",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "contenido": [
+        "como_funcionan_los_juegos",
+        "ideas_que_empujan",
+        "pensar_en_voz_alta_con_cierre_si_ganas_altas",
+        "frases_propias"
+      ],
+      "progresion": "reconoce_sus_ideas_en_situaciones_reales_registradas_y_alguna_vez_le_han_servido_para_no_apostar",
+      "requiere": "valoracion_medica_si_farmaco_sospechoso"
+    },
+    {
+      "n": 3,
+      "nombre": "ganas_y_problemas",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "contenido": [
+        "exposicion_con_aprendizaje_inhibitorio_jerarquia_y_medida_0_10",
+        "exposicion_digital_solo_con_bloqueos_comprobados",
+        "cierre_si_ganas_altas",
+        "deudas_en_marcha",
+        "contarlo_a_la_familia_con_preparacion",
+        "reparar"
+      ],
+      "progresion": "aguanta_las_ganas_sin_jugar_y_hay_un_plan_para_las_deudas",
+      "requiere": "valoracion_medica_si_farmaco_sospechoso"
+    },
+    {
+      "n": 4,
+      "nombre": "prevencion_de_recaidas",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "contenido": [
+        "plan_escrito",
+        "riesgo_tras_un_tropiezo_024_112",
+        "retirada_gradual_del_control_del_dinero",
+        "culpa_y_verguenza",
+        "seguimiento_1_3_6_12_meses"
+      ],
+      "progresion": "plan_escrito"
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "farmacos_relacionados_mania_depresion_grave_consumo_con_abstinencia_recaidas_repetidas_tras_terapia",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": false,
+      "procedimiento": "carta_al_medico_quien_decide_que; para_naltrexona_constar_opioides_incluidos_analgesicos_y_problemas_hepaticos",
+      "respaldo": "coordinacion"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "el_paciente_quiere_que_alguien_de_confianza_participe_y_no_hay_violencia_miedo_ni_control",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "condicion": "hablar_antes_a_solas_con_el_paciente_y_acordar_que_se_contara; dar_al_familiar_ocasion_de_decir_en_privado_si_tiene_miedo; con_violencia_miedo_o_control_no_hay_sesion_conjunta_ni_acuerdo_de_dinero",
+      "procedimiento": "una_o_dos_sesiones_con_permiso_que_es_el_problema_ayudar_sin_vigilar_comunicacion_sin_culpar_autocuidado_acuerdo_de_dinero_revisable_con_retirada_gradual_que_hacer_ante_un_tropiezo",
+      "respaldo": "NICE_sin_pruebas_de_beneficio_de_una_intervencion_concreta; implicacion_de_la_pareja_asociada_a_mas_recaidas_en_un_estudio_espanol_no_causal",
+      "privado": "minutos_a_solas_con_el_familiar_sin_exponerle",
+      "despues": "sesion_a_solas_con_el_paciente"
+    },
+    {
+      "id": "M-REG",
+      "indicacion": "juega_para_no_pensar_calmarse_o_no_sentirse_solo",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "reconocer_el_estado_previo_dos_o_tres_alternativas_practicadas_activacion; unica_parte_que_trabaja_la_regulacion_emocional",
+      "respaldo": "indirecto",
+      "revision": "4_sesiones_sale_cuando_el_juego_ya_no_es_su_forma_principal_de_calmarse",
+      "puede_empezar": "desde_la_fase_1"
+    },
+    {
+      "id": "M-OH",
+      "indicacion": "AUDIT_8_varones_6_mujeres_o_consumo_ligado_al_juego_o_cocaina_cannabis_otras",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "registro_del_consumo_junto_al_juego_no_beber_en_situaciones_de_riesgo_coordinacion_medica_con_dependencia_derivar",
+      "respaldo": "indirecto",
+      "dependencia": "AUDIT_20_o_items_4_a_6_altos_o_abstinencia_derivar_o_cotratar_UCA"
+    },
+    {
+      "id": "M-DEP",
+      "indicacion": "episodio_depresivo_que_limita_o_es_prioritario",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "activacion_conductual_psiquiatria_si_grave_riesgo_en_cada_sesion",
+      "respaldo": "indirecto",
+      "regla": "depresion_grave_o_ideas_con_plan_pausa_el_programa_de_juego_y_va_primero; moderada_a_la_vez"
+    },
+    {
+      "id": "M-APO",
+      "indicacion": "lo_quiere_desde_el_inicio_o_tras_recaida",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "informacion_y_enlace_con_asociacion_de_jugadores_en_rehabilitacion_o_grupo_de_ayuda_mutua",
+      "respaldo": "NICE_lo_recomienda_tras_recaida_ensayos_insuficientes",
+      "condicion": "sin_vinculos_con_la_industria_del_juego"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": ["M-MED", "barreras", "plan_de_dinero"],
+    "no_cuentan_ni_esperan": true
+  },
+  "instrumentos": {
+    "precedencia": {
+      "mandan": "revisiones_de_este_protocolo",
+      "clasificacion_automatica": false,
+      "cambio_fiable": false,
+      "remision_por_puntuacion": false,
+      "escalada_por_puntuacion": false
+    },
+    "principal": ["registro_semanal_propio"],
+    "registro_semanal_propio": {
+      "ventana": "ultimos_7_dias_con_fecha",
+      "campos": [
+        "dias_con_juego",
+        "tipo_y_canal",
+        "dinero_apostado",
+        "perdida_neta",
+        "tiempo",
+        "ganas_mas_fuertes_0_10",
+        "veces_que_aguanto_las_ganas",
+        "creencia_esta_vez_si_0_10",
+        "dinero_pedido_o_deudas_nuevas",
+        "oculto_algo",
+        "barreras_siguen_puestas",
+        "alcohol_o_sustancias_al_jugar",
+        "amenazas_o_presion_por_dinero",
+        "ideas_de_hacerse_dano"
+      ],
+      "linea_base": "ultimo_mes_dia_a_dia_con_calendario_y_una_semana_registrada",
+      "ganas_aguantadas": "se_registran_como_logro",
+      "dinero": "cifras_reales_contrastadas_si_quiere_con_extracto_o_historial_del_operador",
+      "aviso_de_ayuda": {
+        "campos": [
+          "ideas_de_hacerse_dano",
+          "dinero_pedido_o_deudas_nuevas",
+          "amenazas_o_presion_por_dinero"
+        ],
+        "muestra": ["112", "024"],
+        "vigilancia_en_tiempo_real": false
+      },
+      "es_test": false
+    },
+    "ausente_no_es_cero": true,
+    "dejar_de_registrar": "puede_ser_una_senal_no_una_mejoria",
+    "sintomas_generales": {
+      "phq-9": "inicio_sesion_5_o_6_final_y_ante_recaida_en_sesion",
+      "gad-7": "inicio_sesion_5_o_6_final_y_ante_recaida",
+      "audit": "inicio_licencia_pendiente_para_Trazo",
+      "otras_sustancias": "en_entrevista_cocaina_cannabis_hipnoticos"
+    },
+    "funcionamiento": "objetivos_acordados_con_escala_de_logro_0_10_inicio_sesion_5_6_final_y_seguimientos",
+    "no_usar": {
+      "PGSI": "validado_en_espanol_licencia_no_comercial_fuera_de_Trazo_ventana_12_meses",
+      "SOGS_NODS_GRCS_y_otras": "licencia_o_validacion_espanola_sin_verificar"
+    },
+    "criterios_diagnosticos": "en_entrevista",
+    "no_redactar_ni_traducir_items": true,
+    "MCID_o_RCI": "no_localizados",
+    "cobertura": {
+      "ventanas_equivalentes": "del_mismo_tamano_que_la_linea_base_disponible",
+      "semana_sin_registro": "sin_dato",
+      "minimo_para_tendencia": "mitad_de_las_semanas_convencion_local"
+    },
+    "bandas_orientativas": {
+      "phq-9": [5, 10, 15, 20],
+      "gad-7": [5, 10, 15],
+      "audit": "8_varones_6_mujeres_riesgo_20_posible_dependencia_items_4_a_6_2_o_mas",
+      "deciden_solas": false
+    },
+    "pendiente_de_permiso": {
+      "G-SAS_espanola": "Diaz-Sanahuja_2023_7_dias; permiso_de_la_escala_original_Kim_2009_sin_confirmar; cuando_haya_permiso_inicio_cada_dos_semanas_y_final"
+    }
+  },
+  "checkpoints": [
+    {
+      "id": "cada_sesion",
+      "evento": "cada_sesion",
+      "instrumentos": [
+        "registro_semanal",
+        "barreras",
+        "plan_de_dinero",
+        "tolerabilidad",
+        "pregunta_directa_por_el_suicidio"
+      ]
+    },
+    {
+      "id": "hacia_la_sesion_5_o_6_con_PHQ-9_GAD-7_y_objetivos",
+      "evento": "hacia_la_sesion_5_o_6_con_PHQ-9_GAD-7_y_objetivos",
+      "instrumentos": null
+    },
+    {"id": "final", "evento": "final", "instrumentos": null},
+    {"id": "seguimientos", "evento": "seguimientos", "instrumentos": null},
+    {
+      "id": "tras_recaida_con_PHQ-9_y_GAD-7",
+      "evento": "tras_recaida_con_PHQ-9_y_GAD-7",
+      "instrumentos": null
+    },
+    {"id": "antes_si_hace_falta", "evento": "antes_si_hace_falta", "instrumentos": null}
+  ],
+  "criterios": {
+    "tipo": "convenciones_locales",
+    "cortes_numericos_que_decidan": false,
+    "avanza": "no_juega_o_juega_claramente_menos_tres_o_cuatro_semanas_con_barreras_puestas_y_sin_deudas_nuevas",
+    "resultado_mixto": true,
+    "sin_cambio_hacia_la_sesion_5_o_6": "revision_estructurada",
+    "empeora": "puerta_de_seguridad",
+    "alta_no_certifica": "nada_ante_terceros",
+    "cierre_fase_activa": "al_terminar_fase_4_varias_semanas_sin_jugar_o_dentro_de_lo_acordado_barreras_plan_de_deudas_sin_senales_abiertas_plan_escrito",
+    "remision_inicial": "seguimiento_mes_3_tres_meses_o_mas_sin_criterios",
+    "remision_continuada": "seguimiento_mes_12"
+  },
+  "alertas": null,
+  "reentrada": {
+    "descripcion": "1_a_3_sesiones_de_refuerzo_barreras_primero_pregunta_por_suicidio_apoyo_entre_iguales; recaidas_repetidas_tras_terapia_adecuada_valoracion_medica_de_naltrexona"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "diagnostico_y_encaje",
+      "barreras",
+      "dinero",
+      "practica",
+      "funcion_del_juego_y_su_modulo",
+      "apoyo_anadido",
+      "coordinacion_con_el_medico"
+    ],
+    "tras_la_segunda": "derivar_a_recurso_especializado_espaciar_o_cerrar_con_seguimiento"
+  },
+  "derivaciones": null,
+  "fuera_del_protocolo": null,
+  "grafico_paciente": null,
+  "lenguaje_formulacion": {
+    "IFS_y_lenguaje_de_partes": "no_se_usan_en_este_protocolo",
+    "ACT_DBT_esquemas_mindfulness": "apoyo_sin_presentarlos_como_tratamiento_sin_ensayos_o_con_certeza_baja"
+  },
+  "nucleo_protegido": null,
+  "investigacion": "investigacion_avanzada_2026-12-05; revision_unica_Gemini_Neon_issue_51",
+  "alcance": "juego_de_apuestas_con_dinero_presencial_o_en_linea_en_adultos; no_cubre_trastorno_por_videojuegos; inversion_especulativa_o_criptomonedas_como_problema_principal_fuera_de_v1.1; si_acompanan_al_juego_barreras_financieras_propias",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar"
+  },
+  "evidencia_global": "moderada_al_final_del_tratamiento_baja_a_6_12_meses_muy_baja_a_24_meses",
+  "evidencia_por_poblacion": {
+    "al_final_frente_a_no_tratar_o_control_minimo": "Pfund_2023_revision_de_metaanalisis_gravedad_g-0.91_frecuencia_-0.52_dinero_-0.32_con_sesgo_de_publicacion",
+    "seguimiento": "sin_efecto_significativo_demostrado; Cochrane_2012_no_apoya_durabilidad",
+    "dosis": "Pfund_2020_14_ensayos_mas_sesiones_mejor_resultado_al_final",
+    "practica_espanola_grupo_sin_control": "Bellvitge_n194_abandono_33_recaida_24.5_por_ciento_riesgo_baja_tras_la_quinta_sesion; Jimenez-Murcia_2015_n440_menor_edad_y_educacion_predicen_abandono_implicacion_de_la_pareja_asociada_a_mas_recaidas_no_causal",
+    "ensayos_espanoles_en_maquinas": "Echeburua_1996_control_de_estimulos_con_exposicion_69_frente_a_38_por_ciento_a_12_meses_fuente_secundaria; Echeburua_2000_prevencion_de_recaidas_mejor_que_nada",
+    "entrevista_motivacional": "reduce_frecuencia_efecto_sobre_gravedad_incierto_NICE",
+    "internet": "GamblingLess_n206_un_tercio_completo_alguna_actividad_perdidas_muy_altas",
+    "familiares": "NICE_sin_pruebas_de_beneficio_de_una_intervencion_concreta",
+    "sin_ensayos": [
+      "apuestas_deportivas_en_linea_casi_ninguno",
+      "inversion_especulativa_y_criptomonedas"
+    ],
+    "no_trasladar_cifras_entre_poblaciones": true
+  },
+  "guias": {
+    "NICE_NG248_2025": "entrevista_motivacional_considerar; TCC_grupo_8_10_o_individual_6_8; sesiones_adicionales_y_apoyo_entre_iguales_tras_recaida; atender_danos_persistentes",
+    "espanolas_y_otras": "no_localizadas"
+  },
+  "lenguaje_con_el_paciente": {
+    "terminos": ["juego", "apuestas"],
+    "evitar": ["ludopatia", "ludopata"],
+    "tropiezo": "informacion_no_fracaso",
+    "honestidad": "ayuda_a_muchas_personas_mientras_dura_los_tropiezos_son_frecuentes_a_largo_plazo_se_sabe_menos_por_eso_seguimiento_un_ano",
+    "no_prometer": ["que_no_volvera_a_jugar"],
+    "lenguaje_de_partes": false
+  },
+  "objetivo": {
+    "por_defecto": "no_jugar",
+    "reducir": "paso_intermedio_si_rechaza_no_jugar_por_escrito_y_con_fecha_de_revision",
+    "reducir_no_recomendable_con": [
+      "deudas_graves",
+      "delitos",
+      "otro_trastorno",
+      "intentos_previos_fallidos"
+    ],
+    "base": "decision_clinica_estudios_comparativos_no_verificados"
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "parar_cualquier_ejercicio": true,
+    "si_lo_deja": "recordar_que_las_barreras_sirven_sin_terapia_y_a_quien_acudir"
+  },
+  "consentimiento_informado": {
+    "por_escrito_desde_la_primera_sesion": true,
+    "contenido": [
+      "que_se_propone_y_respaldo_incluido_poco_a_largo_plazo",
+      "alternativas",
+      "confidencialidad_y_sus_limites_riesgo_vital_menores_obligaciones_legales",
+      "que_se_hara_si_falta_tras_hablar_de_suicidio",
+      "que_se_habla_con_la_familia",
+      "que_recoge_el_registro_sin_vigilancia_en_tiempo_real",
+      "derecho_a_parar"
+    ],
+    "alcance_legal": "pendiente_de_consulta_con_el_Colegio_y_un_jurista"
+  },
   "nucleo": {
     "tratamiento": "TCC_especifica_del_juego_individual_con_estilo_motivacional_transversal",
     "componentes": [
@@ -325,38 +631,17 @@
   },
   "dosis": {
     "tipo": "horizonte",
-    "sesiones": [
-      8,
-      12
-    ],
-    "mas_evaluacion": [
-      2,
-      3
-    ],
+    "sesiones": [8, 12],
+    "mas_evaluacion": [2, 3],
     "minutos": 50,
     "cadencia": "semanal",
     "nota": "NICE_6_8_individuales; se_amplia_por_dosis_Pfund_2020_barreras_y_deudas; rangos_orientativos",
     "fases_orientativas_no_cuotas": {
-      "fase_0": [
-        2,
-        3
-      ],
-      "fase_1": [
-        2,
-        3
-      ],
-      "fase_2": [
-        2,
-        3
-      ],
-      "fase_3": [
-        2,
-        3
-      ],
-      "fase_4": [
-        1,
-        2
-      ]
+      "fase_0": [2, 3],
+      "fase_1": [2, 3],
+      "fase_2": [2, 3],
+      "fase_3": [2, 3],
+      "fase_4": [1, 2]
     },
     "revision": {
       "cada_sesion": [
@@ -367,29 +652,16 @@
         "pregunta_directa_por_el_suicidio"
       ],
       "estructurada": "hacia_la_sesion_5_o_6_al_final_y_en_seguimientos",
-      "antes_si": [
-        "sin_beneficio",
-        "empeora",
-        "lo_pide",
-        "otra_prioridad"
-      ],
+      "antes_si": ["sin_beneficio", "empeora", "lo_pide", "otra_prioridad"],
       "espera_minima": false,
       "recaida_mantenida_con_deudas_nuevas_u_ocultacion": "revision_estructurada",
       "segunda_revision_sin_cambio": "derivar_a_recurso_especializado_espaciar_o_cerrar_con_seguimiento"
     },
-    "controles_meses": [
-      1,
-      3,
-      6,
-      12
-    ],
+    "controles_meses": [1, 3, 6, 12],
     "controles_evidencia": "decision_asistencial_por_la_frecuencia_de_recaidas_y_lo_poco_que_se_sabe_a_largo_plazo",
     "modulos": "anaden_sesiones_acordarlo",
     "progresion": "por_objetivos",
-    "total": [
-      10,
-      15
-    ]
+    "total": [10, 15]
   },
   "farmaco": {
     "decide": "medico",
@@ -399,292 +671,7 @@
     "fichas_espanolas": "naltrexona_y_nalmefeno_sin_indicacion_para_juego_segun_auditoria_fuera_de_indicacion",
     "carta": "dejar_constancia_de_opioides_incluidos_analgesicos_o_problemas_hepaticos"
   },
-  "instrumentos": {
-    "precedencia": {
-      "mandan": "revisiones_de_este_protocolo",
-      "clasificacion_automatica": false,
-      "cambio_fiable": false,
-      "remision_por_puntuacion": false,
-      "escalada_por_puntuacion": false
-    },
-    "principal": [
-      "registro_semanal_propio"
-    ],
-    "registro_semanal_propio": {
-      "ventana": "ultimos_7_dias_con_fecha",
-      "campos": [
-        "dias_con_juego",
-        "tipo_y_canal",
-        "dinero_apostado",
-        "perdida_neta",
-        "tiempo",
-        "ganas_mas_fuertes_0_10",
-        "veces_que_aguanto_las_ganas",
-        "creencia_esta_vez_si_0_10",
-        "dinero_pedido_o_deudas_nuevas",
-        "oculto_algo",
-        "barreras_siguen_puestas",
-        "alcohol_o_sustancias_al_jugar",
-        "amenazas_o_presion_por_dinero",
-        "ideas_de_hacerse_dano"
-      ],
-      "linea_base": "ultimo_mes_dia_a_dia_con_calendario_y_una_semana_registrada",
-      "ganas_aguantadas": "se_registran_como_logro",
-      "dinero": "cifras_reales_contrastadas_si_quiere_con_extracto_o_historial_del_operador",
-      "aviso_de_ayuda": {
-        "campos": [
-          "ideas_de_hacerse_dano",
-          "dinero_pedido_o_deudas_nuevas",
-          "amenazas_o_presion_por_dinero"
-        ],
-        "muestra": [
-          "112",
-          "024"
-        ],
-        "vigilancia_en_tiempo_real": false
-      },
-      "es_test": false
-    },
-    "ausente_no_es_cero": true,
-    "dejar_de_registrar": "puede_ser_una_senal_no_una_mejoria",
-    "sintomas_generales": {
-      "phq-9": "inicio_sesion_5_o_6_final_y_ante_recaida_en_sesion",
-      "gad-7": "inicio_sesion_5_o_6_final_y_ante_recaida",
-      "audit": "inicio_licencia_pendiente_para_Trazo",
-      "otras_sustancias": "en_entrevista_cocaina_cannabis_hipnoticos"
-    },
-    "funcionamiento": "objetivos_acordados_con_escala_de_logro_0_10_inicio_sesion_5_6_final_y_seguimientos",
-    "no_usar": {
-      "PGSI": "validado_en_espanol_licencia_no_comercial_fuera_de_Trazo_ventana_12_meses",
-      "SOGS_NODS_GRCS_y_otras": "licencia_o_validacion_espanola_sin_verificar"
-    },
-    "criterios_diagnosticos": "en_entrevista",
-    "no_redactar_ni_traducir_items": true,
-    "MCID_o_RCI": "no_localizados",
-    "cobertura": {
-      "ventanas_equivalentes": "del_mismo_tamano_que_la_linea_base_disponible",
-      "semana_sin_registro": "sin_dato",
-      "minimo_para_tendencia": "mitad_de_las_semanas_convencion_local"
-    },
-    "bandas_orientativas": {
-      "phq-9": [
-        5,
-        10,
-        15,
-        20
-      ],
-      "gad-7": [
-        5,
-        10,
-        15
-      ],
-      "audit": "8_varones_6_mujeres_riesgo_20_posible_dependencia_items_4_a_6_2_o_mas",
-      "deciden_solas": false
-    },
-    "pendiente_de_permiso": {
-      "G-SAS_espanola": "Diaz-Sanahuja_2023_7_dias; permiso_de_la_escala_original_Kim_2009_sin_confirmar; cuando_haya_permiso_inicio_cada_dos_semanas_y_final"
-    }
-  },
-  "sintomas_probables": [
-    {
-      "prioridad": 0,
-      "sintoma": "riesgo_suicida_y_autolesion",
-      "accion": "puerta_seguridad"
-    },
-    {
-      "prioridad": 0,
-      "sintoma": "amenazas_o_crisis_de_dinero",
-      "accion": "puerta_seguridad"
-    },
-    {
-      "prioridad": 0,
-      "sintoma": "senales_medicas",
-      "accion": "puerta_seguridad_M-MED"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "jugar_mas_dinero_o_tiempo_del_previsto",
-      "accion": "nucleo_barreras"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "volver_para_recuperar_lo_perdido",
-      "accion": "fase_2"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "ganas_fuertes_de_jugar",
-      "accion": "fase_1_control_de_estimulos_y_fase_3_exposicion"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "deudas_y_prestamos",
-      "accion": "inventario_en_fase_0_o_1_plan_de_dinero_asesoramiento_juridico_cautela_concursal"
-    },
-    {
-      "prioridad": 2,
-      "sintoma": "pensar_mucho_en_el_juego",
-      "accion": "nucleo"
-    },
-    {
-      "prioridad": 2,
-      "sintoma": "irritabilidad_al_intentar_dejarlo",
-      "accion": "nucleo"
-    },
-    {
-      "prioridad": 2,
-      "sintoma": "jugar_para_no_pensar_o_cuando_se_esta_mal",
-      "accion": "M-REG"
-    },
-    {
-      "prioridad": 2,
-      "sintoma": "ocultar_o_mentir",
-      "accion": "nucleo"
-    },
-    {
-      "prioridad": 2,
-      "sintoma": "pedir_dinero_a_otros",
-      "accion": "plan_de_dinero"
-    },
-    {
-      "prioridad": 3,
-      "sintoma": "discusiones_en_casa",
-      "accion": "M-FAM_si_procede"
-    },
-    {
-      "prioridad": 3,
-      "sintoma": "descuidar_trabajo_o_estudios",
-      "accion": "objetivos"
-    },
-    {
-      "prioridad": 3,
-      "sintoma": "culpa_y_verguenza",
-      "accion": "fases_1_y_4_separar_conducta_de_persona_y_reparar"
-    },
-    {
-      "prioridad": 3,
-      "sintoma": "dormir_mal",
-      "accion": "descartar_mania_hipomania_abstinencia_o_insomnio_M-MED_si_procede"
-    }
-  ],
   "sintomas_probables_nota": "las_tres_entradas_de_prioridad_0_son_de_seguridad_y_no_figuran_en_la_lista_del_paciente",
-  "fases": [
-    {
-      "n": 0,
-      "nombre": "evaluacion_seguridad_y_barreras",
-      "sesiones_estimadas": [
-        2,
-        3
-      ],
-      "contenido": [
-        "historia_del_juego",
-        "criterios_en_entrevista",
-        "AUDIT_otras_sustancias_PHQ-9_GAD-7",
-        "inventario_de_deudas",
-        "plan_de_dinero",
-        "linea_base_dia_a_dia",
-        "objetivos_con_escala_0_10"
-      ],
-      "progresion": "mapa_de_seguridad_hecho_sin_riesgo_que_pida_otro_recurso_consentimiento_firmado; con_farmaco_sospechoso_puede_pasar_a_fase_1_pero_fases_2_y_3_esperan_valoracion_medica",
-      "primera_sesion": [
-        "mapa_de_seguridad",
-        "encaje_farmacos_mania_consumo",
-        "consentimiento_escrito",
-        "barreras_inmediatas",
-        "plan_para_esta_semana"
-      ]
-    },
-    {
-      "n": 1,
-      "nombre": "entender_el_juego_y_control_de_estimulos",
-      "sesiones_estimadas": [
-        2,
-        3
-      ],
-      "contenido": [
-        "para_que_le_sirve_el_juego",
-        "situaciones_de_riesgo_incluida_publicidad_y_bonos",
-        "control_de_estimulos",
-        "alternativas_con_hora",
-        "motivacion_solo_si_ambivalencia",
-        "culpa_y_verguenza"
-      ],
-      "progresion": "conoce_sus_situaciones_de_riesgo_y_ha_cambiado_alguna_se_mantiene_en_el_programa"
-    },
-    {
-      "n": 2,
-      "nombre": "ideas_sobre_el_azar",
-      "sesiones_estimadas": [
-        2,
-        3
-      ],
-      "contenido": [
-        "como_funcionan_los_juegos",
-        "ideas_que_empujan",
-        "pensar_en_voz_alta_con_cierre_si_ganas_altas",
-        "frases_propias"
-      ],
-      "progresion": "reconoce_sus_ideas_en_situaciones_reales_registradas_y_alguna_vez_le_han_servido_para_no_apostar",
-      "requiere": "valoracion_medica_si_farmaco_sospechoso"
-    },
-    {
-      "n": 3,
-      "nombre": "ganas_y_problemas",
-      "sesiones_estimadas": [
-        2,
-        3
-      ],
-      "contenido": [
-        "exposicion_con_aprendizaje_inhibitorio_jerarquia_y_medida_0_10",
-        "exposicion_digital_solo_con_bloqueos_comprobados",
-        "cierre_si_ganas_altas",
-        "deudas_en_marcha",
-        "contarlo_a_la_familia_con_preparacion",
-        "reparar"
-      ],
-      "progresion": "aguanta_las_ganas_sin_jugar_y_hay_un_plan_para_las_deudas",
-      "requiere": "valoracion_medica_si_farmaco_sospechoso"
-    },
-    {
-      "n": 4,
-      "nombre": "prevencion_de_recaidas",
-      "sesiones_estimadas": [
-        1,
-        2
-      ],
-      "contenido": [
-        "plan_escrito",
-        "riesgo_tras_un_tropiezo_024_112",
-        "retirada_gradual_del_control_del_dinero",
-        "culpa_y_verguenza",
-        "seguimiento_1_3_6_12_meses"
-      ],
-      "progresion": "plan_escrito"
-    }
-  ],
-  "checkpoints": {
-    "cada_sesion": [
-      "registro_semanal",
-      "barreras",
-      "plan_de_dinero",
-      "tolerabilidad",
-      "pregunta_directa_por_el_suicidio"
-    ],
-    "cuando": [
-      "hacia_la_sesion_5_o_6_con_PHQ-9_GAD-7_y_objetivos",
-      "final",
-      "seguimientos",
-      "tras_recaida_con_PHQ-9_y_GAD-7",
-      "antes_si_hace_falta"
-    ],
-    "dimensiones": [
-      "juego_dias_dinero_tiempo",
-      "ganas_y_como_las_maneja",
-      "funcionamiento",
-      "animo_y_seguridad"
-    ],
-    "formulas_automaticas": false
-  },
   "rutas_por_presentacion": {
     "base": "juicio_clinico_con_datos_parciales",
     "en_linea": "RGIAJ_bloqueo_de_todos_los_dispositivos_cierre_de_cuentas_limites_del_banco_control_de_transferencias",
@@ -703,11 +690,7 @@
     "inversion_o_cripto_como_problema_principal": "fuera_de_v1.1_plan_individual_o_unidad_de_conductas_adictivas"
   },
   "regla_inicio_modulos": {
-    "desde_inicio_sin_revision": [
-      "M-MED",
-      "barreras",
-      "plan_de_dinero"
-    ],
+    "desde_inicio_sin_revision": ["M-MED", "barreras", "plan_de_dinero"],
     "resto": "cuando_aparece_su_indicacion",
     "al_activar_anotar": [
       "diana_distinta_del_nucleo",
@@ -719,60 +702,6 @@
     "retirada": "diana_mejorada_sin_avance_en_su_primera_revision_o_solo_repite_el_nucleo",
     "no_importar_protocolo_entero": true
   },
-  "max_modulos_activos": {
-    "n": 2,
-    "no_cuentan_ni_esperan": [
-      "M-MED",
-      "barreras",
-      "plan_de_dinero"
-    ]
-  },
-  "complementos": [
-    {
-      "id": "M-MED",
-      "indicacion": "farmacos_relacionados_mania_depresion_grave_consumo_con_abstinencia_recaidas_repetidas_tras_terapia",
-      "procedimiento": "carta_al_medico_quien_decide_que; para_naltrexona_constar_opioides_incluidos_analgesicos_y_problemas_hepaticos",
-      "respaldo": "coordinacion"
-    },
-    {
-      "id": "M-FAM",
-      "indicacion": "el_paciente_quiere_que_alguien_de_confianza_participe_y_no_hay_violencia_miedo_ni_control",
-      "condicion": "hablar_antes_a_solas_con_el_paciente_y_acordar_que_se_contara; dar_al_familiar_ocasion_de_decir_en_privado_si_tiene_miedo; con_violencia_miedo_o_control_no_hay_sesion_conjunta_ni_acuerdo_de_dinero",
-      "procedimiento": "una_o_dos_sesiones_con_permiso_que_es_el_problema_ayudar_sin_vigilar_comunicacion_sin_culpar_autocuidado_acuerdo_de_dinero_revisable_con_retirada_gradual_que_hacer_ante_un_tropiezo",
-      "respaldo": "NICE_sin_pruebas_de_beneficio_de_una_intervencion_concreta; implicacion_de_la_pareja_asociada_a_mas_recaidas_en_un_estudio_espanol_no_causal",
-      "privado": "minutos_a_solas_con_el_familiar_sin_exponerle",
-      "despues": "sesion_a_solas_con_el_paciente"
-    },
-    {
-      "id": "M-REG",
-      "indicacion": "juega_para_no_pensar_calmarse_o_no_sentirse_solo",
-      "procedimiento": "reconocer_el_estado_previo_dos_o_tres_alternativas_practicadas_activacion; unica_parte_que_trabaja_la_regulacion_emocional",
-      "respaldo": "indirecto",
-      "revision": "4_sesiones_sale_cuando_el_juego_ya_no_es_su_forma_principal_de_calmarse",
-      "puede_empezar": "desde_la_fase_1"
-    },
-    {
-      "id": "M-OH",
-      "indicacion": "AUDIT_8_varones_6_mujeres_o_consumo_ligado_al_juego_o_cocaina_cannabis_otras",
-      "procedimiento": "registro_del_consumo_junto_al_juego_no_beber_en_situaciones_de_riesgo_coordinacion_medica_con_dependencia_derivar",
-      "respaldo": "indirecto",
-      "dependencia": "AUDIT_20_o_items_4_a_6_altos_o_abstinencia_derivar_o_cotratar_UCA"
-    },
-    {
-      "id": "M-DEP",
-      "indicacion": "episodio_depresivo_que_limita_o_es_prioritario",
-      "procedimiento": "activacion_conductual_psiquiatria_si_grave_riesgo_en_cada_sesion",
-      "respaldo": "indirecto",
-      "regla": "depresion_grave_o_ideas_con_plan_pausa_el_programa_de_juego_y_va_primero; moderada_a_la_vez"
-    },
-    {
-      "id": "M-APO",
-      "indicacion": "lo_quiere_desde_el_inicio_o_tras_recaida",
-      "procedimiento": "informacion_y_enlace_con_asociacion_de_jugadores_en_rehabilitacion_o_grupo_de_ayuda_mutua",
-      "respaldo": "NICE_lo_recomienda_tras_recaida_ensayos_insuficientes",
-      "condicion": "sin_vinculos_con_la_industria_del_juego"
-    }
-  ],
   "familiar_como_paciente": {
     "donde": "anexo_fuera_del_flujo_del_jugador",
     "encuadre": "evaluacion_consentimiento_y_objetivos_propios",
@@ -783,72 +712,17 @@
       "comunicacion_sin_culpar_perseguir_ni_encubrir",
       "asociacion"
     ],
-    "medidas": [
-      "PHQ-9",
-      "GAD-7",
-      "objetivos_propios"
-    ],
+    "medidas": ["PHQ-9", "GAD-7", "objetivos_propios"],
     "no_se_promete": "que_el_jugador_entre_en_tratamiento"
   },
-  "workflow": {
-    "archivo": "workflows/30-juego.json",
-    "version": "1.1"
-  },
-  "lenguaje_formulacion": {
-    "IFS_y_lenguaje_de_partes": "no_se_usan_en_este_protocolo",
-    "ACT_DBT_esquemas_mindfulness": "apoyo_sin_presentarlos_como_tratamiento_sin_ensayos_o_con_certeza_baja"
-  },
+  "workflow": {"archivo": "workflows/30-juego.json", "version": "1.1"},
   "progreso": {
-    "dimensiones": [
-      "juego",
-      "ganas",
-      "funcionamiento",
-      "animo_y_seguridad"
-    ],
-    "juego_mide": [
-      "dias_con_juego",
-      "dinero_apostado",
-      "perdida_neta",
-      "tiempo"
-    ],
-    "conducta_mide": [
-      "ganas_aguantadas",
-      "barreras_puestas"
-    ],
-    "funcionalidad_mide": [
-      "objetivos_acordados",
-      "deudas_nuevas"
-    ],
-    "sintomas_mide": [
-      "phq-9",
-      "gad-7"
-    ]
+    "dimensiones": ["juego", "ganas", "funcionamiento", "animo_y_seguridad"],
+    "juego_mide": ["dias_con_juego", "dinero_apostado", "perdida_neta", "tiempo"],
+    "conducta_mide": ["ganas_aguantadas", "barreras_puestas"],
+    "funcionalidad_mide": ["objetivos_acordados", "deudas_nuevas"],
+    "sintomas_mide": ["phq-9", "gad-7"]
   },
-  "criterios": {
-    "tipo": "convenciones_locales",
-    "cortes_numericos_que_decidan": false,
-    "avanza": "no_juega_o_juega_claramente_menos_tres_o_cuatro_semanas_con_barreras_puestas_y_sin_deudas_nuevas",
-    "resultado_mixto": true,
-    "sin_cambio_hacia_la_sesion_5_o_6": "revision_estructurada",
-    "empeora": "puerta_de_seguridad",
-    "alta_no_certifica": "nada_ante_terceros",
-    "cierre_fase_activa": "al_terminar_fase_4_varias_semanas_sin_jugar_o_dentro_de_lo_acordado_barreras_plan_de_deudas_sin_senales_abiertas_plan_escrito",
-    "remision_inicial": "seguimiento_mes_3_tres_meses_o_mas_sin_criterios",
-    "remision_continuada": "seguimiento_mes_12"
-  },
-  "revision_sin_cambio": {
-    "orden": [
-      "diagnostico_y_encaje",
-      "barreras",
-      "dinero",
-      "practica",
-      "funcion_del_juego_y_su_modulo",
-      "apoyo_anadido",
-      "coordinacion_con_el_medico"
-    ],
-    "tras_la_segunda": "derivar_a_recurso_especializado_espaciar_o_cerrar_con_seguimiento"
-  },
-  "reentrada": "1_a_3_sesiones_de_refuerzo_barreras_primero_pregunta_por_suicidio_apoyo_entre_iguales; recaidas_repetidas_tras_terapia_adecuada_valoracion_medica_de_naltrexona",
   "coordinacion": {
     "medico_neurologia_psiquiatria": "farmacos_relacionados_mania_depresion_grave",
     "adicciones_o_salud_mental_publica": "UCA_Murcia_Avda_de_la_Fama_1_tel_968359062_acceso_por_atencion_primaria_confirmar_si_atiende_juego",
@@ -871,5 +745,14 @@
     "precisar_con_el_Colegio_tramites_LOPIVI_y_delitos",
     "ruta_especifica_inversion_especulativa_y_cripto"
   ],
-  "auditoria": "revision_unica_aplicada_Gemini_Neon_issue_51"
+  "auditoria": "revision_unica_aplicada_Gemini_Neon_issue_51",
+  "checkpoints_comun": {
+    "dimensiones": [
+      "juego_dias_dinero_tiempo",
+      "ganas_y_como_las_maneja",
+      "funcionamiento",
+      "animo_y_seguridad"
+    ],
+    "formulas_automaticas": false
+  }
 }

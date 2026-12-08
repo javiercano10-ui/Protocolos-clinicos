@@ -1,25 +1,9 @@
 {
+  "esquema": "kit-2",
   "trastorno": "sintomas-somaticos",
   "version": "1.1",
   "nombre": "Trastorno de síntomas somáticos",
-  "codigo": [
-    "6C20 (CIE-11)",
-    "trastorno de síntomas somáticos (DSM-5-TR)"
-  ],
-  "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes; criterios_no_cotejados_con_texto_primario",
-  "poblacion": {
-    "edad": "adultos",
-    "ambito": "ambulatorio_privado",
-    "terapeutas": 1,
-    "menores": "derivar_a_salud_mental_infanto_juvenil"
-  },
-  "evidencia_global": "moderada_baja_e_indirecta; Cochrane_van_Dessel_2014_DME_-0.34_frente_a_atencion_habitual_o_lista_de_espera_calidad_baja_sin_ventaja_clara_frente_a_atencion_mejorada; diagnosticos_anteriores_no_DSM-5; PRINCE_2021_sin_diferencia_en_resultado_principal_a_52_semanas_con_secundarios_favorables; mantenimiento_y_danos_con_evidencia_desigual",
-  "lenguaje_con_el_paciente": {
-    "termino": "sintomas_fisicos_persistentes",
-    "diagnostico_sensible": true,
-    "nombre_del_diagnostico_solo_en": "M-DX_del_workflow_tras_hablarlo_en_sesion",
-    "preferencia_de_terminos": "no_verificada"
-  },
+  "codigo": ["6C20 (CIE-11)", "trastorno de síntomas somáticos (DSM-5-TR)"],
   "asignacion": {
     "decide": "clinico",
     "por": "encaje_clinico",
@@ -54,28 +38,17 @@
   },
   "decisiones": {
     "modo": "propuesta_pendiente_aprobacion_clinica",
-    "registrar": [
-      "motivo",
-      "fecha"
-    ],
+    "registrar": ["motivo", "fecha"],
     "excepcion_seguridad": true
   },
-  "derecho_a_parar": {
-    "en_cualquier_momento": true,
-    "sesion_cierre_obligatoria": false,
-    "parar_cualquier_ejercicio": true
-  },
   "seguridad": {
+    "evaluar": null,
     "tres_salidas": {
       "1": "urgencia_o_riesgo_inmediato_112_urgencias_o_mismo_dia",
       "2": "valoracion_medica_diferencial_y_coordinacion_antes_de_decidir_mas_sesiones",
       "3": "intensificacion_psicologica_solo_si_el_encaje_sigue_siendo_este_protocolo",
       "regla": "una_senal_de_seguridad_no_se_responde_con_mas_sesiones_de_lo_mismo",
-      "vale_para": [
-        "nucleo",
-        "modulos",
-        "seguimiento"
-      ]
+      "vale_para": ["nucleo", "modulos", "seguimiento"]
     },
     "valoracion_medica_inicial": {
       "suficiente_y_acordada": true,
@@ -160,6 +133,392 @@
       "mientras_tanto": "revision_en_sesion_y_recursos_de_crisis_accesibles"
     }
   },
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida_y_autolesion", "accion": "puerta_seguridad"},
+    {
+      "prioridad": 0,
+      "sintoma": "senales_de_alarma_o_sintoma_nuevo",
+      "accion": "urgencias_o_medico; M-MED"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "sin_valoracion_reciente_o_varios_medicos_sin_coordinar",
+      "accion": "M-MED"
+    },
+    {"prioridad": 2, "sintoma": "analgesicos_opioides_sedantes_alcohol", "accion": "M-ANALG"},
+    {
+      "prioridad": 3,
+      "sintoma": "malestar_tras_el_esfuerzo",
+      "accion": "M-ENERG_sin_incrementos_fijos"
+    },
+    {"prioridad": 4, "sintoma": "depresion", "accion": "psiquiatria_si_grave; M-ACTIV"},
+    {
+      "prioridad": 5,
+      "sintoma": "evitacion_inactividad_o_ciclos_de_exceso_y_derrumbe",
+      "accion": "nucleo_fase_2"
+    },
+    {"prioridad": 6, "sintoma": "comprobacion_busquedas_y_reaseguro", "accion": "nucleo_fase_2"},
+    {
+      "prioridad": 7,
+      "sintoma": "interpretaciones_catastroficas_y_atencion_al_cuerpo",
+      "accion": "nucleo_fase_2"
+    },
+    {"prioridad": 8, "sintoma": "miedo_a_una_enfermedad_concreta", "accion": "M-SALUD"},
+    {"prioridad": 9, "sintoma": "dolor_como_sintoma_principal_ya_valorado", "accion": "M-DOLOR"},
+    {"prioridad": 10, "sintoma": "insomnio", "accion": "M-SUENO"},
+    {"prioridad": 11, "sintoma": "emociones_intensas_o_trauma", "accion": "M-REG; protocolo_TEPT"},
+    {"prioridad": 12, "sintoma": "entorno_que_sustituye_vigila_o_descree", "accion": "M-FAM"},
+    {"prioridad": 13, "sintoma": "baja_incapacidad_o_litigio", "accion": "encuadre_fase_0"}
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_y_acuerdo",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "insercion": ["M-MED", "M-ANALG", "M-ENERG"],
+      "progresion": "estado_anotado_y_acuerdo_para_probar"
+    },
+    {
+      "n": 1,
+      "nombre": "alianza_y_explicacion",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "insercion": ["M-FAM"],
+      "progresion": "cuenta_con_sus_palabras_que_mantiene_sus_sintomas_y_acepta_probar"
+    },
+    {
+      "n": "C1",
+      "nombre": "revision_temprana",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "sesion": [4, 5],
+      "decide": "compartida_seguir_ajustar_explicacion_o_derivar",
+      "umbral": null
+    },
+    {
+      "n": 2,
+      "nombre": "cambiar_lo_que_mantiene_los_sintomas",
+      "sesiones_estimadas": [6, 10],
+      "minimos_salida": null,
+      "insercion": ["M-SALUD", "M-DOLOR", "M-SUENO", "M-ACTIV", "M-ACEPT", "M-REG"],
+      "progresion": "actividad_estable_menos_comprobacion_y_un_objetivo_de_vida_en_marcha",
+      "una_cosa_nueva_por_semana": true
+    },
+    {
+      "n": 3,
+      "nombre": "cierre",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "progresion": "plan_escrito_brote_frente_a_sintoma_nuevo"
+    },
+    {
+      "n": "seguimiento",
+      "nombre": null,
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "meses": [3, 6, 12],
+      "regla": "reentrada"
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "inicio_sin_valoracion_reciente_varios_medicos_sintoma_nuevo_senales_de_alarma_depresion_grave_riesgo_sin_respuesta",
+      "medida": "contacto_hecho_y_anotado",
+      "salida": "via_abierta",
+      "cuenta_en_max": false,
+      "procedimiento": "informe_y_contacto_con_medico_de_referencia_con_consentimiento_describe_no_propone_pruebas_ni_farmacos",
+      "revision": "no_aplica",
+      "evidencia": "guia_alemana_S3_por_resumenes_buena_practica",
+      "seguridad_no_espera_por_el_limite": true,
+      "piezas": ["A-SOM-MED"]
+    },
+    {
+      "id": "M-ANALG",
+      "indicacion": "opioides_benzodiacepinas_o_sedantes_sobre_la_pauta_varios_prescriptores_mezcla_con_alcohol",
+      "medida": "contacto_hecho_tomas_segun_pauta",
+      "salida": "un_prescriptor_y_pauta_estable",
+      "cuenta_en_max": false,
+      "procedimiento": "coordinacion_con_quien_prescribe_nunca_recomendar_cambios_de_dosis",
+      "revision": "cada_3_sesiones",
+      "evidencia": "criterio_clinico",
+      "seguridad_no_espera_por_el_limite": true
+    },
+    {
+      "id": "M-ENERG",
+      "indicacion": "malestar_marcado_horas_o_dias_tras_esfuerzos_pequenos_o_diagnostico_EM_SFC",
+      "medida": "dias_con_empeoramiento_tras_esfuerzo",
+      "salida": "rutina_estable_sin_derrumbes",
+      "cuenta_en_max": false,
+      "procedimiento": "sustituye_a_la_actividad_pautada_y_manda_sobre_todas_las_tareas_tambien_M-ACTIV_M-ACEPT_M-SUENO; limites_de_energia_fluctuantes_repartir_y_alternar; sin_incrementos_fijos_ni_subidas_automaticas; descanso_y_sueno_segun_necesidad; coordinacion_medica; terapia_como_apoyo",
+      "revision": "cada_3_sesiones",
+      "evidencia": "NICE_NG206_2021_guia_de_otro_cuadro_discutida",
+      "seguridad_no_espera_por_el_limite": true,
+      "piezas": ["D-SOM-ENERG", "A-SOM-ENERG"]
+    },
+    {
+      "id": "M-SALUD",
+      "indicacion": "miedo_a_enfermedad_concreta_pesa_tanto_como_el_sintoma",
+      "medida": "dias_con_comprobaciones_y_busquedas",
+      "salida": "el_miedo_no_dirige_la_conducta",
+      "cuenta_en_max": true,
+      "procedimiento": "tecnicas_del_protocolo_14_con_el_nucleo_en_marcha",
+      "revision": "3_sesiones",
+      "evidencia": "extrapolacion_protocolo_14",
+      "sesiones": [4, 6],
+      "piezas": ["D-SAL-02", "D-SAL-03", "A-SOM-COMP"]
+    },
+    {
+      "id": "M-DOLOR",
+      "indicacion": "predomina_dolor_valorado_por_medico_sin_restriccion_de_movimiento",
+      "medida": "actividades_evitadas_recuperadas",
+      "salida": "hace_lo_que_evitaba",
+      "cuenta_en_max": true,
+      "procedimiento": "educacion_sobre_dolor_persistente_vuelta_gradual_a_movimientos_temidos_experimentos; no_es_terapia_de_reprocesamiento_del_dolor",
+      "revision": "3_sesiones",
+      "evidencia": "NICE_NG193_1.2.3_TCC_o_ACT_para_dolor_cronico_primario_guia_de_dolor_adaptacion_local; Ashar_2022_es_otra_intervencion_sus_cifras_no_se_esperan_de_este_modulo",
+      "sesiones": [4, 6],
+      "piezas": ["D-SOM-DOLOR", "A-MOD-EXP"]
+    },
+    {
+      "id": "M-SUENO",
+      "indicacion": "insomnio",
+      "medida": "diario_de_sueno",
+      "salida": "sueno_estable_o_mejor",
+      "cuenta_en_max": true,
+      "procedimiento": "modulo_de_sueno_compartido",
+      "revision": "3_semanas",
+      "evidencia": "extrapolacion",
+      "sesiones": [2, 4],
+      "piezas": ["D-MOD-INS", "A-MOD-INS"],
+      "nota": "con_malestar_tras_el_esfuerzo_sin_horarios_rigidos"
+    },
+    {
+      "id": "M-ACTIV",
+      "indicacion": "animo_bajo_o_aislamiento",
+      "medida": "actividades_por_semana",
+      "salida": "puede_seguir_el_nucleo",
+      "cuenta_en_max": true,
+      "procedimiento": "actividades_programadas_de_menos_a_mas",
+      "revision": "2_sesiones",
+      "evidencia": "extrapolacion",
+      "sesiones": [2, 3],
+      "piezas": ["A-MOD-PLAN"]
+    },
+    {
+      "id": "M-ACEPT",
+      "indicacion": "lucha_contra_el_sintoma_que_no_cede_con_el_nucleo_bien_aplicado_vida_aplazada",
+      "medida": "pasos_hacia_objetivos_de_vida",
+      "salida": "actua_con_el_sintoma_presente",
+      "cuenta_en_max": true,
+      "procedimiento": "disposicion_distancia_y_pasos_hacia_valores_modulo_compartido",
+      "revision": "3_sesiones",
+      "evidencia": "indirecta_ACT_grupal_Pedersen_2019_solo_resumen",
+      "sesiones": [4, 6],
+      "piezas": ["D-MOD-EE", "A-MOD-EE"]
+    },
+    {
+      "id": "M-REG",
+      "indicacion": "emociones_intensas_que_impiden_las_tareas_del_nucleo",
+      "medida": "uso_de_habilidad_y_tarea_retomada",
+      "salida": "puede_seguir_el_nucleo",
+      "cuenta_en_max": true,
+      "procedimiento": "habilidades_del_modulo_compartido_y_vuelta_al_nucleo",
+      "revision": "2_sesiones",
+      "evidencia": "ENCERT_anadirla_no_mejoro_la_gravedad_solo_para_poder_trabajar",
+      "sesiones": [3, 4],
+      "piezas": ["D-MOD-DBT", "A-MOD-DBT"]
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "familia_sustituye_vigila_descree_o_empuja_a_mas_consultas",
+      "medida": "acuerdos_cumplidos",
+      "salida": "acuerdos_en_marcha",
+      "cuenta_en_max": true,
+      "procedimiento": "una_sesion_conjunta_sintomas_reales_que_ayuda_y_que_mantiene",
+      "revision": "3_semanas",
+      "evidencia": "recomendaciones_guia_alemana_sin_ensayos",
+      "sesiones": [1, 1],
+      "piezas": ["D-SOM-FAM", "A-SOM-FAM"]
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "TEPT_diagnosticado_que_interfiere",
+      "medida": "PCL-5_segun_su_protocolo",
+      "salida": "puede_seguir_el_nucleo",
+      "cuenta_en_max": true,
+      "procedimiento": "protocolo_de_TEPT_antes_o_en_paralelo",
+      "revision": "segun_TEPT",
+      "evidencia": "evidencia_de_TEPT_ninguna_verificada_para_sintomas_fisicos"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": ["M-MED", "M-ANALG", "M-ENERG"],
+    "no_cuentan_ni_esperan": true
+  },
+  "instrumentos": {
+    "principal": {
+      "id": "A-SOM-SEM",
+      "nombre": "hoja_semanal_propia",
+      "campos": [
+        "ventana_7_dias",
+        "sintoma_principal",
+        "intensidad_0_10",
+        "interferencia_0_10",
+        "dias_actividad_acordada_0_7",
+        "empeoramiento_tras_esfuerzo_no_alguna_vez_casi_siempre",
+        "dias_comprobaciones_y_busquedas_0_7",
+        "consultas_no_programadas_n",
+        "objetivo_funcional_si_en_parte_no",
+        "sintoma_nuevo_si_no_con_aviso"
+      ],
+      "normas": false,
+      "se_suma": false,
+      "ausente_no_es_cero": true,
+      "dominios": "intensidad_e_interferencia_segun_EURONET-SOMA_Rief_2017_hoja_no_validada",
+      "papel": "alternativa_valida",
+      "lectura": "menos_consultas_solo_es_avance_si_no_se_deja_atencion_indicada; mas_actividad_solo_si_es_sostenible"
+    },
+    "carga_de_sintomas": {
+      "id": "phq-15",
+      "items": 15,
+      "ventana": "4_semanas",
+      "uso": "descriptivo_no_diagnostica_ni_mide_carga_psicologica",
+      "cuando": ["C0", "C2", "C3", "C5", "C6", "C7"],
+      "version_espanola": "Ros_Montalban_2010_3362_adultos_ambulatorios_de_psiquiatria_con_depresion_o_ansiedad_alfa_0.78_no_en_este_trastorno",
+      "cortes": "referencias_5_10_15_del_manual_no_se_usan_para_decidir",
+      "RCI": false,
+      "licencia": "PHQ_Screeners_sin_permiso_para_reproducir_traducir_mostrar_o_distribuir; exceptuado_de_las_restricciones_generales_de_copyright_Pfizer; sin_bloqueo_identificado_por_caracter_comercial_lectura_documental",
+      "ambito": "global",
+      "respuestas": "0_a_2",
+      "suma": "0_a_30",
+      "faltantes_o_no_aplicables": "ausente_sin_imputar",
+      "alfa_0.78": "consistencia_interna_no_estabilidad_ni_cambio_fiable"
+    },
+    "sintomas_generales": {"ids": ["phq-9", "gad-7"], "cuando": ["C0", "C2", "C3"], "ambito": "global"},
+    "funcionamiento": "objetivos_de_vida_acordados_sin_escala",
+    "no_usar": {
+      "SSD-12": "sin_validacion_espanola_localizada_ni_condiciones_publicadas",
+      "SSS-8": "validada_en_Ecuador_no_en_Espana_condiciones_no_publicadas",
+      "Whiteley": "sin_validacion_formal_localizada",
+      "WSAS": "copyright_Isaac_Marks_solo_papel_con_permiso",
+      "WHODAS_2.0": "uso_electronico_pide_permiso_escrito_de_la_OMS",
+      "PCS": "licencia_Mapi_condiciones_sin_verificar",
+      "SF-36_SF-12_EQ-5D": "de_pago_para_uso_comercial"
+    },
+    "reglas": [
+      "version_idioma_ventana_y_denominador_registrados",
+      "ausente_no_es_cero",
+      "no_empalmar_instrumentos",
+      "no_hablar_de_cambio_fiable"
+    ],
+    "precedencia": {
+      "mandan": "checkpoints_de_este_protocolo_sobre_el_catalogo_comun",
+      "sin": [
+        "clasificacion_automatica",
+        "RCI",
+        "remision",
+        "propuesta_de_alta_o_escalada_automatica"
+      ],
+      "phq-9_y_gad-7": "no_determinan_la_evolucion_del_cuadro"
+    }
+  },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "instrumentos": [
+        "entrevista",
+        "A-SOM-SEM_una_semana",
+        "phq-15",
+        "phq-9",
+        "gad-7",
+        "objetivos_de_vida",
+        "valoracion_medica_pedida",
+        "farmacos"
+      ]
+    },
+    {"id": "cada_sesion", "instrumentos": ["A-SOM-SEM", "sintoma_nuevo", "consultas_no_programadas"]},
+    {"id": "C1", "instrumentos": ["alianza", "aceptabilidad", "A-SOM-SEM", "funcion", "seguridad"]},
+    {"id": "C2", "instrumentos": ["entrevista", "A-SOM-SEM", "phq-15", "phq-9", "gad-7", "dosis_real"]},
+    {
+      "id": "C3",
+      "instrumentos": [
+        "entrevista",
+        "A-SOM-SEM_4_semanas",
+        "phq-15",
+        "phq-9",
+        "gad-7",
+        "objetivos"
+      ]
+    },
+    {"id": "C4", "instrumentos": "medida_de_la_ficha_del_modulo"},
+    {"id": "C5_C7", "instrumentos": ["A-SOM-SEM", "phq-15", "entrevista_breve"]}
+  ],
+  "criterios": {
+    "tipo": "convenciones_locales_sin_consenso_EURONET-SOMA_solo_recomienda_dominios",
+    "cortes_numericos": false,
+    "respuesta": "mejoria_clara_valoracion_clinica_menos_interferencia_actividad_estable_y_un_objetivo_de_vida; los_sintomas_pueden_seguir",
+    "resultado_mixto": true,
+    "intensidad_del_sintoma_es_criterio_de_alta": false,
+    "brote_no_es_recaida": true,
+    "SSS-8_6_puntos": "no_se_usa_un_solo_estudio_no_espanol",
+    "deterioro": "atender_sin_esperar_umbral",
+    "alta": "objetivos_acordados_autonomia_y_plan"
+  },
+  "alertas": null,
+  "reentrada": {
+    "primero": "reevaluar_riesgo_y_diagnostico_tres_salidas",
+    "sintoma_nuevo_o_alarma": "valoracion_medica_antes_de_refuerzos",
+    "condicion": "cuatro_semanas_con_interferencia_al_alza_actividad_abandonada_o_consultas_no_programadas",
+    "refuerzo_sesiones": [2, 4],
+    "no_esperar_si_riesgo_o_interferencia": true,
+    "tipo": "convencion_local"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad_y_animo",
+      "diagnostico",
+      "alianza",
+      "dosis",
+      "fidelidad",
+      "diseno",
+      "modulo_que_indique_la_hoja",
+      "derivacion"
+    ],
+    "moderadores": "exploratorios_ningun_estudio_prueba_cambiar_de_tratamiento_segun_ellos",
+    "EMDR_o_IFS_como_salida": false,
+    "derivacion": "preferencia_del_paciente_necesidad_medica_o_de_mas_intensidad_no_esperan_a_la_secuencia"
+  },
+  "derivaciones": null,
+  "fuera_del_protocolo": null,
+  "grafico_paciente": null,
+  "lenguaje_formulacion": {
+    "IFS": "solo_lenguaje_sin_horas_propias",
+    "veto": "ninguno_sobre_actividad_pautada_coordinacion_medica_ni_plan_de_seguridad"
+  },
+  "nucleo_protegido": null,
+  "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes; criterios_no_cotejados_con_texto_primario",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar_a_salud_mental_infanto_juvenil"
+  },
+  "evidencia_global": "moderada_baja_e_indirecta; Cochrane_van_Dessel_2014_DME_-0.34_frente_a_atencion_habitual_o_lista_de_espera_calidad_baja_sin_ventaja_clara_frente_a_atencion_mejorada; diagnosticos_anteriores_no_DSM-5; PRINCE_2021_sin_diferencia_en_resultado_principal_a_52_semanas_con_secundarios_favorables; mantenimiento_y_danos_con_evidencia_desigual",
+  "lenguaje_con_el_paciente": {
+    "termino": "sintomas_fisicos_persistentes",
+    "diagnostico_sensible": true,
+    "nombre_del_diagnostico_solo_en": "M-DX_del_workflow_tras_hablarlo_en_sesion",
+    "preferencia_de_terminos": "no_verificada"
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "parar_cualquier_ejercicio": true
+  },
   "nucleo": {
     "por_defecto": "TCC_individual_especifica_para_sintomas_fisicos_persistentes_orientada_al_funcionamiento_coordinada_con_medico_de_familia",
     "por_que": [
@@ -197,12 +556,7 @@
     "secuencia_local": "reparto_por_fases_dos_revisiones_hoja_semanal_y_controles_son_adaptacion_local",
     "es": "diseno_operativo_no_manual_validado",
     "tecnicas_minimo_operativo": {
-      "experimentos": [
-        "prediccion",
-        "tarea",
-        "resultado",
-        "aprendizaje"
-      ],
+      "experimentos": ["prediccion", "tarea", "resultado", "aprendizaje"],
       "atencion": "flexibilidad_no_distraccion_ni_prueba_de_ausencia_de_enfermedad_ni_requisito_para_moverse",
       "relajacion": "uso_flexible_no_condicion_para_moverse_ni_para_tolerar_sensaciones",
       "actividad_pautada": "preguntar_respuesta_al_esfuerzo; cantidad_parecida_dias_buenos_y_malos; subir_solo_si_estable_y_sin_empeorar_despues; revisar_si_empeora_de_forma_mantenida",
@@ -220,41 +574,14 @@
   },
   "dosis": {
     "tipo": "horizonte",
-    "sesiones": [
-      12,
-      16
-    ],
+    "sesiones": [12, 16],
     "minutos": 50,
     "cadencia": "semanal",
     "nota": "estimacion_sin_evidencia_para_fijar_numero; no_cuotas",
-    "fases_orientativas_no_cuotas": {
-      "0": [
-        1,
-        2
-      ],
-      "1": [
-        2,
-        3
-      ],
-      "2": [
-        6,
-        10
-      ],
-      "3": [
-        2,
-        3
-      ]
-    },
-    "revision_temprana_sesion": [
-      4,
-      5
-    ],
+    "fases_orientativas_no_cuotas": {"0": [1, 2], "1": [2, 3], "2": [6, 10], "3": [2, 3]},
+    "revision_temprana_sesion": [4, 5],
     "revision_mitad": true,
-    "controles_meses": [
-      3,
-      6,
-      12
-    ],
+    "controles_meses": [3, 6, 12],
     "controles_evidencia": "decision_asistencial",
     "ampliar_o_espaciar": "anotar_motivo",
     "modulos": "anaden_sesiones_acordarlo",
@@ -267,288 +594,6 @@
     "evidencia": "Cochrane_Kleinstauber_2014_antidepresivos_DME_-0.91_calidad_muy_baja",
     "indicacion_en_fichas_espanolas": "no_verificado",
     "psicologo": "informa_deriva_no_prescribe_ni_recomienda"
-  },
-  "instrumentos": {
-    "principal": {
-      "id": "A-SOM-SEM",
-      "nombre": "hoja_semanal_propia",
-      "campos": [
-        "ventana_7_dias",
-        "sintoma_principal",
-        "intensidad_0_10",
-        "interferencia_0_10",
-        "dias_actividad_acordada_0_7",
-        "empeoramiento_tras_esfuerzo_no_alguna_vez_casi_siempre",
-        "dias_comprobaciones_y_busquedas_0_7",
-        "consultas_no_programadas_n",
-        "objetivo_funcional_si_en_parte_no",
-        "sintoma_nuevo_si_no_con_aviso"
-      ],
-      "normas": false,
-      "se_suma": false,
-      "ausente_no_es_cero": true,
-      "dominios": "intensidad_e_interferencia_segun_EURONET-SOMA_Rief_2017_hoja_no_validada",
-      "papel": "alternativa_valida",
-      "lectura": "menos_consultas_solo_es_avance_si_no_se_deja_atencion_indicada; mas_actividad_solo_si_es_sostenible"
-    },
-    "carga_de_sintomas": {
-      "id": "phq-15",
-      "items": 15,
-      "ventana": "4_semanas",
-      "uso": "descriptivo_no_diagnostica_ni_mide_carga_psicologica",
-      "cuando": [
-        "C0",
-        "C2",
-        "C3",
-        "C5",
-        "C6",
-        "C7"
-      ],
-      "version_espanola": "Ros_Montalban_2010_3362_adultos_ambulatorios_de_psiquiatria_con_depresion_o_ansiedad_alfa_0.78_no_en_este_trastorno",
-      "cortes": "referencias_5_10_15_del_manual_no_se_usan_para_decidir",
-      "RCI": false,
-      "licencia": "PHQ_Screeners_sin_permiso_para_reproducir_traducir_mostrar_o_distribuir; exceptuado_de_las_restricciones_generales_de_copyright_Pfizer; sin_bloqueo_identificado_por_caracter_comercial_lectura_documental",
-      "ambito": "global",
-      "respuestas": "0_a_2",
-      "suma": "0_a_30",
-      "faltantes_o_no_aplicables": "ausente_sin_imputar",
-      "alfa_0.78": "consistencia_interna_no_estabilidad_ni_cambio_fiable"
-    },
-    "sintomas_generales": {
-      "ids": [
-        "phq-9",
-        "gad-7"
-      ],
-      "cuando": [
-        "C0",
-        "C2",
-        "C3"
-      ],
-      "ambito": "global"
-    },
-    "funcionamiento": "objetivos_de_vida_acordados_sin_escala",
-    "no_usar": {
-      "SSD-12": "sin_validacion_espanola_localizada_ni_condiciones_publicadas",
-      "SSS-8": "validada_en_Ecuador_no_en_Espana_condiciones_no_publicadas",
-      "Whiteley": "sin_validacion_formal_localizada",
-      "WSAS": "copyright_Isaac_Marks_solo_papel_con_permiso",
-      "WHODAS_2.0": "uso_electronico_pide_permiso_escrito_de_la_OMS",
-      "PCS": "licencia_Mapi_condiciones_sin_verificar",
-      "SF-36_SF-12_EQ-5D": "de_pago_para_uso_comercial"
-    },
-    "reglas": [
-      "version_idioma_ventana_y_denominador_registrados",
-      "ausente_no_es_cero",
-      "no_empalmar_instrumentos",
-      "no_hablar_de_cambio_fiable"
-    ],
-    "precedencia": {
-      "mandan": "checkpoints_de_este_protocolo_sobre_el_catalogo_comun",
-      "sin": [
-        "clasificacion_automatica",
-        "RCI",
-        "remision",
-        "propuesta_de_alta_o_escalada_automatica"
-      ],
-      "phq-9_y_gad-7": "no_determinan_la_evolucion_del_cuadro"
-    }
-  },
-  "sintomas_probables": [
-    {
-      "prioridad": 0,
-      "sintoma": "riesgo_suicida_y_autolesion",
-      "accion": "puerta_seguridad"
-    },
-    {
-      "prioridad": 0,
-      "sintoma": "senales_de_alarma_o_sintoma_nuevo",
-      "accion": "urgencias_o_medico; M-MED"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "sin_valoracion_reciente_o_varios_medicos_sin_coordinar",
-      "accion": "M-MED"
-    },
-    {
-      "prioridad": 2,
-      "sintoma": "analgesicos_opioides_sedantes_alcohol",
-      "accion": "M-ANALG"
-    },
-    {
-      "prioridad": 3,
-      "sintoma": "malestar_tras_el_esfuerzo",
-      "accion": "M-ENERG_sin_incrementos_fijos"
-    },
-    {
-      "prioridad": 4,
-      "sintoma": "depresion",
-      "accion": "psiquiatria_si_grave; M-ACTIV"
-    },
-    {
-      "prioridad": 5,
-      "sintoma": "evitacion_inactividad_o_ciclos_de_exceso_y_derrumbe",
-      "accion": "nucleo_fase_2"
-    },
-    {
-      "prioridad": 6,
-      "sintoma": "comprobacion_busquedas_y_reaseguro",
-      "accion": "nucleo_fase_2"
-    },
-    {
-      "prioridad": 7,
-      "sintoma": "interpretaciones_catastroficas_y_atencion_al_cuerpo",
-      "accion": "nucleo_fase_2"
-    },
-    {
-      "prioridad": 8,
-      "sintoma": "miedo_a_una_enfermedad_concreta",
-      "accion": "M-SALUD"
-    },
-    {
-      "prioridad": 9,
-      "sintoma": "dolor_como_sintoma_principal_ya_valorado",
-      "accion": "M-DOLOR"
-    },
-    {
-      "prioridad": 10,
-      "sintoma": "insomnio",
-      "accion": "M-SUENO"
-    },
-    {
-      "prioridad": 11,
-      "sintoma": "emociones_intensas_o_trauma",
-      "accion": "M-REG; protocolo_TEPT"
-    },
-    {
-      "prioridad": 12,
-      "sintoma": "entorno_que_sustituye_vigila_o_descree",
-      "accion": "M-FAM"
-    },
-    {
-      "prioridad": 13,
-      "sintoma": "baja_incapacidad_o_litigio",
-      "accion": "encuadre_fase_0"
-    }
-  ],
-  "fases": [
-    {
-      "n": 0,
-      "nombre": "evaluacion_y_acuerdo",
-      "sesiones_estimadas": [
-        1,
-        2
-      ],
-      "insercion": [
-        "M-MED",
-        "M-ANALG",
-        "M-ENERG"
-      ],
-      "progresion": "estado_anotado_y_acuerdo_para_probar"
-    },
-    {
-      "n": 1,
-      "nombre": "alianza_y_explicacion",
-      "sesiones_estimadas": [
-        2,
-        3
-      ],
-      "insercion": [
-        "M-FAM"
-      ],
-      "progresion": "cuenta_con_sus_palabras_que_mantiene_sus_sintomas_y_acepta_probar"
-    },
-    {
-      "n": "C1",
-      "nombre": "revision_temprana",
-      "sesion": [
-        4,
-        5
-      ],
-      "decide": "compartida_seguir_ajustar_explicacion_o_derivar",
-      "umbral": null
-    },
-    {
-      "n": 2,
-      "nombre": "cambiar_lo_que_mantiene_los_sintomas",
-      "sesiones_estimadas": [
-        6,
-        10
-      ],
-      "insercion": [
-        "M-SALUD",
-        "M-DOLOR",
-        "M-SUENO",
-        "M-ACTIV",
-        "M-ACEPT",
-        "M-REG"
-      ],
-      "progresion": "actividad_estable_menos_comprobacion_y_un_objetivo_de_vida_en_marcha",
-      "una_cosa_nueva_por_semana": true
-    },
-    {
-      "n": 3,
-      "nombre": "cierre",
-      "sesiones_estimadas": [
-        2,
-        3
-      ],
-      "progresion": "plan_escrito_brote_frente_a_sintoma_nuevo"
-    },
-    {
-      "n": "seguimiento",
-      "meses": [
-        3,
-        6,
-        12
-      ],
-      "regla": "reentrada"
-    }
-  ],
-  "checkpoints": {
-    "C0": [
-      "entrevista",
-      "A-SOM-SEM_una_semana",
-      "phq-15",
-      "phq-9",
-      "gad-7",
-      "objetivos_de_vida",
-      "valoracion_medica_pedida",
-      "farmacos"
-    ],
-    "cada_sesion": [
-      "A-SOM-SEM",
-      "sintoma_nuevo",
-      "consultas_no_programadas"
-    ],
-    "C1": [
-      "alianza",
-      "aceptabilidad",
-      "A-SOM-SEM",
-      "funcion",
-      "seguridad"
-    ],
-    "C2": [
-      "entrevista",
-      "A-SOM-SEM",
-      "phq-15",
-      "phq-9",
-      "gad-7",
-      "dosis_real"
-    ],
-    "C3": [
-      "entrevista",
-      "A-SOM-SEM_4_semanas",
-      "phq-15",
-      "phq-9",
-      "gad-7",
-      "objetivos"
-    ],
-    "C4": "medida_de_la_ficha_del_modulo",
-    "C5_C7": [
-      "A-SOM-SEM",
-      "phq-15",
-      "entrevista_breve"
-    ]
   },
   "rutas_por_presentacion": {
     "base": "criterio_clinico_sin_ensayos_por_subgrupo",
@@ -563,191 +608,11 @@
     "baja_o_litigio": "encuadre_y_objetivos_que_no_dependan_del_resultado"
   },
   "regla_inicio_modulos": {
-    "desde_inicio_sin_revision_de_dosis": [
-      "M-MED",
-      "M-ANALG",
-      "M-ENERG"
-    ],
+    "desde_inicio_sin_revision_de_dosis": ["M-MED", "M-ANALG", "M-ENERG"],
     "resto": "cuando_aparece_su_indicacion_y_tras_revisar_dosis_fidelidad_y_diseno",
     "una_intervencion_por_diana": true,
     "tarea_digital_incompleta_no_bloquea_avance_clinico": true
   },
-  "max_modulos_activos": {
-    "n": 2,
-    "no_cuentan_ni_esperan": [
-      "M-MED",
-      "M-ANALG",
-      "M-ENERG"
-    ]
-  },
-  "complementos": [
-    {
-      "id": "M-MED",
-      "indicacion": "inicio_sin_valoracion_reciente_varios_medicos_sintoma_nuevo_senales_de_alarma_depresion_grave_riesgo_sin_respuesta",
-      "procedimiento": "informe_y_contacto_con_medico_de_referencia_con_consentimiento_describe_no_propone_pruebas_ni_farmacos",
-      "medida": "contacto_hecho_y_anotado",
-      "revision": "no_aplica",
-      "salida": "via_abierta",
-      "evidencia": "guia_alemana_S3_por_resumenes_buena_practica",
-      "seguridad_no_espera_por_el_limite": true,
-      "piezas": [
-        "A-SOM-MED"
-      ]
-    },
-    {
-      "id": "M-ANALG",
-      "indicacion": "opioides_benzodiacepinas_o_sedantes_sobre_la_pauta_varios_prescriptores_mezcla_con_alcohol",
-      "procedimiento": "coordinacion_con_quien_prescribe_nunca_recomendar_cambios_de_dosis",
-      "medida": "contacto_hecho_tomas_segun_pauta",
-      "revision": "cada_3_sesiones",
-      "salida": "un_prescriptor_y_pauta_estable",
-      "evidencia": "criterio_clinico",
-      "seguridad_no_espera_por_el_limite": true
-    },
-    {
-      "id": "M-ENERG",
-      "indicacion": "malestar_marcado_horas_o_dias_tras_esfuerzos_pequenos_o_diagnostico_EM_SFC",
-      "procedimiento": "sustituye_a_la_actividad_pautada_y_manda_sobre_todas_las_tareas_tambien_M-ACTIV_M-ACEPT_M-SUENO; limites_de_energia_fluctuantes_repartir_y_alternar; sin_incrementos_fijos_ni_subidas_automaticas; descanso_y_sueno_segun_necesidad; coordinacion_medica; terapia_como_apoyo",
-      "medida": "dias_con_empeoramiento_tras_esfuerzo",
-      "revision": "cada_3_sesiones",
-      "salida": "rutina_estable_sin_derrumbes",
-      "evidencia": "NICE_NG206_2021_guia_de_otro_cuadro_discutida",
-      "seguridad_no_espera_por_el_limite": true,
-      "piezas": [
-        "D-SOM-ENERG",
-        "A-SOM-ENERG"
-      ]
-    },
-    {
-      "id": "M-SALUD",
-      "indicacion": "miedo_a_enfermedad_concreta_pesa_tanto_como_el_sintoma",
-      "procedimiento": "tecnicas_del_protocolo_14_con_el_nucleo_en_marcha",
-      "medida": "dias_con_comprobaciones_y_busquedas",
-      "revision": "3_sesiones",
-      "salida": "el_miedo_no_dirige_la_conducta",
-      "evidencia": "extrapolacion_protocolo_14",
-      "sesiones": [
-        4,
-        6
-      ],
-      "piezas": [
-        "D-SAL-02",
-        "D-SAL-03",
-        "A-SOM-COMP"
-      ]
-    },
-    {
-      "id": "M-DOLOR",
-      "indicacion": "predomina_dolor_valorado_por_medico_sin_restriccion_de_movimiento",
-      "procedimiento": "educacion_sobre_dolor_persistente_vuelta_gradual_a_movimientos_temidos_experimentos; no_es_terapia_de_reprocesamiento_del_dolor",
-      "medida": "actividades_evitadas_recuperadas",
-      "revision": "3_sesiones",
-      "salida": "hace_lo_que_evitaba",
-      "evidencia": "NICE_NG193_1.2.3_TCC_o_ACT_para_dolor_cronico_primario_guia_de_dolor_adaptacion_local; Ashar_2022_es_otra_intervencion_sus_cifras_no_se_esperan_de_este_modulo",
-      "sesiones": [
-        4,
-        6
-      ],
-      "piezas": [
-        "D-SOM-DOLOR",
-        "A-MOD-EXP"
-      ]
-    },
-    {
-      "id": "M-SUENO",
-      "indicacion": "insomnio",
-      "procedimiento": "modulo_de_sueno_compartido",
-      "medida": "diario_de_sueno",
-      "revision": "3_semanas",
-      "salida": "sueno_estable_o_mejor",
-      "evidencia": "extrapolacion",
-      "sesiones": [
-        2,
-        4
-      ],
-      "piezas": [
-        "D-MOD-INS",
-        "A-MOD-INS"
-      ],
-      "nota": "con_malestar_tras_el_esfuerzo_sin_horarios_rigidos"
-    },
-    {
-      "id": "M-ACTIV",
-      "indicacion": "animo_bajo_o_aislamiento",
-      "procedimiento": "actividades_programadas_de_menos_a_mas",
-      "medida": "actividades_por_semana",
-      "revision": "2_sesiones",
-      "salida": "puede_seguir_el_nucleo",
-      "evidencia": "extrapolacion",
-      "sesiones": [
-        2,
-        3
-      ],
-      "piezas": [
-        "A-MOD-PLAN"
-      ]
-    },
-    {
-      "id": "M-ACEPT",
-      "indicacion": "lucha_contra_el_sintoma_que_no_cede_con_el_nucleo_bien_aplicado_vida_aplazada",
-      "procedimiento": "disposicion_distancia_y_pasos_hacia_valores_modulo_compartido",
-      "medida": "pasos_hacia_objetivos_de_vida",
-      "revision": "3_sesiones",
-      "salida": "actua_con_el_sintoma_presente",
-      "evidencia": "indirecta_ACT_grupal_Pedersen_2019_solo_resumen",
-      "sesiones": [
-        4,
-        6
-      ],
-      "piezas": [
-        "D-MOD-EE",
-        "A-MOD-EE"
-      ]
-    },
-    {
-      "id": "M-REG",
-      "indicacion": "emociones_intensas_que_impiden_las_tareas_del_nucleo",
-      "procedimiento": "habilidades_del_modulo_compartido_y_vuelta_al_nucleo",
-      "medida": "uso_de_habilidad_y_tarea_retomada",
-      "revision": "2_sesiones",
-      "salida": "puede_seguir_el_nucleo",
-      "evidencia": "ENCERT_anadirla_no_mejoro_la_gravedad_solo_para_poder_trabajar",
-      "sesiones": [
-        3,
-        4
-      ],
-      "piezas": [
-        "D-MOD-DBT",
-        "A-MOD-DBT"
-      ]
-    },
-    {
-      "id": "M-FAM",
-      "indicacion": "familia_sustituye_vigila_descree_o_empuja_a_mas_consultas",
-      "procedimiento": "una_sesion_conjunta_sintomas_reales_que_ayuda_y_que_mantiene",
-      "medida": "acuerdos_cumplidos",
-      "revision": "3_semanas",
-      "salida": "acuerdos_en_marcha",
-      "evidencia": "recomendaciones_guia_alemana_sin_ensayos",
-      "sesiones": [
-        1,
-        1
-      ],
-      "piezas": [
-        "D-SOM-FAM",
-        "A-SOM-FAM"
-      ]
-    },
-    {
-      "id": "M-EMDR",
-      "indicacion": "TEPT_diagnosticado_que_interfiere",
-      "procedimiento": "protocolo_de_TEPT_antes_o_en_paralelo",
-      "medida": "PCL-5_segun_su_protocolo",
-      "revision": "segun_TEPT",
-      "salida": "puede_seguir_el_nucleo",
-      "evidencia": "evidencia_de_TEPT_ninguna_verificada_para_sintomas_fisicos"
-    }
-  ],
   "workflow": {
     "archivo": "workflows/24-sintomas-somaticos.json",
     "version": "1.1",
@@ -773,67 +638,12 @@
     "M-DX": "modulo_apagado_unico_que_nombra_el_diagnostico",
     "paralelo": "A-SOM-SEM_16_semanas"
   },
-  "lenguaje_formulacion": {
-    "IFS": "solo_lenguaje_sin_horas_propias",
-    "veto": "ninguno_sobre_actividad_pautada_coordinacion_medica_ni_plan_de_seguridad"
-  },
   "progreso": {
-    "dimensiones": [
-      "aprendizaje",
-      "conducta",
-      "sintomas",
-      "funcionalidad"
-    ],
-    "aprendizaje_mide": [
-      "explicacion_con_sus_palabras"
-    ],
-    "conducta_mide": [
-      "A-SOM-SEM"
-    ],
-    "sintomas_mide": [
-      "A-SOM-SEM_interferencia_e_intensidad",
-      "phq-15"
-    ],
-    "funcionalidad_mide": [
-      "objetivos_de_vida"
-    ]
-  },
-  "criterios": {
-    "tipo": "convenciones_locales_sin_consenso_EURONET-SOMA_solo_recomienda_dominios",
-    "cortes_numericos": false,
-    "respuesta": "mejoria_clara_valoracion_clinica_menos_interferencia_actividad_estable_y_un_objetivo_de_vida; los_sintomas_pueden_seguir",
-    "resultado_mixto": true,
-    "intensidad_del_sintoma_es_criterio_de_alta": false,
-    "brote_no_es_recaida": true,
-    "SSS-8_6_puntos": "no_se_usa_un_solo_estudio_no_espanol",
-    "deterioro": "atender_sin_esperar_umbral",
-    "alta": "objetivos_acordados_autonomia_y_plan"
-  },
-  "revision_sin_cambio": {
-    "orden": [
-      "seguridad_y_animo",
-      "diagnostico",
-      "alianza",
-      "dosis",
-      "fidelidad",
-      "diseno",
-      "modulo_que_indique_la_hoja",
-      "derivacion"
-    ],
-    "moderadores": "exploratorios_ningun_estudio_prueba_cambiar_de_tratamiento_segun_ellos",
-    "EMDR_o_IFS_como_salida": false,
-    "derivacion": "preferencia_del_paciente_necesidad_medica_o_de_mas_intensidad_no_esperan_a_la_secuencia"
-  },
-  "reentrada": {
-    "primero": "reevaluar_riesgo_y_diagnostico_tres_salidas",
-    "sintoma_nuevo_o_alarma": "valoracion_medica_antes_de_refuerzos",
-    "condicion": "cuatro_semanas_con_interferencia_al_alza_actividad_abandonada_o_consultas_no_programadas",
-    "refuerzo_sesiones": [
-      2,
-      4
-    ],
-    "no_esperar_si_riesgo_o_interferencia": true,
-    "tipo": "convencion_local"
+    "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
+    "aprendizaje_mide": ["explicacion_con_sus_palabras"],
+    "conducta_mide": ["A-SOM-SEM"],
+    "sintomas_mide": ["A-SOM-SEM_interferencia_e_intensidad", "phq-15"],
+    "funcionalidad_mide": ["objetivos_de_vida"]
   },
   "coordinacion": {
     "acuerdo_con_medico_de_referencia": [

@@ -1,4 +1,5 @@
 {
+  "esquema": "kit-2",
   "trastorno": "obsesivo-compulsivo-personalidad",
   "version": "1.1",
   "nombre": "Trastorno obsesivo-compulsivo de la personalidad",
@@ -6,55 +7,12 @@
     "F60.5 (DSM-5-TR, por una revisión; sin abrir el texto oficial)",
     "CIE-11: gravedad 6D10.0 leve, 6D10.1 moderado, 6D10.2 grave o QE50.7 dificultad de la personalidad, siempre con 6D11.4 anancastia (no aislado)"
   ],
-  "investigacion": "investigacion_avanzada_2026-12-05; revision_unica_Gemini_Neon_issue_53; Pinto_2022_leida_completa; Fennig_Steinhoff_2026_cotejado",
-  "alcance": "patron_generalizado_y_duradero_de_perfeccionismo_rigido_orden_y_control_en_adultos; no_es_el_TOC",
-  "poblacion": {
-    "edad": "adultos",
-    "ambito": "ambulatorio_privado",
-    "terapeutas": 1,
-    "menores": "derivar"
-  },
-  "evidencia_global": "muy_baja_para_el_nucleo_TCC_sin_ensayos; baja_para_la_variante_de_terapia_de_esquemas_en_muestras_mixtas; sin_guia_especifica",
-  "evidencia_por_poblacion": {
-    "terapia_cognitiva_sin_control": "Strauss_2006_38_pacientes_15_TOCP_al_inicio_12_al_final; reparacion_de_rupturas_14_de_14_frente_a_5_de_11_segun_auditoria",
-    "TCC_grupal_sin_control": "Enero_2013_116_pacientes_10_sesiones_resumen_de_congreso",
-    "terapia_cognitiva_depresion_resistente": "Ng_2005_serie_sin_control_unas_22_sesiones_n_10_a_20_segun_fuente",
-    "variante_terapia_de_esquemas": "Bamelis_2014_323_aleatorizados_sin_diferencias_en_autoinformes_efecto_de_formacion_practica; QUEST-CLC_2026_369_d_0.33_y_0.41_al_ano_no_significativo_a_2_anos; cifras_por_diagnostico_sin_verificar",
-    "RO-DBT": "Fennig_Steinhoff_2026_117_TOCP_de_250_con_depresion_resistente_mejor_flexibilidad_y_afrontamiento_emocional_a_12_meses_p_FDR_0.008_sin_diferencias_en_depresion; no_se_ofrece",
-    "perfeccionismo_otras_poblaciones": "Galloway_2022; Smith_2023_abandono_27_diferencias_perdidas_en_seguimiento; no_trasladable",
-    "cifras_de_grupo_no_predicen_el_caso": true
-  },
-  "guias": "ninguna_especifica; guia_neerlandesa_2022_2025_terapia_de_esquemas_para_el_grupo_ansioso; guia_alemana_S3_2025_afectacion_grave",
-  "lenguaje_con_el_paciente": {
-    "etiqueta_diagnostica": "solo_si_la_acepta_como_hipotesis_se_confunde_con_el_TOC",
-    "terminos": [
-      "exigencia",
-      "rigidez",
-      "control"
-    ],
-    "mensaje": "no_se_trata_de_quitar_los_estandares_sino_de_hacerlos_flexibles",
-    "honestidad": "no_hay_estudios_hechos_solo_con_este_problema_ni_con_este_programa_se_revisa_con_fechas_es_habitual_volver_en_epocas_de_presion"
-  },
-  "diferencia_con_TOC": {
-    "TOC": "pensamientos_intrusivos_no_queridos_y_rituales_protocolo_de_TOC",
-    "este": "exigencias_que_le_parecen_correctas",
-    "ambos": "protocolo_de_TOC_con_los_componentes_de_flexibilidad_de_este_vigilando_las_tareas",
-    "frecuencia_en_TOC": "entre_17_y_25_por_ciento",
-    "exposicion": "Pinto_2011_peor_respuesta_no_replicado_en_otros_estudios"
-  },
   "asignacion": {
     "decide": "clinico",
     "por": "presentacion_y_encaje",
     "estado_diagnostico": {
-      "sistema": [
-        "DSM-5-TR",
-        "CIE-11"
-      ],
-      "estado": [
-        "confirmado",
-        "provisional",
-        "por_debajo_del_umbral"
-      ],
+      "sistema": ["DSM-5-TR", "CIE-11"],
+      "estado": ["confirmado", "provisional", "por_debajo_del_umbral"],
       "registrar": [
         "quien_y_cuando",
         "gravedad_CIE-11_en_entrevista",
@@ -62,10 +20,7 @@
         "depresion_agotamiento_cribado_de_alimentacion_acumulacion_y_espectro_autista",
         "ira_control_y_riesgo"
       ],
-      "provisional_si": [
-        "episodio_depresivo_grave",
-        "TOC_sin_descartar"
-      ]
+      "provisional_si": ["episodio_depresivo_grave", "TOC_sin_descartar"]
     },
     "encaje": {
       "contraindicacion_temporal": [
@@ -107,35 +62,8 @@
       "efectos_no_deseados"
     ]
   },
-  "derecho_a_parar": {
-    "en_cualquier_momento": true,
-    "parar_cualquier_ejercicio": true,
-    "sesion_de_cierre": "se_ofrece_puede_rechazarla",
-    "puerta_abierta": true
-  },
-  "consentimiento_informado": {
-    "por_escrito": true,
-    "excepcion": "riesgo_vital_o_deberes_legales",
-    "contenido": [
-      "que_se_propone_que_linea_y_cuantas_sesiones",
-      "respaldo_sin_estudios_del_trastorno_ni_del_programa",
-      "alternativas_tratar_antes_depresion_o_agotamiento_terapia_de_esquemas_con_profesional_formado_grupo_medicacion_no_tratar",
-      "habra_que_probar_a_hacer_las_cosas_de_otra_manera_e_incomoda",
-      "que_recoge_el_registro_sin_vigilancia_en_tiempo_real",
-      "limites_de_la_confidencialidad_incluido_LOPIVI",
-      "derecho_a_parar_y_revocar_Ley_41_2002_art_8"
-    ]
-  },
-  "encuadre": {
-    "riesgo_de_abandono_si_se_siente_criticado": "se_habla_el_primer_dia",
-    "terapia_como_tarea_perfecta": "tareas_cortas_con_tiempo_limitado_y_suficientemente_buenas_registro_de_dos_minutos",
-    "discute_el_metodo": "material_de_trabajo_sin_lucha_por_tener_razon",
-    "roces": "se_nombran_y_se_reparan",
-    "opinion_sobre_la_sesion": "se_pide_con_frecuencia",
-    "duracion_y_revisiones_con_fecha": true,
-    "pausa_de_experimentos": "crisis_de_verguenza_intensa_animo_claramente_peor_ideas_de_suicidio_o_escalada_en_casa: pausar_preguntar_riesgo_revisar_y_rebajar_el_paso"
-  },
   "seguridad": {
+    "evaluar": null,
     "tres_salidas": {
       "1": "urgencia_112_urgencias_o_mismo_dia",
       "2": "valoracion_medica_o_derivacion_antes_de_seguir",
@@ -231,14 +159,347 @@
       "si_positivo": "valoracion_medica_y_su_protocolo_antes_de_los_experimentos"
     }
   },
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida", "accion": "puerta_seguridad"},
+    {
+      "prioridad": 0,
+      "sintoma": "control_o_violencia_sobre_otras_personas",
+      "accion": "puerta_seguridad"
+    },
+    {"prioridad": 1, "sintoma": "no_dar_nada_por_terminado", "accion": "nucleo_fase_2"},
+    {"prioridad": 1, "sintoma": "repasar_una_y_otra_vez", "accion": "nucleo_fase_2"},
+    {"prioridad": 1, "sintoma": "costar_delegar", "accion": "nucleo_fase_2"},
+    {
+      "prioridad": 1,
+      "sintoma": "trabajar_de_mas_y_descansar_con_culpa",
+      "accion": "eje_temprano_y_fase_3"
+    },
+    {"prioridad": 1, "sintoma": "listas_y_normas_para_todo", "accion": "nucleo_fases_2_y_3"},
+    {
+      "prioridad": 1,
+      "sintoma": "enfadarse_cuando_las_cosas_no_se_hacen_bien",
+      "accion": "eje_temprano_ira"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "dificultad_para_decidir_por_miedo_a_equivocarse",
+      "accion": "nucleo_fase_2"
+    },
+    {"prioridad": 1, "sintoma": "aplazar_por_no_poder_hacerlo_perfecto", "accion": "nucleo_fase_2"},
+    {"prioridad": 1, "sintoma": "rigidez_con_el_dinero_o_las_normas", "accion": "nucleo_fase_3"},
+    {"prioridad": 1, "sintoma": "costar_cambiar_de_plan", "accion": "nucleo_fase_3"},
+    {
+      "prioridad": 1,
+      "sintoma": "tension_con_pareja_familia_o_companeros",
+      "accion": "eje_temprano_y_fase_3_M-FAM_si_seguro"
+    },
+    {"prioridad": 2, "sintoma": "agotamiento", "accion": "eje_temprano_o_protocolo_de_burnout"},
+    {"prioridad": 2, "sintoma": "animo_bajo", "accion": "M-DEP_si_leve_o_moderado_derivar_si_grave"}
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_y_encuadre",
+      "sesiones_estimadas": {"breve": [2, 2], "estandar": [2, 3]},
+      "minimos_salida": null,
+      "contenido": [
+        "entrevista_de_un_dia_normal",
+        "por_que_viene_y_quien_lo_ha_pedido",
+        "diferencial_TOC_depresion_agotamiento_cribado_de_alimentacion_acumulacion_TEA",
+        "gravedad_CIE-11_en_entrevista",
+        "riesgo_ira_control_y_violencia_a_solas",
+        "salud_y_consumo",
+        "consentimiento_escrito_y_linea",
+        "objetivos_suyos_0_10",
+        "registro_corto_PHQ-9_GAD-7_AUDIT"
+      ],
+      "paso": "encaje_decidido_sin_contraindicacion_temporal_consentimiento_y_un_objetivo_suyo"
+    },
+    {
+      "n": 1,
+      "nombre": "motivacion_costes_y_valores",
+      "sesiones_estimadas": {"breve": [3, 3], "estandar": [3, 5]},
+      "minimos_salida": null,
+      "contenido": [
+        "motivacion_si_viene_mandado",
+        "que_le_da_y_que_le_quita",
+        "que_le_importa",
+        "formulacion_compartida_con_el_entorno",
+        "esfuerzo_como_regulador",
+        "primeros_experimentos",
+        "relacion_en_sesion"
+      ],
+      "paso": "reconoce_algun_coste_como_propio_y_ha_hecho_algun_experimento"
+    },
+    {
+      "n": 2,
+      "nombre": "suficientemente_bien",
+      "sesiones_estimadas": {"breve": [5, 8], "estandar": [10, 14]},
+      "minimos_salida": null,
+      "contenido": [
+        "guia_de_experimento_en_cinco_pasos",
+        "tiempo_limitado",
+        "enviar_sin_repasar",
+        "errores_pequenos_que_importen_sin_coste_real",
+        "delegar_sin_corregir",
+        "decidir_con_plazo",
+        "version_mala_a_proposito",
+        "mirar_el_conjunto",
+        "nombrar_la_emocion",
+        "autocompasion_solo_despues"
+      ],
+      "paso": "hace_de_forma_habitual_cosas_suficientemente_bien_en_al_menos_un_area_y_el_malestar_que_le_provoca_baja"
+    },
+    {
+      "n": 3,
+      "nombre": "descanso_emociones_y_los_demas",
+      "sesiones_estimadas": {"breve": [4, 7], "estandar": [8, 12]},
+      "minimos_salida": null,
+      "contenido": [
+        "descanso_como_exposicion_a_la_culpa",
+        "cambios_de_plan",
+        "expresar_lo_que_siente",
+        "ira_analisis_si_el_eje_no_basto",
+        "tolerar_que_otros_lo_hagan_distinto_y_el_circulo_interpersonal",
+        "pareja_hijos_companeros",
+        "rigidez_con_dinero_o_normas"
+      ],
+      "paso": "descansa_sin_justificarse_y_bajan_los_conflictos_por_control"
+    },
+    {
+      "n": 4,
+      "nombre": "mantener",
+      "sesiones_estimadas": [2, 4],
+      "minimos_salida": null,
+      "contenido": [
+        "plan_de_una_pagina",
+        "epocas_de_riesgo_ascenso_despido_jubilacion_baja_hijo_con_024_y_112",
+        "refuerzo_estandar_hasta_10_cada_dos_semanas_luego_mensual",
+        "seguimiento_6_y_12"
+      ],
+      "seguimiento_meses": [6, 12]
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "depresion_que_no_cede_salud_resentida_valorar_medicacion_antidepresivo_reciente_en_menores_de_25_senales_de_psiquiatria",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": false,
+      "procedimiento": "carta_al_medico_quien_decide_que",
+      "revision": "mientras_haga_falta",
+      "respaldo": "coordinacion"
+    },
+    {
+      "id": "M-DEP",
+      "indicacion": "animo_bajo_leve_o_moderado_no_depresion_grave",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "activacion_conductual_con_disfrute_y_descanso_no_rendimiento_PHQ-9_en_cada_revision_riesgo_en_cada_sesion",
+      "revision": "4_a_6_sesiones_si_se_agrava_pausa_del_nucleo_y_depresion_primero",
+      "respaldo": "indirecto"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "lo_pide_y_no_hay_violencia_miedo_ni_control_coercitivo",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "condicion": "hablar_a_solas_con_el_paciente_y_preguntar_a_la_pareja_en_privado_si_tiene_miedo",
+      "procedimiento": "una_o_dos_sesiones_que_probara_distinto_y_como_ayudar_sin_discutir",
+      "revision": "sesion_a_solas_despues",
+      "respaldo": "sin_ensayos"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": ["M-MED"],
+    "no_cuentan_ni_esperan": true
+  },
+  "instrumentos": {
+    "precedencia": {
+      "mandan": "revisiones_de_este_protocolo",
+      "clasificacion_automatica": false,
+      "cambio_fiable": false,
+      "remision_por_puntuacion": false,
+      "escalada_por_puntuacion": false
+    },
+    "principal": ["registro_semanal_corto", "objetivos_acordados"],
+    "registro_semanal_propio": {
+      "ventana": "ultimos_7_dias",
+      "duracion": "dos_minutos",
+      "indicadores_a_elegir_3_o_4": [
+        "horas_de_trabajo",
+        "descanso_u_ocio_sin_objetivo",
+        "tareas_suficientemente_bien",
+        "tareas_delegadas_sin_corregir",
+        "tiempo_repasando",
+        "roces_por_controlar",
+        "cambios_de_plan_aceptados"
+      ],
+      "siempre": ["malestar_0_10", "ideas_de_hacerse_dano_con_aviso_112_024"],
+      "linea_base": "una_o_dos_semanas_registradas_desde_la_primera_sesion",
+      "sin_apunte": "sin_dato",
+      "rellenarlo_mal_o_saltar_semana": "experimento_valido_en_fases_2_y_3"
+    },
+    "descartar_TOC": "instrumentos_del_protocolo_de_TOC",
+    "no_usar": {
+      "PID-5-BF": "no_mide_anancastia_ni_perfeccionismo_rigido",
+      "POPS_CPQ_FMPS_DUWAS": "sin_version_espanola_o_solo_en_una_poblacion_o_licencia_sin_verificar"
+    },
+    "no_redactar_ni_traducir_items": true,
+    "sintomas_generales": {
+      "phq-9": "inicio_y_revisiones_en_sesion",
+      "gad-7": "inicio_y_revisiones",
+      "audit": "inicio_licencia_pendiente_para_Trazo"
+    },
+    "bandas_orientativas": {
+      "phq-9": [5, 10, 15, 20],
+      "phq-9_15_o_mas": "valorar_si_la_depresion_va_primero",
+      "gad-7_10_o_mas": "explorar_TAG",
+      "audit": "8_varones_6_mujeres_riesgo_20_posible_dependencia",
+      "deciden_solas": false
+    },
+    "gravedad_personalidad": "entrevista_CIE-11_inicio_y_final",
+    "pendiente_de_permiso": {"LPFS-BF_2.0": "De_Viersprong_prioritario_inicio_revision_y_final"}
+  },
+  "checkpoints": [
+    {
+      "id": "cada_sesion",
+      "evento": "cada_sesion",
+      "instrumentos": [
+        "registro_semanal",
+        "experimentos",
+        "tolerabilidad",
+        "como_va_la_relacion"
+      ]
+    },
+    {"id": "breve_sesion_8_y_16_a_20", "evento": "breve_sesion_8_y_16_a_20", "instrumentos": null},
+    {
+      "id": "estandar_sesion_10_20_y_30_o_40",
+      "evento": "estandar_sesion_10_20_y_30_o_40",
+      "instrumentos": null
+    },
+    {"id": "final", "evento": "final", "instrumentos": null},
+    {"id": "seguimientos", "evento": "seguimientos", "instrumentos": null},
+    {"id": "antes_si_hace_falta", "evento": "antes_si_hace_falta", "instrumentos": null}
+  ],
+  "criterios": {
+    "tipo": "convenciones_locales",
+    "cortes_numericos_que_decidan": false,
+    "resultado_mixto": true,
+    "alta": "deja_cosas_suficientemente_bien_y_delega_cuando_lo_decide_descansa_sin_justificarse_menos_conflictos_sin_senales_de_seguridad_plan_escrito",
+    "no_exige_dejar_de_ser_exigente": true
+  },
+  "alertas": null,
+  "reentrada": {
+    "condicion": "rigidez_mas_de_un_mes_o_cambio_grande_ascenso_despido_jubilacion_hijo",
+    "refuerzo_sesiones": [2, 4],
+    "cuadro_distinto": "puerta_de_seguridad",
+    "tipo": "convencion_local",
+    "pregunta_por_suicidio": true
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "diagnostico_y_encaje",
+      "la_relacion",
+      "los_objetivos",
+      "los_experimentos_y_conductas_de_seguridad",
+      "el_entorno",
+      "modulo",
+      "coordinacion_con_el_medico",
+      "variante_de_terapia_de_esquemas"
+    ],
+    "tras_la_segunda": "derivar_espaciar_o_cerrar_con_seguimiento"
+  },
+  "derivaciones": [
+    {"id": "TOC", "a": "protocolo_de_TOC"},
+    {"id": "depresion_grave", "a": "protocolo_de_depresion_y_psiquiatria_el_nucleo_espera"},
+    {"id": "burnout", "a": "su_protocolo"},
+    {"id": "trastorno_alimentario", "a": "unidad_especializada"},
+    {"id": "acumulacion", "a": "valorar_diagnostico"},
+    {"id": "espectro_autista", "a": "evaluacion_especializada"},
+    {
+      "id": "violencia",
+      "a": "si_la_sufre_recursos_de_proteccion; si_la_ejerce_no_es_este_protocolo_recurso_especifico"
+    }
+  ],
+  "fuera_del_protocolo": null,
+  "grafico_paciente": null,
+  "lenguaje_formulacion": {
+    "IFS_y_lenguaje_de_partes": "no_es_tecnica_de_este_protocolo_como_mucho_metafora_nunca_para_evitar_un_experimento",
+    "ACT": "solo_valores_en_fase_1_declarandolo",
+    "autocompasion": "solo_para_la_autocritica_despues_del_experimento",
+    "EMDR_TFP_mentalizacion_EFT_somaticos": "no_se_usan"
+  },
+  "nucleo_protegido": null,
+  "investigacion": "investigacion_avanzada_2026-12-05; revision_unica_Gemini_Neon_issue_53; Pinto_2022_leida_completa; Fennig_Steinhoff_2026_cotejado",
+  "alcance": "patron_generalizado_y_duradero_de_perfeccionismo_rigido_orden_y_control_en_adultos; no_es_el_TOC",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar"
+  },
+  "evidencia_global": "muy_baja_para_el_nucleo_TCC_sin_ensayos; baja_para_la_variante_de_terapia_de_esquemas_en_muestras_mixtas; sin_guia_especifica",
+  "evidencia_por_poblacion": {
+    "terapia_cognitiva_sin_control": "Strauss_2006_38_pacientes_15_TOCP_al_inicio_12_al_final; reparacion_de_rupturas_14_de_14_frente_a_5_de_11_segun_auditoria",
+    "TCC_grupal_sin_control": "Enero_2013_116_pacientes_10_sesiones_resumen_de_congreso",
+    "terapia_cognitiva_depresion_resistente": "Ng_2005_serie_sin_control_unas_22_sesiones_n_10_a_20_segun_fuente",
+    "variante_terapia_de_esquemas": "Bamelis_2014_323_aleatorizados_sin_diferencias_en_autoinformes_efecto_de_formacion_practica; QUEST-CLC_2026_369_d_0.33_y_0.41_al_ano_no_significativo_a_2_anos; cifras_por_diagnostico_sin_verificar",
+    "RO-DBT": "Fennig_Steinhoff_2026_117_TOCP_de_250_con_depresion_resistente_mejor_flexibilidad_y_afrontamiento_emocional_a_12_meses_p_FDR_0.008_sin_diferencias_en_depresion; no_se_ofrece",
+    "perfeccionismo_otras_poblaciones": "Galloway_2022; Smith_2023_abandono_27_diferencias_perdidas_en_seguimiento; no_trasladable",
+    "cifras_de_grupo_no_predicen_el_caso": true
+  },
+  "guias": "ninguna_especifica; guia_neerlandesa_2022_2025_terapia_de_esquemas_para_el_grupo_ansioso; guia_alemana_S3_2025_afectacion_grave",
+  "lenguaje_con_el_paciente": {
+    "etiqueta_diagnostica": "solo_si_la_acepta_como_hipotesis_se_confunde_con_el_TOC",
+    "terminos": ["exigencia", "rigidez", "control"],
+    "mensaje": "no_se_trata_de_quitar_los_estandares_sino_de_hacerlos_flexibles",
+    "honestidad": "no_hay_estudios_hechos_solo_con_este_problema_ni_con_este_programa_se_revisa_con_fechas_es_habitual_volver_en_epocas_de_presion"
+  },
+  "diferencia_con_TOC": {
+    "TOC": "pensamientos_intrusivos_no_queridos_y_rituales_protocolo_de_TOC",
+    "este": "exigencias_que_le_parecen_correctas",
+    "ambos": "protocolo_de_TOC_con_los_componentes_de_flexibilidad_de_este_vigilando_las_tareas",
+    "frecuencia_en_TOC": "entre_17_y_25_por_ciento",
+    "exposicion": "Pinto_2011_peor_respuesta_no_replicado_en_otros_estudios"
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "parar_cualquier_ejercicio": true,
+    "sesion_de_cierre": "se_ofrece_puede_rechazarla",
+    "puerta_abierta": true
+  },
+  "consentimiento_informado": {
+    "por_escrito": true,
+    "excepcion": "riesgo_vital_o_deberes_legales",
+    "contenido": [
+      "que_se_propone_que_linea_y_cuantas_sesiones",
+      "respaldo_sin_estudios_del_trastorno_ni_del_programa",
+      "alternativas_tratar_antes_depresion_o_agotamiento_terapia_de_esquemas_con_profesional_formado_grupo_medicacion_no_tratar",
+      "habra_que_probar_a_hacer_las_cosas_de_otra_manera_e_incomoda",
+      "que_recoge_el_registro_sin_vigilancia_en_tiempo_real",
+      "limites_de_la_confidencialidad_incluido_LOPIVI",
+      "derecho_a_parar_y_revocar_Ley_41_2002_art_8"
+    ]
+  },
+  "encuadre": {
+    "riesgo_de_abandono_si_se_siente_criticado": "se_habla_el_primer_dia",
+    "terapia_como_tarea_perfecta": "tareas_cortas_con_tiempo_limitado_y_suficientemente_buenas_registro_de_dos_minutos",
+    "discute_el_metodo": "material_de_trabajo_sin_lucha_por_tener_razon",
+    "roces": "se_nombran_y_se_reparan",
+    "opinion_sobre_la_sesion": "se_pide_con_frecuencia",
+    "duracion_y_revisiones_con_fecha": true,
+    "pausa_de_experimentos": "crisis_de_verguenza_intensa_animo_claramente_peor_ideas_de_suicidio_o_escalada_en_casa: pausar_preguntar_riesgo_revisar_y_rebajar_el_paso"
+  },
   "nucleo": {
     "tratamiento": "TCC_centrada_en_la_flexibilidad_con_experimentos",
     "no_es": "terapia_de_esquemas_sin_esquemas_modos_reparentalizacion_reescritura_ni_sillas",
-    "fuentes": [
-      "Strauss_2006",
-      "Pinto_2022",
-      "TCC_del_perfeccionismo"
-    ],
+    "fuentes": ["Strauss_2006", "Pinto_2022", "TCC_del_perfeccionismo"],
     "componentes": [
       "costes_y_valores",
       "experimentos_de_suficientemente_bien_y_tiempo_limitado",
@@ -250,26 +511,13 @@
     ],
     "lineas": {
       "breve": {
-        "sesiones": [
-          16,
-          24
-        ],
-        "revisiones": [
-          "sesion_8",
-          "sesion_16_a_20"
-        ],
+        "sesiones": [16, 24],
+        "revisiones": ["sesion_8", "sesion_16_a_20"],
         "para": "QE50.7_o_6D10.0"
       },
       "estandar": {
-        "sesiones": [
-          30,
-          40
-        ],
-        "revisiones": [
-          "sesion_10",
-          "sesion_20",
-          "sesion_30_o_40"
-        ],
+        "sesiones": [30, 40],
+        "revisiones": ["sesion_10", "sesion_20", "sesion_30_o_40"],
         "para": "6D10.1_o_6D10.2"
       }
     },
@@ -316,89 +564,25 @@
   },
   "dosis": {
     "tipo": "horizonte_revisable_no_dosis_demostrada",
-    "breve": [
-      16,
-      24
-    ],
-    "estandar": [
-      30,
-      40
-    ],
+    "breve": [16, 24],
+    "estandar": [30, 40],
     "refuerzo_estandar_hasta": 10,
     "minutos": 50,
     "fases": {
-      "fase_0": {
-        "breve": [
-          2,
-          2
-        ],
-        "estandar": [
-          2,
-          3
-        ]
-      },
-      "fase_1": {
-        "breve": [
-          3,
-          3
-        ],
-        "estandar": [
-          3,
-          5
-        ]
-      },
-      "fase_2": {
-        "breve": [
-          5,
-          8
-        ],
-        "estandar": [
-          10,
-          14
-        ]
-      },
-      "fase_3": {
-        "breve": [
-          4,
-          7
-        ],
-        "estandar": [
-          8,
-          12
-        ]
-      },
-      "fase_4": {
-        "breve": [
-          2,
-          4
-        ],
-        "estandar": [
-          2,
-          4
-        ]
-      }
+      "fase_0": {"breve": [2, 2], "estandar": [2, 3]},
+      "fase_1": {"breve": [3, 3], "estandar": [3, 5]},
+      "fase_2": {"breve": [5, 8], "estandar": [10, 14]},
+      "fase_3": {"breve": [4, 7], "estandar": [8, 12]},
+      "fase_4": {"breve": [2, 4], "estandar": [2, 4]}
     },
     "revision": {
-      "breve": [
-        "sesion_8",
-        "sesion_16_a_20"
-      ],
-      "estandar": [
-        "sesion_10",
-        "sesion_20",
-        "sesion_30_o_40"
-      ],
-      "siempre": [
-        "final",
-        "seguimientos"
-      ]
+      "breve": ["sesion_8", "sesion_16_a_20"],
+      "estandar": ["sesion_10", "sesion_20", "sesion_30_o_40"],
+      "siempre": ["final", "seguimientos"]
     },
     "pasar_a_estandar": "si_en_la_revision_de_la_breve_hace_falta_mas",
     "sin_espera_minima_para_revisar": true,
-    "controles_meses": [
-      6,
-      12
-    ]
+    "controles_meses": [6, 12]
   },
   "farmaco": {
     "decide": "medico",
@@ -408,290 +592,7 @@
     "menores_de_25": "vigilar_animo_y_riesgo_al_iniciar_un_antidepresivo",
     "no_dejar_de_golpe": true
   },
-  "instrumentos": {
-    "precedencia": {
-      "mandan": "revisiones_de_este_protocolo",
-      "clasificacion_automatica": false,
-      "cambio_fiable": false,
-      "remision_por_puntuacion": false,
-      "escalada_por_puntuacion": false
-    },
-    "principal": [
-      "registro_semanal_corto",
-      "objetivos_acordados"
-    ],
-    "registro_semanal_propio": {
-      "ventana": "ultimos_7_dias",
-      "duracion": "dos_minutos",
-      "indicadores_a_elegir_3_o_4": [
-        "horas_de_trabajo",
-        "descanso_u_ocio_sin_objetivo",
-        "tareas_suficientemente_bien",
-        "tareas_delegadas_sin_corregir",
-        "tiempo_repasando",
-        "roces_por_controlar",
-        "cambios_de_plan_aceptados"
-      ],
-      "siempre": [
-        "malestar_0_10",
-        "ideas_de_hacerse_dano_con_aviso_112_024"
-      ],
-      "linea_base": "una_o_dos_semanas_registradas_desde_la_primera_sesion",
-      "sin_apunte": "sin_dato",
-      "rellenarlo_mal_o_saltar_semana": "experimento_valido_en_fases_2_y_3"
-    },
-    "descartar_TOC": "instrumentos_del_protocolo_de_TOC",
-    "no_usar": {
-      "PID-5-BF": "no_mide_anancastia_ni_perfeccionismo_rigido",
-      "POPS_CPQ_FMPS_DUWAS": "sin_version_espanola_o_solo_en_una_poblacion_o_licencia_sin_verificar"
-    },
-    "no_redactar_ni_traducir_items": true,
-    "sintomas_generales": {
-      "phq-9": "inicio_y_revisiones_en_sesion",
-      "gad-7": "inicio_y_revisiones",
-      "audit": "inicio_licencia_pendiente_para_Trazo"
-    },
-    "bandas_orientativas": {
-      "phq-9": [
-        5,
-        10,
-        15,
-        20
-      ],
-      "phq-9_15_o_mas": "valorar_si_la_depresion_va_primero",
-      "gad-7_10_o_mas": "explorar_TAG",
-      "audit": "8_varones_6_mujeres_riesgo_20_posible_dependencia",
-      "deciden_solas": false
-    },
-    "gravedad_personalidad": "entrevista_CIE-11_inicio_y_final",
-    "pendiente_de_permiso": {
-      "LPFS-BF_2.0": "De_Viersprong_prioritario_inicio_revision_y_final"
-    }
-  },
-  "sintomas_probables": [
-    {
-      "prioridad": 0,
-      "sintoma": "riesgo_suicida",
-      "accion": "puerta_seguridad"
-    },
-    {
-      "prioridad": 0,
-      "sintoma": "control_o_violencia_sobre_otras_personas",
-      "accion": "puerta_seguridad"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "no_dar_nada_por_terminado",
-      "accion": "nucleo_fase_2"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "repasar_una_y_otra_vez",
-      "accion": "nucleo_fase_2"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "costar_delegar",
-      "accion": "nucleo_fase_2"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "trabajar_de_mas_y_descansar_con_culpa",
-      "accion": "eje_temprano_y_fase_3"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "listas_y_normas_para_todo",
-      "accion": "nucleo_fases_2_y_3"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "enfadarse_cuando_las_cosas_no_se_hacen_bien",
-      "accion": "eje_temprano_ira"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "dificultad_para_decidir_por_miedo_a_equivocarse",
-      "accion": "nucleo_fase_2"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "aplazar_por_no_poder_hacerlo_perfecto",
-      "accion": "nucleo_fase_2"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "rigidez_con_el_dinero_o_las_normas",
-      "accion": "nucleo_fase_3"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "costar_cambiar_de_plan",
-      "accion": "nucleo_fase_3"
-    },
-    {
-      "prioridad": 1,
-      "sintoma": "tension_con_pareja_familia_o_companeros",
-      "accion": "eje_temprano_y_fase_3_M-FAM_si_seguro"
-    },
-    {
-      "prioridad": 2,
-      "sintoma": "agotamiento",
-      "accion": "eje_temprano_o_protocolo_de_burnout"
-    },
-    {
-      "prioridad": 2,
-      "sintoma": "animo_bajo",
-      "accion": "M-DEP_si_leve_o_moderado_derivar_si_grave"
-    }
-  ],
   "sintomas_probables_nota": "las_dos_entradas_de_prioridad_0_son_de_seguridad_y_no_figuran_en_la_lista_del_paciente; la_lista_coincide_con_la_del_protocolo",
-  "fases": [
-    {
-      "n": 0,
-      "nombre": "evaluacion_y_encuadre",
-      "sesiones_estimadas": {
-        "breve": [
-          2,
-          2
-        ],
-        "estandar": [
-          2,
-          3
-        ]
-      },
-      "contenido": [
-        "entrevista_de_un_dia_normal",
-        "por_que_viene_y_quien_lo_ha_pedido",
-        "diferencial_TOC_depresion_agotamiento_cribado_de_alimentacion_acumulacion_TEA",
-        "gravedad_CIE-11_en_entrevista",
-        "riesgo_ira_control_y_violencia_a_solas",
-        "salud_y_consumo",
-        "consentimiento_escrito_y_linea",
-        "objetivos_suyos_0_10",
-        "registro_corto_PHQ-9_GAD-7_AUDIT"
-      ],
-      "paso": "encaje_decidido_sin_contraindicacion_temporal_consentimiento_y_un_objetivo_suyo"
-    },
-    {
-      "n": 1,
-      "nombre": "motivacion_costes_y_valores",
-      "sesiones_estimadas": {
-        "breve": [
-          3,
-          3
-        ],
-        "estandar": [
-          3,
-          5
-        ]
-      },
-      "contenido": [
-        "motivacion_si_viene_mandado",
-        "que_le_da_y_que_le_quita",
-        "que_le_importa",
-        "formulacion_compartida_con_el_entorno",
-        "esfuerzo_como_regulador",
-        "primeros_experimentos",
-        "relacion_en_sesion"
-      ],
-      "paso": "reconoce_algun_coste_como_propio_y_ha_hecho_algun_experimento"
-    },
-    {
-      "n": 2,
-      "nombre": "suficientemente_bien",
-      "sesiones_estimadas": {
-        "breve": [
-          5,
-          8
-        ],
-        "estandar": [
-          10,
-          14
-        ]
-      },
-      "contenido": [
-        "guia_de_experimento_en_cinco_pasos",
-        "tiempo_limitado",
-        "enviar_sin_repasar",
-        "errores_pequenos_que_importen_sin_coste_real",
-        "delegar_sin_corregir",
-        "decidir_con_plazo",
-        "version_mala_a_proposito",
-        "mirar_el_conjunto",
-        "nombrar_la_emocion",
-        "autocompasion_solo_despues"
-      ],
-      "paso": "hace_de_forma_habitual_cosas_suficientemente_bien_en_al_menos_un_area_y_el_malestar_que_le_provoca_baja"
-    },
-    {
-      "n": 3,
-      "nombre": "descanso_emociones_y_los_demas",
-      "sesiones_estimadas": {
-        "breve": [
-          4,
-          7
-        ],
-        "estandar": [
-          8,
-          12
-        ]
-      },
-      "contenido": [
-        "descanso_como_exposicion_a_la_culpa",
-        "cambios_de_plan",
-        "expresar_lo_que_siente",
-        "ira_analisis_si_el_eje_no_basto",
-        "tolerar_que_otros_lo_hagan_distinto_y_el_circulo_interpersonal",
-        "pareja_hijos_companeros",
-        "rigidez_con_dinero_o_normas"
-      ],
-      "paso": "descansa_sin_justificarse_y_bajan_los_conflictos_por_control"
-    },
-    {
-      "n": 4,
-      "nombre": "mantener",
-      "sesiones_estimadas": [
-        2,
-        4
-      ],
-      "contenido": [
-        "plan_de_una_pagina",
-        "epocas_de_riesgo_ascenso_despido_jubilacion_baja_hijo_con_024_y_112",
-        "refuerzo_estandar_hasta_10_cada_dos_semanas_luego_mensual",
-        "seguimiento_6_y_12"
-      ],
-      "seguimiento_meses": [
-        6,
-        12
-      ]
-    }
-  ],
-  "checkpoints": {
-    "cada_sesion": [
-      "registro_semanal",
-      "experimentos",
-      "tolerabilidad",
-      "como_va_la_relacion"
-    ],
-    "cuando": [
-      "breve_sesion_8_y_16_a_20",
-      "estandar_sesion_10_20_y_30_o_40",
-      "final",
-      "seguimientos",
-      "antes_si_hace_falta"
-    ],
-    "dimensiones": [
-      "lo_que_hace_distinto",
-      "descanso_y_vida_fuera_del_trabajo",
-      "trato_con_los_demas",
-      "animo_y_seguridad"
-    ],
-    "resultado_mixto": "cumplir_los_experimentos_como_tarea_sin_cambio_no_es_avance",
-    "registro_demasiado_completo": "tambien_es_un_dato",
-    "cobertura_minima_para_tendencia": "mitad_de_las_semanas_convencion_local",
-    "pregunta_directa_suicidio": "cada_revision"
-  },
   "rutas_por_presentacion": {
     "base": "juicio_clinico",
     "viene_mandado": "fase_1_con_calma",
@@ -720,9 +621,7 @@
     "derivar_espaciar_o_cerrar_con_seguimiento"
   ],
   "regla_inicio_modulos": {
-    "desde_inicio_sin_revision": [
-      "M-MED"
-    ],
+    "desde_inicio_sin_revision": ["M-MED"],
     "resto": "cuando_aparece_su_indicacion",
     "al_activar_anotar": [
       "diana_distinta_del_nucleo",
@@ -734,56 +633,7 @@
     "retirada": "diana_mejorada_sin_avance_en_su_primera_revision_o_solo_repite_el_nucleo",
     "no_importar_protocolo_entero": true
   },
-  "max_modulos_activos": {
-    "n": 2,
-    "no_cuentan_ni_esperan": [
-      "M-MED"
-    ]
-  },
-  "complementos": [
-    {
-      "id": "M-MED",
-      "indicacion": "depresion_que_no_cede_salud_resentida_valorar_medicacion_antidepresivo_reciente_en_menores_de_25_senales_de_psiquiatria",
-      "procedimiento": "carta_al_medico_quien_decide_que",
-      "revision": "mientras_haga_falta",
-      "respaldo": "coordinacion"
-    },
-    {
-      "id": "M-DEP",
-      "indicacion": "animo_bajo_leve_o_moderado_no_depresion_grave",
-      "procedimiento": "activacion_conductual_con_disfrute_y_descanso_no_rendimiento_PHQ-9_en_cada_revision_riesgo_en_cada_sesion",
-      "revision": "4_a_6_sesiones_si_se_agrava_pausa_del_nucleo_y_depresion_primero",
-      "respaldo": "indirecto"
-    },
-    {
-      "id": "M-FAM",
-      "indicacion": "lo_pide_y_no_hay_violencia_miedo_ni_control_coercitivo",
-      "condicion": "hablar_a_solas_con_el_paciente_y_preguntar_a_la_pareja_en_privado_si_tiene_miedo",
-      "procedimiento": "una_o_dos_sesiones_que_probara_distinto_y_como_ayudar_sin_discutir",
-      "revision": "sesion_a_solas_despues",
-      "respaldo": "sin_ensayos"
-    }
-  ],
-  "derivaciones": {
-    "TOC": "protocolo_de_TOC",
-    "depresion_grave": "protocolo_de_depresion_y_psiquiatria_el_nucleo_espera",
-    "burnout": "su_protocolo",
-    "trastorno_alimentario": "unidad_especializada",
-    "acumulacion": "valorar_diagnostico",
-    "espectro_autista": "evaluacion_especializada",
-    "violencia": "si_la_sufre_recursos_de_proteccion; si_la_ejerce_no_es_este_protocolo_recurso_especifico",
-    "no_son_modulos": true
-  },
-  "workflow": {
-    "archivo": "workflows/33-obsesivo-compulsivo-personalidad.json",
-    "version": "1.1"
-  },
-  "lenguaje_formulacion": {
-    "IFS_y_lenguaje_de_partes": "no_es_tecnica_de_este_protocolo_como_mucho_metafora_nunca_para_evitar_un_experimento",
-    "ACT": "solo_valores_en_fase_1_declarandolo",
-    "autocompasion": "solo_para_la_autocritica_despues_del_experimento",
-    "EMDR_TFP_mentalizacion_EFT_somaticos": "no_se_usan"
-  },
+  "workflow": {"archivo": "workflows/33-obsesivo-compulsivo-personalidad.json", "version": "1.1"},
   "progreso": {
     "dimensiones": [
       "lo_que_hace_distinto",
@@ -792,36 +642,6 @@
       "animo_y_seguridad"
     ],
     "formula_combinada": false
-  },
-  "criterios": {
-    "tipo": "convenciones_locales",
-    "cortes_numericos_que_decidan": false,
-    "resultado_mixto": true,
-    "alta": "deja_cosas_suficientemente_bien_y_delega_cuando_lo_decide_descansa_sin_justificarse_menos_conflictos_sin_senales_de_seguridad_plan_escrito",
-    "no_exige_dejar_de_ser_exigente": true
-  },
-  "revision_sin_cambio": {
-    "orden": [
-      "diagnostico_y_encaje",
-      "la_relacion",
-      "los_objetivos",
-      "los_experimentos_y_conductas_de_seguridad",
-      "el_entorno",
-      "modulo",
-      "coordinacion_con_el_medico",
-      "variante_de_terapia_de_esquemas"
-    ],
-    "tras_la_segunda": "derivar_espaciar_o_cerrar_con_seguimiento"
-  },
-  "reentrada": {
-    "condicion": "rigidez_mas_de_un_mes_o_cambio_grande_ascenso_despido_jubilacion_hijo",
-    "refuerzo_sesiones": [
-      2,
-      4
-    ],
-    "cuadro_distinto": "puerta_de_seguridad",
-    "tipo": "convencion_local",
-    "pregunta_por_suicidio": true
   },
   "coordinacion": {
     "medico_o_psiquiatria": "depresion_salud_fisica_medicacion",
@@ -843,5 +663,18 @@
     "localizar_programa_para_agresores_en_Murcia"
   ],
   "auditoria": "revision_unica_aplicada_Gemini_Neon_issue_53",
-  "marco_legal": "LOPIVI_arts_15_16; Ley_41_2002_art_8; Codigo_Deontologico_40_41"
+  "marco_legal": "LOPIVI_arts_15_16; Ley_41_2002_art_8; Codigo_Deontologico_40_41",
+  "checkpoints_comun": {
+    "dimensiones": [
+      "lo_que_hace_distinto",
+      "descanso_y_vida_fuera_del_trabajo",
+      "trato_con_los_demas",
+      "animo_y_seguridad"
+    ],
+    "resultado_mixto": "cumplir_los_experimentos_como_tarea_sin_cambio_no_es_avance",
+    "registro_demasiado_completo": "tambien_es_un_dato",
+    "cobertura_minima_para_tendencia": "mitad_de_las_semanas_convencion_local",
+    "pregunta_directa_suicidio": "cada_revision"
+  },
+  "derivaciones_reglas": {"no_son_modulos": true}
 }

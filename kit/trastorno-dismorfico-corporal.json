@@ -1,907 +1,659 @@
 {
- "trastorno": "trastorno_dismorfico_corporal",
- "version": "1.2",
- "nombre": "Trastorno dismórfico corporal",
- "codigo": [
-  "6B21 (CIE-11)",
-  "F45.22 (CIE-10-ES, pendiente de verificar)"
- ],
- "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_de_ensayos_proceden_de_tablas_de_revisiones_no_del_original; revision_33_de_Manus_aplicada_H01_a_H06; reevaluacion_34_residuos_del_Kit_sincronizados",
- "poblacion": {
-  "edad": "adultos",
-  "ambito": "ambulatorio_privado",
-  "terapeutas": 1,
-  "menores": "derivar_a_salud_mental_infanto_juvenil"
- },
- "evidencia_global": "TCC_especifica_supera_a_lista_de_espera_y_a_algunos_controles_activos_manejo_de_la_ansiedad_Veale_2014; frente_a_terapia_de_apoyo_larga_ventaja_variable_por_centro_Wilhelm_2019; Liu_2024_15_ECA_905_efecto_mayor_frente_a_espera_que_frente_a_control_activo_heterogeneidad_alta; ISRS_es_otra_opcion_con_ensayos_la_valora_un_medico; procedimientos_esteticos_rara_vez_alivian; decirlo_al_paciente",
- "asignacion": {
-  "decide": "clinico",
-  "por": "encaje_clinico",
-  "requiere_diagnostico_completo": false,
-  "estado_diagnostico": [
-   "riesgo_u_otro_problema_manda",
-   "completo",
-   "presentacion_con_interferencia_sin_criterios",
-   "preocupacion_que_se_explica_mejor_por_un_trastorno_alimentario",
-   "rasgo_objetivamente_marcado",
-   "pendiente_de_aclarar"
-  ],
-  "registrar": [
-   "estado_diagnostico",
-   "sistema",
-   "zonas",
-   "insight",
-   "dismorfia_muscular",
-   "medicacion",
-   "procedimientos_hechos_y_previstos",
-   "motivo_encaje"
-  ],
-  "riesgo_u_otro_problema_manda": {
-   "ejemplos": [
-    "ideacion_con_plan",
-    "depresion_grave",
-    "encierro_en_casa",
-    "autocirugia_o_lesiones_graves",
-    "anorexia_con_riesgo_medico",
-    "consumo_que_domina"
-   ],
-   "hacer": "seguridad_y_coordinacion_primero",
-   "TDC": "en_paralelo_o_despues"
+  "esquema": "kit-2",
+  "trastorno": "trastorno-dismorfico-corporal",
+  "version": "1.2",
+  "nombre": "Trastorno dismórfico corporal",
+  "codigo": ["6B21 (CIE-11)", "F45.22 (CIE-10-ES, pendiente de verificar)"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "estado_diagnostico": [
+      "riesgo_u_otro_problema_manda",
+      "completo",
+      "presentacion_con_interferencia_sin_criterios",
+      "preocupacion_que_se_explica_mejor_por_un_trastorno_alimentario",
+      "rasgo_objetivamente_marcado",
+      "pendiente_de_aclarar"
+    ],
+    "registrar": [
+      "estado_diagnostico",
+      "sistema",
+      "zonas",
+      "insight",
+      "dismorfia_muscular",
+      "medicacion",
+      "procedimientos_hechos_y_previstos",
+      "motivo_encaje"
+    ],
+    "riesgo_u_otro_problema_manda": {
+      "ejemplos": [
+        "ideacion_con_plan",
+        "depresion_grave",
+        "encierro_en_casa",
+        "autocirugia_o_lesiones_graves",
+        "anorexia_con_riesgo_medico",
+        "consumo_que_domina"
+      ],
+      "hacer": "seguridad_y_coordinacion_primero",
+      "TDC": "en_paralelo_o_despues"
+    },
+    "insight_ausente": {
+      "excluye": false,
+      "hacer": ["nucleo", "coordinacion_con_psiquiatria", "mas_tiempo_en_fase_0"],
+      "respaldo": "Veale_2014_resultado_similar_con_creencias_delirantes"
+    },
+    "criterios": {
+      "referencia": "DSM-5-TR_o_CIE-11_cotejar_con_el_manual_antes_de_informar",
+      "verificados_en_fuente": false
+    },
+    "cribado": "preguntas_NICE_CG31_el_TDC_se_oculta_por_verguenza",
+    "comorbilidad": "primero_el_cuadro_mas_grave_e_incapacitante_Castle_2021",
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "subumbral_no_convierte_criterios_en_cumplidos": true,
+    "trastorno_alimentario": {
+      "regla": "si_tras_evaluarlo_explica_mejor_la_preocupacion_va_a_su_protocolo",
+      "la_zona_peso_o_figura_no_lo_decide_por_si_sola": true,
+      "pueden_coexistir": true
+    },
+    "rasgo_objetivamente_marcado": {
+      "hacer": "trabajar_adaptacion_y_ansiedad_social_sin_tratar_la_preocupacion_como_desproporcionada",
+      "no_excluye_TDC_por_otra_zona": true,
+      "rasgo_levemente_perceptible": "compatible_con_TDC",
+      "quien_juzga": "clinico_sin_comunicar_valoracion_del_aspecto"
+    }
   },
-  "insight_ausente": {
-   "excluye": false,
-   "hacer": [
-    "nucleo",
-    "coordinacion_con_psiquiatria",
-    "mas_tiempo_en_fase_0"
-   ],
-   "respaldo": "Veale_2014_resultado_similar_con_creencias_delirantes"
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
   },
+  "seguridad": {
+    "evaluar": null,
+    "estratificacion_por_escalas": false,
+    "formulacion_riesgo_cada_valoracion": true,
+    "riesgo_suicida": {
+      "nivel": "alto_en_este_trastorno",
+      "dato": "Phillips_Menard_2006_n185_fragmentos_ideacion_en_mas_de_la_mitad_al_ano_intentos_2.6_por_ciento_anual_2_suicidios_cifra_preliminar",
+      "preguntar_directo": [
+        "ideacion",
+        "intencion",
+        "planes",
+        "intentos",
+        "autolesion",
+        "acceso_medios",
+        "consumo"
+      ],
+      "cuando_preguntar": [
+        "primera_sesion",
+        "al_empezar_exposicion",
+        "tras_procedimiento_o_su_negativa",
+        "cambio_de_estado"
+      ]
+    },
+    "item9_PHQ9": {"mayor_que_0": "valoracion_misma_sesion", "cero_no_descarta": true},
+    "tras_autolesion": {
+      "evaluacion_psicosocial": "sin_demora",
+      "siguiente_atencion_horas": 48,
+      "nota": "decision_propia_mas_amplia_que_NICE",
+      "no_retrasa_urgencias": true,
+      "plazo_no_es_espera_ante_urgencia": true
+    },
+    "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
+    "urgente_mismo_dia": [
+      "ideacion_con_plan",
+      "encierro_con_depresion_grave",
+      "autotratamiento_del_defecto_cortar_limar_pinchar_causticos",
+      "conviccion_total_con_ideas_de_referencia_y_conducta_de_riesgo"
+    ],
+    "procedimientos_esteticos": {
+      "preguntar": "siempre_hechos_y_previstos",
+      "informar": "la_mayoria_los_busca_y_casi_nunca_alivian_Tignol_2007_6_de_7_seguian_con_TDC_a_5_anos",
+      "proponer": "aplazar_6_a_12_meses",
+      "prohibir": false,
+      "condicionar_la_terapia": false,
+      "coordinar": "con_el_profesional_con_consentimiento",
+      "informes": "describen_no_avalan_con_TDC_activo"
+    },
+    "rascado": "heridas_infecciones_cicatrices_a_dermatologia_o_primaria",
+    "dismorfia_muscular": {
+      "preguntar": ["anabolizantes_hormonas_y_otros_productos", "dieta", "ejercicio_con_lesion"],
+      "con_sustancias": "valoracion_medica",
+      "psicologo_supervisa_retiradas": false
+    },
+    "medicacion": {
+      "psicologo_pauta_ajusta_o_retira": false,
+      "hacer": "informar_de_la_opcion_derivar_y_anotar_lo_referido"
+    },
+    "reafirmacion": {
+      "terapeuta_opina_sobre_el_aspecto": false,
+      "motivo": "funciona_como_ritual_y_no_convence",
+      "trabajar": "coste_de_la_preocupacion_no_verdad_del_defecto",
+      "fuente": "manuales_no_ensayo"
+    },
+    "espejo": {
+      "breve_pautado_cuerpo_entero": true,
+      "mirada_fija_prolongada": "puede_empeorar_dato_no_clinico",
+      "mandar_sin_ensayar_en_sesion": false
+    },
+    "fotos_y_videos": "no_sin_acuerdo_expreso_anotado_finalidad_custodia_borrado_lo_habitual_es_no_usarlas",
+    "exposiciones_fuera_de_consulta": "consentimiento_especifico_y_confirmar_seguro_y_Colegio_pendiente",
+    "telefonos": ["112", "024"],
+    "seguridad_fuera_del_limite_de_modulos": true
+  },
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida", "accion": "puerta_seguridad"},
+    {"prioridad": 0, "sintoma": "autotratamientos_y_lesiones", "accion": "atencion_medica"},
+    {"prioridad": 1, "sintoma": "depresion_grave_encierro", "modulo": ["M-MED", "M-AC"]},
+    {"prioridad": 2, "sintoma": "procedimiento_previsto", "modulo": "M-PROC"},
+    {"prioridad": 3, "sintoma": "insight_ausente", "accion": "nucleo_igualmente", "modulo": "M-MED"},
+    {"prioridad": 4, "sintoma": "rituales", "accion": "nucleo"},
+    {"prioridad": 5, "sintoma": "evitacion", "accion": "nucleo"},
+    {"prioridad": 6, "sintoma": "rascado_o_arrancado", "modulo": "M-HAB"},
+    {"prioridad": 7, "sintoma": "dismorfia_muscular", "modulo": "M-MUSC"},
+    {"prioridad": 8, "sintoma": "familia_que_tranquiliza_o_paga", "modulo": "M-FAM"},
+    {"prioridad": 9, "sintoma": "recuerdos_de_burla", "modulo": ["M-IMG", "M-EMDR"]},
+    {"prioridad": 10, "sintoma": "verguenza", "accion": "nucleo", "modulo": "M-AUTOC_si_persiste"},
+    {
+      "prioridad": 11,
+      "sintoma": "TCA_TOC_ansiedad_social_consumo",
+      "accion": "su_protocolo_orden_por_gravedad"
+    }
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_y_enganche",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "insercion": ["M-MED", "M-PROC"],
+      "progresion": "estado_anotado_y_acuerdo_para_probar_el_tratamiento",
+      "discutir_el_aspecto": false
+    },
+    {
+      "n": 1,
+      "nombre": "entender_el_circulo",
+      "sesiones_estimadas": [2, 2],
+      "minimos_salida": null,
+      "insercion": ["M-FAM", "M-HAB", "M-MUSC"],
+      "progresion": "formulacion_compartida_y_objetivos_de_vida"
+    },
+    {
+      "n": 2,
+      "nombre": "exposicion_y_reduccion_de_rituales",
+      "sesiones_estimadas": [8, 10],
+      "minimos_salida": null,
+      "insercion": ["M-IMG", "M-EMDR", "M-AC", "M-AUTOC"],
+      "progresion": "situaciones_principales_recuperadas_y_rituales_reducidos_o_encaminados"
+    },
+    {
+      "n": "C1",
+      "nombre": "revision",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "sesion": 12,
+      "regla": "revision_no_examen_ni_puerta_a_medicacion; sin_avance_revision_estructurada_y_volver_a_ofrecer_valoracion_medica"
+    },
+    {
+      "n": 3,
+      "nombre": "atencion_y_espejo",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "solapada_con": 2,
+      "puede_adelantarse": true,
+      "progresion": "usa_el_espejo_de_forma_funcional_y_atiende_fuera"
+    },
+    {
+      "n": 4,
+      "nombre": "valor_personal",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": null,
+      "insercion": ["M-AUTOC_si_no_se_uso_antes"],
+      "progresion": "otras_fuentes_de_valor_en_marcha"
+    },
+    {
+      "n": "cierre",
+      "nombre": null,
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "progresion": "plan_escrito"
+    },
+    {
+      "n": "refuerzos",
+      "nombre": null,
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "cuando_meses": [1, 3],
+      "control_meses": 6
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-PROC",
+      "indicacion": "cita_presupuesto_o_intencion_firme_de_procedimiento",
+      "medida": null,
+      "salida": "decision_informada_sea_cual_sea",
+      "cuenta_en_max": true,
+      "procedimiento": "informar_explorar_expectativas_proponer_aplazar_coordinar",
+      "prohibir": false,
+      "evidencia": "consenso_Castle_2021"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "tranquilizan_ayudan_en_rituales_o_pagan",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "1_2_sesiones_conjuntas_retirada_gradual_pactada_con_el_paciente",
+      "evidencia": "sin_datos_en_adultos"
+    },
+    {
+      "id": "M-HAB",
+      "indicacion": "manipula_piel_o_pelo_para_arreglar",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "inversion_del_habito_junto_a_exposicion",
+      "evidencia": "modulo_del_manual_de_Wilhelm_consenso"
+    },
+    {
+      "id": "M-MUSC",
+      "indicacion": "ejercicio_y_dieta_dominan_o_sustancias",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "valoracion_medica_y_exposiciones_propias",
+      "evidencia": "consenso_sin_ensayos"
+    },
+    {
+      "id": "M-IMG",
+      "indicacion": "imagen_intrusa_ligada_a_recuerdo_de_burla",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "sesiones": [1, 2],
+      "minutos": 90,
+      "evidencia": "Willson_2016_caso_unico_n6_y_serie_de_casos_sin_ECA"
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "recuerdo_activo_con_preferencia_expresa_o_rescripcion_no_encaja_o_no_sirvio",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "trata_el_TDC_por_si_solo": false,
+      "despues": "se_propone_sin_imponer_comprobacion_con_exposicion",
+      "sesiones": [2, 4],
+      "sesiones_tipo": "horizonte_local",
+      "evidencia": "series_de_casos_n7_y_n4_no_leidas_ningun_ECA"
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "animo_bajo_o_encierro_impiden_exponerse",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "evidencia": "extrapolacion"
+    },
+    {
+      "id": "M-AUTOC",
+      "indicacion": "verguenza_o_autocritica_que_dificulta_enganche_o_experimentos_en_cualquier_fase",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "compartido": true,
+      "evidencia": "sin_ensayos_en_TDC",
+      "formato": "breve_y_vuelta_a_la_tarea_sin_calma_ni_autoestima_como_requisito_previo"
+    },
+    {
+      "id": "M-MED",
+      "indicacion": [
+        "deterioro_moderado_o_grave",
+        "depresion_grave_o_riesgo",
+        "insight_ausente",
+        "sin_respuesta_en_revision",
+        "lesiones",
+        "sustancias",
+        "procedimiento"
+      ],
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true,
+      "condicion": "consentimiento"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": [],
+    "nota": "activos_no_simultaneos_alternar"
+  },
+  "instrumentos": {
+    "principal": {
+      "id": "A-TDC-SEM",
+      "contenido": [
+        "tiempo_ante_el_espejo",
+        "comprobaciones",
+        "tiempo_de_camuflaje_o_arreglo",
+        "peticiones_de_opinion",
+        "situaciones_evitadas",
+        "conviccion_0_100",
+        "horas_al_dia"
+      ],
+      "tipo": "propio",
+      "sin_suma_corte_ni_indice": true,
+      "acordar_con_cada_paciente": "que_es_ritual_y_que_es_cuidado_normal",
+      "ambito": "privado_Trazo"
+    },
+    "sintomas_generales": {"id": ["PHQ-9", "gad-7"], "frecuencia": ["C0", "C1", "C2"]},
+    "gravedad_opcional": {
+      "id": "BDD-YBOCS",
+      "items": 12,
+      "ventana": "semana_previa",
+      "aplica": "clinico",
+      "validacion_espanola": "no_localizada",
+      "licencia": "autorizacion_previa_del_titular_OCD_Scales_y_del_codesarrollador_software_y_traduccion_con_licencia_propia",
+      "modalidad": "papel_solo_con_permiso_y_version_autorizada_fuera_de_Trazo",
+      "referencias_de_ensayos": "respuesta_reduccion_de_30_por_ciento_o_mas_desde_linea_base_mantenida_al_menos_1_semana; remision_parcial_o_total_16_o_menos_mantenida_al_menos_1_semana; Fernandez_de_la_Cruz_n153; no_son_criterio_individual_ni_de_alta_sin_RCI"
+    },
+    "cribado_opcional": {
+      "id": "DCQ",
+      "items": 7,
+      "validacion_espanola": "Senin-Calderon_2017_920_universitarios_y_poblacion_general_sin_muestra_clinica_ni_de_centros_esteticos",
+      "uso": "cribado; no_usar_aqui_como_desenlace_validado_de_cambio_el_estudio_espanol_no_estudio_sensibilidad_al_cambio",
+      "licencia": "sin_verificar",
+      "cargar": false
+    },
+    "insight": "entrevista_y_conviccion_0_100_propia",
+    "no_usar": {
+      "AAI": "sin_version_espanola_no_traducir",
+      "COPS": "sin_version_espanola_no_traducir",
+      "BDDQ": "version_o_licencia_sin_verificar",
+      "BABS": "sin_verificar",
+      "BSQ_y_similares": "miden_insatisfaccion_corporal_no_TDC",
+      "MASS_MDDI": "licencia_sin_verificar"
+    },
+    "reglas": [
+      "registrar_version_idioma_ventana_denominador",
+      "ausente_no_es_cero",
+      "no_empalmar_instrumentos",
+      "sin_cambio_fiable"
+    ]
+  },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "instrumentos": [
+        "entrevista_estado_zonas_insight_procedimientos_medicacion",
+        "A-TDC-SEM",
+        "PHQ-9",
+        "gad-7",
+        "funcionamiento",
+        "BDD-YBOCS_papel_si_habilitada"
+      ]
+    },
+    {"id": "cada_sesion", "instrumentos": ["A-TDC-SEM", "exposiciones_hechas"]},
+    {"id": "C1", "sesion": 12, "instrumentos": ["lo_de_C0", "dosis_real"]},
+    {
+      "id": "C2",
+      "instrumentos": ["entrevista", "A-TDC-SEM", "PHQ-9", "gad-7", "objetivos", "funcionamiento"]
+    },
+    {"id": "C3", "instrumentos": ["medida_de_la_ficha"]},
+    {
+      "id": "C4_C6",
+      "cuando_meses": [1, 3, 6],
+      "instrumentos": ["A-TDC-SEM", "entrevista_breve", "funcionamiento"]
+    }
+  ],
   "criterios": {
-   "referencia": "DSM-5-TR_o_CIE-11_cotejar_con_el_manual_antes_de_informar",
-   "verificados_en_fuente": false
+    "tipo": "convenciones_locales",
+    "respuesta": "mejoria_clara_valoracion_clinica_con_situaciones_recuperadas_rituales_reducidos_y_un_objetivo_de_vida_alcanzado_o_encaminado",
+    "resultado_mixto": true,
+    "nota_mixto": "funcionar_mejor_con_conviccion_casi_igual_cuenta_como_avance",
+    "alta": "objetivos_acordados_autonomia_y_plan_no_exige_dejar_de_preocuparse",
+    "escala": "referencias_de_ensayos_no_criterio_individual_sin_RCI",
+    "deterioro": "atender_sin_esperar_umbral"
   },
-  "cribado": "preguntas_NICE_CG31_el_TDC_se_oculta_por_verguenza",
-  "comorbilidad": "primero_el_cuadro_mas_grave_e_incapacitante_Castle_2021",
-  "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "subumbral_no_convierte_criterios_en_cumplidos": true,
-  "trastorno_alimentario": {
-   "regla": "si_tras_evaluarlo_explica_mejor_la_preocupacion_va_a_su_protocolo",
-   "la_zona_peso_o_figura_no_lo_decide_por_si_sola": true,
-   "pueden_coexistir": true
+  "alertas": [
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": "valoracion_misma_sesion",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "reentrada": {
+    "si": [
+      "vuelta_de_rituales_o_evitacion_con_deterioro",
+      "zona_nueva_de_preocupacion",
+      "procedimiento_previsto"
+    ],
+    "accion": "sesiones_de_refuerzo",
+    "ideacion_activa": "puerta_seguridad_sin_esperar",
+    "naturaleza": "convencion_de_apoyo_no_obligacion"
   },
-  "rasgo_objetivamente_marcado": {
-   "hacer": "trabajar_adaptacion_y_ansiedad_social_sin_tratar_la_preocupacion_como_desproporcionada",
-   "no_excluye_TDC_por_otra_zona": true,
-   "rasgo_levemente_perceptible": "compatible_con_TDC",
-   "quien_juzga": "clinico_sin_comunicar_valoracion_del_aspecto"
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad_y_animo",
+      "diagnostico",
+      "dosis_exposiciones_reales_y_sesiones_largas",
+      "fidelidad_exponerse_no_hablar_del_aspecto_nadie_reafirma",
+      "diseno_rituales_ocultos_espejo_evitacion_sutil_procedimiento_en_el_horizonte",
+      "insight_y_motivacion",
+      "derivacion_para_valorar_medicacion",
+      "modulos_o_cambio_de_protocolo"
+    ]
+  },
+  "derivaciones": [
+    {
+      "id": "psiquiatria_o_atencion_primaria",
+      "si": [
+        "deterioro_moderado_o_grave",
+        "depresion_grave",
+        "riesgo_suicida",
+        "insight_ausente_con_rechazo",
+        "sin_respuesta_en_revision",
+        "sospecha_bipolar"
+      ]
+    },
+    {
+      "id": "urgencias",
+      "si": [
+        "ideacion_con_plan",
+        "autotratamiento_con_lesion",
+        "conducta_de_riesgo_con_conviccion_total"
+      ]
+    },
+    {"id": "dermatologia", "si": ["lesiones_por_rascado", "tratamientos_de_la_piel"]},
+    {
+      "id": "cirugia_medicina_estetica_odontologia",
+      "si": ["procedimiento_previsto"],
+      "condicion": "consentimiento_escrito"
+    },
+    {"id": "medicina", "si": ["anabolizantes", "hormonas", "dieta_extrema", "lesiones"]},
+    {
+      "id": "asociaciones_TOC_Murcia_BDD_Foundation",
+      "si": ["informacion_y_apoyo"],
+      "nota": "no_sustituyen_tratamiento"
+    },
+    {"id": "otros_protocolos", "si": ["TCA", "TOC", "ansiedad_social", "depresion", "TLP"]}
+  ],
+  "fuera_del_protocolo": [
+    "opinar_tranquilizar_o_debatir_el_aspecto",
+    "prohibir_o_avalar_procedimientos",
+    "terapia_de_apoyo_sin_exposicion",
+    "espejo_prolongado_sin_pauta",
+    "EMDR_rescripcion_ACT_metacognitiva_en_lugar_del_nucleo",
+    "IFS_somaticos_polivagales_esquemas_psicodinamica_como_tratamiento",
+    "programas_por_internet_sin_version_espanola",
+    "traducir_cuestionarios_por_cuenta_propia",
+    "pautar_o_desaconsejar_medicacion_supervisar_retiradas",
+    "tratar_con_este_protocolo_una_preocupacion_mejor_explicada_por_un_TCA_evaluado_o_la_adaptacion_a_un_rasgo_objetivamente_marcado; no_excluir_por_zona_o_visibilidad_sin_evaluacion; TDC_por_otra_zona_se_evalua_aparte"
+  ],
+  "grafico_paciente": ["horas_al_dia", "comprobaciones", "situaciones_evitadas"],
+  "lenguaje_formulacion": {
+    "id": "partes_IFS",
+    "horas_propias": 0,
+    "veto_sobre_nucleo_o_plan_seguridad": false,
+    "permiso_a_partes": false,
+    "busqueda_dirigida_recuerdos": false
+  },
+  "nucleo_protegido": null,
+  "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_de_ensayos_proceden_de_tablas_de_revisiones_no_del_original; revision_33_de_Manus_aplicada_H01_a_H06; reevaluacion_34_residuos_del_Kit_sincronizados",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar_a_salud_mental_infanto_juvenil"
+  },
+  "evidencia_global": "TCC_especifica_supera_a_lista_de_espera_y_a_algunos_controles_activos_manejo_de_la_ansiedad_Veale_2014; frente_a_terapia_de_apoyo_larga_ventaja_variable_por_centro_Wilhelm_2019; Liu_2024_15_ECA_905_efecto_mayor_frente_a_espera_que_frente_a_control_activo_heterogeneidad_alta; ISRS_es_otra_opcion_con_ensayos_la_valora_un_medico; procedimientos_esteticos_rara_vez_alivian; decirlo_al_paciente",
+  "precedencia": {
+    "sobre": "catalogo_instrumentos",
+    "campos": ["principal", "modalidad", "cadencia", "criterios", "alertas"],
+    "no_importar": [
+      "alerta_inmediata_item9_catalogo",
+      "criterios_genericos_cambio_fiable_catalogo"
+    ]
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "ofrecer": ["sesion_final_opcional", "informe_con_plan_seguridad_y_como_volver"],
+    "parar_cualquier_ejercicio": true
+  },
+  "nucleo": {
+    "por_defecto": "TCC_especifica_para_TDC_con_exposicion_y_prevencion_de_rituales_individual_presencial",
+    "nucleo_alternativo": null,
+    "componentes": [
+      {"id": "evaluacion_y_enganche", "fase": 0},
+      {"id": "formulacion_y_psicoeducacion", "fase": 1},
+      {"id": "exposicion_y_prevencion_de_rituales_con_experimentos", "fase": 2},
+      {"id": "trabajo_cognitivo_sobre_la_marcha", "fase": 2, "debatir_el_aspecto": false},
+      {"id": "atencion_externa_y_espejo_pautado", "fase": 3},
+      {"id": "valor_personal_y_verguenza", "fase": 4},
+      {"id": "prevencion_de_recaidas", "fase": "cierre"}
+    ],
+    "aceptacion": "proceso_dentro_de_la_exposicion_sin_horas_propias",
+    "desmantelamiento": "ningun_estudio_localizado",
+    "respaldo": {
+      "NICE_CG31": "TCC_con_EPR_2005_en_actualizacion",
+      "Veale_2014": "46_adultos_21_y_25_12_sesiones_mas_4_opcionales_vs_manejo_de_la_ansiedad_evaluador_ciego_respuesta_10_de_21_vs_3_de_25_seguimiento_1_mes",
+      "Wilhelm_2019": "120_adultos_61_y_59_22_sesiones_en_24_semanas_vs_terapia_de_apoyo_con_psicoeducacion_analisis_por_intencion_de_tratar_ventaja_clara_en_un_centro_y_pequena_en_el_otro",
+      "Liu_2024": "15_ECA_905_efecto_mayor_frente_a_espera_que_frente_a_control_activo_menor_en_seguimiento_enlace_verificado",
+      "fuentes": "resumenes_y_tablas_de_revisiones",
+      "Willson_2016_rescripcion": "linea_base_multiple_6_personas_4_respondieron_sin_ensayo_aleatorizado",
+      "ACT": "evidencia_escasa_un_piloto_grupal_sin_control_y_un_ensayo_pequeno_no_revisado_por_pares_citado_en_Liu_2024_original_no_verificado; solo_proceso_dentro_de_la_exposicion"
+    },
+    "es": "diseno_operativo_no_manual_validado"
+  },
+  "no_se_ofrecen": {
+    "TCC_por_internet_o_app": "sin_version_espanola_verificada",
+    "ACT": "evidencia_escasa_piloto_grupal_sin_control_n21_y_un_ensayo_pequeno_no_revisado_por_pares_no_verificado_en_el_original",
+    "terapia_metacognitiva": "un_ECA_n20_vs_lista_de_espera"
+  },
+  "dosis": {
+    "tipo": "horizonte",
+    "sesiones": [16, 24],
+    "incluye_cierre": true,
+    "minutos": 60,
+    "sesiones_largas": "algunas_de_90_para_exposicion_fuera_de_consulta",
+    "nota": "horizonte_local_16_a_24; ensayos_citados_12_sesiones_mas_4_opcionales_Veale_2014_y_22_sesiones_en_24_semanas_Wilhelm_2019; no_cuotas",
+    "fases_orientativas_no_cuotas": {
+      "evaluacion": [1, 2],
+      "circulo": [2, 2],
+      "exposicion": [8, 10],
+      "atencion_y_espejo": [2, 3],
+      "valor": [2, 3],
+      "cierre": [1, 2]
+    },
+    "revision_sesion": 12,
+    "refuerzos_meses": [1, 3],
+    "control_meses": 6,
+    "progresion": "por_objetivos_con_fases_solapadas"
+  },
+  "farmaco": {
+    "decide": "medico",
+    "psicologo": "informa_ofrece_la_valoracion_y_deriva_no_decide",
+    "NICE_CG31": {
+      "deterioro_moderado": "elegir_entre_ISRS_o_TCC_individual_mas_intensiva",
+      "deterioro_grave": "ISRS_y_TCC_combinados_desde_el_inicio",
+      "mas_de_10_horas_de_terapeuta_no_equivale_a_diez_sesiones": true,
+      "en_actualizacion": "publicacion_prevista_febrero_2027"
+    },
+    "oferta": "desde_la_fase_0_si_deterioro_grave_anotar_decision",
+    "revision_sesion_12_no_es_puerta_a_medicacion": true
+  },
+  "rutas_por_presentacion": {
+    "evidencia": "sin_ensayos_por_subgrupo_criterio_clinico",
+    "insight_ausente": "mismo_nucleo_mas_tiempo_en_fase_0_psiquiatria",
+    "procedimiento_previsto": "M-PROC_desde_inicio",
+    "rascado": "M-HAB_y_dermatologia",
+    "dismorfia_muscular": "M-MUSC_tras_valorar_restriccion_TCA_ejercicio_compulsivo_sintomas_medicos_y_sustancias",
+    "depresion": "grave_primero_o_a_la_vez_M-AC",
+    "por_poderes_genital_autismo_TLP": "sin_datos",
+    "TCA": "si_explica_mejor_la_preocupacion_o_hay_riesgo_medico_primero_ese_protocolo"
+  },
+  "regla_inicio_modulos": {
+    "desde_inicio_sin_revision_de_dosis": [
+      "M-MED",
+      "M-PROC_si_hay_procedimiento_previsto",
+      "M-FAM_si_reafirmacion_o_pago",
+      "M-HAB_si_lesiones",
+      "M-MUSC_tras_valoracion_de_restriccion_y_sustancias"
+    ],
+    "resto": "cuando_aparece_su_indicacion",
+    "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal",
+    "M-AUTOC": "cualquier_fase"
+  },
+  "progreso": {
+    "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
+    "aprendizaje_mide": ["formulacion_con_sus_palabras", "predicciones_y_resultados"],
+    "conducta_mide": ["A-TDC-SEM", "lista_de_situaciones", "exposiciones_hechas"],
+    "sintomas_mide": ["entrevista", "horas_al_dia_y_conviccion", "BDD-YBOCS_si_habilitada"],
+    "funcionalidad_mide": ["objetivos", "funcionamiento"]
+  },
+  "publicacion_paciente": "tras_revision_clinico",
+  "portal_no_vigilado_visible": true,
+  "piezas": {
+    "workflow": "workflows/20-trastorno-dismorfico-corporal.json",
+    "manual": "manuales/20-trastorno-dismorfico-corporal.md",
+    "informacion": "D-TDC-01",
+    "exposicion": "D-TDC-02",
+    "espejo_y_atencion": "D-TDC-03",
+    "registro_semanal": "A-TDC-SEM",
+    "exposicion_registro": "A-TDC-EXP",
+    "espejo_registro": "A-TDC-ESP",
+    "valor": "A-TDC-VAL",
+    "plan_final": "A-TDC-PLAN",
+    "M-PROC": ["D-TDC-PROC", "A-TDC-PROC"],
+    "M-FAM": ["D-TDC-FAM", "A-TDC-FAM"],
+    "M-HAB": ["A-TDC-HAB"],
+    "M-MUSC": ["A-TDC-MUSC"],
+    "M-EMDR": ["D-MOD-EMDR", "A-MOD-EMDR"],
+    "M-AC": ["A-MOD-PLAN"],
+    "M-AUTOC": ["D-MOD-AC", "A-MOD-AC"],
+    "sin_pieza": ["M-IMG", "M-MED"],
+    "estado": "creadas"
+  },
+  "modulo_M-MUSC": {
+    "antes": [
+      "restriccion",
+      "trastorno_alimentario",
+      "ejercicio_compulsivo",
+      "sintomas_medicos",
+      "sustancias"
+    ],
+    "exposiciones_seguras": [
+      "descansar_un_dia",
+      "variar_horario_alimentos_o_lugar_con_ingesta_suficiente",
+      "ropa_ajustada"
+    ],
+    "nunca": ["omitir_comidas", "compensar_despues", "contradecir_pautas_sanitarias"],
+    "sustancias": "valoracion_medica_no_retirar_por_cuenta_propia"
+  },
+  "modulo_M-AUTOC": {
+    "cuando": "cualquier_fase_si_la_verguenza_dificulta_enganche_o_experimentos",
+    "formato": "breve_y_vuelta_a_la_tarea",
+    "no_es_preparacion_obligatoria": true
   }
- },
- "precedencia": {
-  "sobre": "catalogo_instrumentos",
-  "campos": [
-   "principal",
-   "modalidad",
-   "cadencia",
-   "criterios",
-   "alertas"
-  ],
-  "no_importar": [
-   "alerta_inmediata_item9_catalogo",
-   "criterios_genericos_cambio_fiable_catalogo"
-  ]
- },
- "decisiones": {
-  "modo": "propuesta_pendiente_aprobacion_clinica",
-  "registrar": [
-   "motivo",
-   "aprobado_por",
-   "fecha_revision"
-  ],
-  "excepcion_seguridad": true
- },
- "derecho_a_parar": {
-  "en_cualquier_momento": true,
-  "sesion_cierre_obligatoria": false,
-  "ofrecer": [
-   "sesion_final_opcional",
-   "informe_con_plan_seguridad_y_como_volver"
-  ],
-  "parar_cualquier_ejercicio": true
- },
- "seguridad": {
-  "estratificacion_por_escalas": false,
-  "formulacion_riesgo_cada_valoracion": true,
-  "riesgo_suicida": {
-   "nivel": "alto_en_este_trastorno",
-   "dato": "Phillips_Menard_2006_n185_fragmentos_ideacion_en_mas_de_la_mitad_al_ano_intentos_2.6_por_ciento_anual_2_suicidios_cifra_preliminar",
-   "preguntar_directo": [
-    "ideacion",
-    "intencion",
-    "planes",
-    "intentos",
-    "autolesion",
-    "acceso_medios",
-    "consumo"
-   ],
-   "cuando_preguntar": [
-    "primera_sesion",
-    "al_empezar_exposicion",
-    "tras_procedimiento_o_su_negativa",
-    "cambio_de_estado"
-   ]
-  },
-  "item9_PHQ9": {
-   "mayor_que_0": "valoracion_misma_sesion",
-   "cero_no_descarta": true
-  },
-  "tras_autolesion": {
-   "evaluacion_psicosocial": "sin_demora",
-   "siguiente_atencion_horas": 48,
-   "nota": "decision_propia_mas_amplia_que_NICE",
-   "no_retrasa_urgencias": true,
-   "plazo_no_es_espera_ante_urgencia": true
-  },
-  "plan_seguridad_escrito_medios_contacto_fallido": "circuito_comun_TLP_v3.1",
-  "urgente_mismo_dia": [
-   "ideacion_con_plan",
-   "encierro_con_depresion_grave",
-   "autotratamiento_del_defecto_cortar_limar_pinchar_causticos",
-   "conviccion_total_con_ideas_de_referencia_y_conducta_de_riesgo"
-  ],
-  "procedimientos_esteticos": {
-   "preguntar": "siempre_hechos_y_previstos",
-   "informar": "la_mayoria_los_busca_y_casi_nunca_alivian_Tignol_2007_6_de_7_seguian_con_TDC_a_5_anos",
-   "proponer": "aplazar_6_a_12_meses",
-   "prohibir": false,
-   "condicionar_la_terapia": false,
-   "coordinar": "con_el_profesional_con_consentimiento",
-   "informes": "describen_no_avalan_con_TDC_activo"
-  },
-  "rascado": "heridas_infecciones_cicatrices_a_dermatologia_o_primaria",
-  "dismorfia_muscular": {
-   "preguntar": [
-    "anabolizantes_hormonas_y_otros_productos",
-    "dieta",
-    "ejercicio_con_lesion"
-   ],
-   "con_sustancias": "valoracion_medica",
-   "psicologo_supervisa_retiradas": false
-  },
-  "medicacion": {
-   "psicologo_pauta_ajusta_o_retira": false,
-   "hacer": "informar_de_la_opcion_derivar_y_anotar_lo_referido"
-  },
-  "reafirmacion": {
-   "terapeuta_opina_sobre_el_aspecto": false,
-   "motivo": "funciona_como_ritual_y_no_convence",
-   "trabajar": "coste_de_la_preocupacion_no_verdad_del_defecto",
-   "fuente": "manuales_no_ensayo"
-  },
-  "espejo": {
-   "breve_pautado_cuerpo_entero": true,
-   "mirada_fija_prolongada": "puede_empeorar_dato_no_clinico",
-   "mandar_sin_ensayar_en_sesion": false
-  },
-  "fotos_y_videos": "no_sin_acuerdo_expreso_anotado_finalidad_custodia_borrado_lo_habitual_es_no_usarlas",
-  "exposiciones_fuera_de_consulta": "consentimiento_especifico_y_confirmar_seguro_y_Colegio_pendiente",
-  "telefonos": [
-   "112",
-   "024"
-  ],
-  "seguridad_fuera_del_limite_de_modulos": true
- },
- "nucleo": {
-  "por_defecto": "TCC_especifica_para_TDC_con_exposicion_y_prevencion_de_rituales_individual_presencial",
-  "nucleo_alternativo": null,
-  "componentes": [
-   {
-    "id": "evaluacion_y_enganche",
-    "fase": 0
-   },
-   {
-    "id": "formulacion_y_psicoeducacion",
-    "fase": 1
-   },
-   {
-    "id": "exposicion_y_prevencion_de_rituales_con_experimentos",
-    "fase": 2
-   },
-   {
-    "id": "trabajo_cognitivo_sobre_la_marcha",
-    "fase": 2,
-    "debatir_el_aspecto": false
-   },
-   {
-    "id": "atencion_externa_y_espejo_pautado",
-    "fase": 3
-   },
-   {
-    "id": "valor_personal_y_verguenza",
-    "fase": 4
-   },
-   {
-    "id": "prevencion_de_recaidas",
-    "fase": "cierre"
-   }
-  ],
-  "aceptacion": "proceso_dentro_de_la_exposicion_sin_horas_propias",
-  "desmantelamiento": "ningun_estudio_localizado",
-  "respaldo": {
-   "NICE_CG31": "TCC_con_EPR_2005_en_actualizacion",
-   "Veale_2014": "46_adultos_21_y_25_12_sesiones_mas_4_opcionales_vs_manejo_de_la_ansiedad_evaluador_ciego_respuesta_10_de_21_vs_3_de_25_seguimiento_1_mes",
-   "Wilhelm_2019": "120_adultos_61_y_59_22_sesiones_en_24_semanas_vs_terapia_de_apoyo_con_psicoeducacion_analisis_por_intencion_de_tratar_ventaja_clara_en_un_centro_y_pequena_en_el_otro",
-   "Liu_2024": "15_ECA_905_efecto_mayor_frente_a_espera_que_frente_a_control_activo_menor_en_seguimiento_enlace_verificado",
-   "fuentes": "resumenes_y_tablas_de_revisiones",
-   "Willson_2016_rescripcion": "linea_base_multiple_6_personas_4_respondieron_sin_ensayo_aleatorizado",
-   "ACT": "evidencia_escasa_un_piloto_grupal_sin_control_y_un_ensayo_pequeno_no_revisado_por_pares_citado_en_Liu_2024_original_no_verificado; solo_proceso_dentro_de_la_exposicion"
-  },
-  "es": "diseno_operativo_no_manual_validado"
- },
- "no_se_ofrecen": {
-  "TCC_por_internet_o_app": "sin_version_espanola_verificada",
-  "ACT": "evidencia_escasa_piloto_grupal_sin_control_n21_y_un_ensayo_pequeno_no_revisado_por_pares_no_verificado_en_el_original",
-  "terapia_metacognitiva": "un_ECA_n20_vs_lista_de_espera"
- },
- "dosis": {
-  "tipo": "horizonte",
-  "sesiones": [
-   16,
-   24
-  ],
-  "incluye_cierre": true,
-  "minutos": 60,
-  "sesiones_largas": "algunas_de_90_para_exposicion_fuera_de_consulta",
-  "nota": "horizonte_local_16_a_24; ensayos_citados_12_sesiones_mas_4_opcionales_Veale_2014_y_22_sesiones_en_24_semanas_Wilhelm_2019; no_cuotas",
-  "fases_orientativas_no_cuotas": {
-   "evaluacion": [
-    1,
-    2
-   ],
-   "circulo": [
-    2,
-    2
-   ],
-   "exposicion": [
-    8,
-    10
-   ],
-   "atencion_y_espejo": [
-    2,
-    3
-   ],
-   "valor": [
-    2,
-    3
-   ],
-   "cierre": [
-    1,
-    2
-   ]
-  },
-  "revision_sesion": 12,
-  "refuerzos_meses": [
-   1,
-   3
-  ],
-  "control_meses": 6,
-  "progresion": "por_objetivos_con_fases_solapadas"
- },
- "farmaco": {
-  "decide": "medico",
-  "psicologo": "informa_ofrece_la_valoracion_y_deriva_no_decide",
-  "NICE_CG31": {
-   "deterioro_moderado": "elegir_entre_ISRS_o_TCC_individual_mas_intensiva",
-   "deterioro_grave": "ISRS_y_TCC_combinados_desde_el_inicio",
-   "mas_de_10_horas_de_terapeuta_no_equivale_a_diez_sesiones": true,
-   "en_actualizacion": "publicacion_prevista_febrero_2027"
-  },
-  "oferta": "desde_la_fase_0_si_deterioro_grave_anotar_decision",
-  "revision_sesion_12_no_es_puerta_a_medicacion": true
- },
- "instrumentos": {
-  "principal": {
-   "id": "A-TDC-SEM",
-   "contenido": [
-    "tiempo_ante_el_espejo",
-    "comprobaciones",
-    "tiempo_de_camuflaje_o_arreglo",
-    "peticiones_de_opinion",
-    "situaciones_evitadas",
-    "conviccion_0_100",
-    "horas_al_dia"
-   ],
-   "tipo": "propio",
-   "sin_suma_corte_ni_indice": true,
-   "acordar_con_cada_paciente": "que_es_ritual_y_que_es_cuidado_normal",
-   "ambito": "privado_Trazo"
-  },
-  "sintomas_generales": {
-   "id": [
-    "PHQ-9",
-    "gad-7"
-   ],
-   "frecuencia": [
-    "C0",
-    "C1",
-    "C2"
-   ]
-  },
-  "gravedad_opcional": {
-   "id": "BDD-YBOCS",
-   "items": 12,
-   "ventana": "semana_previa",
-   "aplica": "clinico",
-   "validacion_espanola": "no_localizada",
-   "licencia": "autorizacion_previa_del_titular_OCD_Scales_y_del_codesarrollador_software_y_traduccion_con_licencia_propia",
-   "modalidad": "papel_solo_con_permiso_y_version_autorizada_fuera_de_Trazo",
-   "referencias_de_ensayos": "respuesta_reduccion_de_30_por_ciento_o_mas_desde_linea_base_mantenida_al_menos_1_semana; remision_parcial_o_total_16_o_menos_mantenida_al_menos_1_semana; Fernandez_de_la_Cruz_n153; no_son_criterio_individual_ni_de_alta_sin_RCI"
-  },
-  "cribado_opcional": {
-   "id": "DCQ",
-   "items": 7,
-   "validacion_espanola": "Senin-Calderon_2017_920_universitarios_y_poblacion_general_sin_muestra_clinica_ni_de_centros_esteticos",
-   "uso": "cribado; no_usar_aqui_como_desenlace_validado_de_cambio_el_estudio_espanol_no_estudio_sensibilidad_al_cambio",
-   "licencia": "sin_verificar",
-   "cargar": false
-  },
-  "insight": "entrevista_y_conviccion_0_100_propia",
-  "no_usar": {
-   "AAI": "sin_version_espanola_no_traducir",
-   "COPS": "sin_version_espanola_no_traducir",
-   "BDDQ": "version_o_licencia_sin_verificar",
-   "BABS": "sin_verificar",
-   "BSQ_y_similares": "miden_insatisfaccion_corporal_no_TDC",
-   "MASS_MDDI": "licencia_sin_verificar"
-  },
-  "reglas": [
-   "registrar_version_idioma_ventana_denominador",
-   "ausente_no_es_cero",
-   "no_empalmar_instrumentos",
-   "sin_cambio_fiable"
-  ]
- },
- "sintomas_probables": [
-  {
-   "prioridad": 0,
-   "sintoma": "riesgo_suicida",
-   "accion": "puerta_seguridad"
-  },
-  {
-   "prioridad": 0,
-   "sintoma": "autotratamientos_y_lesiones",
-   "accion": "atencion_medica"
-  },
-  {
-   "prioridad": 1,
-   "sintoma": "depresion_grave_encierro",
-   "modulo": [
-    "M-MED",
-    "M-AC"
-   ]
-  },
-  {
-   "prioridad": 2,
-   "sintoma": "procedimiento_previsto",
-   "modulo": "M-PROC"
-  },
-  {
-   "prioridad": 3,
-   "sintoma": "insight_ausente",
-   "accion": "nucleo_igualmente",
-   "modulo": "M-MED"
-  },
-  {
-   "prioridad": 4,
-   "sintoma": "rituales",
-   "accion": "nucleo"
-  },
-  {
-   "prioridad": 5,
-   "sintoma": "evitacion",
-   "accion": "nucleo"
-  },
-  {
-   "prioridad": 6,
-   "sintoma": "rascado_o_arrancado",
-   "modulo": "M-HAB"
-  },
-  {
-   "prioridad": 7,
-   "sintoma": "dismorfia_muscular",
-   "modulo": "M-MUSC"
-  },
-  {
-   "prioridad": 8,
-   "sintoma": "familia_que_tranquiliza_o_paga",
-   "modulo": "M-FAM"
-  },
-  {
-   "prioridad": 9,
-   "sintoma": "recuerdos_de_burla",
-   "modulo": [
-    "M-IMG",
-    "M-EMDR"
-   ]
-  },
-  {
-   "prioridad": 10,
-   "sintoma": "verguenza",
-   "accion": "nucleo",
-   "modulo": "M-AUTOC_si_persiste"
-  },
-  {
-   "prioridad": 11,
-   "sintoma": "TCA_TOC_ansiedad_social_consumo",
-   "accion": "su_protocolo_orden_por_gravedad"
-  }
- ],
- "fases": [
-  {
-   "n": 0,
-   "nombre": "evaluacion_y_enganche",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "insercion": [
-    "M-MED",
-    "M-PROC"
-   ],
-   "progresion": "estado_anotado_y_acuerdo_para_probar_el_tratamiento",
-   "discutir_el_aspecto": false
-  },
-  {
-   "n": 1,
-   "nombre": "entender_el_circulo",
-   "sesiones_estimadas": [
-    2,
-    2
-   ],
-   "insercion": [
-    "M-FAM",
-    "M-HAB",
-    "M-MUSC"
-   ],
-   "progresion": "formulacion_compartida_y_objetivos_de_vida"
-  },
-  {
-   "n": 2,
-   "nombre": "exposicion_y_reduccion_de_rituales",
-   "sesiones_estimadas": [
-    8,
-    10
-   ],
-   "insercion": [
-    "M-IMG",
-    "M-EMDR",
-    "M-AC",
-    "M-AUTOC"
-   ],
-   "progresion": "situaciones_principales_recuperadas_y_rituales_reducidos_o_encaminados"
-  },
-  {
-   "n": "C1",
-   "nombre": "revision",
-   "sesion": 12,
-   "regla": "revision_no_examen_ni_puerta_a_medicacion; sin_avance_revision_estructurada_y_volver_a_ofrecer_valoracion_medica"
-  },
-  {
-   "n": 3,
-   "nombre": "atencion_y_espejo",
-   "sesiones_estimadas": [
-    2,
-    3
-   ],
-   "solapada_con": 2,
-   "puede_adelantarse": true,
-   "progresion": "usa_el_espejo_de_forma_funcional_y_atiende_fuera"
-  },
-  {
-   "n": 4,
-   "nombre": "valor_personal",
-   "sesiones_estimadas": [
-    2,
-    3
-   ],
-   "insercion": [
-    "M-AUTOC_si_no_se_uso_antes"
-   ],
-   "progresion": "otras_fuentes_de_valor_en_marcha"
-  },
-  {
-   "n": "cierre",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "progresion": "plan_escrito"
-  },
-  {
-   "n": "refuerzos",
-   "cuando_meses": [
-    1,
-    3
-   ],
-   "control_meses": 6
-  }
- ],
- "rutas_por_presentacion": {
-  "evidencia": "sin_ensayos_por_subgrupo_criterio_clinico",
-  "insight_ausente": "mismo_nucleo_mas_tiempo_en_fase_0_psiquiatria",
-  "procedimiento_previsto": "M-PROC_desde_inicio",
-  "rascado": "M-HAB_y_dermatologia",
-  "dismorfia_muscular": "M-MUSC_tras_valorar_restriccion_TCA_ejercicio_compulsivo_sintomas_medicos_y_sustancias",
-  "depresion": "grave_primero_o_a_la_vez_M-AC",
-  "por_poderes_genital_autismo_TLP": "sin_datos",
-  "TCA": "si_explica_mejor_la_preocupacion_o_hay_riesgo_medico_primero_ese_protocolo"
- },
- "regla_inicio_modulos": {
-  "desde_inicio_sin_revision_de_dosis": [
-   "M-MED",
-   "M-PROC_si_hay_procedimiento_previsto",
-   "M-FAM_si_reafirmacion_o_pago",
-   "M-HAB_si_lesiones",
-   "M-MUSC_tras_valoracion_de_restriccion_y_sustancias"
-  ],
-  "resto": "cuando_aparece_su_indicacion",
-  "revision_dosis_fidelidad_diseno": "ante_falta_de_respuesta_no_puerta_universal",
-  "M-AUTOC": "cualquier_fase"
- },
- "max_modulos_activos": {
-  "n": 2,
-  "nota": "activos_no_simultaneos_alternar"
- },
- "complementos": [
-  {
-   "id": "M-PROC",
-   "indicacion": "cita_presupuesto_o_intencion_firme_de_procedimiento",
-   "procedimiento": "informar_explorar_expectativas_proponer_aplazar_coordinar",
-   "prohibir": false,
-   "salida": "decision_informada_sea_cual_sea",
-   "evidencia": "consenso_Castle_2021"
-  },
-  {
-   "id": "M-FAM",
-   "indicacion": "tranquilizan_ayudan_en_rituales_o_pagan",
-   "procedimiento": "1_2_sesiones_conjuntas_retirada_gradual_pactada_con_el_paciente",
-   "evidencia": "sin_datos_en_adultos"
-  },
-  {
-   "id": "M-HAB",
-   "indicacion": "manipula_piel_o_pelo_para_arreglar",
-   "procedimiento": "inversion_del_habito_junto_a_exposicion",
-   "evidencia": "modulo_del_manual_de_Wilhelm_consenso"
-  },
-  {
-   "id": "M-MUSC",
-   "indicacion": "ejercicio_y_dieta_dominan_o_sustancias",
-   "procedimiento": "valoracion_medica_y_exposiciones_propias",
-   "evidencia": "consenso_sin_ensayos"
-  },
-  {
-   "id": "M-IMG",
-   "indicacion": "imagen_intrusa_ligada_a_recuerdo_de_burla",
-   "sesiones": [
-    1,
-    2
-   ],
-   "minutos": 90,
-   "evidencia": "Willson_2016_caso_unico_n6_y_serie_de_casos_sin_ECA"
-  },
-  {
-   "id": "M-EMDR",
-   "indicacion": "recuerdo_activo_con_preferencia_expresa_o_rescripcion_no_encaja_o_no_sirvio",
-   "trata_el_TDC_por_si_solo": false,
-   "despues": "se_propone_sin_imponer_comprobacion_con_exposicion",
-   "sesiones": [
-    2,
-    4
-   ],
-   "sesiones_tipo": "horizonte_local",
-   "evidencia": "series_de_casos_n7_y_n4_no_leidas_ningun_ECA"
-  },
-  {
-   "id": "M-AC",
-   "indicacion": "animo_bajo_o_encierro_impiden_exponerse",
-   "evidencia": "extrapolacion"
-  },
-  {
-   "id": "M-AUTOC",
-   "indicacion": "verguenza_o_autocritica_que_dificulta_enganche_o_experimentos_en_cualquier_fase",
-   "compartido": true,
-   "evidencia": "sin_ensayos_en_TDC",
-   "formato": "breve_y_vuelta_a_la_tarea_sin_calma_ni_autoestima_como_requisito_previo"
-  },
-  {
-   "id": "M-MED",
-   "indicacion": [
-    "deterioro_moderado_o_grave",
-    "depresion_grave_o_riesgo",
-    "insight_ausente",
-    "sin_respuesta_en_revision",
-    "lesiones",
-    "sustancias",
-    "procedimiento"
-   ],
-   "condicion": "consentimiento"
-  }
- ],
- "lenguaje_formulacion": {
-  "id": "partes_IFS",
-  "horas_propias": 0,
-  "veto_sobre_nucleo_o_plan_seguridad": false,
-  "permiso_a_partes": false,
-  "busqueda_dirigida_recuerdos": false
- },
- "progreso": {
-  "dimensiones": [
-   "aprendizaje",
-   "conducta",
-   "sintomas",
-   "funcionalidad"
-  ],
-  "aprendizaje_mide": [
-   "formulacion_con_sus_palabras",
-   "predicciones_y_resultados"
-  ],
-  "conducta_mide": [
-   "A-TDC-SEM",
-   "lista_de_situaciones",
-   "exposiciones_hechas"
-  ],
-  "sintomas_mide": [
-   "entrevista",
-   "horas_al_dia_y_conviccion",
-   "BDD-YBOCS_si_habilitada"
-  ],
-  "funcionalidad_mide": [
-   "objetivos",
-   "funcionamiento"
-  ]
- },
- "criterios": {
-  "tipo": "convenciones_locales",
-  "respuesta": "mejoria_clara_valoracion_clinica_con_situaciones_recuperadas_rituales_reducidos_y_un_objetivo_de_vida_alcanzado_o_encaminado",
-  "resultado_mixto": true,
-  "nota_mixto": "funcionar_mejor_con_conviccion_casi_igual_cuenta_como_avance",
-  "alta": "objetivos_acordados_autonomia_y_plan_no_exige_dejar_de_preocuparse",
-  "escala": "referencias_de_ensayos_no_criterio_individual_sin_RCI",
-  "deterioro": "atender_sin_esperar_umbral"
- },
- "revision_sin_cambio": {
-  "orden": [
-   "seguridad_y_animo",
-   "diagnostico",
-   "dosis_exposiciones_reales_y_sesiones_largas",
-   "fidelidad_exponerse_no_hablar_del_aspecto_nadie_reafirma",
-   "diseno_rituales_ocultos_espejo_evitacion_sutil_procedimiento_en_el_horizonte",
-   "insight_y_motivacion",
-   "derivacion_para_valorar_medicacion",
-   "modulos_o_cambio_de_protocolo"
-  ]
- },
- "reentrada": {
-  "si": [
-   "vuelta_de_rituales_o_evitacion_con_deterioro",
-   "zona_nueva_de_preocupacion",
-   "procedimiento_previsto"
-  ],
-  "accion": "sesiones_de_refuerzo",
-  "ideacion_activa": "puerta_seguridad_sin_esperar",
-  "naturaleza": "convencion_de_apoyo_no_obligacion"
- },
- "checkpoints": [
-  {
-   "id": "C0",
-   "instrumentos": [
-    "entrevista_estado_zonas_insight_procedimientos_medicacion",
-    "A-TDC-SEM",
-    "PHQ-9",
-    "gad-7",
-    "funcionamiento",
-    "BDD-YBOCS_papel_si_habilitada"
-   ]
-  },
-  {
-   "id": "cada_sesion",
-   "instrumentos": [
-    "A-TDC-SEM",
-    "exposiciones_hechas"
-   ]
-  },
-  {
-   "id": "C1",
-   "sesion": 12,
-   "instrumentos": [
-    "lo_de_C0",
-    "dosis_real"
-   ]
-  },
-  {
-   "id": "C2",
-   "instrumentos": [
-    "entrevista",
-    "A-TDC-SEM",
-    "PHQ-9",
-    "gad-7",
-    "objetivos",
-    "funcionamiento"
-   ]
-  },
-  {
-   "id": "C3",
-   "instrumentos": [
-    "medida_de_la_ficha"
-   ]
-  },
-  {
-   "id": "C4_C6",
-   "cuando_meses": [
-    1,
-    3,
-    6
-   ],
-   "instrumentos": [
-    "A-TDC-SEM",
-    "entrevista_breve",
-    "funcionamiento"
-   ]
-  }
- ],
- "grafico_paciente": [
-  "horas_al_dia",
-  "comprobaciones",
-  "situaciones_evitadas"
- ],
- "publicacion_paciente": "tras_revision_clinico",
- "alertas": [
-  {
-   "si": "PHQ-9.item9 > 0",
-   "accion": "valoracion_misma_sesion",
-   "circuito": "comun_TLP_v3.1",
-   "estado": "desactivada_hasta_simulaciones"
-  }
- ],
- "portal_no_vigilado_visible": true,
- "derivaciones": [
-  {
-   "id": "psiquiatria_o_atencion_primaria",
-   "si": [
-    "deterioro_moderado_o_grave",
-    "depresion_grave",
-    "riesgo_suicida",
-    "insight_ausente_con_rechazo",
-    "sin_respuesta_en_revision",
-    "sospecha_bipolar"
-   ]
-  },
-  {
-   "id": "urgencias",
-   "si": [
-    "ideacion_con_plan",
-    "autotratamiento_con_lesion",
-    "conducta_de_riesgo_con_conviccion_total"
-   ]
-  },
-  {
-   "id": "dermatologia",
-   "si": [
-    "lesiones_por_rascado",
-    "tratamientos_de_la_piel"
-   ]
-  },
-  {
-   "id": "cirugia_medicina_estetica_odontologia",
-   "si": [
-    "procedimiento_previsto"
-   ],
-   "condicion": "consentimiento_escrito"
-  },
-  {
-   "id": "medicina",
-   "si": [
-    "anabolizantes",
-    "hormonas",
-    "dieta_extrema",
-    "lesiones"
-   ]
-  },
-  {
-   "id": "asociaciones_TOC_Murcia_BDD_Foundation",
-   "si": [
-    "informacion_y_apoyo"
-   ],
-   "nota": "no_sustituyen_tratamiento"
-  },
-  {
-   "id": "otros_protocolos",
-   "si": [
-    "TCA",
-    "TOC",
-    "ansiedad_social",
-    "depresion",
-    "TLP"
-   ]
-  }
- ],
- "fuera_del_protocolo": [
-  "opinar_tranquilizar_o_debatir_el_aspecto",
-  "prohibir_o_avalar_procedimientos",
-  "terapia_de_apoyo_sin_exposicion",
-  "espejo_prolongado_sin_pauta",
-  "EMDR_rescripcion_ACT_metacognitiva_en_lugar_del_nucleo",
-  "IFS_somaticos_polivagales_esquemas_psicodinamica_como_tratamiento",
-  "programas_por_internet_sin_version_espanola",
-  "traducir_cuestionarios_por_cuenta_propia",
-  "pautar_o_desaconsejar_medicacion_supervisar_retiradas",
-  "tratar_con_este_protocolo_una_preocupacion_mejor_explicada_por_un_TCA_evaluado_o_la_adaptacion_a_un_rasgo_objetivamente_marcado; no_excluir_por_zona_o_visibilidad_sin_evaluacion; TDC_por_otra_zona_se_evalua_aparte"
- ],
- "piezas": {
-  "workflow": "workflows/20-trastorno-dismorfico-corporal.json",
-  "manual": "manuales/20-trastorno-dismorfico-corporal.md",
-  "informacion": "D-TDC-01",
-  "exposicion": "D-TDC-02",
-  "espejo_y_atencion": "D-TDC-03",
-  "registro_semanal": "A-TDC-SEM",
-  "exposicion_registro": "A-TDC-EXP",
-  "espejo_registro": "A-TDC-ESP",
-  "valor": "A-TDC-VAL",
-  "plan_final": "A-TDC-PLAN",
-  "M-PROC": [
-   "D-TDC-PROC",
-   "A-TDC-PROC"
-  ],
-  "M-FAM": [
-   "D-TDC-FAM",
-   "A-TDC-FAM"
-  ],
-  "M-HAB": [
-   "A-TDC-HAB"
-  ],
-  "M-MUSC": [
-   "A-TDC-MUSC"
-  ],
-  "M-EMDR": [
-   "D-MOD-EMDR",
-   "A-MOD-EMDR"
-  ],
-  "M-AC": [
-   "A-MOD-PLAN"
-  ],
-  "M-AUTOC": [
-   "D-MOD-AC",
-   "A-MOD-AC"
-  ],
-  "sin_pieza": [
-   "M-IMG",
-   "M-MED"
-  ],
-  "estado": "creadas"
- },
- "modulo_M-MUSC": {
-  "antes": [
-   "restriccion",
-   "trastorno_alimentario",
-   "ejercicio_compulsivo",
-   "sintomas_medicos",
-   "sustancias"
-  ],
-  "exposiciones_seguras": [
-   "descansar_un_dia",
-   "variar_horario_alimentos_o_lugar_con_ingesta_suficiente",
-   "ropa_ajustada"
-  ],
-  "nunca": [
-   "omitir_comidas",
-   "compensar_despues",
-   "contradecir_pautas_sanitarias"
-  ],
-  "sustancias": "valoracion_medica_no_retirar_por_cuenta_propia"
- },
- "modulo_M-AUTOC": {
-  "cuando": "cualquier_fase_si_la_verguenza_dificulta_enganche_o_experimentos",
-  "formato": "breve_y_vuelta_a_la_tarea",
-  "no_es_preparacion_obligatoria": true
- }
 }

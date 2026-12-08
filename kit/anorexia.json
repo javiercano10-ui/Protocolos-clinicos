@@ -1,94 +1,416 @@
 {
-  "trastorno": "anorexia_nerviosa",
-  "version": 1,
+  "esquema": "kit-2",
+  "trastorno": "anorexia",
+  "version": "1",
   "nombre": "Anorexia nerviosa",
   "codigo": ["F50.01", "F50.02"],
-  "incluye": ["anorexia_atipica"],
-  "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1, "menores": "derivar_FBT"},
-  "asignacion": {"decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true, "puerta_medica_con_IMC_normal": true},
-  "precedencia": {"sobre": "catalogo_instrumentos"},
-  "decisiones": {"modo": "propuesta_pendiente_aprobacion_clinica", "registrar": ["motivo", "aprobado_por", "fecha_revision"], "excepcion_seguridad": true},
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"],
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+    "remision_diagnostica_solo_si_completo_al_inicio": true,
+    "puerta_medica_con_IMC_normal": true
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
   "seguridad": {
+    "evaluar": null,
     "medico_responsable_obligatorio": true,
     "empezar_sin_valoracion_medica": false,
-    "semaforo": {"fuente": "MEED_2022", "interpreta": "medico", "alto_riesgo": "1_rojo_o_2_ambar",
-      "rojo": {"IMC_adulto_menor": 13, "perdida_kg_semana_2_semanas": 1, "FC_menor": 40, "sincope_recurrente_ortostatico": true, "QTc_prolongado_con_otra_anomalia": true, "temperatura_menor": 35.5, "electrolitos_bajos": ["K", "P", "Mg"]},
-      "ambar": {"IMC_adulto": [13, 14.9], "perdida_kg_semana": [0.5, 1], "FC": [40, 50], "sincope_ocasional": true, "QTc_prolongado_sin_otra_anomalia": true}},
-    "frecuencia_control_medico_orientativa": {"verde": "mensual", "algun_ambar": "semanal", "purgas": "analiticas_mas_frecuentes", "tipo": "consenso"},
+    "semaforo": {
+      "fuente": "MEED_2022",
+      "interpreta": "medico",
+      "alto_riesgo": "1_rojo_o_2_ambar",
+      "rojo": {
+        "IMC_adulto_menor": 13,
+        "perdida_kg_semana_2_semanas": 1,
+        "FC_menor": 40,
+        "sincope_recurrente_ortostatico": true,
+        "QTc_prolongado_con_otra_anomalia": true,
+        "temperatura_menor": 35.5,
+        "electrolitos_bajos": ["K", "P", "Mg"]
+      },
+      "ambar": {
+        "IMC_adulto": [13, 14.9],
+        "perdida_kg_semana": [0.5, 1],
+        "FC": [40, 50],
+        "sincope_ocasional": true,
+        "QTc_prolongado_sin_otra_anomalia": true
+      }
+    },
+    "frecuencia_control_medico_orientativa": {
+      "verde": "mensual",
+      "algun_ambar": "semanal",
+      "purgas": "analiticas_mas_frecuentes",
+      "tipo": "consenso"
+    },
     "psicologo_no": ["pautar_dieta", "interpretar_analitica_o_ECG", "decidir_estabilidad_medica"],
     "aviso_medico_mismo_dia": ["sincope", "purgas_nuevas", "perdida_rapida", "mareos"],
-    "urgencias_mismo_dia": ["criterio_rojo", "sincope", "dolor_toracico", "palpitaciones", "confusion", "vomitos_incoercibles"],
+    "urgencias_mismo_dia": [
+      "criterio_rojo",
+      "sincope",
+      "dolor_toracico",
+      "palpitaciones",
+      "confusion",
+      "vomitos_incoercibles"
+    ],
     "ruta_murcia": ["medico_familia", "centro_salud_mental", "UTCA_Hospital_Reina_Sofia"],
-    "suicidio": {"evaluar": ["ideacion", "planes", "intentos", "autolesion", "consumo"], "estratificacion_por_escalas": false, "plan_seguridad": true},
+    "suicidio": {
+      "evaluar": ["ideacion", "planes", "intentos", "autolesion", "consumo"],
+      "estratificacion_por_escalas": false,
+      "plan_seguridad": true
+    },
     "circuito_alertas": "comun_TLP_v3.1_desactivado_hasta_simulaciones",
     "capacidad_involuntario": "decide_psiquiatria_hospital_juzgado_marco_pendiente_revision_juridica",
-    "consentimiento": ["coordinacion_medico_dietista", "pesaje_en_sesion", "criterios_derivacion_urgente", "sin_superioridad_demostrada", "duracion_estimada", "derecho_a_parar"]
+    "consentimiento": [
+      "coordinacion_medico_dietista",
+      "pesaje_en_sesion",
+      "criterios_derivacion_urgente",
+      "sin_superioridad_demostrada",
+      "duracion_estimada",
+      "derecho_a_parar"
+    ]
   },
-  "nucleo": {"modelo": "CBT-E", "pesaje_colaborativo": true, "alternativas_igual_rango": ["SSCM", "MANTRA"], "segunda_linea_derivacion": "psicodinamica_focal", "eleccion_informada": true, "superioridad_demostrada": false},
-  "dosis": {"bajo_peso": {"sesiones": 40, "semanas": 40}, "sin_bajo_peso": {"sesiones": 20, "base": "extrapolacion"}, "inicio_dos_por_semana_semanas": [2, 4], "tipo": "estimacion"},
-  "peso": {"objetivo": "acordado_equipo_y_paciente", "IMC_objetivo_manual": [19, 20], "ritmo_referencia_kg_semana": 0.5, "ritmo_verificado_en_ensayos": false, "pesaje_en_casa": false},
+  "sintomas_probables": null,
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": [
+        "medico_responsable_valoracion_hecha",
+        "sin_rojo_ni_dos_ambar",
+        "linea_base",
+        "eleccion_informada"
+      ]
+    },
+    {
+      "n": 1,
+      "nombre": "inicio_intensivo",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "semanas": [1, 4],
+      "frecuencia": "dos_por_semana",
+      "contenido": [
+        "formulacion",
+        "pesaje_colaborativo",
+        "registro_tiempo_real",
+        "comidas_regulares",
+        "psicoeducacion",
+        "decision_cambiar"
+      ],
+      "progresion": {"comidas_regulares_pct_dias_min": 80, "convencion_propia": true}
+    },
+    {
+      "n": 2,
+      "nombre": "revision",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "semana": 8,
+      "progresion": "peso_tendencia_ascendente_o_revision_medico_dietista"
+    },
+    {
+      "n": 3,
+      "nombre": "nucleo",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "semanas": [9, 36],
+      "frecuencia": "semanal",
+      "contenido": [
+        "recuperar_mantener_peso",
+        "sobrevaloracion_figura_peso",
+        "restriccion_y_alimentos_evitados",
+        "acontecimientos_y_emociones",
+        "version_ampliada_si_procede"
+      ]
+    },
+    {
+      "n": 4,
+      "nombre": "final",
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "semanas": [37, 40],
+      "contenido": ["plan_prevencion_recaidas", "acuerdo_pesaje_futuro"]
+    },
+    {
+      "n": "seguimiento",
+      "nombre": null,
+      "sesiones_estimadas": null,
+      "minimos_salida": null,
+      "meses": [12, 24],
+      "frecuencia": "trimestral_minimo"
+    }
+  ],
+  "complementos": [
+    {
+      "id": "exposicion",
+      "indicacion": "5_o_mas_alimentos_evitados_tras_fase1_o_chequeo_diario",
+      "medida": ["alimentos_reintroducidos", "frecuencia_chequeo"],
+      "salida": null,
+      "cuenta_en_max": false,
+      "dentro_del_nucleo": true,
+      "evidencia": "manual_CBT-E_sin_ensayo_pieza_aislada",
+      "nucleo_protegido": "solo_con_plan_nutricional_y_peso_estable_o_subiendo",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "verguenza_autocritica_bloquean_tareas_2_sesiones",
+      "medida": "tarea_bloqueada",
+      "salida": "tarea_hecha",
+      "cuenta_en_max": true,
+      "evidencia": "revision_2025_preliminar_IMC_mixto",
+      "nucleo_protegido": "bloques_breves",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-DBT",
+      "indicacion": "autolesion_impulsividad_o_purgas_con_desregulacion",
+      "medida": "conductas_registradas",
+      "salida": "bajan_dos_revisiones",
+      "cuenta_en_max": true,
+      "evidencia": "extrapolacion",
+      "nucleo_protegido": "individual_sin_desplazar_peso",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-FLEX",
+      "indicacion": "rigidez_o_sobrecontrol_impiden_exposicion",
+      "medida": "flexibilidad_en_exposicion",
+      "salida": null,
+      "cuenta_en_max": true,
+      "evidencia": "CRT_metaanalisis_sin_diferencias_RO-DBT_cohortes_sin_ensayo",
+      "nucleo_protegido": "CRT_4_10_sesiones_preparacion",
+      "requisito_RO": "formacion_y_grupo",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-EE",
+      "indicacion": "evitacion_experiencial_o_ambivalencia_bloquean_cambio",
+      "medida": "accion_elegida",
+      "salida": "avanza_cambio",
+      "cuenta_en_max": true,
+      "evidencia": "ensayo_ACT_pequeno_sin_diferencias",
+      "nucleo_protegido": "lenguaje_integrado",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "TEPT_bloquea_nucleo",
+      "medida": {"id": "PCL-5", "orienta": true},
+      "salida": ["sin_utilidad", "desestabiliza"],
+      "cuenta_en_max": true,
+      "requisito": ["sin_rojo_ni_ambar", "peso_estable_o_subiendo"],
+      "evidencia": "revision_8_estudios_ensayo_sin_beneficio_en_TCA",
+      "nucleo_protegido": "tiempo_propio",
+      "responsable": "clinico"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": ["exposicion_en_nucleo", "lenguaje_partes"],
+    "bloqueo": "1_rojo_o_2_ambar",
+    "sustituir_o_retrasar_peso": false
+  },
   "instrumentos": {
     "peso": {"id": "IMC", "frecuencia": "cada_sesion", "grafico_compartido": true, "ambito": "global"},
-    "registro": {"id": "registro_alimentario_y_conductas", "campos": ["comidas_hechas", "restriccion", "atracones", "vomitos", "laxantes", "ejercicio_compulsivo", "chequeo_corporal"], "ambito": "global"},
-    "sintomas": {"id": "EDE-Q_6.0", "frecuencia": "cada_4_semanas", "normas_es": "Pelaez-Fernandez_2013_jovenes_Madrid", "ambito": "papel_o_historia_propia_kit_pendiente_CREDO"},
-    "funcionamiento": {"id": "CIA_3.0", "frecuencia": "cada_4_semanas", "ambito": "papel_o_historia_propia_kit_pendiente_CREDO"},
+    "registro": {
+      "id": "registro_alimentario_y_conductas",
+      "campos": [
+        "comidas_hechas",
+        "restriccion",
+        "atracones",
+        "vomitos",
+        "laxantes",
+        "ejercicio_compulsivo",
+        "chequeo_corporal"
+      ],
+      "ambito": "global"
+    },
+    "sintomas": {
+      "id": "EDE-Q_6.0",
+      "frecuencia": "cada_4_semanas",
+      "normas_es": "Pelaez-Fernandez_2013_jovenes_Madrid",
+      "ambito": "papel_o_historia_propia_kit_pendiente_CREDO"
+    },
+    "funcionamiento": {
+      "id": "CIA_3.0",
+      "frecuencia": "cada_4_semanas",
+      "ambito": "papel_o_historia_propia_kit_pendiente_CREDO"
+    },
     "diagnostico": {"metodo": "entrevista_clinica", "EDE": "si_formacion"},
     "otros": ["PHQ-9", "GAD-7", "C-SSRS_papel"],
     "indice_cambio_fiable": "provisional_no_calculable"
   },
-  "criterios": {
-    "respuesta": {"peso_hacia_objetivo": true, "EDE-Q_baja_vs_base": true, "validado": false},
-    "remision": {"IMC_min": 18.5, "EDE-Q_global": "dentro_1_DE_media_comunitaria", "normas": "espanolas_sexo_adecuado"},
-    "recaida_Khalsa_2017": {"IMC_max": 18.5, "o_pct_peso_esperado_max": 85, "con": ["miedo_engordar_o_imagen", "restriccion_atracones_o_purgas"], "parcial_meses": 1, "completa_meses": 3},
-    "recuperacion": "Bardone-Cone_2010_cifras_pendientes",
-    "ninguna_puntuacion_autoriza_alta": true
-  },
-  "fases": [
-    {"n": 0, "nombre": "evaluacion", "sesiones_estimadas": [2, 3], "minimos_salida": ["medico_responsable_valoracion_hecha", "sin_rojo_ni_dos_ambar", "linea_base", "eleccion_informada"]},
-    {"n": 1, "nombre": "inicio_intensivo", "semanas": [1, 4], "frecuencia": "dos_por_semana", "contenido": ["formulacion", "pesaje_colaborativo", "registro_tiempo_real", "comidas_regulares", "psicoeducacion", "decision_cambiar"], "progresion": {"comidas_regulares_pct_dias_min": 80, "convencion_propia": true}},
-    {"n": 2, "nombre": "revision", "semana": 8, "progresion": "peso_tendencia_ascendente_o_revision_medico_dietista"},
-    {"n": 3, "nombre": "nucleo", "semanas": [9, 36], "frecuencia": "semanal", "contenido": ["recuperar_mantener_peso", "sobrevaloracion_figura_peso", "restriccion_y_alimentos_evitados", "acontecimientos_y_emociones", "version_ampliada_si_procede"]},
-    {"n": 4, "nombre": "final", "semanas": [37, 40], "contenido": ["plan_prevencion_recaidas", "acuerdo_pesaje_futuro"]},
-    {"n": "seguimiento", "meses": [12, 24], "frecuencia": "trimestral_minimo"}
-  ],
-  "regla_12_semanas": {"si": "sin_ganancia_de_peso", "accion": "reunion_equipo_y_valorar_nivel_asistencial_mayor"},
-  "max_complementos_activos": {"n": 2, "no_cuentan": ["exposicion_en_nucleo", "lenguaje_partes"], "bloqueo": "1_rojo_o_2_ambar", "sustituir_o_retrasar_peso": false},
-  "complementos": [
-    {"id": "exposicion", "dentro_del_nucleo": true, "indicacion": "5_o_mas_alimentos_evitados_tras_fase1_o_chequeo_diario", "evidencia": "manual_CBT-E_sin_ensayo_pieza_aislada", "nucleo_protegido": "solo_con_plan_nutricional_y_peso_estable_o_subiendo", "medida": ["alimentos_reintroducidos", "frecuencia_chequeo"], "responsable": "clinico", "cuenta_en_max": false},
-    {"id": "M-AC", "indicacion": "verguenza_autocritica_bloquean_tareas_2_sesiones", "evidencia": "revision_2025_preliminar_IMC_mixto", "nucleo_protegido": "bloques_breves", "medida": "tarea_bloqueada", "salida": "tarea_hecha", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-DBT", "indicacion": "autolesion_impulsividad_o_purgas_con_desregulacion", "evidencia": "extrapolacion", "nucleo_protegido": "individual_sin_desplazar_peso", "medida": "conductas_registradas", "salida": "bajan_dos_revisiones", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-FLEX", "indicacion": "rigidez_o_sobrecontrol_impiden_exposicion", "evidencia": "CRT_metaanalisis_sin_diferencias_RO-DBT_cohortes_sin_ensayo", "nucleo_protegido": "CRT_4_10_sesiones_preparacion", "medida": "flexibilidad_en_exposicion", "requisito_RO": "formacion_y_grupo", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-EE", "indicacion": "evitacion_experiencial_o_ambivalencia_bloquean_cambio", "evidencia": "ensayo_ACT_pequeno_sin_diferencias", "nucleo_protegido": "lenguaje_integrado", "medida": "accion_elegida", "salida": "avanza_cambio", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-EMDR", "indicacion": "TEPT_bloquea_nucleo", "requisito": ["sin_rojo_ni_ambar", "peso_estable_o_subiendo"], "evidencia": "revision_8_estudios_ensayo_sin_beneficio_en_TCA", "nucleo_protegido": "tiempo_propio", "medida": {"id": "PCL-5", "orienta": true}, "salida": ["sin_utilidad", "desestabiliza"], "responsable": "clinico", "cuenta_en_max": true}
-  ],
-  "lenguaje_formulacion": {"id": "partes_IFS", "horas_propias": 0, "veto_sobre_comer_o_peso": false, "negociar_comidas_con_partes": false},
-  "SE-AN": {"activa_si": {"anos_evolucion_min": 7, "tratamientos_fallidos_min": 2}, "objetivos": ["calidad_vida", "estabilidad_medica", "evitar_ingresos_urgentes", "evitar_mas_perdida"], "recuperacion_condicion_para_seguir": false, "puerta_medica": "igual"},
-  "adolescentes": {"primera_eleccion": "FBT", "accion": "derivar_USMIJ_o_terapeuta_FBT", "peso": "pct_IMC_mediano"},
-  "derivaciones": [
-    {"id": "urgencias_112", "si": "urgencias_mismo_dia"},
-    {"id": "CSM_UTCA_Reina_Sofia", "si": ["1_rojo_o_2_ambar", "sin_ganancia_12_semanas_tras_reunion"]},
-    {"id": "psiquiatria", "si": ["depresion_grave", "riesgo_suicida", "consumo", "autolesion", "capacidad", "medicacion"]},
-    {"id": "endocrinologia", "si": ["realimentacion_riesgo", "diabetes_tipo_1"]},
-    {"id": "psicodinamica_focal", "si": "fallo_o_rechazo_CBT-E_SSCM_MANTRA"},
-    {"id": "FBT", "si": "menor_o_adulto_joven_con_cuidador"}
-  ],
   "checkpoints": [
-    {"id": "C0", "evento": "fase0", "instrumentos": ["diagnostico_entrevista", "IMC", "valoracion_medica_registrada", "EDE-Q", "CIA", "PHQ-9", "GAD-7", "C-SSRS_papel"], "objetivos_linea_base": true},
+    {
+      "id": "C0",
+      "evento": "fase0",
+      "instrumentos": [
+        "diagnostico_entrevista",
+        "IMC",
+        "valoracion_medica_registrada",
+        "EDE-Q",
+        "CIA",
+        "PHQ-9",
+        "GAD-7",
+        "C-SSRS_papel"
+      ],
+      "objetivos_linea_base": true
+    },
     {"id": "cada_sesion", "instrumentos": ["IMC", "registro"]},
     {"id": "cada_4_semanas", "instrumentos": ["EDE-Q", "CIA"]},
     {"id": "C1", "semana": 8, "revisar": ["tendencia_peso", "comidas_regulares", "alianza"]},
     {"id": "C2", "semana": 12, "revisar": ["ganancia_peso"], "regla": "regla_12_semanas"},
-    {"id": "C3", "evento": "proponer_revisar_cerrar_complemento", "instrumentos": "medida_de_la_ficha"},
-    {"id": "C4", "evento": "final", "instrumentos": ["IMC", "EDE-Q", "CIA", "PHQ-9"], "estado_diagnostico": true},
-    {"id": "C5_C8", "frecuencia_meses": 3, "duracion_meses": [12, 24], "instrumentos": ["IMC", "EDE-Q", "CIA", "conductas"]}
+    {
+      "id": "C3",
+      "evento": "proponer_revisar_cerrar_complemento",
+      "instrumentos": "medida_de_la_ficha"
+    },
+    {
+      "id": "C4",
+      "evento": "final",
+      "instrumentos": ["IMC", "EDE-Q", "CIA", "PHQ-9"],
+      "estado_diagnostico": true
+    },
+    {
+      "id": "C5_C8",
+      "frecuencia_meses": 3,
+      "duracion_meses": [12, 24],
+      "instrumentos": ["IMC", "EDE-Q", "CIA", "conductas"]
+    }
   ],
+  "criterios": {
+    "respuesta": {"peso_hacia_objetivo": true, "EDE-Q_baja_vs_base": true, "validado": false},
+    "remision": {
+      "IMC_min": 18.5,
+      "EDE-Q_global": "dentro_1_DE_media_comunitaria",
+      "normas": "espanolas_sexo_adecuado"
+    },
+    "recaida_Khalsa_2017": {
+      "IMC_max": 18.5,
+      "o_pct_peso_esperado_max": 85,
+      "con": ["miedo_engordar_o_imagen", "restriccion_atracones_o_purgas"],
+      "parcial_meses": 1,
+      "completa_meses": 3
+    },
+    "recuperacion": "Bardone-Cone_2010_cifras_pendientes",
+    "ninguna_puntuacion_autoriza_alta": true
+  },
   "alertas": [
-    {"si": "sin_valoracion_medica_30_dias_o_7_con_ambar", "accion": "proponer_no_avanzar_fase_y_pedir_valoracion"},
-    {"si": "perdida_peso_entre_sesiones_o_sincope_o_purgas_nuevas", "accion": "avisar_medico_mismo_dia"},
+    {
+      "si": "sin_valoracion_medica_30_dias_o_7_con_ambar",
+      "accion": "proponer_no_avanzar_fase_y_pedir_valoracion"
+    },
+    {
+      "si": "perdida_peso_entre_sesiones_o_sincope_o_purgas_nuevas",
+      "accion": "avisar_medico_mismo_dia"
+    },
     {"si": "criterio_rojo_o_dos_ambar_registrado", "accion": "proponer_derivacion_urgente"},
     {"si": "semana_12_sin_ganancia", "accion": "proponer_reunion_equipo_y_nivel_asistencial"},
-    {"si": "ideacion_o_PHQ-9.item9 > 0", "accion": "primera_valoracion_seguridad", "circuito": "comun_TLP_v3.1", "estado": "desactivada_hasta_simulaciones"},
-    {"si": "seguimiento_peso_baja_sostenido_o_conductas_o_EDE-Q_sube", "accion": "proponer_revision_reentrada"}
+    {
+      "si": "ideacion_o_PHQ-9.item9 > 0",
+      "accion": "primera_valoracion_seguridad",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "seguimiento_peso_baja_sostenido_o_conductas_o_EDE-Q_sube",
+      "accion": "proponer_revision_reentrada"
+    }
   ],
-  "fuera_del_protocolo": ["somatico_polivagal_como_tratamiento", "IFS_como_tecnica", "TFP", "farmacos_para_AN", "consulta_privada_con_rojo_o_dos_ambar"]
+  "reentrada": null,
+  "revision_sin_cambio": null,
+  "derivaciones": [
+    {"id": "urgencias_112", "si": "urgencias_mismo_dia"},
+    {
+      "id": "CSM_UTCA_Reina_Sofia",
+      "si": ["1_rojo_o_2_ambar", "sin_ganancia_12_semanas_tras_reunion"]
+    },
+    {
+      "id": "psiquiatria",
+      "si": [
+        "depresion_grave",
+        "riesgo_suicida",
+        "consumo",
+        "autolesion",
+        "capacidad",
+        "medicacion"
+      ]
+    },
+    {"id": "endocrinologia", "si": ["realimentacion_riesgo", "diabetes_tipo_1"]},
+    {"id": "psicodinamica_focal", "si": "fallo_o_rechazo_CBT-E_SSCM_MANTRA"},
+    {"id": "FBT", "si": "menor_o_adulto_joven_con_cuidador"}
+  ],
+  "fuera_del_protocolo": [
+    "somatico_polivagal_como_tratamiento",
+    "IFS_como_tecnica",
+    "TFP",
+    "farmacos_para_AN",
+    "consulta_privada_con_rojo_o_dos_ambar"
+  ],
+  "grafico_paciente": null,
+  "lenguaje_formulacion": {
+    "id": "partes_IFS",
+    "horas_propias": 0,
+    "veto_sobre_comer_o_peso": false,
+    "negociar_comidas_con_partes": false
+  },
+  "nucleo_protegido": null,
+  "incluye": ["anorexia_atipica"],
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado",
+    "terapeutas": 1,
+    "menores": "derivar_FBT"
+  },
+  "precedencia": {"sobre": "catalogo_instrumentos"},
+  "nucleo": {
+    "modelo": "CBT-E",
+    "pesaje_colaborativo": true,
+    "alternativas_igual_rango": ["SSCM", "MANTRA"],
+    "segunda_linea_derivacion": "psicodinamica_focal",
+    "eleccion_informada": true,
+    "superioridad_demostrada": false
+  },
+  "dosis": {
+    "bajo_peso": {"sesiones": 40, "semanas": 40},
+    "sin_bajo_peso": {"sesiones": 20, "base": "extrapolacion"},
+    "inicio_dos_por_semana_semanas": [2, 4],
+    "tipo": "estimacion"
+  },
+  "peso": {
+    "objetivo": "acordado_equipo_y_paciente",
+    "IMC_objetivo_manual": [19, 20],
+    "ritmo_referencia_kg_semana": 0.5,
+    "ritmo_verificado_en_ensayos": false,
+    "pesaje_en_casa": false
+  },
+  "regla_12_semanas": {
+    "si": "sin_ganancia_de_peso",
+    "accion": "reunion_equipo_y_valorar_nivel_asistencial_mayor"
+  },
+  "SE-AN": {
+    "activa_si": {"anos_evolucion_min": 7, "tratamientos_fallidos_min": 2},
+    "objetivos": [
+      "calidad_vida",
+      "estabilidad_medica",
+      "evitar_ingresos_urgentes",
+      "evitar_mas_perdida"
+    ],
+    "recuperacion_condicion_para_seguir": false,
+    "puerta_medica": "igual"
+  },
+  "adolescentes": {
+    "primera_eleccion": "FBT",
+    "accion": "derivar_USMIJ_o_terapeuta_FBT",
+    "peso": "pct_IMC_mediano"
+  }
 }

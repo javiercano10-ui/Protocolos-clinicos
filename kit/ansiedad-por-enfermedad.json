@@ -1,895 +1,612 @@
 {
- "trastorno": "ansiedad_por_enfermedad",
- "version": "1.1",
- "nombre": "Ansiedad por enfermedad (hipocondría)",
- "codigo": [
-  "F45.2 (CIE-10)",
-  "6B23 (CIE-11, hipocondría)",
-  "F45.21 (DSM-5-TR, trastorno de ansiedad por enfermedad; código CIE-10-MC)"
- ],
- "codigos_verificar": true,
- "tipos_DSM": [
-  "busqueda_de_asistencia",
-  "evitacion_de_asistencia"
- ],
- "incluye": [
-  "trastorno_ansiedad_por_enfermedad_DSM5TR",
-  "hipocondria_CIE11",
-  "trastorno_sintomas_somaticos_con_ansiedad_por_la_salud_predominante"
- ],
- "evidencia_con_criterios_DSM_IV": true,
- "investigacion": "investigacion_avanzada_2_dic_2026",
- "poblacion": {
-  "edad": "adultos",
-  "ambito": "ambulatorio_privado_presencial_u_online",
-  "terapeutas": 1
- },
- "asignacion": {
-  "decide": "clinico",
-  "por": "encaje_clinico",
-  "requiere_diagnostico_completo": false,
-  "estado_diagnostico": [
-   "completo",
-   "subumbral",
-   "pendiente_de_aclarar"
+  "esquema": "kit-2",
+  "trastorno": "ansiedad-por-enfermedad",
+  "version": "1.1",
+  "nombre": "Ansiedad por enfermedad (hipocondría)",
+  "codigo": [
+    "F45.2 (CIE-10)",
+    "6B23 (CIE-11, hipocondría)",
+    "F45.21 (DSM-5-TR, trastorno de ansiedad por enfermedad; código CIE-10-MC)"
   ],
-  "registrar": [
-   "estado_diagnostico",
-   "motivo_encaje",
-   "tipo"
-  ],
-  "kit_propone_salida_por_criterios_no_cumplidos": false,
-  "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
-  "remision_diagnostica_solo_si_completo_al_inicio": true,
-  "sistema_diagnostico": {
-   "registrar": "DSM-5-TR_con_tipo_o_CIE-11",
-   "remision_mismo_sistema": true
-  },
-  "encaje": [
-   {
-    "si": "ansiedad_por_enfermedad_o_hipocondria",
-    "protocolo": "ansiedad_por_enfermedad"
-   },
-   {
-    "si": "sintomas_somaticos_con_ansiedad_por_la_salud_predominante",
-    "protocolo": "ansiedad_por_enfermedad",
-    "version": "PHQ-15_y_valorar_ACT"
-   },
-   {
-    "si": "subumbral_con_conductas_de_seguridad",
-    "protocolo": "ansiedad_por_enfermedad",
-    "version": "objetivos_y_dosis_individuales"
-   },
-   {
-    "si": "enfermedad_medica_real_con_ansiedad_desproporcionada",
-    "protocolo": "ansiedad_por_enfermedad",
-    "version": "conductas_desproporcionadas_coordinado_con_especialista"
-   },
-   {
-    "si": "ansiedad_por_la_salud_de_un_hijo_u_otra_persona",
-    "protocolo": "ansiedad_por_enfermedad",
-    "version": "por_poderes_sin_ensayos"
-   }
-  ],
-  "derivaciones_por_encaje": [
-   {
-    "si": "miedo_a_sensaciones_o_panico_fuera_de_la_enfermedad",
-    "protocolo": "panico"
-   },
-   {
-    "si": "preocupacion_por_muchos_temas",
-    "protocolo": "tag"
-   },
-   {
-    "si": "defecto_del_aspecto",
-    "protocolo": "dismorfico_corporal_pendiente"
-   },
-   {
-    "si": "contaminacion_con_rituales",
-    "protocolo": "toc"
-   },
-   {
-    "si": "conviccion_fija_que_no_cede",
-    "accion": "valoracion_psiquiatrica_diferencial_trastorno_delirante_somatico"
-   }
-  ]
- },
- "precedencia": {
-  "sobre": "catalogo_instrumentos",
-  "campos": [
-   "principal",
-   "modalidad",
-   "cadencia",
-   "criterios",
-   "alertas"
-  ],
-  "no_importar": [
-   "alerta_inmediata_item9_catalogo",
-   "criterios_genericos_cambio_fiable_catalogo"
-  ]
- },
- "decisiones": {
-  "modo": "propuesta_pendiente_aprobacion_clinica",
-  "registrar": [
-   "motivo",
-   "aprobado_por",
-   "fecha_revision"
-  ],
-  "excepcion_seguridad": true
- },
- "derecho_a_parar": {
-  "en_cualquier_momento": true,
-  "sesion_cierre_obligatoria": false,
-  "ofrecer": [
-   "sesion_final_opcional",
-   "informe_con_plan_seguridad_y_como_volver"
-  ],
-  "dentro_de_un_ejercicio": true,
-  "parar_no_retira_controles_medicos": true
- },
- "seguridad": {
-  "estratificacion_por_escalas": false,
-  "formulacion_riesgo_cada_valoracion": true,
-  "preguntar_directo": [
-   "ideacion",
-   "intencion",
-   "planes",
-   "intentos",
-   "autolesion",
-   "acceso_medios_incluida_medicacion",
-   "consumo",
-   "agitacion_inicio_antidepresivo",
-   "psicosis",
-   "hipomania",
-   "riesgo_a_otros",
-   "hijos_a_cargo"
-  ],
-  "item9_PHQ9": {
-   "si": "> 0",
-   "accion": "valoracion_misma_sesion",
-   "es_puntuacion_riesgo": false,
-   "cero_descarta": false
-  },
-  "plan_seguridad": {
-   "modelo": "Stanley_Brown",
-   "cuando": "primera_sesion_si_ideacion_o_autolesion",
-   "incluye_medicacion_en_casa": true
-  },
-  "tras_autolesion": {
-   "si_preocupacion_persistente": {
-    "seguimiento_max_horas": 48,
-    "desde": "evaluacion_psicosocial",
-    "fuente": "NICE_NG225"
-   },
-   "atencion_fisica_urgente": "la_necesaria_112_si_procede",
-   "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
-   "urgencia_no_espera_48h": true
-  },
-  "recursos": {
-   "emergencia": "112",
-   "apoyo": "024"
-  },
-  "no_excluir_ni_derivar_por_etiqueta": true,
-  "circuito_alertas": "comun_TLP_v3.1",
-  "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
-  "consentimiento": [
-   "diagnostico_y_estado",
-   "alternativas_ACT_menor_respaldo_ISRS_via_medica",
-   "ansiedad_puede_subir_en_ejercicios",
-   "regla_sintomas_nuevos",
-   "coordinacion_medico_con_permiso",
-   "duracion_estimada",
-   "resultado_no_garantizado",
-   "que_hace_el_kit",
-   "derecho_a_parar"
-  ],
-  "deterioro_no_espera_umbral": true,
-  "valoracion_medica_reciente_antes_del_nucleo": true,
-  "psicologo_no_decide_organicidad": true,
-  "banderas_rojas": {
-   "accion": "medico_de_referencia_nunca_exposicion",
-   "lista": [
-    "perdida_de_peso_no_buscada",
-    "sangrado",
-    "fiebre_persistente",
-    "sintoma_nuevo_progresivo_distinto_del_patron",
-    "cambio_de_edad_o_riesgo_que_pide_revision"
-   ],
-   "lista_no_exhaustiva": true,
-   "112_sin_esperar": [
-    "perdida_brusca_fuerza_o_sensibilidad_un_lado",
-    "dificultad_brusca_hablar_o_entender",
-    "perdida_brusca_vision",
-    "dolor_toracico_intenso",
-    "dificultad_respiratoria_grave",
-    "perdida_de_conciencia"
-   ]
-  },
-  "regla_sintomas_nuevos": {
-   "escrita_en_fase": 1,
-   "con_medico_si_es_posible": true,
-   "si": [
-    "sintoma_nuevo_persiste_mas_del_plazo_pactado",
-    "bandera_roja"
-   ],
-   "accion": "consulta_inicial_y_seguimiento_que_indique_el_medico_volver_si_cambio_relevante_persiste_o_empeora_segun_plan_o_urgencia",
-   "resto": "material_de_exposicion",
-   "plazo": "pactado_por_caso",
-   "se_evita": "pruebas_o_consultas_sin_indicacion_cuyo_unico_fin_es_certeza",
-   "pruebas": "segun_criterio_medico_historia_evolucion_riesgo_exploracion"
-  },
-  "controles_medicos_nunca_se_retiran": [
-   "revisiones_y_cribados_recomendados",
-   "autocontroles_prescritos",
-   "medicacion_pautada",
-   "consulta_por_bandera_roja_o_regla"
-  ],
-  "sintoma_en_estudio": "esperar_resultado_antes_de_exponer_sobre_ese_sintoma",
-  "conviccion_fija": "psiquiatria_diferencial_trastorno_delirante",
-  "farmacos": "ISRS_los_pauta_el_medico_benzodiacepinas_como_conducta_de_seguridad_hablar_con_prescriptor",
-  "registro_efectos_adversos": [
-   "aumento_marcado_ansiedad_o_depresion",
-   "sintoma_medico_retrasado_o_pasado_por_alto",
-   "conflicto_familiar_por_retirada_reafirmacion",
-   "empeoramiento",
-   "abandono_con_motivo"
-  ]
- },
- "nucleo": {
-  "por_defecto": "TCC_ansiedad_por_la_salud_con_exposicion_y_prevencion_de_respuesta",
-  "modelo": "Salkovskis_Warwick",
-  "componentes": [
-   "formulacion_teoria_A_frente_a_B",
-   "retirada_chequeo_reafirmacion_busquedas_consultas",
-   "experimentos_conductuales",
-   "exposicion_a_informacion_lugares_y_palabras",
-   "exposicion_a_incertidumbre_y_muerte_guion",
-   "trabajo_cognitivo_cuando_ayude"
-  ],
-  "dominado_por_Javier": true,
-  "formatos": [
-   {
-    "id": "presencial_o_videollamada",
-    "sesiones": [
-     8,
-     12
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "estado_diagnostico": ["completo", "subumbral", "pendiente_de_aclarar"],
+    "registrar": ["estado_diagnostico", "motivo_encaje", "tipo"],
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+    "remision_diagnostica_solo_si_completo_al_inicio": true,
+    "sistema_diagnostico": {
+      "registrar": "DSM-5-TR_con_tipo_o_CIE-11",
+      "remision_mismo_sistema": true
+    },
+    "encaje": [
+      {"si": "ansiedad_por_enfermedad_o_hipocondria", "protocolo": "ansiedad_por_enfermedad"},
+      {
+        "si": "sintomas_somaticos_con_ansiedad_por_la_salud_predominante",
+        "protocolo": "ansiedad_por_enfermedad",
+        "version": "PHQ-15_y_valorar_ACT"
+      },
+      {
+        "si": "subumbral_con_conductas_de_seguridad",
+        "protocolo": "ansiedad_por_enfermedad",
+        "version": "objetivos_y_dosis_individuales"
+      },
+      {
+        "si": "enfermedad_medica_real_con_ansiedad_desproporcionada",
+        "protocolo": "ansiedad_por_enfermedad",
+        "version": "conductas_desproporcionadas_coordinado_con_especialista"
+      },
+      {
+        "si": "ansiedad_por_la_salud_de_un_hijo_u_otra_persona",
+        "protocolo": "ansiedad_por_enfermedad",
+        "version": "por_poderes_sin_ensayos"
+      }
     ],
-    "ampliable_hasta": 16
-   },
-   {
-    "id": "breve",
-    "sesiones": [
-     4,
-     6
+    "derivaciones_por_encaje": [
+      {"si": "miedo_a_sensaciones_o_panico_fuera_de_la_enfermedad", "protocolo": "panico"},
+      {"si": "preocupacion_por_muchos_temas", "protocolo": "tag"},
+      {"si": "defecto_del_aspecto", "protocolo": "dismorfico_corporal_pendiente"},
+      {"si": "contaminacion_con_rituales", "protocolo": "toc"},
+      {
+        "si": "conviccion_fija_que_no_cede",
+        "accion": "valoracion_psiquiatrica_diferencial_trastorno_delirante_somatico"
+      }
+    ]
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
+  "seguridad": {
+    "evaluar": [
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios_incluida_medicacion",
+      "consumo",
+      "agitacion_inicio_antidepresivo",
+      "psicosis",
+      "hipomania",
+      "riesgo_a_otros",
+      "hijos_a_cargo"
     ],
-    "si": [
-     "leve"
-    ]
-   }
-  ],
-  "tcc_internet_validada_disponible": false,
-  "intensivo": "sin_ensayos_localizados",
-  "alternativas": [
-   {
-    "id": "ACT",
-    "lugar": "nucleo_alternativo",
-    "si": [
-     "rechazo_informado_o_abandono_exposicion",
-     "carga_somatica_alta",
-     "preocupacion_difusa_sin_conductas_claras",
-     "recaida_tras_TCC_completa"
+    "estratificacion_por_escalas": false,
+    "formulacion_riesgo_cada_valoracion": true,
+    "item9_PHQ9": {
+      "si": "> 0",
+      "accion": "valoracion_misma_sesion",
+      "es_puntuacion_riesgo": false,
+      "cero_descarta": false
+    },
+    "plan_seguridad": {
+      "modelo": "Stanley_Brown",
+      "cuando": "primera_sesion_si_ideacion_o_autolesion",
+      "incluye_medicacion_en_casa": true
+    },
+    "tras_autolesion": {
+      "si_preocupacion_persistente": {
+        "seguimiento_max_horas": 48,
+        "desde": "evaluacion_psicosocial",
+        "fuente": "NICE_NG225"
+      },
+      "atencion_fisica_urgente": "la_necesaria_112_si_procede",
+      "evaluacion_psicosocial": "sin_demora_concurrente_cuando_sea_posible",
+      "urgencia_no_espera_48h": true
+    },
+    "recursos": {"emergencia": "112", "apoyo": "024"},
+    "no_excluir_ni_derivar_por_etiqueta": true,
+    "circuito_alertas": "comun_TLP_v3.1",
+    "estado_alertas": "desactivadas_hasta_fijar_pendientes_y_superar_simulaciones",
+    "consentimiento": [
+      "diagnostico_y_estado",
+      "alternativas_ACT_menor_respaldo_ISRS_via_medica",
+      "ansiedad_puede_subir_en_ejercicios",
+      "regla_sintomas_nuevos",
+      "coordinacion_medico_con_permiso",
+      "duracion_estimada",
+      "resultado_no_garantizado",
+      "que_hace_el_kit",
+      "derecho_a_parar"
     ],
-    "sesiones": [
-     8,
-     10
+    "deterioro_no_espera_umbral": true,
+    "valoracion_medica_reciente_antes_del_nucleo": true,
+    "psicologo_no_decide_organicidad": true,
+    "banderas_rojas": {
+      "accion": "medico_de_referencia_nunca_exposicion",
+      "lista": [
+        "perdida_de_peso_no_buscada",
+        "sangrado",
+        "fiebre_persistente",
+        "sintoma_nuevo_progresivo_distinto_del_patron",
+        "cambio_de_edad_o_riesgo_que_pide_revision"
+      ],
+      "lista_no_exhaustiva": true,
+      "112_sin_esperar": [
+        "perdida_brusca_fuerza_o_sensibilidad_un_lado",
+        "dificultad_brusca_hablar_o_entender",
+        "perdida_brusca_vision",
+        "dolor_toracico_intenso",
+        "dificultad_respiratoria_grave",
+        "perdida_de_conciencia"
+      ]
+    },
+    "regla_sintomas_nuevos": {
+      "escrita_en_fase": 1,
+      "con_medico_si_es_posible": true,
+      "si": ["sintoma_nuevo_persiste_mas_del_plazo_pactado", "bandera_roja"],
+      "accion": "consulta_inicial_y_seguimiento_que_indique_el_medico_volver_si_cambio_relevante_persiste_o_empeora_segun_plan_o_urgencia",
+      "resto": "material_de_exposicion",
+      "plazo": "pactado_por_caso",
+      "se_evita": "pruebas_o_consultas_sin_indicacion_cuyo_unico_fin_es_certeza",
+      "pruebas": "segun_criterio_medico_historia_evolucion_riesgo_exploracion"
+    },
+    "controles_medicos_nunca_se_retiran": [
+      "revisiones_y_cribados_recomendados",
+      "autocontroles_prescritos",
+      "medicacion_pautada",
+      "consulta_por_bandera_roja_o_regla"
     ],
-    "respaldo": "ECA_grupo_9x3h_frente_lista_espera_y_internet_frente_foro_activo_un_grupo_formato_individual_adaptado_menor_que_TCC",
-    "equivalente_a_nucleo": false
-   },
-   {
-    "id": "MBCT",
-    "lugar": "derivacion",
-    "si": [
-     "preferencia_grupo",
-     "recaida"
+    "sintoma_en_estudio": "esperar_resultado_antes_de_exponer_sobre_ese_sintoma",
+    "conviccion_fija": "psiquiatria_diferencial_trastorno_delirante",
+    "farmacos": "ISRS_los_pauta_el_medico_benzodiacepinas_como_conducta_de_seguridad_hablar_con_prescriptor",
+    "registro_efectos_adversos": [
+      "aumento_marcado_ansiedad_o_depresion",
+      "sintoma_medico_retrasado_o_pasado_por_alto",
+      "conflicto_familiar_por_retirada_reafirmacion",
+      "empeoramiento",
+      "abandono_con_motivo"
+    ]
+  },
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida", "accion": "puerta_seguridad"},
+    {
+      "prioridad": 1,
+      "sintoma": "bandera_roja_o_sintoma_sin_valorar",
+      "accion": "medico_de_referencia_antes_de_exponer"
+    },
+    {"prioridad": 2, "sintoma": "conviccion_fija", "accion": "psiquiatria"},
+    {"prioridad": 3, "sintoma": "consultas_pruebas_urgencias_repetidas", "accion": "M-AP"},
+    {
+      "prioridad": 4,
+      "sintoma": "evitacion_de_medicos_revisiones_informacion",
+      "accion": "nucleo_meta_invertida"
+    },
+    {"prioridad": 5, "sintoma": "reafirmacion_familiar_diaria", "accion": "M-FAM"},
+    {"prioridad": 6, "sintoma": "miedo_a_sensaciones_o_panico", "accion": "M-INT"},
+    {
+      "prioridad": 7,
+      "sintoma": "recuerdo_medico_traumatico_activo",
+      "accion": "M-EMDR_tras_4_6_sesiones_sin_cambio"
+    },
+    {
+      "prioridad": 8,
+      "sintoma": "carga_somatica_PHQ15_>=10_al_menos_moderada_con_interferencia",
+      "accion": "revisar_valoracion_medica_formulacion_preferencias_valorar_ACT_por_encaje"
+    },
+    {"prioridad": 9, "sintoma": "depresion_PHQ9_>=10_no_baja", "accion": "M-DEP_valorar_ISRS"},
+    {"prioridad": 10, "sintoma": "verguenza_autocritica_intensa", "accion": "M-AC"}
+  ],
+  "fases": [
+    {
+      "n": 1,
+      "nombre": "evaluacion_coordinacion_medica",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "insercion": ["M-AP"],
+      "criterio": "valoracion_medica_regla_escrita_linea_base_1_semana"
+    },
+    {
+      "n": 2,
+      "nombre": "formulacion_psicoeducacion",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "insercion": ["M-FAM"],
+      "criterio": "explica_su_ciclo_y_acepta_probar_teoria_B"
+    },
+    {
+      "n": 3,
+      "nombre": "prevencion_respuesta_experimentos_exposicion",
+      "sesiones_estimadas": [4, 8],
+      "minimos_salida": null,
+      "insercion": ["M-INT", "M-FAM", "M-EMDR", "M-AC", "M-DEP"],
+      "criterio": "conductas_registradas_a_la_mitad_o_menos_sin_sustitucion_conviccion_menor"
+    },
+    {
+      "n": 4,
+      "nombre": "prevencion_recaidas",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": null,
+      "criterio": "plan_hecho_objetivos_funcionales"
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-AP",
+      "indicacion": "consultas_pruebas_urgencias_repetidas_o_TSS",
+      "medida": {"id": ["consultas_y_urgencias_A-SAL-SEM"]},
+      "salida": ["consultas_dentro_de_lo_pactado"],
+      "cuenta_en_max": true,
+      "procedimiento": "carta_medico_referencia_visitas_programadas_pruebas_y_reevaluaciones_segun_criterio_medico_evitar_las_que_solo_buscan_certeza",
+      "revision": "C1",
+      "evidencia": "consenso_guia_S3_alemana_2018_vencida_y_practica_CHAMP"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "reafirmacion_diaria_de_convivientes",
+      "medida": {"id": ["peticiones_familia_A-SAL-SEM"]},
+      "salida": ["reafirmacion_familiar_pactada"],
+      "cuenta_en_max": true,
+      "procedimiento": "sesion_conjunta_respuestas_validantes_sin_tranquilizar",
+      "revision": "2_3_semanas",
+      "evidencia": "manual_clinico_extrapolacion_TOC"
+    },
+    {
+      "id": "M-INT",
+      "indicacion": "miedo_a_sensaciones_o_panico_comorbido",
+      "medida": {"id": ["A-PAN-EXP"]},
+      "salida": ["miedo_a_sensaciones_bajo"],
+      "cuenta_en_max": true,
+      "procedimiento": "exposicion_interoceptiva_modulo_panico_sin_neutralizar",
+      "precaucion": "valoracion_medica_si_patologia_cardiaca_o_respiratoria",
+      "revision": "3_sesiones",
+      "evidencia": "extrapolacion_panico_y_Weck_2015"
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "recuerdo_medico_traumatico_activo_sin_cambio_tras_4_6_sesiones_nucleo",
+      "medida": {"id": ["malestar_recuerdo_0_10", "A-SAL-SEM"]},
+      "salida": ["malestar_bajo", "sin_cambio"],
+      "cuenta_en_max": true,
+      "procedimiento": "protocolo_estandar_sobre_el_recuerdo_luego_exposicion",
+      "nunca_sobre": ["sensacion_actual", "posibilidad_de_enfermar"],
+      "revision": "2_3_sesiones",
+      "evidencia": "sin_ensayos_casos_aislados_extrapolacion_TEPT"
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "verguenza_o_autocritica_intensa",
+      "medida": {"id": ["A-MOD-AC"]},
+      "salida": ["autocritica_menor"],
+      "cuenta_en_max": true,
+      "procedimiento": "responder_como_a_un_amigo_no_para_calmar_sintomas",
+      "revision": "3_sesiones",
+      "evidencia": "extrapolacion"
+    },
+    {
+      "id": "M-DEP",
+      "indicacion": "PHQ9_>=10_no_baja",
+      "medida": {"id": ["PHQ-9"]},
+      "salida": ["PHQ9_<10", "cambio"],
+      "cuenta_en_max": true,
+      "procedimiento": "activacion_conductual_o_protocolo_depresion_valorar_ISRS",
+      "revision": "4_sesiones",
+      "evidencia": "extrapolacion"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": [],
+    "nota": "activos_no_simultaneos_alternar"
+  },
+  "instrumentos": {
+    "principal": {
+      "id": "shai-18",
+      "ambito": "papel_solo_con_permiso_fuera_de_Trazo",
+      "frecuencia": ["C0", "C1", "C2", "refuerzos"],
+      "version_espanola": "Arnaez_Garcia-Soriano_Lopez-Santiago_Belloch_2019",
+      "puntuacion_espanola": "1_4_por_item_rango_18_72_alfa_0.86_comunitaria_corte_40.5_cribado_frente_a_no_clinica_no_remision_traduccion_Caballo_2006",
+      "no_comparar_formas_de_puntuar": true,
+      "rci_espanol": "no_disponible",
+      "licencia": "suplemento_original_permite_uso_sin_modificar_no_cubre_traduccion_ni_software"
+    },
+    "conducta_y_proceso": {
+      "id": "A-SAL-SEM",
+      "ambito": "privado_Trazo",
+      "principal_mientras_no_haya_SHAI": true,
+      "registra": [
+        "chequeos",
+        "peticiones_reafirmacion",
+        "minutos_busqueda",
+        "consultas_y_urgencias",
+        "evitaciones",
+        "preocupacion_0_10",
+        "conviccion_0_100",
+        "senal_para_el_medico"
+      ]
+    },
+    "carga_somatica": {
+      "id": "phq-15",
+      "ambito": "global",
+      "frecuencia": ["C0", "C2", "C1_si_carga_alta"],
+      "cortes": "Kroenke_5_9_baja_10_14_moderada_>=15_alta_registrar_version_espanola",
+      "licencia": "permisos_amplios_PHQ_fuente_secundaria_CORC_sin_motivo_para_bloquear"
+    },
+    "depresion": {
+      "id": "phq-9",
+      "ambito": "global",
+      "frecuencia": ["C0", "C1", "C2", "si_comorbilidad"]
+    },
+    "secundarios_opcionales": {
+      "id": ["whiteley-7", "css-12", "ssd-12", "hapys"],
+      "uso": "papel_solo_con_permiso",
+      "licencias": "sin_verificar"
+    },
+    "funcionalidad": {"id": ["objetivos_funcionales", "wsas_con_permiso"]},
+    "diagnostico": {
+      "id": "lista_propia_criterios_ansiedad_por_enfermedad",
+      "texto": "propio_con_referencia_al_criterio_DSM-5-TR_sin_reproducirlo"
+    },
+    "proceso": {
+      "id": ["A-SAL-SEM", "A-SAL-CIRC", "A-PAN-EXP", "A-MOD-EXP", "A-TAG-EXPI", "A-SAL-PREV"]
+    },
+    "reglas": {
+      "reglas_propias_de_cada_instrumento": true,
+      "faltante_no_es_cero": true,
+      "no_empalmar": true,
+      "registrar": ["version", "idioma", "forma_de_puntuar", "denominador"]
+    }
+  },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "instrumentos": [
+        "estado_diagnostico",
+        "shai-18_papel_con_permiso",
+        "A-SAL-SEM_1_semana",
+        "phq-15",
+        "phq-9",
+        "objetivos",
+        "valoracion_medica"
+      ]
+    },
+    {"id": "semanal", "instrumentos": ["A-SAL-SEM"]},
+    {
+      "id": "C1",
+      "cuando": "sesion_5_6",
+      "instrumentos": ["shai-18_con_permiso", "A-SAL-SEM", "phq-9", "dosis_real"]
+    },
+    {"id": "C2", "instrumentos": ["shai-18", "A-SAL-SEM", "phq-15", "phq-9", "objetivos", "entrevista"]},
+    {"id": "C3", "cuando": "modulo"},
+    {
+      "id": "C4_C7",
+      "meses": [1, 3, 6, 12],
+      "instrumentos": ["A-SAL-SEM", "shai-18_en_refuerzos", "senales_de_aviso"]
+    }
+  ],
+  "criterios": {
+    "tipo": "convenciones_locales",
+    "respuesta": "1_3_conductas_diana_con_unidad_y_linea_base_por_separado_a_la_mitad_o_menos_sin_sustitucion_preocupacion_y_conviccion_menores",
+    "resultado_mixto": true,
+    "escala": "sin_RCI_espanol_descriptiva",
+    "remision_diagnostica": {
+      "metodo": "entrevista",
+      "mismo_sistema": true,
+      "solo_si_completo_al_inicio": true
+    },
+    "excluir_del_exceso": ["consultas_pruebas_y_autocontroles_indicados_aunque_no_programados"],
+    "tipo_evitador": "cumplimiento_de_cuidados_necesarios_y_objetivo_funcional_no_reducir_asistencia",
+    "shai": {
+      "informar": "cambio_absoluto_y_tendencia",
+      "porcentaje_descriptivo_forma_espanola": "100*(C0-actual)/(C0-18)_solo_si_C0>18_sin_imputar",
+      "obligatorio": false,
+      "no_es": ["cambio_fiable", "remision", "umbral_validado"]
+    }
+  },
+  "alertas": [
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": "valoracion_misma_sesion",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "A-SAL-SEM.senal_medico",
+      "accion": "revisar_al_empezar_sesion_y_confirmar_consulta_medica",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "reentrada": {
+    "si": ["vuelven_busquedas_pruebas_chequeo_o_evitacion_2_semanas", "detonante_fuerte"],
+    "accion": "sesion_refuerzo",
+    "naturaleza": "convencion_de_apoyo_no_obligacion",
+    "diagnostico_real_no_es_fracaso": true
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad_causa_medica",
+      "dosis",
+      "fidelidad_conductas_encubiertas",
+      "diseno",
+      "depresion_no_tratada",
+      "ACT_nucleo_alternativo",
+      "ISRS_con_medico",
+      "modulos_menor_evidencia"
+    ]
+  },
+  "derivaciones": [
+    {
+      "id": "medico_de_familia_referencia",
+      "si": ["inicio", "consultas_repetidas", "bandera_roja", "regla_sintomas_nuevos"]
+    },
+    {"id": "especialista", "si": ["enfermedad_medica_real"]},
+    {
+      "id": "psiquiatria",
+      "si": [
+        "depresion_moderada_grave",
+        "conviccion_fija",
+        "sin_respuesta",
+        "peticion_farmaco",
+        "riesgo_suicida"
+      ]
+    },
+    {"id": "prescriptor", "si": ["benzodiacepinas"]},
+    {"id": "pediatra", "si": ["por_poderes_hijo"]},
+    {"id": "grupo_MBCT_o_ACT", "si": ["preferencia_grupo"], "estado": "recurso_por_identificar"}
+  ],
+  "fuera_del_protocolo": [
+    "somatico_polivagal",
+    "TFP",
+    "DBT_salvo_TLP_comorbido",
+    "IFS_como_tratamiento",
+    "relajacion_como_respuesta_a_sintoma",
+    "reafirmacion_como_tratamiento",
+    "formato_intensivo_sin_ensayos",
+    "farmacos_pautados_por_psicologo"
+  ],
+  "grafico_paciente": ["conductas_diana_por_separado"],
+  "lenguaje_formulacion": {
+    "id": "partes_IFS",
+    "horas_propias": 0,
+    "veto_sobre_nucleo_o_plan_seguridad": false,
+    "permiso_a_partes": false,
+    "busqueda_dirigida_recuerdos": false
+  },
+  "nucleo_protegido": null,
+  "codigos_verificar": true,
+  "tipos_DSM": ["busqueda_de_asistencia", "evitacion_de_asistencia"],
+  "incluye": [
+    "trastorno_ansiedad_por_enfermedad_DSM5TR",
+    "hipocondria_CIE11",
+    "trastorno_sintomas_somaticos_con_ansiedad_por_la_salud_predominante"
+  ],
+  "evidencia_con_criterios_DSM_IV": true,
+  "investigacion": "investigacion_avanzada_2_dic_2026",
+  "poblacion": {
+    "edad": "adultos",
+    "ambito": "ambulatorio_privado_presencial_u_online",
+    "terapeutas": 1
+  },
+  "precedencia": {
+    "sobre": "catalogo_instrumentos",
+    "campos": ["principal", "modalidad", "cadencia", "criterios", "alertas"],
+    "no_importar": [
+      "alerta_inmediata_item9_catalogo",
+      "criterios_genericos_cambio_fiable_catalogo"
+    ]
+  },
+  "derecho_a_parar": {
+    "en_cualquier_momento": true,
+    "sesion_cierre_obligatoria": false,
+    "ofrecer": ["sesion_final_opcional", "informe_con_plan_seguridad_y_como_volver"],
+    "dentro_de_un_ejercicio": true,
+    "parar_no_retira_controles_medicos": true
+  },
+  "nucleo": {
+    "por_defecto": "TCC_ansiedad_por_la_salud_con_exposicion_y_prevencion_de_respuesta",
+    "modelo": "Salkovskis_Warwick",
+    "componentes": [
+      "formulacion_teoria_A_frente_a_B",
+      "retirada_chequeo_reafirmacion_busquedas_consultas",
+      "experimentos_conductuales",
+      "exposicion_a_informacion_lugares_y_palabras",
+      "exposicion_a_incertidumbre_y_muerte_guion",
+      "trabajo_cognitivo_cuando_ayude"
     ],
-    "respaldo": "un_ECA_frente_servicios_habituales"
-   }
-  ],
-  "via_paralela": {
-   "id": "ISRS",
-   "decide": "psiquiatria_o_medico_de_familia",
-   "si": [
-    "depresion_moderada_grave",
-    "conviccion_fija",
-    "preferencia",
-    "sin_respuesta_a_nucleo_bien_hecho"
-   ],
-   "respaldo": "ECA_fluoxetina_paroxetina_respuestas_modestas"
-  }
- },
- "rutas_por_tipo": {
-  "busqueda_de_asistencia": [
-   "reducir_consultas_pruebas_urgencias",
-   "M-AP_desde_inicio"
-  ],
-  "evitacion_de_asistencia": [
-   "meta_invertida_acudir_a_revisiones_y_cribados",
-   "exposicion_a_informacion_y_lugares_medicos"
-  ],
-  "carga_somatica_alta": [
-   "PHQ-15",
-   "coordinacion_visitas_fijas",
-   "valorar_ACT",
-   "actividad_gradual"
-  ],
-  "enfermedad_medica_real": [
-   "conductas_desproporcionadas",
-   "no_discutir_riesgo_real",
-   "coordinar_especialista"
-  ],
-  "por_poderes": [
-   "prevencion_de_respuesta_sobre_la_otra_persona",
-   "mantener_controles_pediatricos"
-  ],
-  "cibercondria": [
-   "ventana_fija_o_ninguna_busqueda",
-   "CSS-12_con_permiso"
-  ]
- },
- "dosis": {
-  "tipo": "horizonte",
-  "sesiones": [
-   8,
-   12
-  ],
-  "ampliable_hasta": 16,
-  "duracion_min": [
-   50,
-   60
-  ],
-  "refuerzos": "2_3_espaciados_1_3_6_meses",
-  "por_objetivos": true
- },
- "instrumentos": {
-  "principal": {
-   "id": "shai-18",
-   "ambito": "papel_solo_con_permiso_fuera_de_Trazo",
-   "frecuencia": [
-    "C0",
-    "C1",
-    "C2",
-    "refuerzos"
-   ],
-   "version_espanola": "Arnaez_Garcia-Soriano_Lopez-Santiago_Belloch_2019",
-   "puntuacion_espanola": "1_4_por_item_rango_18_72_alfa_0.86_comunitaria_corte_40.5_cribado_frente_a_no_clinica_no_remision_traduccion_Caballo_2006",
-   "no_comparar_formas_de_puntuar": true,
-   "rci_espanol": "no_disponible",
-   "licencia": "suplemento_original_permite_uso_sin_modificar_no_cubre_traduccion_ni_software"
+    "dominado_por_Javier": true,
+    "formatos": [
+      {"id": "presencial_o_videollamada", "sesiones": [8, 12], "ampliable_hasta": 16},
+      {"id": "breve", "sesiones": [4, 6], "si": ["leve"]}
+    ],
+    "tcc_internet_validada_disponible": false,
+    "intensivo": "sin_ensayos_localizados",
+    "alternativas": [
+      {
+        "id": "ACT",
+        "lugar": "nucleo_alternativo",
+        "si": [
+          "rechazo_informado_o_abandono_exposicion",
+          "carga_somatica_alta",
+          "preocupacion_difusa_sin_conductas_claras",
+          "recaida_tras_TCC_completa"
+        ],
+        "sesiones": [8, 10],
+        "respaldo": "ECA_grupo_9x3h_frente_lista_espera_y_internet_frente_foro_activo_un_grupo_formato_individual_adaptado_menor_que_TCC",
+        "equivalente_a_nucleo": false
+      },
+      {
+        "id": "MBCT",
+        "lugar": "derivacion",
+        "si": ["preferencia_grupo", "recaida"],
+        "respaldo": "un_ECA_frente_servicios_habituales"
+      }
+    ],
+    "via_paralela": {
+      "id": "ISRS",
+      "decide": "psiquiatria_o_medico_de_familia",
+      "si": [
+        "depresion_moderada_grave",
+        "conviccion_fija",
+        "preferencia",
+        "sin_respuesta_a_nucleo_bien_hecho"
+      ],
+      "respaldo": "ECA_fluoxetina_paroxetina_respuestas_modestas"
+    }
   },
-  "conducta_y_proceso": {
-   "id": "A-SAL-SEM",
-   "ambito": "privado_Trazo",
-   "principal_mientras_no_haya_SHAI": true,
-   "registra": [
-    "chequeos",
-    "peticiones_reafirmacion",
-    "minutos_busqueda",
-    "consultas_y_urgencias",
-    "evitaciones",
-    "preocupacion_0_10",
-    "conviccion_0_100",
-    "senal_para_el_medico"
-   ]
+  "rutas_por_tipo": {
+    "busqueda_de_asistencia": ["reducir_consultas_pruebas_urgencias", "M-AP_desde_inicio"],
+    "evitacion_de_asistencia": [
+      "meta_invertida_acudir_a_revisiones_y_cribados",
+      "exposicion_a_informacion_y_lugares_medicos"
+    ],
+    "carga_somatica_alta": [
+      "PHQ-15",
+      "coordinacion_visitas_fijas",
+      "valorar_ACT",
+      "actividad_gradual"
+    ],
+    "enfermedad_medica_real": [
+      "conductas_desproporcionadas",
+      "no_discutir_riesgo_real",
+      "coordinar_especialista"
+    ],
+    "por_poderes": [
+      "prevencion_de_respuesta_sobre_la_otra_persona",
+      "mantener_controles_pediatricos"
+    ],
+    "cibercondria": ["ventana_fija_o_ninguna_busqueda", "CSS-12_con_permiso"]
   },
-  "carga_somatica": {
-   "id": "phq-15",
-   "ambito": "global",
-   "frecuencia": [
-    "C0",
-    "C2",
-    "C1_si_carga_alta"
-   ],
-   "cortes": "Kroenke_5_9_baja_10_14_moderada_>=15_alta_registrar_version_espanola",
-   "licencia": "permisos_amplios_PHQ_fuente_secundaria_CORC_sin_motivo_para_bloquear"
+  "dosis": {
+    "tipo": "horizonte",
+    "sesiones": [8, 12],
+    "ampliable_hasta": 16,
+    "duracion_min": [50, 60],
+    "refuerzos": "2_3_espaciados_1_3_6_meses",
+    "por_objetivos": true
   },
-  "depresion": {
-   "id": "phq-9",
-   "ambito": "global",
-   "frecuencia": [
-    "C0",
-    "C1",
-    "C2",
-    "si_comorbilidad"
-   ]
+  "regla_inicio_modulos": {
+    "excepciones_desde_inicio": ["M-AP", "valoracion_medica_banderas_rojas"],
+    "resto": "tras_revisar_dosis_fidelidad_diseno"
   },
-  "secundarios_opcionales": {
-   "id": [
-    "whiteley-7",
-    "css-12",
-    "ssd-12",
-    "hapys"
-   ],
-   "uso": "papel_solo_con_permiso",
-   "licencias": "sin_verificar"
+  "prevencion_respuesta": {
+    "se_retira": [
+      "autoexploraciones_repetidas",
+      "pulso_o_tension_sin_indicacion",
+      "espejo",
+      "apps_de_sintomas",
+      "busquedas_internet",
+      "preguntar_familia_o_sanitarios_conocidos",
+      "pedir_pruebas_o_segundas_opiniones",
+      "urgencias_por_sintomas_conocidos",
+      "chequeo_mental"
+    ],
+    "como": "retrasar_reducir_eliminar_por_escrito",
+    "sin_sustitucion": true,
+    "sesion_no_da_reafirmacion": true,
+    "atencion_corporal": "observar_sin_evaluar_parar_si_se_usa_para_comprobar"
   },
-  "funcionalidad": {
-   "id": [
-    "objetivos_funcionales",
-    "wsas_con_permiso"
-   ]
+  "progreso": {
+    "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
+    "aprendizaje_mide": ["prediccion_y_resultado_experimentos", "conviccion_0_100"],
+    "conducta_mide": ["A-SAL-SEM_frente_a_linea_base", "consultas_urgencias"],
+    "sintomas_mide": ["shai-18_con_permiso", "preocupacion_0_10", "phq-15_si_carga"],
+    "funcionalidad_mide": ["objetivos_funcionales", "wsas_con_permiso"]
   },
-  "diagnostico": {
-   "id": "lista_propia_criterios_ansiedad_por_enfermedad",
-   "texto": "propio_con_referencia_al_criterio_DSM-5-TR_sin_reproducirlo"
-  },
-  "proceso": {
-   "id": [
-    "A-SAL-SEM",
-    "A-SAL-CIRC",
-    "A-PAN-EXP",
-    "A-MOD-EXP",
-    "A-TAG-EXPI",
-    "A-SAL-PREV"
-   ]
-  },
-  "reglas": {
-   "reglas_propias_de_cada_instrumento": true,
-   "faltante_no_es_cero": true,
-   "no_empalmar": true,
-   "registrar": [
-    "version",
-    "idioma",
-    "forma_de_puntuar",
-    "denominador"
-   ]
-  }
- },
- "sintomas_probables": [
-  {
-   "prioridad": 0,
-   "sintoma": "riesgo_suicida",
-   "accion": "puerta_seguridad"
-  },
-  {
-   "prioridad": 1,
-   "sintoma": "bandera_roja_o_sintoma_sin_valorar",
-   "accion": "medico_de_referencia_antes_de_exponer"
-  },
-  {
-   "prioridad": 2,
-   "sintoma": "conviccion_fija",
-   "accion": "psiquiatria"
-  },
-  {
-   "prioridad": 3,
-   "sintoma": "consultas_pruebas_urgencias_repetidas",
-   "accion": "M-AP"
-  },
-  {
-   "prioridad": 4,
-   "sintoma": "evitacion_de_medicos_revisiones_informacion",
-   "accion": "nucleo_meta_invertida"
-  },
-  {
-   "prioridad": 5,
-   "sintoma": "reafirmacion_familiar_diaria",
-   "accion": "M-FAM"
-  },
-  {
-   "prioridad": 6,
-   "sintoma": "miedo_a_sensaciones_o_panico",
-   "accion": "M-INT"
-  },
-  {
-   "prioridad": 7,
-   "sintoma": "recuerdo_medico_traumatico_activo",
-   "accion": "M-EMDR_tras_4_6_sesiones_sin_cambio"
-  },
-  {
-   "prioridad": 8,
-   "sintoma": "carga_somatica_PHQ15_>=10_al_menos_moderada_con_interferencia",
-   "accion": "revisar_valoracion_medica_formulacion_preferencias_valorar_ACT_por_encaje"
-  },
-  {
-   "prioridad": 9,
-   "sintoma": "depresion_PHQ9_>=10_no_baja",
-   "accion": "M-DEP_valorar_ISRS"
-  },
-  {
-   "prioridad": 10,
-   "sintoma": "verguenza_autocritica_intensa",
-   "accion": "M-AC"
-  }
- ],
- "fases": [
-  {
-   "n": 1,
-   "nombre": "evaluacion_coordinacion_medica",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "insercion": [
-    "M-AP"
-   ],
-   "criterio": "valoracion_medica_regla_escrita_linea_base_1_semana"
-  },
-  {
-   "n": 2,
-   "nombre": "formulacion_psicoeducacion",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "insercion": [
-    "M-FAM"
-   ],
-   "criterio": "explica_su_ciclo_y_acepta_probar_teoria_B"
-  },
-  {
-   "n": 3,
-   "nombre": "prevencion_respuesta_experimentos_exposicion",
-   "sesiones_estimadas": [
-    4,
-    8
-   ],
-   "insercion": [
-    "M-INT",
-    "M-FAM",
-    "M-EMDR",
-    "M-AC",
-    "M-DEP"
-   ],
-   "criterio": "conductas_registradas_a_la_mitad_o_menos_sin_sustitucion_conviccion_menor"
-  },
-  {
-   "n": 4,
-   "nombre": "prevencion_recaidas",
-   "sesiones_estimadas": [
-    1,
-    2
-   ],
-   "criterio": "plan_hecho_objetivos_funcionales"
-  }
- ],
- "regla_inicio_modulos": {
-  "excepciones_desde_inicio": [
-   "M-AP",
-   "valoracion_medica_banderas_rojas"
-  ],
-  "resto": "tras_revisar_dosis_fidelidad_diseno"
- },
- "max_modulos_activos": {
-  "n": 2,
-  "nota": "activos_no_simultaneos_alternar"
- },
- "complementos": [
-  {
-   "id": "M-AP",
-   "indicacion": "consultas_pruebas_urgencias_repetidas_o_TSS",
-   "procedimiento": "carta_medico_referencia_visitas_programadas_pruebas_y_reevaluaciones_segun_criterio_medico_evitar_las_que_solo_buscan_certeza",
-   "medida": {
-    "id": [
-     "consultas_y_urgencias_A-SAL-SEM"
-    ]
-   },
-   "revision": "C1",
-   "salida": [
-    "consultas_dentro_de_lo_pactado"
-   ],
-   "evidencia": "consenso_guia_S3_alemana_2018_vencida_y_practica_CHAMP"
-  },
-  {
-   "id": "M-FAM",
-   "indicacion": "reafirmacion_diaria_de_convivientes",
-   "procedimiento": "sesion_conjunta_respuestas_validantes_sin_tranquilizar",
-   "medida": {
-    "id": [
-     "peticiones_familia_A-SAL-SEM"
-    ]
-   },
-   "revision": "2_3_semanas",
-   "salida": [
-    "reafirmacion_familiar_pactada"
-   ],
-   "evidencia": "manual_clinico_extrapolacion_TOC"
-  },
-  {
-   "id": "M-INT",
-   "indicacion": "miedo_a_sensaciones_o_panico_comorbido",
-   "procedimiento": "exposicion_interoceptiva_modulo_panico_sin_neutralizar",
-   "precaucion": "valoracion_medica_si_patologia_cardiaca_o_respiratoria",
-   "medida": {
-    "id": [
-     "A-PAN-EXP"
-    ]
-   },
-   "revision": "3_sesiones",
-   "salida": [
-    "miedo_a_sensaciones_bajo"
-   ],
-   "evidencia": "extrapolacion_panico_y_Weck_2015"
-  },
-  {
-   "id": "M-EMDR",
-   "indicacion": "recuerdo_medico_traumatico_activo_sin_cambio_tras_4_6_sesiones_nucleo",
-   "procedimiento": "protocolo_estandar_sobre_el_recuerdo_luego_exposicion",
-   "nunca_sobre": [
-    "sensacion_actual",
-    "posibilidad_de_enfermar"
-   ],
-   "medida": {
-    "id": [
-     "malestar_recuerdo_0_10",
-     "A-SAL-SEM"
-    ]
-   },
-   "revision": "2_3_sesiones",
-   "salida": [
-    "malestar_bajo",
-    "sin_cambio"
-   ],
-   "evidencia": "sin_ensayos_casos_aislados_extrapolacion_TEPT"
-  },
-  {
-   "id": "M-AC",
-   "indicacion": "verguenza_o_autocritica_intensa",
-   "procedimiento": "responder_como_a_un_amigo_no_para_calmar_sintomas",
-   "medida": {
-    "id": [
-     "A-MOD-AC"
-    ]
-   },
-   "revision": "3_sesiones",
-   "salida": [
-    "autocritica_menor"
-   ],
-   "evidencia": "extrapolacion"
-  },
-  {
-   "id": "M-DEP",
-   "indicacion": "PHQ9_>=10_no_baja",
-   "procedimiento": "activacion_conductual_o_protocolo_depresion_valorar_ISRS",
-   "medida": {
-    "id": [
-     "PHQ-9"
-    ]
-   },
-   "revision": "4_sesiones",
-   "salida": [
-    "PHQ9_<10",
-    "cambio"
-   ],
-   "evidencia": "extrapolacion"
-  }
- ],
- "prevencion_respuesta": {
-  "se_retira": [
-   "autoexploraciones_repetidas",
-   "pulso_o_tension_sin_indicacion",
-   "espejo",
-   "apps_de_sintomas",
-   "busquedas_internet",
-   "preguntar_familia_o_sanitarios_conocidos",
-   "pedir_pruebas_o_segundas_opiniones",
-   "urgencias_por_sintomas_conocidos",
-   "chequeo_mental"
-  ],
-  "como": "retrasar_reducir_eliminar_por_escrito",
-  "sin_sustitucion": true,
-  "sesion_no_da_reafirmacion": true,
-  "atencion_corporal": "observar_sin_evaluar_parar_si_se_usa_para_comprobar"
- },
- "lenguaje_formulacion": {
-  "id": "partes_IFS",
-  "horas_propias": 0,
-  "veto_sobre_nucleo_o_plan_seguridad": false,
-  "permiso_a_partes": false,
-  "busqueda_dirigida_recuerdos": false
- },
- "progreso": {
-  "dimensiones": [
-   "aprendizaje",
-   "conducta",
-   "sintomas",
-   "funcionalidad"
-  ],
-  "aprendizaje_mide": [
-   "prediccion_y_resultado_experimentos",
-   "conviccion_0_100"
-  ],
-  "conducta_mide": [
-   "A-SAL-SEM_frente_a_linea_base",
-   "consultas_urgencias"
-  ],
-  "sintomas_mide": [
-   "shai-18_con_permiso",
-   "preocupacion_0_10",
-   "phq-15_si_carga"
-  ],
-  "funcionalidad_mide": [
-   "objetivos_funcionales",
-   "wsas_con_permiso"
-  ]
- },
- "criterios": {
-  "tipo": "convenciones_locales",
-  "respuesta": "1_3_conductas_diana_con_unidad_y_linea_base_por_separado_a_la_mitad_o_menos_sin_sustitucion_preocupacion_y_conviccion_menores",
-  "resultado_mixto": true,
-  "escala": "sin_RCI_espanol_descriptiva",
-  "remision_diagnostica": {
-   "metodo": "entrevista",
-   "mismo_sistema": true,
-   "solo_si_completo_al_inicio": true
-  },
-  "excluir_del_exceso": [
-   "consultas_pruebas_y_autocontroles_indicados_aunque_no_programados"
-  ],
-  "tipo_evitador": "cumplimiento_de_cuidados_necesarios_y_objetivo_funcional_no_reducir_asistencia",
-  "shai": {
-   "informar": "cambio_absoluto_y_tendencia",
-   "porcentaje_descriptivo_forma_espanola": "100*(C0-actual)/(C0-18)_solo_si_C0>18_sin_imputar",
-   "obligatorio": false,
-   "no_es": [
-    "cambio_fiable",
-    "remision",
-    "umbral_validado"
-   ]
-  }
- },
- "revision_sin_cambio": {
-  "orden": [
-   "seguridad_causa_medica",
-   "dosis",
-   "fidelidad_conductas_encubiertas",
-   "diseno",
-   "depresion_no_tratada",
-   "ACT_nucleo_alternativo",
-   "ISRS_con_medico",
-   "modulos_menor_evidencia"
-  ]
- },
- "reentrada": {
-  "si": [
-   "vuelven_busquedas_pruebas_chequeo_o_evitacion_2_semanas",
-   "detonante_fuerte"
-  ],
-  "accion": "sesion_refuerzo",
-  "naturaleza": "convencion_de_apoyo_no_obligacion",
-  "diagnostico_real_no_es_fracaso": true
- },
- "checkpoints": [
-  {
-   "id": "C0",
-   "instrumentos": [
-    "estado_diagnostico",
-    "shai-18_papel_con_permiso",
-    "A-SAL-SEM_1_semana",
-    "phq-15",
-    "phq-9",
-    "objetivos",
-    "valoracion_medica"
-   ]
-  },
-  {
-   "id": "semanal",
-   "instrumentos": [
-    "A-SAL-SEM"
-   ]
-  },
-  {
-   "id": "C1",
-   "cuando": "sesion_5_6",
-   "instrumentos": [
-    "shai-18_con_permiso",
-    "A-SAL-SEM",
-    "phq-9",
-    "dosis_real"
-   ]
-  },
-  {
-   "id": "C2",
-   "instrumentos": [
-    "shai-18",
-    "A-SAL-SEM",
-    "phq-15",
-    "phq-9",
-    "objetivos",
-    "entrevista"
-   ]
-  },
-  {
-   "id": "C3",
-   "cuando": "modulo"
-  },
-  {
-   "id": "C4_C7",
-   "meses": [
-    1,
-    3,
-    6,
-    12
-   ],
-   "instrumentos": [
-    "A-SAL-SEM",
-    "shai-18_en_refuerzos",
-    "senales_de_aviso"
-   ]
-  }
- ],
- "grafico_paciente": [
-  "conductas_diana_por_separado"
- ],
- "publicacion_paciente": "tras_revision_clinico",
- "alertas": [
-  {
-   "si": "PHQ-9.item9 > 0",
-   "accion": "valoracion_misma_sesion",
-   "circuito": "comun_TLP_v3.1",
-   "estado": "desactivada_hasta_simulaciones"
-  },
-  {
-   "si": "A-SAL-SEM.senal_medico",
-   "accion": "revisar_al_empezar_sesion_y_confirmar_consulta_medica",
-   "estado": "desactivada_hasta_simulaciones"
-  }
- ],
- "portal_no_vigilado_visible": true,
- "derivaciones": [
-  {
-   "id": "medico_de_familia_referencia",
-   "si": [
-    "inicio",
-    "consultas_repetidas",
-    "bandera_roja",
-    "regla_sintomas_nuevos"
-   ]
-  },
-  {
-   "id": "especialista",
-   "si": [
-    "enfermedad_medica_real"
-   ]
-  },
-  {
-   "id": "psiquiatria",
-   "si": [
-    "depresion_moderada_grave",
-    "conviccion_fija",
-    "sin_respuesta",
-    "peticion_farmaco",
-    "riesgo_suicida"
-   ]
-  },
-  {
-   "id": "prescriptor",
-   "si": [
-    "benzodiacepinas"
-   ]
-  },
-  {
-   "id": "pediatra",
-   "si": [
-    "por_poderes_hijo"
-   ]
-  },
-  {
-   "id": "grupo_MBCT_o_ACT",
-   "si": [
-    "preferencia_grupo"
-   ],
-   "estado": "recurso_por_identificar"
-  }
- ],
- "fuera_del_protocolo": [
-  "somatico_polivagal",
-  "TFP",
-  "DBT_salvo_TLP_comorbido",
-  "IFS_como_tratamiento",
-  "relajacion_como_respuesta_a_sintoma",
-  "reafirmacion_como_tratamiento",
-  "formato_intensivo_sin_ensayos",
-  "farmacos_pautados_por_psicologo"
- ]
+  "publicacion_paciente": "tras_revision_clinico",
+  "portal_no_vigilado_visible": true
 }
