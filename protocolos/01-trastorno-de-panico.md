@@ -658,7 +658,11 @@ Con esta estructura, el Kit puede proponer los cuestionarios al seleccionar el t
     "alta": "remision_y_objetivos_funcionales_mantenidos_4_semanas"
   },
   "alertas": [
-    {"si": "PHQ-9.item9 > 0", "accion": ["alerta_inmediata_clinico", "mostrar_recursos_crisis"]},
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": ["alerta_inmediata_clinico", "mostrar_recursos_crisis"],
+      "estado": "desactivada_hasta_simulaciones"
+    },
     {"si": "empeoramiento_fiable", "accion": ["alerta_clinico"]},
     {"si": "2_checkpoints_sin_progreso", "accion": ["revisar_jerarquia_formulacion"]}
   ],
