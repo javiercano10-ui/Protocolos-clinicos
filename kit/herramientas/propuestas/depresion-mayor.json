@@ -1,0 +1,27 @@
+{
+  "revision_sin_cambio": {
+    "siempre_primero": ["seguridad"],
+    "orden": [
+      "dosis_y_frecuencia",
+      "fidelidad",
+      "diseno_nucleo",
+      "diagnostico_y_comorbilidad",
+      "farmaco",
+      "modulo_indicado_max_2",
+      "recursos_menos_evidencia_M-EMDR_partes"
+    ]
+  },
+  "fases": {
+    "1": {
+      "minimos_salida": [
+        "rutina_actividades_restablecida_mayoria_dias",
+        "analisis_evitacion_fuera_sesion"
+      ]
+    },
+    "2": {"minimos_salida": ["habilidad_fuera_sesion_2_situaciones_reales"]},
+    "3": {"minimos_salida": ["plan_prevencion_recaidas_escrito_y_acordado"]},
+    "4": {"minimos_salida": []},
+    "3b": {"minimos_salida": ["sin_senales_de_aviso_activas"]}
+  }
+}
+

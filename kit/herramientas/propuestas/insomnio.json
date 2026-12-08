@@ -1,0 +1,30 @@
+{
+  "nucleo_protegido": {
+    "registrar": ["diario_sueno", "ventana_cumplida"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "ACT-I": {"salida": null},
+    "M-HIP": {"salida": null},
+    "M-PREOC": {"salida": null},
+    "M-REL": {"salida": null},
+    "M-TEPT": {"salida": null},
+    "M-CIRC": {"salida": null},
+    "M-BIP": {"salida": null},
+    "M-DEP": {"salida": null},
+    "M-PES": {"salida": null}
+  },
+  "fases": {
+    "1": {"minimos_salida": ["diario_basal_7_14_noches", "cribado_superado"]},
+    "2": {"minimos_salida": ["ventana_cumplida_5_de_7_noches", "hora_levantarse_estable_30_min"]},
+    "3": {"minimos_salida": ["eficiencia_85_90_sostenida_con_ventana_ampliandose"]},
+    "4": {
+      "minimos_salida": [
+        "ISI_menor_8_o_respuesta_con_sueno_suficiente",
+        "recuperacion_funcional_acordada",
+        "plan_escrito"
+      ]
+    }
+  }
+}
+

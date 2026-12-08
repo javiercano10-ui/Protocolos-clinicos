@@ -1,0 +1,32 @@
+{
+  "nucleo_protegido": {"registrar": ["pasos_hechos"], "sesiones_seguidas_sin_nucleo_para_revisar": 3},
+  "complementos": {
+    "M-LAB": {
+      "medida": ["situacion_laboral", "pasos_hechos"],
+      "salida": "plan_vuelta_acordado_o_situacion_resuelta"
+    },
+    "M-ACT": {
+      "medida": "acciones_con_sentido_semana",
+      "salida": "actua_segun_valores_con_estresor_presente"
+    },
+    "M-RUM": {"medida": "tiempo_rumiacion", "salida": "menos_tiempo_y_mas_accion"},
+    "M-SUENO": {"medida": "diario_sueno", "salida": "sueno_suficiente"},
+    "M-AUTOC": {"medida": "autocritica_0_10", "salida": "puede_actuar_pese_a_ella"},
+    "M-EXP": {"medida": "evitaciones", "salida": "evitaciones_principales_resueltas"},
+    "M-DBT": {"medida": "conductas", "salida": "sin_conductas_de_riesgo"},
+    "M-EMDR": {
+      "medida": ["perturbacion_0_10", "intrusiones"],
+      "salida": "recuerdo_menos_perturbador_o_sin_cambio"
+    },
+    "M-MED": {"medida": "contacto_hecho", "salida": "plan_compartido"}
+  },
+  "fases": {
+    "1": {"minimos_salida": ["nombra_el_problema", "acepta_trabajar_en_soluciones"]},
+    "2": {"minimos_salida": ["al_menos_un_plan_accion_concreto"]},
+    "3": {"minimos_salida": ["planes_en_marcha", "roles_recuperados_o_encaminados"]},
+    "C1": {"minimos_salida": ["decision_registrada_seguir_ajustar_revision_o_cambio_protocolo"]},
+    "cierre": {"minimos_salida": ["plan_escrito"]},
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

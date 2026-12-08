@@ -1,0 +1,23 @@
+{
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad",
+      "diagnostico_depresion_o_causa_medica",
+      "dosis_recuperacion_y_adherencia_registro",
+      "diseno_nucleo_retorno_no_solo_sintomas",
+      "factores_laborales_que_no_cambian",
+      "modulo_indicado_max_2",
+      "recursos_menos_evidencia"
+    ]
+  },
+  "fases": {
+    "2": {"minimos_salida": ["rutina_con_pausas_sostenida", "recuperacion_diaria_en_registro"]},
+    "3": {"minimos_salida": ["habilidad_fuera_sesion_2_situaciones_reales"]},
+    "4": {
+      "minimos_salida": ["plan_escrito_y_primer_escalon_o_decision_cambio_laboral_con_pasos"]
+    },
+    "5": {"minimos_salida": ["plan_acordado"]},
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

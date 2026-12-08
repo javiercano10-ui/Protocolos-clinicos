@@ -1,0 +1,19 @@
+{
+  "complementos": {"M-LAB": {"medida": "situacion_laboral", "salida": "plan_en_marcha"}},
+  "fases": {
+    "1": {"minimos_salida": ["formulacion_compartida_autoimagen_atencion_conductas_seguridad"]},
+    "2": {"minimos_salida": ["compara_prediccion_con_lo_observado"]},
+    "3": {
+      "minimos_salida": ["practica_diaria_atencion_externa", "la_aplica_en_situaciones_reales"]
+    },
+    "4": {
+      "minimos_salida": [
+        "varios_experimentos_prediccion_contrastada",
+        "baja_creencia_temor_principal"
+      ]
+    },
+    "5": {"minimos_salida": ["menos_repaso", "menor_credibilidad_significado_recuerdo"]},
+    "6": {"minimos_salida": ["plan_acordado"]}
+  }
+}
+

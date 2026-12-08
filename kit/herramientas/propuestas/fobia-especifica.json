@@ -1,0 +1,13 @@
+{
+  "nucleo_protegido": {
+    "registrar": ["minutos_exposicion", "pasos_jerarquia"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "fases": {
+    "1": {"minimos_salida": ["plan_exposicion_y_logistica_listos"]},
+    "3": {"minimos_salida": ["BAT_final", "objetivos_funcionales"]},
+    "2a": {"minimos_salida": ["paso_alto_jerarquia_expectativa_contrastada"]},
+    "2b": {"minimos_salida": ["pasos_jerarquia_sin_neutralizaciones_acordadas"]}
+  }
+}
+

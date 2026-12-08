@@ -1,0 +1,25 @@
+{
+  "complementos": {
+    "M-AC": {"salida": "interferencia_baja"},
+    "M-EE": {"salida": "acciones_hechas"},
+    "M-ACT": {"salida": "asiste_y_hace_tareas"},
+    "M-LAB": {"salida": "plan_en_marcha"},
+    "M-TEPT": {"medida": "segun_protocolo_TLP", "salida": "segun_protocolo_TLP"}
+  },
+  "fases": {
+    "1": {
+      "minimos_salida": [
+        "formulacion_compartida",
+        "linea_base",
+        "nucleo_elegido",
+        "plan_seguridad_si_procede"
+      ]
+    },
+    "2": {"minimos_salida": ["plan_dianas_acordado", "recursos_probados_en_sesion"]},
+    "3": {"minimos_salida": ["dianas_SUD_0_1_y_VOC_6_7_o_objetivos_manual_CPT_PE"]},
+    "4": {"minimos_salida": ["afronta_situaciones_evitadas_acordadas"]},
+    "5": {"minimos_salida": ["plan_acordado"]},
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

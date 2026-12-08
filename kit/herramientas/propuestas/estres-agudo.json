@@ -1,0 +1,32 @@
+{
+  "nucleo_protegido": {
+    "registrar": ["relato_o_procedimiento_de_la_ruta", "tareas_entre_sesiones"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-ANC": {"medida": "sigue_relato_sin_desconectarse", "salida": "trabaja_relato_con_ajustes"},
+    "M-SUENO": {
+      "medida": "sueno_0_10_A-EST-SEM",
+      "salida": "sueno_suficiente_si_sigue_tras_mes_protocolo_insomnio"
+    },
+    "M-PROB": {"medida": "pasos_hechos", "salida": "gestiones_principales_encaminadas"},
+    "M-AC": {"medida": "actividades_semana", "salida": "rutinas_recuperadas"},
+    "M-LAB": {"medida": ["situacion_laboral", "pasos"], "salida": "plan_vuelta_acordado"},
+    "M-AUTOC": {"medida": "culpa_0_10", "salida": "puede_seguir_con_nucleo"},
+    "M-DBT": {"medida": "conductas", "salida": "sin_conductas_de_riesgo"},
+    "M-EMDR": {"medida": ["perturbacion_0_10", "A-EST-SEM"], "salida": "recuerdo_menos_perturbador"},
+    "M-MED": {"medida": "contacto_hecho", "salida": "plan_compartido"}
+  },
+  "fases": {
+    "0": {"minimos_salida": ["decision_registrada_cierre_o_reevaluacion"]},
+    "1": {"minimos_salida": ["protegido", "entiende_logica_tratamiento", "acepta_una_opcion"]},
+    "2": {"minimos_salida": ["criterio_segun_ruta_elegida"]},
+    "3": {"minimos_salida": ["evitaciones_principales_resueltas_o_encaminadas"]},
+    "C1": {
+      "minimos_salida": ["entrevista_TEPT_y_PCL-5_hechas", "decision_cierre_o_protocolo_TEPT"]
+    },
+    "cierre": {"minimos_salida": ["plan_escrito"]},
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

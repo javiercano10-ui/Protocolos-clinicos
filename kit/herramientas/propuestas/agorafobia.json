@@ -1,0 +1,10 @@
+{
+  "complementos": {"M-LAB": {"medida": "situacion_laboral", "salida": "plan_en_marcha"}},
+  "fases": {
+    "1": {"minimos_salida": ["formulacion_y_jerarquia_compartidas"]},
+    "2": {"minimos_salida": ["ensayos_hechos_expectativa_contrastada"]},
+    "3": {"minimos_salida": ["completa_escalones_solo_sin_conductas_seguridad"]},
+    "4": {"minimos_salida": ["criterios_alta"]}
+  }
+}
+

@@ -1,0 +1,42 @@
+{
+  "nucleo_protegido": {
+    "registrar": ["sesiones_revisitar", "practica_entre_sesiones"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-EMDR": {"salida": "imagenes_menos_intrusivas_o_sin_cambio"},
+    "M-AC": {"salida": "actividad_recuperada_o_PHQ-9_a_la_baja"},
+    "M-ACT": {"medida": "disposicion_a_revisitar", "salida": "puede_iniciar_exposicion"},
+    "M-AUTOC": {"salida": "culpa_mas_proporcionada"},
+    "M-RUM": {"medida": "tiempo_rumiacion", "salida": "menos_tiempo_y_mas_exposicion"},
+    "M-SUENO": {"medida": "diario_sueno", "salida": "sueno_suficiente_para_sostener_nucleo"},
+    "M-DBT": {"medida": "puede_sostener_tramo_relato", "salida": "vuelve_al_nucleo"},
+    "M-MED": {"medida": "contacto_hecho", "salida": "plan_compartido"}
+  },
+  "fases": {
+    "1": {
+      "minimos_salida": [
+        "explica_modelo_con_sus_palabras",
+        "lleva_registro",
+        "al_menos_un_objetivo_de_vida"
+      ]
+    },
+    "2": {
+      "minimos_salida": [
+        "cuenta_la_muerte_sin_desbordarse_ni_desconectarse",
+        "bajan_evitaciones_principales"
+      ]
+    },
+    "3": {
+      "minimos_salida": [
+        "recuerda_sin_que_domine_escena_muerte",
+        "culpa_mas_proporcionada",
+        "actividad_con_sentido"
+      ]
+    },
+    "4": {"minimos_salida": ["plan_escrito"]},
+    "C1": {"minimos_salida": ["decision_registrada_seguir_ajustar_o_revision_estructurada"]},
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

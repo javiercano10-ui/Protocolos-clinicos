@@ -1,0 +1,20 @@
+{
+  "fases": {
+    "1": {"minimos_salida": ["formulacion_compartida", "linea_base"]},
+    "2": {"minimos_salida": ["clasifica_preocupaciones_en_registro"]},
+    "3": {"minimos_salida": ["3_o_mas_experimentos_prediccion_contrastada"]},
+    "4": {"minimos_salida": ["experimento_preocuparse_menos_sin_consecuencias_temidas"]},
+    "5": {
+      "minimos_salida": [
+        "aplica_resolucion_problemas_autonomo",
+        "exposicion_preocupacion_con_aprendizaje_registrado"
+      ]
+    },
+    "6": {"minimos_salida": ["plan_acordado"]},
+    "revision": {
+      "minimos_salida": ["decision_registrada_mantener_ajustar_ACT_o_farmaco_con_motivo"]
+    },
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+
