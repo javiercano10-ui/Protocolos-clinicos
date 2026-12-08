@@ -391,67 +391,340 @@ Con esta estructura, el Kit puede proponer los cuestionarios al seleccionar el t
 
 ```json
 {
+  "esquema": "kit-2",
   "trastorno": "panico",
+  "version": "2",
   "nombre": "Trastorno de pánico",
-  "codigo": "F41.0",
-  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
-  "duracion_orientativa": { "sesiones": [8, 14], "nota": "estimación; se avanza por objetivos" },
-  "instrumento_principal": {
-    "id": "PDSS",
-    "ambito": "privado",
-    "respuesta": { "reduccion_pct": 40, "uso": "respuesta, no criterio de paso" },
-    "remision": { "max": 5, "y": "sin_evitacion_agorafobica_relevante" }
+  "codigo": ["F41.0"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"],
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+    "remision_diagnostica_solo_si_completo_al_inicio": true
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
+  "seguridad": {
+    "evaluar": ["riesgo_suicida_PHQ-9.item9", "estado_medico_antes_exposicion_interoceptiva"],
+    "revision_medica_antes_interoceptiva": [
+      "enfermedad_cardiovascular",
+      "asma_o_EPOC",
+      "epilepsia",
+      "embarazo",
+      "trastornos_vestibulares",
+      "lesiones_recientes"
+    ]
   },
   "sintomas_probables": [
-    { "prioridad": 1, "sintoma": "sensibilidad_ansiedad", "instrumento": "ASI-3", "ambito": "pendiente", "regla": { "op": ">=", "valor": 23 }, "modulo": "M-SA", "longitudinal": true },
-    { "prioridad": 2, "sintoma": "conductas_seguridad", "instrumento": "inventario_propio", "ambito": "global", "regla": "siempre" },
-    { "prioridad": 3, "sintoma": "agorafobia", "instrumento": "APA_agorafobia", "ambito": "privado", "regla": "evitacion_situacional", "accion": "exposicion_situacional" },
-    { "prioridad": 4, "sintoma": "evitacion_experiencial", "instrumento": "escala_disposicion", "complementario": "AAQ-II", "regla": "disposicion_baja_persistente", "modulo": "M-EE" },
-    { "prioridad": 5, "sintoma": "disociacion", "instrumento": "criterio_clinico_funcional", "complementario": "DES-II", "modulo": "M-VT" },
-    { "prioridad": 6, "sintoma": "memorias_ataques", "instrumento": ["PCL-5", "entrevista"], "regla": "indicacion_emdr", "modulo": "M-EMDR" },
-    { "prioridad": 7, "sintoma": "preocupacion", "instrumento": "GAD-7", "ambito": "global", "regla": { "op": ">=", "valor": 10 }, "modulo": "M-PR" },
-    { "prioridad": 8, "sintoma": "depresion", "instrumento": "PHQ-9", "ambito": "global", "regla": { "op": ">=", "valor": 10 }, "alerta": { "item": 9, "op": ">", "valor": 0, "accion": "evaluar_riesgo" } },
-    { "prioridad": 9, "sintoma": "autocritica", "instrumento": "criterio_clinico", "complementario": "FSCRS", "modulo": "M-AC" },
-    { "prioridad": 10, "sintoma": "desregulacion", "instrumento": "criterio_clinico", "complementario": "DERS-16", "regla": "no_participa_con_seguridad", "modulo": "M-DE" },
-    { "prioridad": 11, "sintoma": "benzodiacepinas", "instrumento": "entrevista_benzodiacepinas", "regla": "uso_como_conducta_seguridad", "accion": "coordinar_psiquiatria" },
-    { "prioridad": 12, "sintoma": "alcohol", "instrumento": "AUDIT", "ambito": "pendiente", "regla": { "op": ">=", "valor": 8 }, "accion": "coordinar" },
-    { "prioridad": 13, "sintoma": "otras_sustancias", "instrumento": "entrevista", "regla": "consumo_relevante", "accion": "abordar_antes_o_junto_exposicion" }
+    {
+      "prioridad": 1,
+      "sintoma": "sensibilidad_ansiedad",
+      "instrumento": "ASI-3",
+      "ambito": "pendiente",
+      "regla": {"op": ">=", "valor": 23},
+      "modulo": "M-SA",
+      "longitudinal": true
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "conductas_seguridad",
+      "instrumento": "inventario_propio",
+      "ambito": "global",
+      "regla": "siempre"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "agorafobia",
+      "instrumento": "APA_agorafobia",
+      "ambito": "privado",
+      "regla": "evitacion_situacional",
+      "accion": "exposicion_situacional"
+    },
+    {
+      "prioridad": 4,
+      "sintoma": "evitacion_experiencial",
+      "instrumento": "escala_disposicion",
+      "complementario": "AAQ-II",
+      "regla": "disposicion_baja_persistente",
+      "modulo": "M-EE"
+    },
+    {
+      "prioridad": 5,
+      "sintoma": "disociacion",
+      "instrumento": "criterio_clinico_funcional",
+      "complementario": "DES-II",
+      "modulo": "M-VT"
+    },
+    {
+      "prioridad": 6,
+      "sintoma": "memorias_ataques",
+      "instrumento": ["PCL-5", "entrevista"],
+      "regla": "indicacion_emdr",
+      "modulo": "M-EMDR"
+    },
+    {
+      "prioridad": 7,
+      "sintoma": "preocupacion",
+      "instrumento": "GAD-7",
+      "ambito": "global",
+      "regla": {"op": ">=", "valor": 10},
+      "modulo": "M-PR"
+    },
+    {
+      "prioridad": 8,
+      "sintoma": "depresion",
+      "instrumento": "PHQ-9",
+      "ambito": "global",
+      "regla": {"op": ">=", "valor": 10},
+      "alerta": {"item": 9, "op": ">", "valor": 0, "accion": "evaluar_riesgo"}
+    },
+    {
+      "prioridad": 9,
+      "sintoma": "autocritica",
+      "instrumento": "criterio_clinico",
+      "complementario": "FSCRS",
+      "modulo": "M-AC"
+    },
+    {
+      "prioridad": 10,
+      "sintoma": "desregulacion",
+      "instrumento": "criterio_clinico",
+      "complementario": "DERS-16",
+      "regla": "no_participa_con_seguridad",
+      "modulo": "M-DE"
+    },
+    {
+      "prioridad": 11,
+      "sintoma": "benzodiacepinas",
+      "instrumento": "entrevista_benzodiacepinas",
+      "regla": "uso_como_conducta_seguridad",
+      "accion": "coordinar_psiquiatria"
+    },
+    {
+      "prioridad": 12,
+      "sintoma": "alcohol",
+      "instrumento": "AUDIT",
+      "ambito": "pendiente",
+      "regla": {"op": ">=", "valor": 8},
+      "accion": "coordinar"
+    },
+    {
+      "prioridad": 13,
+      "sintoma": "otras_sustancias",
+      "instrumento": "entrevista",
+      "regla": "consumo_relevante",
+      "accion": "abordar_antes_o_junto_exposicion"
+    }
   ],
   "fases": [
-    { "n": 1, "nombre": "evaluacion", "sesiones_estimadas": [1, 2] },
-    { "n": 2, "nombre": "psicoeducacion", "sesiones_estimadas": [1, 1] },
-    { "n": 3, "nombre": "exposicion_tcc_act", "sesiones_estimadas": [3, 10], "insercion": ["M-SA", "M-EE", "M-PR", "M-VT", "M-DE", "M-AC", "M-IFS", "M-EMDR"] },
-    { "n": 4, "nombre": "consolidacion", "sesiones_estimadas": [1, 3] }
+    {
+      "n": 1,
+      "nombre": "evaluacion",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": [
+        "formulacion_compartida",
+        "linea_base",
+        "objetivos_funcionales_acordados"
+      ]
+    },
+    {
+      "n": 2,
+      "nombre": "psicoeducacion",
+      "sesiones_estimadas": [1, 1],
+      "minimos_salida": ["describe_su_circulo_del_panico", "acepta_probar_exposicion"]
+    },
+    {
+      "n": 3,
+      "nombre": "exposicion_tcc_act",
+      "sesiones_estimadas": [3, 10],
+      "minimos_salida": ["avance_claro_en_2_dimensiones_una_conducta"],
+      "insercion": ["M-SA", "M-EE", "M-PR", "M-VT", "M-DE", "M-AC", "M-IFS", "M-EMDR"]
+    },
+    {
+      "n": 4,
+      "nombre": "consolidacion",
+      "sesiones_estimadas": [1, 3],
+      "minimos_salida": ["criterio_alta"]
+    }
   ],
-  "jerarquia_formulacion": ["diseno_exposicion", "prediccion_mal_identificada", "conducta_seguridad_encubierta", "M-RA", "M-VT", "M-IFS", "M-EMDR"],
+  "complementos": [
+    {
+      "id": "M-VT",
+      "indicacion": "desconexion_en_activacion_impide_orientarse_al_presente",
+      "medida": "tiempo_vuelta_a_ventana",
+      "salida": "vuelve_a_ventana_menos_2_min_con_recursos_propios",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-DE",
+      "indicacion": "no_puede_participar_con_seguridad_en_exposicion",
+      "medida": "participacion_segura_en_exposicion",
+      "salida": "participa_con_seguridad",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-SA",
+      "indicacion": "ASI-3 >= 23",
+      "medida": "ASI-3",
+      "salida": "ASI-3 < 17",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-EE",
+      "indicacion": "disposicion_baja_persistente",
+      "medida": "disposicion_0_10",
+      "salida": "disposicion >= 7 antes_de_ejercicios",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-PR",
+      "indicacion": "GAD-7 >= 10",
+      "medida": "GAD-7",
+      "salida": "GAD-7 < 10",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "criterio_clinico_FSCRS_apoyo",
+      "medida": "autocritica_tras_ataque",
+      "salida": "puede_hablarse_con_amabilidad_tras_un_ataque",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-RA",
+      "indicacion": "retirada_confrontacion_o_acuerdo_vacio",
+      "medida": "rupturas_registradas",
+      "salida": "ruptura_nombrada_y_reparada",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-IFS",
+      "indicacion": "paso_6_jerarquia_formulacion_con_anteriores_descartados",
+      "medida": "exposicion_con_vigilante_presente",
+      "salida": "se_expone_con_vigilante_presente_sin_que_dirija",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "indicacion_de_su_ficha",
+      "medida": ["SUD", "VoC"],
+      "salida": "SUD 0-1 y VoC >= 6 en_dianas",
+      "cuenta_en_max": true
+    }
+  ],
+  "max_modulos_activos": {"n": 2, "cuentan": null, "no_cuentan": []},
+  "instrumentos": {
+    "principal": {
+      "id": "PDSS",
+      "ambito": "privado",
+      "respuesta": {"reduccion_pct": 40, "uso": "respuesta, no criterio de paso"},
+      "remision": {"max": 5, "y": "sin_evitacion_agorafobica_relevante"}
+    }
+  },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "evento": "fase1",
+      "instrumentos": ["PDSS", "APA_panico", "ASI-3"],
+      "cribado_modulos": true
+    },
+    {"id": "C1", "evento": "inicio_fase3", "instrumentos": ["APA_panico", "ASI-3"]},
+    {"id": "C2", "evento": "cada_4_sesiones_fase3", "instrumentos": ["PDSS", "APA_panico", "ASI-3"]},
+    {
+      "id": "C3",
+      "evento": "activar_o_cerrar_modulo",
+      "modulos": ["M-EMDR", "M-VT"],
+      "instrumentos": ["APA_panico"]
+    },
+    {
+      "id": "C4",
+      "evento": "fin_fase4",
+      "instrumentos": ["PDSS", "APA_panico", "ASI-3"],
+      "objetivos": true,
+      "movilidad": true
+    },
+    {"id": "C5", "semanas_tras_alta": 4, "instrumentos": ["APA_panico", "ASI-3"], "objetivos": true},
+    {"id": "C6", "semanas_tras_alta": 12, "instrumentos": ["APA_panico", "ASI-3"], "objetivos": true}
+  ],
+  "criterios": {
+    "respuesta": "PDSS_baja_40pct",
+    "remision": "PDSS <= 5 y sin_evitacion_agorafobica_relevante",
+    "alta": "remision_y_objetivos_funcionales_mantenidos_4_semanas"
+  },
+  "alertas": [
+    {"si": "PHQ-9.item9 > 0", "accion": ["alerta_inmediata_clinico", "mostrar_recursos_crisis"]},
+    {"si": "empeoramiento_fiable", "accion": ["alerta_clinico"]},
+    {"si": "2_checkpoints_sin_progreso", "accion": ["revisar_jerarquia_formulacion"]}
+  ],
+  "reentrada": {
+    "cuando": "seguimiento",
+    "si": ["dos_semanas_seguidas_de_evitacion"],
+    "accion": "pedir_cita",
+    "ataque_aislado_no_es_recaida": true,
+    "refuerzos_meses": [1, 3]
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "diseno_exposicion",
+      "prediccion_mal_identificada",
+      "conducta_seguridad_encubierta",
+      "M-RA",
+      "M-VT",
+      "M-IFS",
+      "M-EMDR"
+    ]
+  },
+  "derivaciones": [
+    {"id": "psiquiatria_benzodiacepinas", "si": "uso_de_benzodiacepinas", "a": "psiquiatria"},
+    {"id": "consumo_alcohol", "si": "AUDIT >= 8", "a": "psiquiatria_o_adicciones"},
+    {"id": "TEPT", "si": "TEPT_comorbido", "a": "valorar_protocolo_TEPT"},
+    {"id": "depresion", "si": "depresion_comorbida", "a": "valorar_protocolo_depresion"}
+  ],
+  "fuera_del_protocolo": null,
+  "grafico_paciente": ["num_ataques", "situaciones_recuperadas", "objetivos"],
+  "lenguaje_formulacion": {"partes": "opcional", "veto_sobre_exposicion": false},
+  "nucleo_protegido": false,
+  "duracion_orientativa": {"sesiones": [8, 14], "nota": "estimación; se avanza por objetivos"},
+  "jerarquia_formulacion": [
+    "diseno_exposicion",
+    "prediccion_mal_identificada",
+    "conducta_seguridad_encubierta",
+    "M-RA",
+    "M-VT",
+    "M-IFS",
+    "M-EMDR"
+  ],
   "bloqueos": [
-    { "modulo": "M-VT", "bloquea": ["exposicion", "M-EMDR"], "solo_si": "no_participa_con_seguridad" },
-    { "modulo": "M-DE", "bloquea": ["exposicion"], "solo_si": "no_participa_con_seguridad" },
-    { "tipo": "revision_seguridad_medica", "bloquea": ["exposicion_interoceptiva"], "individualizada": true }
+    {"modulo": "M-VT", "bloquea": ["exposicion", "M-EMDR"], "solo_si": "no_participa_con_seguridad"},
+    {"modulo": "M-DE", "bloquea": ["exposicion"], "solo_si": "no_participa_con_seguridad"},
+    {
+      "tipo": "revision_seguridad_medica",
+      "bloquea": ["exposicion_interoceptiva"],
+      "individualizada": true
+    }
   ],
   "progreso": {
     "dimensiones": ["aprendizaje", "conducta", "sintomas", "funcionalidad"],
-    "regla": { "min_dimensiones": 2, "obligatoria": "conducta" }
+    "regla": {"min_dimensiones": 2, "obligatoria": "conducta"}
   },
-  "alta": { "PDSS_max": 5, "sin_evitacion_agorafobica": true, "objetivos_funcionales": true, "semanas_mantenido": 4 },
-  "checkpoints": [
-    { "id": "C0", "evento": "fase1", "instrumentos": ["PDSS", "APA_panico", "ASI-3"], "cribado_modulos": true },
-    { "id": "C1", "evento": "inicio_fase3", "instrumentos": ["APA_panico", "ASI-3"] },
-    { "id": "C2", "evento": "cada_4_sesiones_fase3", "instrumentos": ["PDSS", "APA_panico", "ASI-3"] },
-    { "id": "C3", "evento": "activar_o_cerrar_modulo", "modulos": ["M-EMDR", "M-VT"], "instrumentos": ["APA_panico"] },
-    { "id": "C4", "evento": "fin_fase4", "instrumentos": ["PDSS", "APA_panico", "ASI-3"], "objetivos": true, "movilidad": true },
-    { "id": "C5", "semanas_tras_alta": 4, "instrumentos": ["APA_panico", "ASI-3"], "objetivos": true },
-    { "id": "C6", "semanas_tras_alta": 12, "instrumentos": ["APA_panico", "ASI-3"], "objetivos": true }
-  ],
-  "registro_semanal": { "id": "registro_ataques", "campos": ["num_ataques", "pico_0_10", "conductas_seguridad", "situaciones_evitadas"] },
-  "grafico_paciente": ["num_ataques", "situaciones_recuperadas", "objetivos"],
+  "alta": {
+    "PDSS_max": 5,
+    "sin_evitacion_agorafobica": true,
+    "objetivos_funcionales": true,
+    "semanas_mantenido": 4
+  },
+  "registro_semanal": {
+    "id": "registro_ataques",
+    "campos": ["num_ataques", "pico_0_10", "conductas_seguridad", "situaciones_evitadas"]
+  },
   "publicacion_paciente": "tras_revision_clinico",
-  "alertas": [
-    { "si": "PHQ-9.item9 > 0", "accion": ["alerta_inmediata_clinico", "mostrar_recursos_crisis"] },
-    { "si": "empeoramiento_fiable", "accion": ["alerta_clinico"] },
-    { "si": "2_checkpoints_sin_progreso", "accion": ["revisar_jerarquia_formulacion"] }
-  ],
-  "reglas": { "max_modulos_activos": 2, "minutos_por_tramo": [15, 20], "modulo_pausa_fase": true, "psicoeducacion_max_sesiones": 1 },
+  "reglas": {"minutos_por_tramo": [15, 20], "modulo_pausa_fase": true, "psicoeducacion_max_sesiones": 1},
   "transversales": ["M-RA"]
 }
 ```

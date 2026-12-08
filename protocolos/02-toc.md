@@ -421,71 +421,422 @@ En la versión 4, el Kit no activa, pausa ni cierra nada por sí solo: genera pr
 
 ```json
 {
+  "esquema": "kit-2",
   "trastorno": "toc",
-  "version": 4,
+  "version": "4",
   "nombre": "Trastorno obsesivo-compulsivo",
-  "codigo": "F42.2",
-  "asignacion": { "decide": "clinico", "por": "encaje_clinico", "requiere_diagnostico_completo": false, "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"], "kit_propone_salida_por_criterios_no_cumplidos": false, "progreso": "cambio_respecto_linea_base_propia_y_objetivos", "remision_diagnostica_solo_si_completo_al_inicio": true },
-  "poblacion": { "edad": "adultos", "ambito": "ambulatorio_privado" },
-  "decisiones": { "modo": "propuesta_pendiente_aprobacion_clinica", "registrar": ["motivo", "aprobado_por", "fecha_revision"], "excepcion_seguridad": true },
+  "codigo": ["F42.2"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "registrar": ["estado_diagnostico_completo_o_subumbral", "motivo_encaje"],
+    "kit_propone_salida_por_criterios_no_cumplidos": false,
+    "progreso": "cambio_respecto_linea_base_propia_y_objetivos",
+    "remision_diagnostica_solo_si_completo_al_inicio": true
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
   "seguridad": {
-    "evaluar": ["riesgo_suicida", "autolesion", "dano_por_compulsiones", "sustancias", "estado_medico", "psicosis_mania", "capacidad_consentir"],
+    "evaluar": [
+      "riesgo_suicida",
+      "autolesion",
+      "dano_por_compulsiones",
+      "sustancias",
+      "estado_medico",
+      "psicosis_mania",
+      "capacidad_consentir"
+    ],
     "frecuencia": "cada_sesion",
-    "circuito": { "responsable": "clinico_referencia", "suplente": null, "plazos_propuesta": { "emergencia": "112_inmediato", "riesgo_alto": "mismo_dia", "riesgo_moderado": "48h", "resto": "siguiente_sesion" }, "confirmacion": true, "escalado": "suplente_y_plan_urgencias", "fuera_horario": ["112", "024_apoyo"] },
+    "circuito": {
+      "responsable": "clinico_referencia",
+      "suplente": null,
+      "plazos_propuesta": {
+        "emergencia": "112_inmediato",
+        "riesgo_alto": "mismo_dia",
+        "riesgo_moderado": "48h",
+        "resto": "siguiente_sesion"
+      },
+      "confirmacion": true,
+      "escalado": "suplente_y_plan_urgencias",
+      "fuera_horario": ["112", "024_apoyo"]
+    },
     "pausas_solo_por": ["retirada_consentimiento", "riesgo", "perdida_capacidad"]
   },
-  "registros_dosis": ["horas_contacto", "minutos_exposicion_en_sesion", "tareas_casa"],
-  "instrumentos": {
-    "seguimiento": { "id": "DOCS", "ambito": "privado_licencia_por_verificar", "frecuencia": "mensual", "recuerdo": "ultimo_mes", "rci_exploratorio": 19, "uso_rci": "alerta_revision" },
-    "resultado": { "id": "Y-BOCS", "version": "original_10_items_0_40", "item11": "auxiliar_no_suma", "ambito": "fuera_de_trazo", "con": ["CGI-S", "CGI-I"] }
-  },
-  "criterios": {
-    "respuesta": { "Y-BOCS_reduccion_pct": 35, "CGI-I": [1, 2] },
-    "remision": { "Y-BOCS_max": 12, "CGI-S": [1, 2], "duracion_min_semanas": 1 },
-    "recuperacion": { "remision_mantenida_meses": 12 },
-    "DOCS_no_autoriza_alta": true
-  },
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_y_seguridad",
+      "instrumento": "entrevista",
+      "regla": "cualquier_riesgo",
+      "accion": "circuito_crisis_por_delante"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "rituales_visibles_y_mentales_reaseguro_evitacion",
+      "instrumento": "inventario_propio_4_columnas",
+      "regla": "siempre",
+      "accion": "objetivo_central_EPR"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "gravedad_y_deterioro",
+      "instrumento": ["Y-BOCS", "CGI-S", "entrevista_funcional"],
+      "regla": "deterioro_grave",
+      "accion": "tratamiento_combinado_ISRS_coordinado_psiquiatria"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "acomodacion_familiar",
+      "instrumento": ["entrevista", "FAS-PV_con_permiso"],
+      "regla": "presente",
+      "modulo": "M-FAM",
+      "nota": "con_consentimiento"
+    },
+    {
+      "prioridad": 4,
+      "sintoma": "insight",
+      "instrumento": ["entrevista", "especificador_DSM-5-TR", "Y-BOCS.item11"],
+      "regla": "bajo",
+      "modulo": "M-IBA",
+      "accion": "si_rasgos_psicoticos_psiquiatria"
+    },
+    {
+      "prioridad": 5,
+      "sintoma": "depresion_comorbida",
+      "instrumento": ["PHQ-9", "entrevista"],
+      "ambito": "global",
+      "regla": "grave",
+      "accion": "psiquiatria_y_activacion_conductual"
+    },
+    {
+      "prioridad": 6,
+      "sintoma": "verguenza_impide_revelar_o_exponerse",
+      "instrumento": ["entrevista", "FSCRS-SF_sin_umbral"],
+      "regla": "presente",
+      "modulo": "M-AC",
+      "nota": "incluso_pronto"
+    },
+    {
+      "prioridad": 7,
+      "sintoma": "incompletud",
+      "instrumento": "entrevista",
+      "regla": "presente",
+      "accion": "tareas_dejar_imperfecto_dentro_EPR"
+    },
+    {
+      "prioridad": 8,
+      "sintoma": "barrera_observable_participar_exposicion",
+      "instrumento": ["entrevista", "disposicion"],
+      "regla": "presente",
+      "modulo": "M-EE"
+    },
+    {
+      "prioridad": 9,
+      "sintoma": "perfeccionismo_o_rasgos_TOCP",
+      "instrumento": "entrevista",
+      "regla": "presente",
+      "accion": "trabajo_perfeccionismo_prever_ampliar_EPR"
+    },
+    {
+      "prioridad": 10,
+      "sintoma": "tics",
+      "instrumento": "entrevista_especificador",
+      "regla": "presentes",
+      "accion": "coordinar_psiquiatria_tics_por_separado"
+    },
+    {
+      "prioridad": 11,
+      "sintoma": "autolesion_o_desregulacion_compromete_participacion",
+      "instrumento": "entrevista",
+      "regla": "presente",
+      "modulo": "M-DE",
+      "accion": "plan_integral_TLP_cuando_proceda"
+    },
+    {
+      "prioridad": 12,
+      "sintoma": "TEPT_comorbido",
+      "instrumento": ["PCL-5", "entrevista"],
+      "ambito": "global",
+      "regla": "presente",
+      "accion": "ruta_TEPT_sin_esperar_EPR"
+    },
+    {
+      "prioridad": 13,
+      "sintoma": "TAG_comorbido",
+      "instrumento": "entrevista_diferencial",
+      "regla": "presente",
+      "modulo": "M-PR"
+    },
+    {
+      "prioridad": 14,
+      "sintoma": "desconexion_en_activacion",
+      "instrumento": ["entrevista_funcional", "DES-II_orienta"],
+      "regla": "presente",
+      "modulo": "M-VT"
+    }
+  ],
   "fases": [
-    { "n": 1, "nombre": "evaluacion_formulacion", "sesiones_estimadas": [1, 2], "ampliable": true },
-    { "n": 2, "nombre": "fundamento", "sesiones_estimadas": [1, 1] },
-    { "n": 3, "nombre": "tcc_epr", "sesiones_estimadas": [10, 14], "revision_respuesta": "continua" },
-    { "n": 4, "nombre": "consolidacion", "sesiones_estimadas": [2, 3], "salidas": ["continuar", "cambiar", "derivar", "cierre_activo"] }
+    {
+      "n": 1,
+      "nombre": "evaluacion_formulacion",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": [
+        "formulacion_compartida",
+        "seguridad_evaluada",
+        "linea_base",
+        "plan_consentido"
+      ],
+      "ampliable": true
+    },
+    {
+      "n": 2,
+      "nombre": "fundamento",
+      "sesiones_estimadas": [1, 1],
+      "minimos_salida": ["acepta_probar_EPR"]
+    },
+    {
+      "n": 3,
+      "nombre": "tcc_epr",
+      "sesiones_estimadas": [10, 14],
+      "minimos_salida": null,
+      "revision_respuesta": "continua"
+    },
+    {
+      "n": 4,
+      "nombre": "consolidacion",
+      "sesiones_estimadas": [2, 3],
+      "minimos_salida": [
+        "decision_acordada_continuar_cambiar_derivar_o_cierre",
+        "plan_recaidas_escrito"
+      ],
+      "salidas": ["continuar", "cambiar", "derivar", "cierre_activo"]
+    }
   ],
   "complementos": [
-    { "id": "M-FAM", "indicacion": "acomodacion_concreta_y_consentimiento", "momento": "temprano", "nucleo": "paralelo" },
-    { "id": "M-IBA", "indicacion": ["eleccion_informada", "rechazo_persistente_EPR", "revision_respuesta"], "tipo": "ruta_alternativa", "combinar_con_EPR": false, "requiere_formacion": true },
-    { "id": "M-IU", "indicacion": "duda_sostiene_rituales", "nucleo": "integrado" },
-    { "id": "M-EE", "indicacion": "barrera_observable_participacion", "sesiones": [2, 4], "nucleo": "paralelo" },
-    { "id": "M-AC", "indicacion": "verguenza_bloquea_revelar_o_exponer", "sesiones": [2, 4], "nucleo": "paralelo" },
-    { "id": "M-DE", "indicacion": "desregulacion_o_autolesion_compromete_participacion", "tipo": "tratamiento_coordinado" },
-    { "id": "M-VT", "indicacion": "desconexion_real_en_exposicion", "tipo": "orientacion_breve" },
-    { "id": "M-PR", "indicacion": "TAG_diferenciado_en_entrevista" },
-    { "id": "M-RA", "indicacion": "ruptura_alianza", "momento": "inmediato" },
-    { "id": "M-IFS", "indicacion": "conflicto_interno_o_ambivalencia_con_consentimiento", "evidencia": "insuficiente", "nucleo": "paralelo" },
-    { "id": "M-EMDR", "indicacion": "TOC_sin_TEPT_memoria_bloquea_participacion", "evidencia": "preliminar", "sesiones": [3, 6], "nucleo": "paralelo" }
+    {
+      "id": "M-FAM",
+      "indicacion": "acomodacion_concreta_y_consentimiento",
+      "medida": "conductas_acomodacion_diana",
+      "salida": "menos_conductas_diana_y_apoyo_sostenible",
+      "cuenta_en_max": true,
+      "momento": "temprano",
+      "nucleo": "paralelo"
+    },
+    {
+      "id": "M-IBA",
+      "indicacion": ["eleccion_informada", "rechazo_persistente_EPR", "revision_respuesta"],
+      "medida": ["compulsiones", "funcionamiento"],
+      "salida": "menos_compulsiones_y_mejor_funcionamiento",
+      "cuenta_en_max": true,
+      "tipo": "ruta_alternativa",
+      "combinar_con_EPR": false,
+      "requiere_formacion": true
+    },
+    {
+      "id": "M-IU",
+      "indicacion": "duda_sostiene_rituales",
+      "medida": "decisiones_sin_comprobar",
+      "salida": "decide_sin_comprobar",
+      "cuenta_en_max": true,
+      "nucleo": "integrado"
+    },
+    {
+      "id": "M-EE",
+      "indicacion": "barrera_observable_participacion",
+      "medida": "disposicion",
+      "salida": "hace_la_exposicion",
+      "cuenta_en_max": true,
+      "sesiones": [2, 4],
+      "nucleo": "paralelo"
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "verguenza_bloquea_revelar_o_exponer",
+      "medida": "verguenza_que_bloquea",
+      "salida": "la_verguenza_deja_de_bloquear",
+      "cuenta_en_max": true,
+      "sesiones": [2, 4],
+      "nucleo": "paralelo"
+    },
+    {
+      "id": "M-DE",
+      "indicacion": "desregulacion_o_autolesion_compromete_participacion",
+      "medida": "participacion_segura",
+      "salida": "criterios_retorno_EPR_acordados",
+      "cuenta_en_max": true,
+      "tipo": "tratamiento_coordinado"
+    },
+    {
+      "id": "M-VT",
+      "indicacion": "desconexion_real_en_exposicion",
+      "medida": "desconexion_en_sesion",
+      "salida": "puede_participar",
+      "cuenta_en_max": true,
+      "tipo": "orientacion_breve"
+    },
+    {
+      "id": "M-PR",
+      "indicacion": "TAG_diferenciado_en_entrevista",
+      "medida": ["GAD-7", "funcionamiento"],
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-RA",
+      "indicacion": "ruptura_alianza",
+      "medida": "rupturas_registradas",
+      "salida": "ruptura_reparada",
+      "cuenta_en_max": true,
+      "momento": "inmediato"
+    },
+    {
+      "id": "M-IFS",
+      "indicacion": "conflicto_interno_o_ambivalencia_con_consentimiento",
+      "medida": "participacion_EPR",
+      "salida": "participa_en_la_EPR",
+      "cuenta_en_max": true,
+      "evidencia": "insuficiente",
+      "nucleo": "paralelo"
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "TOC_sin_TEPT_memoria_bloquea_participacion",
+      "medida": "bloqueo_por_memoria",
+      "salida": "la_memoria_deja_de_bloquear",
+      "cuenta_en_max": true,
+      "evidencia": "preliminar",
+      "sesiones": [3, 6],
+      "nucleo": "paralelo"
+    }
   ],
-  "rutas_separadas": [{ "id": "TEPT_comorbido", "tratamiento": "ruta_TEPT_manualizada", "espera_previa": false }],
-  "max_complementos_activos": 2,
+  "max_modulos_activos": {"n": 2, "cuentan": null, "no_cuentan": []},
+  "instrumentos": {
+    "seguimiento": {
+      "id": "DOCS",
+      "ambito": "privado_licencia_por_verificar",
+      "frecuencia": "mensual",
+      "recuerdo": "ultimo_mes",
+      "rci_exploratorio": 19,
+      "uso_rci": "alerta_revision"
+    },
+    "resultado": {
+      "id": "Y-BOCS",
+      "version": "original_10_items_0_40",
+      "item11": "auxiliar_no_suma",
+      "ambito": "fuera_de_trazo",
+      "con": ["CGI-S", "CGI-I"]
+    }
+  },
   "checkpoints": [
-    { "id": "C0", "evento": "fase1", "instrumentos": ["Y-BOCS", "CGI-S", "DOCS"], "objetivos_linea_base": true },
-    { "id": "mensual", "evento": "desde_fase3", "instrumentos": ["DOCS"] },
-    { "id": "C1", "evento": "revision_respuesta", "sesion_orientativa": 8, "instrumentos": ["DOCS", "CGI-I"], "revisar": ["diseno", "tareas", "registros_exposicion"] },
-    { "id": "C2", "evento": "proponer_o_cerrar_complemento", "instrumentos": "medida_de_la_ficha" },
-    { "id": "C3", "evento": "fin_tratamiento_activo", "instrumentos": ["Y-BOCS", "CGI-S", "CGI-I", "DOCS"], "objetivos": true },
-    { "id": "C4", "meses_tras_fin": 1, "instrumentos": ["DOCS"] },
-    { "id": "C5", "meses_tras_fin": 3, "instrumentos": ["DOCS"] },
-    { "id": "C6", "meses_tras_fin": 6, "instrumentos": ["DOCS", "Y-BOCS", "CGI"] },
-    { "id": "C7", "meses_tras_fin": 12, "instrumentos": ["Y-BOCS", "CGI"], "funcionamiento": true, "historia_intervalo": true }
+    {
+      "id": "C0",
+      "evento": "fase1",
+      "instrumentos": ["Y-BOCS", "CGI-S", "DOCS"],
+      "objetivos_linea_base": true
+    },
+    {"id": "mensual", "evento": "desde_fase3", "instrumentos": ["DOCS"]},
+    {
+      "id": "C1",
+      "evento": "revision_respuesta",
+      "sesion_orientativa": 8,
+      "instrumentos": ["DOCS", "CGI-I"],
+      "revisar": ["diseno", "tareas", "registros_exposicion"]
+    },
+    {"id": "C2", "evento": "proponer_o_cerrar_complemento", "instrumentos": "medida_de_la_ficha"},
+    {
+      "id": "C3",
+      "evento": "fin_tratamiento_activo",
+      "instrumentos": ["Y-BOCS", "CGI-S", "CGI-I", "DOCS"],
+      "objetivos": true
+    },
+    {"id": "C4", "meses_tras_fin": 1, "instrumentos": ["DOCS"]},
+    {"id": "C5", "meses_tras_fin": 3, "instrumentos": ["DOCS"]},
+    {"id": "C6", "meses_tras_fin": 6, "instrumentos": ["DOCS", "Y-BOCS", "CGI"]},
+    {
+      "id": "C7",
+      "meses_tras_fin": 12,
+      "instrumentos": ["Y-BOCS", "CGI"],
+      "funcionamiento": true,
+      "historia_intervalo": true
+    }
   ],
-  "registro_semanal": { "id": "registro_rituales", "campos": ["minutos_rituales_dia", "rituales_resistidos", "evitacion_0_10", "peticiones_reaseguro"] },
-  "grafico_paciente": ["minutos_rituales_dia", "DOCS_total", "objetivos"],
-  "publicacion_paciente": "tras_revision_clinico",
+  "criterios": {
+    "respuesta": {"Y-BOCS_reduccion_pct": 35, "CGI-I": [1, 2]},
+    "remision": {"Y-BOCS_max": 12, "CGI-S": [1, 2], "duracion_min_semanas": 1},
+    "recuperacion": {"remision_mantenida_meses": 12},
+    "DOCS_no_autoriza_alta": true
+  },
   "alertas": [
-    { "si": "PHQ-9.item9 > 0", "accion": "entrevista_contextual_en_plazo", "destinatario": "responsable", "confirmacion": true },
-    { "si": "DOCS_sube_19_o_supera_corte", "accion": "alerta_revision_plan_individual" },
-    { "si": "respuesta_insuficiente_en_revision", "accion": "proponer_revision_formulacion" }
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": "entrevista_contextual_en_plazo",
+      "destinatario": "responsable",
+      "confirmacion": true
+    },
+    {"si": "DOCS_sube_19_o_supera_corte", "accion": "alerta_revision_plan_individual"},
+    {"si": "respuesta_insuficiente_en_revision", "accion": "proponer_revision_formulacion"}
   ],
-  "fuera_del_protocolo": ["TFP", "somatico_polivagal_como_mecanismo", "reestructuracion_verbal_del_contenido"]
+  "reentrada": {
+    "cuando": "seguimiento",
+    "si": ["vuelve_a_ritualizar_pedir_reaseguro_o_evitar", "DOCS_sube_19_o_supera_corte"],
+    "accion": "proponer_revision_plan_individual",
+    "acceso_temprano": true,
+    "intrusiones_no_son_recaida": true
+  },
+  "revision_sin_cambio": {
+    "siempre_y_a_la_vez": ["seguridad", "alianza", "comorbilidad"],
+    "coordinacion_psiquiatria_no_espera": true,
+    "orden": [
+      "diseno_y_practica_EPR",
+      "rituales_encubiertos_y_reaseguro",
+      "acomodacion_familiar_M-FAM",
+      "barreras_participacion_M-AC_M-EE_M-VT",
+      "ruta_alternativa_I-CBT_M-IBA",
+      "conflicto_interno_M-IFS",
+      "memorias_de_culpa_sin_TEPT_M-EMDR"
+    ]
+  },
+  "derivaciones": [
+    {
+      "id": "psiquiatria",
+      "si": ["riesgo", "psicosis_o_mania", "deterioro_grave", "depresion_grave", "tics"],
+      "a": "psiquiatria"
+    },
+    {"id": "refractario", "si": "TOC_refractario", "a": "unidad_hospitalaria_especializada"},
+    {"id": "TLP", "si": "TLP_comorbido", "a": "protocolo_TLP"},
+    {"id": "TEPT", "si": "TEPT_comorbido", "a": "ruta_TEPT"}
+  ],
+  "fuera_del_protocolo": [
+    "TFP",
+    "somatico_polivagal_como_mecanismo",
+    "reestructuracion_verbal_del_contenido"
+  ],
+  "grafico_paciente": ["minutos_rituales_dia", "DOCS_total", "objetivos"],
+  "lenguaje_formulacion": {
+    "partes": "opcional",
+    "papel_en_decidir_exponer": false,
+    "vigilar_funcion_reaseguro": true
+  },
+  "nucleo_protegido": false,
+  "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado"},
+  "registros_dosis": ["horas_contacto", "minutos_exposicion_en_sesion", "tareas_casa"],
+  "rutas_separadas": [
+    {"id": "TEPT_comorbido", "tratamiento": "ruta_TEPT_manualizada", "espera_previa": false}
+  ],
+  "registro_semanal": {
+    "id": "registro_rituales",
+    "campos": [
+      "minutos_rituales_dia",
+      "rituales_resistidos",
+      "evitacion_0_10",
+      "peticiones_reaseguro"
+    ]
+  },
+  "publicacion_paciente": "tras_revision_clinico"
 }
 ```
 

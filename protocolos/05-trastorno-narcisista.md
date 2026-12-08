@@ -337,11 +337,11 @@ Mismos campos que TLP v3.1, más los propios del TNP. Versión 1.1 con los cambi
 
 ```json
 {
+  "esquema": "kit-2",
   "trastorno": "tnp",
-  "version": 1.1,
+  "version": "1.1",
   "nombre": "Trastorno narcisista de la personalidad",
-  "codigo": "F60.81",
-  "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
+  "codigo": ["F60.81"],
   "asignacion": {
     "decide": "clinico",
     "por": "encaje_clinico",
@@ -353,79 +353,589 @@ Mismos campos que TLP v3.1, más los propios del TNP. Versión 1.1 con los cambi
     "estados_diagnosticos": ["completo", "subumbral", "pendiente_de_aclarar"],
     "pendiente_no_retrasa_atencion": true
   },
-  "precedencia": {"sobre": "catalogo_instrumentos"},
-  "decisiones": {"modo": "propuesta_pendiente_aprobacion_clinica", "registrar": ["motivo", "aprobado_por", "fecha_revision"], "excepcion_seguridad": true},
-  "evidencia_global": "limitada_ensayo_2026_en_debate_paquete_no_ensayado",
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
   "seguridad": {
+    "evaluar": [
+      "intencion",
+      "planes",
+      "preparativos",
+      "acceso_a_medios",
+      "comorbilidad",
+      "apoyos",
+      "disposicion_pedir_ayuda",
+      "riesgo_base_y_agudo",
+      "dano_a_terceros",
+      "proteccion_menores",
+      "limites_formato"
+    ],
     "base": "protocolo_TLP_v3.1",
-    "suicidio": {"evaluar_tras": ["perdida", "fracaso", "humillacion", "exposicion_publica_o_legal"], "evaluar": ["intencion", "planes", "preparativos", "acceso_medios_armas_farmacos", "comorbilidad", "apoyos", "disposicion_pedir_ayuda"], "riesgo": ["base", "agudo"], "ideacion_cronica_es_protectora": false, "estratificacion_por_escalas": false},
-    "terceros": {"evaluar_hechos": ["control_coercitivo", "violencia_psicologica", "amenazas", "violencia_fisica", "impacto_hijos"], "cuando": ["evaluacion", "cada_crisis_de_pareja"], "presumir_por_etiqueta": false, "baja_narcisismo_prueba_seguridad": false},
-    "limites_formato": {"decision": "necesidad_individual", "criterios": ["hechos", "riesgo", "participacion", "recursos"], "motivos_posibles": ["violencia_instrumental_reciente", "coercion_activa_pareja", "conducta_delictiva_en_curso"], "excluir_por_rasgo_o_etiqueta": false, "informe_factual_legitimo": true, "separar": ["terapia", "informe_factual", "peritaje"], "continuidad_hasta_asuncion_real": true},
-    "circuito_alertas": {"estado": "desactivado", "antes_de_activar": ["capacidad_horarios", "pendientes_al_desactivar", "ausencias_imprevistas", "contacto_fallido", "continuidad", "simulaciones"], "urgencia_conocida_espera": false, "contacto_es_evaluacion": false, "modalidades": ["suplencia_acordada", "sin_vigilancia_informada"]},
-    "consentimiento": ["estado_evidencia_limitada", "alternativas", "adaptacion", "duracion_y_revisiones", "politica_contacto", "limites_confidencialidad", "retirada_libre_sin_sesion_obligatoria"],
-    "tras_autolesion_evaluada": {"primero": ["atencion_fisica", "seguridad_inicial"], "si_persiste_preocupacion": "atencion_posterior_max_48h_desde_evaluacion_psicosocial", "registrar": ["responsable", "fecha", "via", "continuidad"], "fuente": "NICE_NG225", "no_aplica_a": "todo_PHQ9_positivo"},
-    "proteccion_menores": {"norma": "LO_8_2021_art_15_16", "destinos": ["servicios_sociales", "FFCCSS_o_Fiscalia_si_salud_o_seguridad_amenazadas"], "requiere_prueba_delito": false, "registrar": ["finalidad", "informacion_compartida", "canal"], "extender_a_conflicto_adulto": false},
+    "suicidio": {
+      "evaluar_tras": ["perdida", "fracaso", "humillacion", "exposicion_publica_o_legal"],
+      "evaluar": [
+        "intencion",
+        "planes",
+        "preparativos",
+        "acceso_medios_armas_farmacos",
+        "comorbilidad",
+        "apoyos",
+        "disposicion_pedir_ayuda"
+      ],
+      "riesgo": ["base", "agudo"],
+      "ideacion_cronica_es_protectora": false,
+      "estratificacion_por_escalas": false
+    },
+    "terceros": {
+      "evaluar_hechos": [
+        "control_coercitivo",
+        "violencia_psicologica",
+        "amenazas",
+        "violencia_fisica",
+        "impacto_hijos"
+      ],
+      "cuando": ["evaluacion", "cada_crisis_de_pareja"],
+      "presumir_por_etiqueta": false,
+      "baja_narcisismo_prueba_seguridad": false
+    },
+    "limites_formato": {
+      "decision": "necesidad_individual",
+      "criterios": ["hechos", "riesgo", "participacion", "recursos"],
+      "motivos_posibles": [
+        "violencia_instrumental_reciente",
+        "coercion_activa_pareja",
+        "conducta_delictiva_en_curso"
+      ],
+      "excluir_por_rasgo_o_etiqueta": false,
+      "informe_factual_legitimo": true,
+      "separar": ["terapia", "informe_factual", "peritaje"],
+      "continuidad_hasta_asuncion_real": true
+    },
+    "circuito_alertas": {
+      "estado": "desactivado",
+      "antes_de_activar": [
+        "capacidad_horarios",
+        "pendientes_al_desactivar",
+        "ausencias_imprevistas",
+        "contacto_fallido",
+        "continuidad",
+        "simulaciones"
+      ],
+      "urgencia_conocida_espera": false,
+      "contacto_es_evaluacion": false,
+      "modalidades": ["suplencia_acordada", "sin_vigilancia_informada"]
+    },
+    "consentimiento": [
+      "estado_evidencia_limitada",
+      "alternativas",
+      "adaptacion",
+      "duracion_y_revisiones",
+      "politica_contacto",
+      "limites_confidencialidad",
+      "retirada_libre_sin_sesion_obligatoria"
+    ],
+    "tras_autolesion_evaluada": {
+      "primero": ["atencion_fisica", "seguridad_inicial"],
+      "si_persiste_preocupacion": "atencion_posterior_max_48h_desde_evaluacion_psicosocial",
+      "registrar": ["responsable", "fecha", "via", "continuidad"],
+      "fuente": "NICE_NG225",
+      "no_aplica_a": "todo_PHQ9_positivo"
+    },
+    "proteccion_menores": {
+      "norma": "LO_8_2021_art_15_16",
+      "destinos": ["servicios_sociales", "FFCCSS_o_Fiscalia_si_salud_o_seguridad_amenazadas"],
+      "requiere_prueba_delito": false,
+      "registrar": ["finalidad", "informacion_compartida", "canal"],
+      "extender_a_conflicto_adulto": false
+    },
     "retirada_libre": true
   },
-  "nucleo": {
-    "armazon": "GPM-NPD",
-    "formulacion_alianza": "MIT",
-    "tecnica_experiencial": "modos_selectivos",
-    "respaldo": "manual_clinico_y_extrapolacion_muestras_mixtas",
-    "paquete_ensayado": false,
-    "formacion_pendiente": ["GPM", "MIT", "modos"],
-    "una_formulacion": true,
-    "requisitos_ejercicio_experiencial": ["indicacion_concreta", "comprension_compartida_minima", "consentimiento_ejercicio", "alianza_reparada", "preparacion_o_supervision"],
-    "si_desborde": "detener_revisar_seguridad_alianza_volver_episodio",
-    "nota_sesion": ["diana", "hipotesis", "practica", "uso_real", "paso_funcional", "dificultades", "decision"],
-    "agenda_50min": ["seguridad", "seguimiento", "episodio_alternativa", "tarea_elegida"],
-    "apoyo": "documentar_preparacion_y_supervision_antes_de_tecnicas_complejas"
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_suicida",
+      "instrumento": ["entrevista", "C-SSRS_papel_o_historia_propia"],
+      "regla": "humillacion_fracaso_perdida_o_ideacion",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "dano_a_terceros_control_coercitivo_violencia_hijos",
+      "instrumento": ["entrevista", "informante_opcional"],
+      "regla": "cualquier_indicio",
+      "accion": "puerta_seguridad_y_limites_formato"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "gravedad_patron_narcisista",
+      "instrumento": ["lista_propia", "CGI", "LPFS-BF_2.0_si_permiso"],
+      "regla": "siempre",
+      "accion": "linea_base_y_seguimiento"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "depresion",
+      "instrumento": ["PHQ-9", "entrevista"],
+      "ambito": "global",
+      "regla": "moderada_grave_o_con_riesgo",
+      "modulo": "M-ACT-C",
+      "accion": "psiquiatria"
+    },
+    {
+      "prioridad": 4,
+      "sintoma": "consumo",
+      "instrumento": ["AUDIT_pendiente", "entrevista"],
+      "regla": "consumo_riesgo_o_dependencia",
+      "modulo": "M-REG",
+      "accion": "derivacion_contacto_mantenido_si_dependencia"
+    },
+    {
+      "prioridad": 5,
+      "sintoma": "ira_e_impulsividad",
+      "instrumento": "conductas_objetivo",
+      "regla": "episodios_que_danan",
+      "modulo": "M-REG"
+    },
+    {
+      "prioridad": 6,
+      "sintoma": "verguenza_o_autocritica_dominante",
+      "instrumento": ["entrevista", "lista.item9"],
+      "regla": "bloquea_acciones_con_alianza_estable",
+      "modulo": "M-AC"
+    },
+    {
+      "prioridad": 7,
+      "sintoma": "perfeccionismo_y_hundimiento_tras_fracaso",
+      "instrumento": "lista.item10",
+      "regla": "interfiere_trabajo_o_estudios",
+      "modulo": "M-PERF"
+    },
+    {
+      "prioridad": 8,
+      "sintoma": "evitacion_funcion_escape",
+      "instrumento": "entrevista",
+      "regla": "bloquea_accion_elegida_y_viable",
+      "modulo": "M-EE"
+    },
+    {
+      "prioridad": 9,
+      "sintoma": "rupturas_devaluacion_idealizacion_deseo_abandonar",
+      "instrumento": "registro_propio",
+      "regla": "presentes",
+      "modulo": "M-RA",
+      "inmediato": true
+    },
+    {
+      "prioridad": 10,
+      "sintoma": "TEPT",
+      "instrumento": ["entrevista", "PCL-5_orienta"],
+      "regla": "diagnostico_en_entrevista",
+      "modulo": "M-TEPT"
+    },
+    {
+      "prioridad": 11,
+      "sintoma": "conflicto_pareja_central",
+      "instrumento": "entrevista",
+      "regla": "sin_violencia_ni_coercion_activas",
+      "accion": "derivacion_terapeuta_pareja_independiente"
+    },
+    {
+      "prioridad": 12,
+      "sintoma": "bipolaridad_TLP_o_TDAH",
+      "instrumento": ["entrevista", "ASRS_v1.1_6_preguntas"],
+      "regla": "sospecha",
+      "accion": "psiquiatria_con_TLP_valorar_protocolo_TLP"
+    },
+    {
+      "prioridad": 13,
+      "sintoma": "funcionamiento_social_laboral",
+      "instrumento": "objetivos_con_linea_base",
+      "regla": "siempre",
+      "accion": "objetivos_funcionales_en_todas_las_fases"
+    }
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_foco",
+      "sesiones_estimadas": [2, 4],
+      "minimos_salida": [
+        "riesgo_valorado",
+        "diagnostico_diferencial",
+        "linea_base",
+        "recorrido",
+        "metas_2_3"
+      ],
+      "informacion_provisional_permitida": true
+    },
+    {
+      "n": 1,
+      "nombre": "compromiso",
+      "sesiones_estimadas": null,
+      "minimos_salida": ["revision_C1_foco_asistencia_alianza"],
+      "revision_prevista_sesion": 12,
+      "contenido": [
+        "psicoeducacion_GPM",
+        "contrato",
+        "formulacion_compartida_MIT",
+        "primeros_experimentos"
+      ],
+      "C1_deficit": "revisar_causa_y_plan_no_pausar_ni_derivar_automatico"
+    },
+    {
+      "n": 2,
+      "nombre": "cambio",
+      "sesiones_estimadas": null,
+      "minimos_salida": ["revision_al_final_de_cada_bloque"],
+      "bloques_orientativos": 12,
+      "contenido": [
+        "estados_MIT",
+        "modos_selectivos",
+        "alternativa_real",
+        "reescritura_contrato"
+      ],
+      "revision": "fin_bloque_o_antes_si_deterioro"
+    },
+    {
+      "n": 3,
+      "nombre": "consolidacion_alta",
+      "sesiones_estimadas": null,
+      "minimos_salida": [
+        "metas_logradas_o_revisadas",
+        "alternativa_usada_fuera_de_consulta",
+        "funcionamiento_y_plan_acordados"
+      ],
+      "entrada": [
+        "metas_logradas_o_revisadas",
+        "alternativa_fuera_consulta",
+        "acuerdo_funcion_riesgo_apoyos"
+      ],
+      "exige_remision": false,
+      "contenido": ["espaciado_revisado", "plan_desencadenantes"]
+    },
+    {
+      "n": "seguimiento",
+      "nombre": null,
+      "sesiones_estimadas": null,
+      "minimos_salida": [],
+      "mensual_meses": [3, 6],
+      "revisiones_meses_tras_alta": [6, 12],
+      "reentrada": "por_necesidad"
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-ACT-C",
+      "indicacion": "depresion_con_retirada",
+      "medida": ["PHQ-9", "actividad", "funcionamiento"],
+      "salida": ["accion_sostenida", "preferencia", "sin_utilidad", "mala_tolerancia"],
+      "cuenta_en_max": true,
+      "procedimiento": "actividad_animo_tareas_graduadas",
+      "no_espera_C1": true,
+      "evidencia": "depresion_no_TNP",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-PERF",
+      "indicacion": "regla_rigida_comprobacion_o_evitacion_que_paraliza",
+      "medida": ["tarea", "tiempo_o_evitacion"],
+      "salida": "se_mantiene_en_oportunidades_reales",
+      "cuenta_en_max": true,
+      "procedimiento": "mantenedor_y_experimento",
+      "evidencia": "extrapolacion",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-REG",
+      "indicacion": "ira_impulsividad_consumo_con_funcion_reguladora",
+      "medida": ["frecuencia", "gravedad", "contexto", "alternativa", "consumo_separado"],
+      "salida": null,
+      "cuenta_en_max": true,
+      "procedimiento": "episodio_habilidad_ensayo_uso_real",
+      "no_aplica_a": ["violencia_instrumental", "dependencia", "abstinencia"],
+      "evidencia": "extrapolacion",
+      "revision": "temprana_si_deterioro",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "verguenza_o_critica_bloquea_accion",
+      "medida": ["accion", "tolerancia"],
+      "salida": "accion_mantenida",
+      "cuenta_en_max": true,
+      "procedimiento": "practica_concreta_gradual_voluntaria",
+      "evidencia": "asociaciones_proceso_Kramer_17_encuesta_Kobayashi_217",
+      "parar_si": ["amenaza", "desconexion", "rechazo"],
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-EE",
+      "indicacion": "escape_de_accion_elegida_viable",
+      "medida": ["intentos", "oportunidades", "aprendizaje"],
+      "salida": "recupera_accion",
+      "cuenta_en_max": true,
+      "procedimiento": "aceptacion_defusion_solo_si_anade",
+      "si_duplica_experimento": "sin_modulo",
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-TEPT",
+      "indicacion": "TEPT_entrevista_prioritario_riesgo_manejable",
+      "medida": {"id": "PCL-5", "orienta": true},
+      "salida": ["entrevista", "funcionamiento", "seguridad", "residuales"],
+      "cuenta_en_max": true,
+      "requisito": "disposicion_de_la_ruta_elegida",
+      "exige_fin_fase1": false,
+      "procedimiento": "ruta_manualizada_competencia_supervision_tiempo_propio",
+      "fuente": "NICE_NG116",
+      "evidencia": "EMDR_muestras_mixtas_eficacia_TNP_no_establecida",
+      "pausa_cierra_programa": false,
+      "responsable": "clinico"
+    },
+    {
+      "id": "M-RA",
+      "indicacion": "ruptura_idealizacion_devaluacion_o_reaccion_terapeuta",
+      "medida": "reparacion_desde_paciente_y_vuelta_al_trabajo",
+      "salida": "vuelta_al_trabajo_elegido_comprobada_desde_el_paciente",
+      "cuenta_en_max": false,
+      "procedimiento": "nombrar_explorar_reconocer_acordar",
+      "asentimiento_basta": false,
+      "si_repite": "supervision",
+      "responsable": "clinico"
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": ["M-RA", "lenguaje_partes"],
+    "si_desplazan_nucleo": "revisar_agenda_o_formato"
   },
   "instrumentos": {
-    "resultado": {"id": "lista_propia_tnp", "items": 11, "escala": "0_4", "periodo": "ultimas_2_semanas", "frecuencia": "quincenal", "heteroaplicada": true, "validada": false, "total": [0, 44], "ambito": "global", "con": ["CGI-S", "CGI-I"], "items_ids": ["1_superioridad_A1_A3", "2_necesidad_admiracion_A4", "3_sentimiento_derecho_A5", "4_uso_de_otros_A6", "5_perspectiva_otro_A7", "6_envidia_A8", "7_desprecio_A9", "8_reaccion_critica", "9_verguenza_ocultacion", "10_perfeccionismo_hundimiento", "11_fantasias_exito_A2"], "total_solo_con_items": 11, "si_falta": "perfil_completitud_motivo_total_no_calculable", "imputacion": false, "desconocido_puntua_cero": false},
-    "conducta": {"id": "conductas_objetivo_contadas", "frecuencia": "semanal", "personalizadas_en": "fase0", "campos": ["unidad", "periodo", "fuente", "oportunidades", "gravedad", "alternativa_usada"]},
-    "gravedad_funcionamiento": {"id": "LPFS-BF_2.0", "frecuencia": "C0_y_cada_12_sesiones", "ambito": "fuera_del_kit_hasta_permiso_De_Viersprong", "papel_gratis_solo_sin_cobro": true, "datos_es": "Le_Corff_2022_n803_omega_0.83_0.79_sin_retest"},
-    "rasgos": {"id": "PID-5-BF", "frecuencia": "C0_y_cierre_fase", "ambito": "papel_o_historia_propia_kit_pendiente_permiso_APA", "datos_es": "Ruiz-Parra_2023_alfa_0.87_0.92_auxiliar"},
-    "secundarios": [{"id": "B-PNI", "ambito": "pendiente_licencia_Penn_State"}, {"id": "HSNS", "ambito": "licencia_no_verificada"}, {"id": "NARQ", "ambito": "licencia_no_verificada"}],
-    "informante": {"opcional": true, "consentimiento_especifico": true, "valorar_represalias": true, "registrar": ["fuente", "discrepancias", "juicio_clinico"], "promediar": false, "autoridad_automatica": false},
+    "resultado": {
+      "id": "lista_propia_tnp",
+      "items": 11,
+      "escala": "0_4",
+      "periodo": "ultimas_2_semanas",
+      "frecuencia": "quincenal",
+      "heteroaplicada": true,
+      "validada": false,
+      "total": [0, 44],
+      "ambito": "global",
+      "con": ["CGI-S", "CGI-I"],
+      "items_ids": [
+        "1_superioridad_A1_A3",
+        "2_necesidad_admiracion_A4",
+        "3_sentimiento_derecho_A5",
+        "4_uso_de_otros_A6",
+        "5_perspectiva_otro_A7",
+        "6_envidia_A8",
+        "7_desprecio_A9",
+        "8_reaccion_critica",
+        "9_verguenza_ocultacion",
+        "10_perfeccionismo_hundimiento",
+        "11_fantasias_exito_A2"
+      ],
+      "total_solo_con_items": 11,
+      "si_falta": "perfil_completitud_motivo_total_no_calculable",
+      "imputacion": false,
+      "desconocido_puntua_cero": false
+    },
+    "conducta": {
+      "id": "conductas_objetivo_contadas",
+      "frecuencia": "semanal",
+      "personalizadas_en": "fase0",
+      "campos": ["unidad", "periodo", "fuente", "oportunidades", "gravedad", "alternativa_usada"]
+    },
+    "gravedad_funcionamiento": {
+      "id": "LPFS-BF_2.0",
+      "frecuencia": "C0_y_cada_12_sesiones",
+      "ambito": "fuera_del_kit_hasta_permiso_De_Viersprong",
+      "papel_gratis_solo_sin_cobro": true,
+      "datos_es": "Le_Corff_2022_n803_omega_0.83_0.79_sin_retest"
+    },
+    "rasgos": {
+      "id": "PID-5-BF",
+      "frecuencia": "C0_y_cierre_fase",
+      "ambito": "papel_o_historia_propia_kit_pendiente_permiso_APA",
+      "datos_es": "Ruiz-Parra_2023_alfa_0.87_0.92_auxiliar"
+    },
+    "secundarios": [
+      {"id": "B-PNI", "ambito": "pendiente_licencia_Penn_State"},
+      {"id": "HSNS", "ambito": "licencia_no_verificada"},
+      {"id": "NARQ", "ambito": "licencia_no_verificada"}
+    ],
+    "informante": {
+      "opcional": true,
+      "consentimiento_especifico": true,
+      "valorar_represalias": true,
+      "registrar": ["fuente", "discrepancias", "juicio_clinico"],
+      "promediar": false,
+      "autoridad_automatica": false
+    },
     "diagnostico": {"metodo": "entrevista_clinica_longitudinal", "SCID-5-PD": "si_licencia"},
     "indice_cambio_fiable": "no_establecido",
     "CGI": {"S_e_I": true, "I_referencia": "C0", "independiente": false},
     "registro_tomas": ["fecha", "instrumento", "version", "ventana", "contexto", "completitud"]
   },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "evento": "fase0",
+      "instrumentos": [
+        "estado_diagnostico",
+        "lista_propia",
+        "CGI-S",
+        "conductas_objetivo",
+        "PHQ-9",
+        "GAD-7",
+        "C-SSRS_papel"
+      ],
+      "opcional": ["LPFS-BF_2.0", "PID-5-BF", "informante"],
+      "objetivos_linea_base": true
+    },
+    {"id": "semanal", "instrumentos": ["conductas_objetivo"]},
+    {"id": "quincenal", "evento": "desde_fase1", "instrumentos": ["lista_propia"]},
+    {
+      "id": "C1",
+      "instrumentos": ["lista_propia", "CGI-I"],
+      "revisar": ["foco", "asistencia", "alianza"],
+      "metas_vs_base": true,
+      "sesion_prevista": 12
+    },
+    {
+      "id": "C2",
+      "evento": "fin_de_bloque_12_sesiones",
+      "instrumentos": ["lista_propia", "CGI-I", "conductas_objetivo"],
+      "opcional": ["LPFS-BF_2.0"],
+      "objetivos": true
+    },
+    {
+      "id": "C3",
+      "evento": "proponer_primera_revision_cerrar_complemento",
+      "instrumentos": "medida_de_la_ficha"
+    },
+    {
+      "id": "C4",
+      "evento": "alta",
+      "instrumentos": ["lista_propia", "CGI-I", "conductas_objetivo"],
+      "opcional": ["LPFS-BF_2.0", "PID-5-BF"],
+      "estado_diagnostico": true,
+      "metas_vs_base": true
+    },
+    {
+      "id": "C5",
+      "meses_tras_alta": 6,
+      "instrumentos": ["lista_propia", "CGI"],
+      "historia_intervalo": true,
+      "metas_vs_base": true
+    },
+    {
+      "id": "C6",
+      "meses_tras_alta": 12,
+      "instrumentos": ["lista_propia", "CGI"],
+      "historia_intervalo": true,
+      "metas_vs_base": true
+    }
+  ],
   "criterios": {
-    "respuesta_local": {"lista_propia_reduccion_pct_min": 30, "requiere_11_items": true, "CGI-I": [1, 2], "revisar_ademas": ["cambio_absoluto", "perfil_items", "conducta", "funcionamiento"], "no_significa": ["30pct_menos_narcisismo", "cambio_fiable", "recuperacion"]},
+    "respuesta_local": {
+      "lista_propia_reduccion_pct_min": 30,
+      "requiere_11_items": true,
+      "CGI-I": [1, 2],
+      "revisar_ademas": ["cambio_absoluto", "perfil_items", "conducta", "funcionamiento"],
+      "no_significa": ["30pct_menos_narcisismo", "cambio_fiable", "recuperacion"]
+    },
     "resultado_mixto": "mejora_total_con_empeoramiento_relevante",
     "base_cero": "diferencia_absoluta",
     "base_ausente": "estado_actual_o_toma_identificada",
-    "conducta": {"bajan_vs_base": "oportunidades_comparables", "sin_dos_bloques_comparables": "describir_sin_dar_por_cumplido_ni_alargar"},
-    "remision_diagnostica": {"metodo": "entrevista", "solo_si_diagnostico_completo_establecido_al_inicio": true, "equivale_a_funcionar_bien": false},
+    "conducta": {
+      "bajan_vs_base": "oportunidades_comparables",
+      "sin_dos_bloques_comparables": "describir_sin_dar_por_cumplido_ni_alargar"
+    },
+    "remision_diagnostica": {
+      "metodo": "entrevista",
+      "solo_si_diagnostico_completo_establecido_al_inicio": true,
+      "equivale_a_funcionar_bien": false
+    },
     "ninguna_puntuacion_autoriza_alta": true
   },
-  "recorridos": {
-    "completo": {"horizonte_meses": [12, 24], "frecuencia": "semanal"},
-    "parcial": {"horizonte_sesiones": [16, 30], "bloques": "abreviados", "cierre_anticipado_si_metas": true},
-    "escalado": {"requiere": ["revision_jerarquia", "acuerdo_foco_amplio"], "otras_salidas": ["reformular_parcial", "cierre", "cambio", "derivacion"]},
-    "TFP-N": "alternativa_con_preparacion_y_supervision_sin_dosis_universal",
-    "tipo": "horizonte_organizativo_no_dosis_optima"
+  "alertas": [
+    {
+      "si": "desencadenante_perdida_fracaso_humillacion",
+      "accion": "proponer_evaluacion_riesgo_en_sesion"
+    },
+    {
+      "si": "PHQ-9.item9 > 0 o ideacion",
+      "accion": "primera_valoracion_seguridad",
+      "circuito": "desactivado"
+    },
+    {
+      "si": "autolesion_evaluada_con_preocupacion_persistente",
+      "accion": "proponer_atencion_posterior_48h"
+    },
+    {"si": "hechos_de_coercion_o_violencia", "accion": "proponer_revision_seguridad_y_formato"},
+    {"si": "ausencia_sin_aviso", "accion": "proponer_contacto_breve_no_recriminatorio"},
+    {"si": "C1_deficit_relevante", "accion": "proponer_revision_causa_y_plan"},
+    {
+      "si": "seguimiento_empeora_lista_o_conductas_o_perdida_funcional",
+      "accion": "proponer_revision"
+    },
+    {"si": "dos_fines_de_bloque_comparables_sin_mejora", "accion": "recordar_revision_formulacion"}
+  ],
+  "reentrada": {
+    "cuando": "seguimiento",
+    "si": [
+      "desencadenante_perdida_o_humillacion",
+      "reaparecen_conductas_objetivo_graves",
+      "perdida_trabajo_o_relacion_central",
+      "lista_propia_empeora_frente_ultima_comparable"
+    ],
+    "accion": "proponer_revision",
+    "por_necesidad": true,
+    "acceso_temprano": true,
+    "es_fracaso": false
   },
-  "fases": [
-    {"n": 0, "nombre": "evaluacion_foco", "sesiones_estimadas": [2, 4], "minimos_salida": ["riesgo_valorado", "diagnostico_diferencial", "linea_base", "recorrido", "metas_2_3"], "informacion_provisional_permitida": true},
-    {"n": 1, "nombre": "compromiso", "revision_prevista_sesion": 12, "contenido": ["psicoeducacion_GPM", "contrato", "formulacion_compartida_MIT", "primeros_experimentos"], "C1_deficit": "revisar_causa_y_plan_no_pausar_ni_derivar_automatico"},
-    {"n": 2, "nombre": "cambio", "bloques_orientativos": 12, "contenido": ["estados_MIT", "modos_selectivos", "alternativa_real", "reescritura_contrato"], "revision": "fin_bloque_o_antes_si_deterioro"},
-    {"n": 3, "nombre": "consolidacion_alta", "entrada": ["metas_logradas_o_revisadas", "alternativa_fuera_consulta", "acuerdo_funcion_riesgo_apoyos"], "exige_remision": false, "contenido": ["espaciado_revisado", "plan_desencadenantes"]},
-    {"n": "seguimiento", "mensual_meses": [3, 6], "revisiones_meses_tras_alta": [6, 12], "reentrada": "por_necesidad"}
+  "revision_sin_cambio": {
+    "siempre_y_a_la_vez": ["seguridad", "alianza"],
+    "orden": [
+      "foco_y_contrato",
+      "alianza_y_rupturas_M-RA_supervision",
+      "dosis_y_estructura",
+      "comorbilidad_sin_tratar",
+      "barreras_M-REG_M-AC_M-PERF_M-ACT-C_M-EE",
+      "derivar_o_cambiar_formato"
+    ]
+  },
+  "derivaciones": [
+    {
+      "id": "psiquiatria",
+      "si": [
+        "depresion_mayor",
+        "bipolaridad",
+        "consumo_activo",
+        "crisis_con_humillacion_publica",
+        "ideacion_con_plan"
+      ]
+    },
+    {
+      "id": "programa_forense_especializado",
+      "si": "limites_formato_por_necesidad_individual",
+      "continuidad_hasta_asuncion": true
+    },
+    {"id": "terapeuta_pareja_independiente", "si": "conflicto_pareja_central_sin_violencia"},
+    {"id": "unidad_TP_SMS", "si": "gravedad_supera_formato_individual"},
+    {"id": "protocolo_TLP", "si": "TLP_completo_comorbido"}
   ],
-  "max_complementos_activos": {"n": 2, "no_cuentan": ["M-RA", "lenguaje_partes"], "si_desplazan_nucleo": "revisar_agenda_o_formato"},
-  "complementos": [
-    {"id": "M-ACT-C", "indicacion": "depresion_con_retirada", "procedimiento": "actividad_animo_tareas_graduadas", "no_espera_C1": true, "evidencia": "depresion_no_TNP", "medida": ["PHQ-9", "actividad", "funcionamiento"], "salida": ["accion_sostenida", "preferencia", "sin_utilidad", "mala_tolerancia"], "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-PERF", "indicacion": "regla_rigida_comprobacion_o_evitacion_que_paraliza", "procedimiento": "mantenedor_y_experimento", "evidencia": "extrapolacion", "medida": ["tarea", "tiempo_o_evitacion"], "salida": "se_mantiene_en_oportunidades_reales", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-REG", "indicacion": "ira_impulsividad_consumo_con_funcion_reguladora", "procedimiento": "episodio_habilidad_ensayo_uso_real", "no_aplica_a": ["violencia_instrumental", "dependencia", "abstinencia"], "evidencia": "extrapolacion", "medida": ["frecuencia", "gravedad", "contexto", "alternativa", "consumo_separado"], "revision": "temprana_si_deterioro", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-AC", "indicacion": "verguenza_o_critica_bloquea_accion", "procedimiento": "practica_concreta_gradual_voluntaria", "evidencia": "asociaciones_proceso_Kramer_17_encuesta_Kobayashi_217", "medida": ["accion", "tolerancia"], "parar_si": ["amenaza", "desconexion", "rechazo"], "salida": "accion_mantenida", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-EE", "indicacion": "escape_de_accion_elegida_viable", "procedimiento": "aceptacion_defusion_solo_si_anade", "si_duplica_experimento": "sin_modulo", "medida": ["intentos", "oportunidades", "aprendizaje"], "salida": "recupera_accion", "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-TEPT", "indicacion": "TEPT_entrevista_prioritario_riesgo_manejable", "requisito": "disposicion_de_la_ruta_elegida", "exige_fin_fase1": false, "procedimiento": "ruta_manualizada_competencia_supervision_tiempo_propio", "fuente": "NICE_NG116", "evidencia": "EMDR_muestras_mixtas_eficacia_TNP_no_establecida", "medida": {"id": "PCL-5", "orienta": true}, "salida": ["entrevista", "funcionamiento", "seguridad", "residuales"], "pausa_cierra_programa": false, "responsable": "clinico", "cuenta_en_max": true},
-    {"id": "M-RA", "indicacion": "ruptura_idealizacion_devaluacion_o_reaccion_terapeuta", "procedimiento": "nombrar_explorar_reconocer_acordar", "medida": "reparacion_desde_paciente_y_vuelta_al_trabajo", "asentimiento_basta": false, "si_repite": "supervision", "responsable": "clinico", "cuenta_en_max": false}
+  "fuera_del_protocolo": [
+    "IFS_EMDR_somatico_como_nucleo",
+    "TFP-N_sin_preparacion_ni_supervision",
+    "pareja_conjunta_con_violencia_o_coercion",
+    "farmacos_para_TNP",
+    "nucleo_por_subtipo"
   ],
+  "grafico_paciente": null,
   "lenguaje_formulacion": {
     "id": "partes_IFS",
     "horas_propias": 0,
@@ -436,37 +946,62 @@ Mismos campos que TLP v3.1, más los propios del TNP. Versión 1.1 con los cambi
     "descarga": false,
     "responsabilidad_persona_intacta": true
   },
-  "reglas_abandono": ["contrato_objetivos_propios", "reescribir_contrato_cada_bloque", "invitar_a_hablar_no_condicion", "revisar_resultados_con_paciente", "flexibilizar_frecuencia", "contacto_breve_tras_ausencia", "respetar_decision_y_puerta_abierta"],
+  "nucleo_protegido": null,
+  "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
+  "precedencia": {"sobre": "catalogo_instrumentos"},
+  "evidencia_global": "limitada_ensayo_2026_en_debate_paquete_no_ensayado",
+  "nucleo": {
+    "armazon": "GPM-NPD",
+    "formulacion_alianza": "MIT",
+    "tecnica_experiencial": "modos_selectivos",
+    "respaldo": "manual_clinico_y_extrapolacion_muestras_mixtas",
+    "paquete_ensayado": false,
+    "formacion_pendiente": ["GPM", "MIT", "modos"],
+    "una_formulacion": true,
+    "requisitos_ejercicio_experiencial": [
+      "indicacion_concreta",
+      "comprension_compartida_minima",
+      "consentimiento_ejercicio",
+      "alianza_reparada",
+      "preparacion_o_supervision"
+    ],
+    "si_desborde": "detener_revisar_seguridad_alianza_volver_episodio",
+    "nota_sesion": [
+      "diana",
+      "hipotesis",
+      "practica",
+      "uso_real",
+      "paso_funcional",
+      "dificultades",
+      "decision"
+    ],
+    "agenda_50min": ["seguridad", "seguimiento", "episodio_alternativa", "tarea_elegida"],
+    "apoyo": "documentar_preparacion_y_supervision_antes_de_tecnicas_complejas"
+  },
+  "recorridos": {
+    "completo": {"horizonte_meses": [12, 24], "frecuencia": "semanal"},
+    "parcial": {
+      "horizonte_sesiones": [16, 30],
+      "bloques": "abreviados",
+      "cierre_anticipado_si_metas": true
+    },
+    "escalado": {
+      "requiere": ["revision_jerarquia", "acuerdo_foco_amplio"],
+      "otras_salidas": ["reformular_parcial", "cierre", "cambio", "derivacion"]
+    },
+    "TFP-N": "alternativa_con_preparacion_y_supervision_sin_dosis_universal",
+    "tipo": "horizonte_organizativo_no_dosis_optima"
+  },
+  "reglas_abandono": [
+    "contrato_objetivos_propios",
+    "reescribir_contrato_cada_bloque",
+    "invitar_a_hablar_no_condicion",
+    "revisar_resultados_con_paciente",
+    "flexibilizar_frecuencia",
+    "contacto_breve_tras_ausencia",
+    "respetar_decision_y_puerta_abierta"
+  ],
   "supervision": {"tnp_completo": "periodica_segun_complejidad"},
-  "derivaciones": [
-    {"id": "psiquiatria", "si": ["depresion_mayor", "bipolaridad", "consumo_activo", "crisis_con_humillacion_publica", "ideacion_con_plan"]},
-    {"id": "programa_forense_especializado", "si": "limites_formato_por_necesidad_individual", "continuidad_hasta_asuncion": true},
-    {"id": "terapeuta_pareja_independiente", "si": "conflicto_pareja_central_sin_violencia"},
-    {"id": "unidad_TP_SMS", "si": "gravedad_supera_formato_individual"},
-    {"id": "protocolo_TLP", "si": "TLP_completo_comorbido"}
-  ],
-  "checkpoints": [
-    {"id": "C0", "evento": "fase0", "instrumentos": ["estado_diagnostico", "lista_propia", "CGI-S", "conductas_objetivo", "PHQ-9", "GAD-7", "C-SSRS_papel"], "opcional": ["LPFS-BF_2.0", "PID-5-BF", "informante"], "objetivos_linea_base": true},
-    {"id": "semanal", "instrumentos": ["conductas_objetivo"]},
-    {"id": "quincenal", "evento": "desde_fase1", "instrumentos": ["lista_propia"]},
-    {"id": "C1", "instrumentos": ["lista_propia", "CGI-I"], "revisar": ["foco", "asistencia", "alianza"], "metas_vs_base": true, "sesion_prevista": 12},
-    {"id": "C2", "evento": "fin_de_bloque_12_sesiones", "instrumentos": ["lista_propia", "CGI-I", "conductas_objetivo"], "opcional": ["LPFS-BF_2.0"], "objetivos": true},
-    {"id": "C3", "evento": "proponer_primera_revision_cerrar_complemento", "instrumentos": "medida_de_la_ficha"},
-    {"id": "C4", "evento": "alta", "instrumentos": ["lista_propia", "CGI-I", "conductas_objetivo"], "opcional": ["LPFS-BF_2.0", "PID-5-BF"], "estado_diagnostico": true, "metas_vs_base": true},
-    {"id": "C5", "meses_tras_alta": 6, "instrumentos": ["lista_propia", "CGI"], "historia_intervalo": true, "metas_vs_base": true},
-    {"id": "C6", "meses_tras_alta": 12, "instrumentos": ["lista_propia", "CGI"], "historia_intervalo": true, "metas_vs_base": true}
-  ],
-  "alertas": [
-    {"si": "desencadenante_perdida_fracaso_humillacion", "accion": "proponer_evaluacion_riesgo_en_sesion"},
-    {"si": "PHQ-9.item9 > 0 o ideacion", "accion": "primera_valoracion_seguridad", "circuito": "desactivado"},
-    {"si": "autolesion_evaluada_con_preocupacion_persistente", "accion": "proponer_atencion_posterior_48h"},
-    {"si": "hechos_de_coercion_o_violencia", "accion": "proponer_revision_seguridad_y_formato"},
-    {"si": "ausencia_sin_aviso", "accion": "proponer_contacto_breve_no_recriminatorio"},
-    {"si": "C1_deficit_relevante", "accion": "proponer_revision_causa_y_plan"},
-    {"si": "seguimiento_empeora_lista_o_conductas_o_perdida_funcional", "accion": "proponer_revision"},
-    {"si": "dos_fines_de_bloque_comparables_sin_mejora", "accion": "recordar_revision_formulacion"}
-  ],
-  "fuera_del_protocolo": ["IFS_EMDR_somatico_como_nucleo", "TFP-N_sin_preparacion_ni_supervision", "pareja_conjunta_con_violencia_o_coercion", "farmacos_para_TNP", "nucleo_por_subtipo"],
   "abandono_dato": {"TP_general": "10_58pct_De_Salve_2025", "tasa_TNP_dos_tercios": "no_confirmada"}
 }
 ```
