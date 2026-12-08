@@ -1,0 +1,127 @@
+{
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
+  "seguridad": {
+    "evaluar": [
+      "riesgo_suicida_evaluacion_estructurada_inicio_y_revisiones",
+      "PHQ-9.item9",
+      "sospecha_bipolaridad"
+    ],
+    "si_PHQ9_item9_mayor_0": "valoracion_misma_sesion",
+    "paciente_ve": ["112", "024"],
+    "alertas_al_clinico": false,
+    "sospecha_bipolaridad": "psiquiatria"
+  },
+  "complementos": [
+    {
+      "id": "M-AC",
+      "indicacion": "autocritica_o_verguenza_altas_tras_8_10_sesiones_nucleo",
+      "dosis": "4_8_sesiones_integradas",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-PR",
+      "indicacion": "rumiacion_bloquea_analisis_situacional",
+      "dosis": "4_6_sesiones_o_grupo_MBCT",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-EE",
+      "indicacion": "evitacion_experiencial_impide_activacion_o_cambio_interpersonal",
+      "dosis": "3_6_sesiones",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-SOC",
+      "indicacion": "rigidez_inhibicion_expresiva_aislamiento",
+      "dosis": "psicoeducacion_y_habilidades_seleccionadas",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-DE",
+      "indicacion": "autolesion_impulsividad_o_rasgos_limite",
+      "dosis": "bloque_8_12_sesiones_en_paralelo",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-VT",
+      "indicacion": "disociacion_o_ventana_estrecha_sobre_todo_antes_M-EMDR",
+      "dosis": "2_4_sesiones",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-RA",
+      "indicacion": "rupturas_no_resueltas_sobre_todo_en_transferencia",
+      "dosis": "segun_necesidad",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-IFS",
+      "indicacion": "protectores_bloquean_analisis_situacional_tras_revisar_dosis_fidelidad",
+      "dosis": "1_3_sesiones",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "TEPT_o_recuerdos_intrusivos_sostienen_conclusion_causal",
+      "dosis": "4_8_sesiones_intercaladas",
+      "medida": null,
+      "salida": null,
+      "cuenta_en_max": true
+    }
+  ],
+  "revision_sin_cambio": {
+    "si": ["sin_cambio_fiable_S12", "sin_respuesta_S24"],
+    "orden": ["dosis_y_frecuencia", "fidelidad", "farmaco", "modulos", "M-IFS_y_M-EMDR_al_final"],
+    "no_juzgar_antes_de_sesiones": 18
+  },
+  "derivaciones": [
+    {
+      "id": "psiquiatria",
+      "a": "psiquiatria",
+      "niveles": ["inmediata", "preferente", "ofrecida"],
+      "nota": "tabla_del_protocolo"
+    },
+    {"id": "TFP", "si": "TLP_con_organizacion_limite", "a": "TFP"},
+    {"id": "esquemas", "si": "trastorno_personalidad", "a": "terapia_de_esquemas"},
+    {"id": "MBCT", "si": "mantenimiento", "a": "MBCT"}
+  ],
+  "lenguaje_formulacion": {"partes": "lenguaje_de_formulacion_IFS"},
+  "nucleo_protegido": {
+    "registrar": "analisis_situacional",
+    "sesiones_seguidas_sin_nucleo_para_revisar": 2,
+    "acciones": ["retomar_estructura"]
+  },
+  "fases": {
+    "1": {"minimos_salida": ["formulacion_inicial", "expectativas_acordadas"]},
+    "2": {"minimos_salida": ["conclusiones_causales", "1_2_hipotesis_transferencia"]},
+    "3": {
+      "minimos_salida": [
+        "dominio_autonomo_analisis_situacional",
+        "avance_en_cuatro_dimensiones"
+      ]
+    },
+    "4": {"minimos_salida": ["respuesta_mantenida", "plan_recaidas"]},
+    "5": {"minimos_salida": ["sin_recaida_12_meses"]}
+  }
+}
+

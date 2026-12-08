@@ -1,0 +1,44 @@
+{
+  "sintomas_probables": [
+    {"prioridad": 0, "sintoma": "riesgo_suicida_y_autolesion", "instrumento": ["C-SSRS_papel_o_historia_propia", "PHQ-9.item9", "entrevista"], "regla": "cualquier_riesgo", "accion": "puerta_seguridad_y_plan_seguridad_por_delante"},
+    {"prioridad": 1, "sintoma": "conductas_amenazan_vida_o_impulsivas", "instrumento": "tarjeta_diaria", "regla": "presentes", "accion": "primera_diana_fase3"},
+    {"prioridad": 2, "sintoma": "gravedad_TLP", "instrumento": ["lista_criterios_propia", "CGI", "BSL-23_si_permiso"], "regla": "siempre", "accion": "linea_base_y_seguimiento_diagnostico_por_entrevista"},
+    {"prioridad": 3, "sintoma": "TEPT_comorbido", "instrumento": ["entrevista_diagnostica", "PCL-5"], "ambito": "global", "regla": "diagnostico_TEPT_en_entrevista_PCL5_31_33_o_mas_sugiere_bajo_no_descarta", "modulo": "M-TEPT"},
+    {"prioridad": 4, "sintoma": "depresion_mayor", "instrumento": "PHQ-9", "ambito": "global", "regla": "grave_o_con_riesgo", "accion": "psiquiatria_activacion_dentro_del_nucleo"},
+    {"prioridad": 5, "sintoma": "consumo_alcohol_sustancias", "instrumento": ["AUDIT_pendiente_licencia", "entrevista"], "regla": "dependencia_alcohol_o_drogas_clase_A", "accion": "derivacion_contacto_mantenido_NICE_CG78_1.3.6.3"},
+    {"prioridad": 6, "sintoma": "disociacion", "instrumento": ["DES-B", "entrevista"], "ambito": "global", "regla": "desconexion_impide_participar", "modulo": "M-VT"},
+    {"prioridad": 7, "sintoma": "verguenza_autocritica_bloquean_accion_o_autocuidado", "instrumento": ["entrevista", "tarjeta", "FSCRS_solo_si_permiso"], "regla": "interfieren_pese_a_habilidades_con_autolesion_controlada", "modulo": "M-AC"},
+    {"prioridad": 8, "sintoma": "conductas_interfieren_terapia_o_ruptura_alianza", "instrumento": "registro_propio", "regla": "presentes", "modulo": "M-RA", "inmediato": true},
+    {"prioridad": 9, "sintoma": "difusion_identidad_y_patron_relacional_central_poca_autolesion", "instrumento": ["entrevista_estructural", "PID-5_pendiente_licencia"], "regla": "predominan_y_el_paciente_lo_elige_criterio_operativo_no_predictor", "accion": "TFP_si_formacion_y_supervision_si_no_derivar"},
+    {"prioridad": 10, "sintoma": "recuerdo_eslabon_de_cadenas_sin_TEPT", "instrumento": ["analisis_cadena", "entrevista"], "regla": "frena_objetivo_y_nucleo_estable_a_juicio_clinico", "modulo": "M-EMDR"},
+    {"prioridad": 11, "sintoma": "evitacion_funcion_escape_bloquea_accion_elegida", "instrumento": ["entrevista", "analisis_cadena"], "regla": "persiste_tras_revisar_alianza_viabilidad_habilidades", "modulo": "M-EE"},
+    {"prioridad": 12, "sintoma": "familia_o_pareja_implicada_en_crisis", "instrumento": "entrevista", "regla": "objetivo_compartido_consentimiento_especifico_sin_violencia_ni_coercion", "modulo": "M-FAM"},
+    {"prioridad": 13, "sintoma": "TCA_grave", "instrumento": ["entrevista", "EDE-Q"], "ambito": "privado", "regla": "grave", "accion": "derivacion_NICE_CG78_1.3.6.3"},
+    {"prioridad": 14, "sintoma": "TDAH", "instrumento": "ASRS_v1.1_6_preguntas", "ambito": "global", "regla": "positivo", "accion": "evaluacion_y_coordinacion_psiquiatria"},
+    {"prioridad": 15, "sintoma": "funcionamiento_social_laboral", "instrumento": ["objetivos_con_linea_base", "WSAS_pendiente"], "regla": "siempre", "accion": "objetivos_funcionales_en_todas_las_fases"}
+  ],
+  "reentrada": {
+    "cuando": "seguimiento",
+    "si": ["reaparecen_autolesiones_o_intentos", "lista_criterios_sube_30pct_sobre_ultimo_comparable_o_criterio_>=2_desde_0", "BSL-23_sube_0.561_con_permiso", "perdida_trabajo_estudios_o_relacion_central"],
+    "accion": "proponer_revision_plan_individual",
+    "sesiones_fijas": false,
+    "acceso_temprano": true,
+    "espera_revision": false,
+    "es_fracaso": false
+  },
+  "revision_sin_cambio": {
+    "si": "dos_tomas_consecutivas_comparables_lista_criterios_sin_mejora",
+    "siempre_y_a_la_vez": ["seguridad", "alianza", "comorbilidad"],
+    "orden": ["dosis_y_fidelidad", "conductas_interfieren_terapia_M-RA", "comorbilidad_sin_tratar", "intensificar_o_derivar", "barreras_especificas_M-VT_M-AC_M-EE_M-FAM", "recuerdos_ligados_a_cadenas_M-EMDR", "conflicto_interno_lenguaje_ordinario_o_partes"],
+    "derivacion_en_cualquier_punto": true
+  },
+  "fases": {
+    "3": {
+      "minimos_salida": ["conductas_riesgo_manejables_a_juicio_clinico", "uso_real_habilidades_fuera_sesion", "avance_funcional_iniciado"],
+      "sesion": {"minutos": 50, "pasos": [{"paso": "revision_tarjeta", "min": 5, "nota": "si_hay_diana_1_se_empieza_por_ella"}, {"paso": "analisis_cadena", "min": [15, 20]}, {"paso": "habilidad_nueva_o_ensayo", "min": [15, 20]}, {"paso": "tarea_objetivo_funcional_y_plan_seguridad_si_riesgo", "min": 5}]}
+    },
+    "5": {
+      "minimos_salida": ["plan_recaidas_escrito_senales_habilidades_plan_seguridad_como_volver"]
+    }
+  }
+}

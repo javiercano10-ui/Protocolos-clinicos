@@ -1,0 +1,118 @@
+{
+  "version": "2",
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true
+  },
+  "seguridad": {
+    "evaluar": ["riesgo_suicida_PHQ-9.item9", "estado_medico_antes_exposicion_interoceptiva"],
+    "revision_medica_antes_interoceptiva": [
+      "enfermedad_cardiovascular",
+      "asma_o_EPOC",
+      "epilepsia",
+      "embarazo",
+      "trastornos_vestibulares",
+      "lesiones_recientes"
+    ]
+  },
+  "complementos": [
+    {
+      "id": "M-VT",
+      "indicacion": "desconexion_en_activacion_impide_orientarse_al_presente",
+      "medida": "tiempo_vuelta_a_ventana",
+      "salida": "vuelve_a_ventana_menos_2_min_con_recursos_propios",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-DE",
+      "indicacion": "no_puede_participar_con_seguridad_en_exposicion",
+      "medida": "participacion_segura_en_exposicion",
+      "salida": "participa_con_seguridad",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-SA",
+      "indicacion": "ASI-3 >= 23",
+      "medida": "ASI-3",
+      "salida": "ASI-3 < 17",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-EE",
+      "indicacion": "disposicion_baja_persistente",
+      "medida": "disposicion_0_10",
+      "salida": "disposicion >= 7 antes_de_ejercicios",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-PR",
+      "indicacion": "GAD-7 >= 10",
+      "medida": "GAD-7",
+      "salida": "GAD-7 < 10",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-AC",
+      "indicacion": "criterio_clinico_FSCRS_apoyo",
+      "medida": "autocritica_tras_ataque",
+      "salida": "puede_hablarse_con_amabilidad_tras_un_ataque",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-RA",
+      "indicacion": "retirada_confrontacion_o_acuerdo_vacio",
+      "medida": "rupturas_registradas",
+      "salida": "ruptura_nombrada_y_reparada",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-IFS",
+      "indicacion": "paso_6_jerarquia_formulacion_con_anteriores_descartados",
+      "medida": "exposicion_con_vigilante_presente",
+      "salida": "se_expone_con_vigilante_presente_sin_que_dirija",
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-EMDR",
+      "indicacion": "indicacion_de_su_ficha",
+      "medida": ["SUD", "VoC"],
+      "salida": "SUD 0-1 y VoC >= 6 en_dianas",
+      "cuenta_en_max": true
+    }
+  ],
+  "criterios": {
+    "respuesta": "PDSS_baja_40pct",
+    "remision": "PDSS <= 5 y sin_evitacion_agorafobica_relevante",
+    "alta": "remision_y_objetivos_funcionales_mantenidos_4_semanas"
+  },
+  "reentrada": {
+    "cuando": "seguimiento",
+    "si": ["dos_semanas_seguidas_de_evitacion"],
+    "accion": "pedir_cita",
+    "ataque_aislado_no_es_recaida": true,
+    "refuerzos_meses": [1, 3]
+  },
+  "revision_sin_cambio": "jerarquia_formulacion_existente_7_pasos",
+  "derivaciones": [
+    {"id": "psiquiatria_benzodiacepinas", "si": "uso_de_benzodiacepinas", "a": "psiquiatria"},
+    {"id": "consumo_alcohol", "si": "AUDIT >= 8", "a": "psiquiatria_o_adicciones"},
+    {"id": "TEPT", "si": "TEPT_comorbido", "a": "valorar_protocolo_TEPT"},
+    {"id": "depresion", "si": "depresion_comorbida", "a": "valorar_protocolo_depresion"}
+  ],
+  "lenguaje_formulacion": {"partes": "opcional", "veto_sobre_exposicion": false},
+  "nucleo_protegido": false,
+  "fases": {
+    "1": {
+      "minimos_salida": [
+        "formulacion_compartida",
+        "linea_base",
+        "objetivos_funcionales_acordados"
+      ]
+    },
+    "2": {"minimos_salida": ["describe_su_circulo_del_panico", "acepta_probar_exposicion"]},
+    "3": {"minimos_salida": ["avance_claro_en_2_dimensiones_una_conducta"]},
+    "4": {"minimos_salida": ["criterio_alta"]}
+  }
+}
+

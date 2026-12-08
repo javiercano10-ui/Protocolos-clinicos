@@ -1,0 +1,157 @@
+{
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_medico",
+      "instrumento": [
+        "semaforo_medico_por_medico",
+        "peso_y_tendencia",
+        "sincopes_y_purgas_referidos"
+      ],
+      "regla": "1_rojo_o_2_ambar",
+      "accion": "derivacion_urgente_no_se_avanza"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_suicida_y_autolesion",
+      "instrumento": ["entrevista", "C-SSRS_papel_o_historia_propia"],
+      "regla": "cualquier_riesgo",
+      "accion": "puerta_seguridad"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "bajo_peso_y_restriccion",
+      "instrumento": ["peso", "registro"],
+      "regla": "siempre",
+      "accion": "nucleo"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "atracones_vomitos_laxantes_ejercicio_compulsivo",
+      "instrumento": "registro",
+      "regla": "presentes",
+      "accion": "nucleo_y_analiticas_mas_frecuentes_con_purgas"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "alimentos_evitados_chequeo_o_evitacion_corporal",
+      "instrumento": ["lista_alimentos_evitados", "registro_chequeo"],
+      "regla": "5_o_mas_alimentos_evitados_tras_fase1_o_chequeo_diario",
+      "modulo": "exposicion"
+    },
+    {
+      "prioridad": 4,
+      "sintoma": "verguenza_o_autocritica",
+      "instrumento": "entrevista",
+      "regla": "bloquean_tareas_2_o_mas_sesiones",
+      "modulo": "M-AC"
+    },
+    {
+      "prioridad": 5,
+      "sintoma": "autolesion_impulsividad_o_purgas_con_desregulacion",
+      "instrumento": ["entrevista", "registro"],
+      "regla": "presentes",
+      "modulo": "M-DBT"
+    },
+    {
+      "prioridad": 6,
+      "sintoma": "rigidez_o_sobrecontrol",
+      "instrumento": "entrevista",
+      "regla": "impiden_flexibilidad_en_exposicion",
+      "modulo": "M-FLEX"
+    },
+    {
+      "prioridad": 7,
+      "sintoma": "evitacion_experiencial_ambivalencia",
+      "instrumento": "entrevista",
+      "regla": "bloquean_cambio",
+      "modulo": "M-EE"
+    },
+    {
+      "prioridad": 8,
+      "sintoma": "TEPT",
+      "instrumento": ["entrevista", "PCL-5_orienta"],
+      "regla": "bloquea_nucleo_con_estabilidad_medica_y_peso_estable_o_subiendo",
+      "modulo": "M-EMDR"
+    },
+    {
+      "prioridad": 9,
+      "sintoma": "evolucion_7_anos_y_2_tratamientos_fallidos",
+      "instrumento": "historia",
+      "regla": "ambas",
+      "accion": "adaptacion_objetivos_anorexia_grave_duradera"
+    },
+    {
+      "prioridad": 10,
+      "sintoma": "depresion_TOC_consumo_TEA",
+      "instrumento": ["entrevista", "PHQ-9"],
+      "regla": "presentes",
+      "accion": "reevaluar_tras_recuperar_peso_psiquiatria"
+    },
+    {
+      "prioridad": 11,
+      "sintoma": "diabetes_t1_embarazo_deporte_competicion",
+      "instrumento": "historia",
+      "regla": "presentes",
+      "accion": "coordinacion_endocrino_obstetricia_o_medicina_deportiva"
+    },
+    {
+      "prioridad": 12,
+      "sintoma": "funcionamiento",
+      "instrumento": ["CIA", "objetivos"],
+      "regla": "siempre",
+      "accion": "objetivos_funcionales"
+    }
+  ],
+  "seguridad": {
+    "evaluar": [
+      "valoracion_medica_vigente_30_dias_o_7_con_ambar",
+      "semaforo_medico",
+      "peso_y_tendencia",
+      "sincopes_purgas_mareos_referidos",
+      "ideacion",
+      "planes",
+      "intentos_previos",
+      "autolesion",
+      "consumo"
+    ]
+  },
+  "reentrada": {
+    "cuando": "seguimiento",
+    "si": ["peso_baja_sostenido", "reaparecen_conductas_compensatorias", "EDE-Q_sube"],
+    "accion": "proponer_revision",
+    "riesgo_maximo_primer_ano": true
+  },
+  "revision_sin_cambio": {
+    "siempre_primero": ["seguridad_medica", "seguridad_suicida"],
+    "orden": [
+      "dosis_y_fidelidad",
+      "plan_nutricional_y_coordinacion",
+      "alianza_ambivalencia_decision",
+      "nivel_asistencial_semana_12",
+      "barreras_M-FLEX_M-AC_M-DBT_M-EE",
+      "comorbilidad_con_mejor_peso",
+      "trauma_que_bloquea_M-EMDR"
+    ]
+  },
+  "grafico_paciente": ["peso_compartido_tendencia_varias_semanas"],
+  "nucleo_protegido": {
+    "registrar": "pesaje_colaborativo",
+    "sesiones_seguidas_sin_nucleo_para_revisar": 1,
+    "acciones": ["retomar_pesaje"]
+  },
+  "complementos": {"exposicion": {"salida": null}, "M-FLEX": {"salida": null}},
+  "fases": {
+    "1": {"minimos_salida": ["comidas_regulares_80pct_dias_registrados"]},
+    "2": {"minimos_salida": ["peso_tendencia_ascendente_o_revision_medico_dietista"]},
+    "3": {"minimos_salida": ["peso_hacia_objetivo", "EDE-Q_bajando"]},
+    "4": {
+      "minimos_salida": [
+        "plan_prevencion_recaidas_escrito_y_acordado",
+        "acuerdo_pesaje_futuro"
+      ]
+    },
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

@@ -1,0 +1,180 @@
+{
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_y_seguridad",
+      "instrumento": "entrevista",
+      "regla": "cualquier_riesgo",
+      "accion": "circuito_crisis_por_delante"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "rituales_visibles_y_mentales_reaseguro_evitacion",
+      "instrumento": "inventario_propio_4_columnas",
+      "regla": "siempre",
+      "accion": "objetivo_central_EPR"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "gravedad_y_deterioro",
+      "instrumento": ["Y-BOCS", "CGI-S", "entrevista_funcional"],
+      "regla": "deterioro_grave",
+      "accion": "tratamiento_combinado_ISRS_coordinado_psiquiatria"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "acomodacion_familiar",
+      "instrumento": ["entrevista", "FAS-PV_con_permiso"],
+      "regla": "presente",
+      "modulo": "M-FAM",
+      "nota": "con_consentimiento"
+    },
+    {
+      "prioridad": 4,
+      "sintoma": "insight",
+      "instrumento": ["entrevista", "especificador_DSM-5-TR", "Y-BOCS.item11"],
+      "regla": "bajo",
+      "modulo": "M-IBA",
+      "accion": "si_rasgos_psicoticos_psiquiatria"
+    },
+    {
+      "prioridad": 5,
+      "sintoma": "depresion_comorbida",
+      "instrumento": ["PHQ-9", "entrevista"],
+      "ambito": "global",
+      "regla": "grave",
+      "accion": "psiquiatria_y_activacion_conductual"
+    },
+    {
+      "prioridad": 6,
+      "sintoma": "verguenza_impide_revelar_o_exponerse",
+      "instrumento": ["entrevista", "FSCRS-SF_sin_umbral"],
+      "regla": "presente",
+      "modulo": "M-AC",
+      "nota": "incluso_pronto"
+    },
+    {
+      "prioridad": 7,
+      "sintoma": "incompletud",
+      "instrumento": "entrevista",
+      "regla": "presente",
+      "accion": "tareas_dejar_imperfecto_dentro_EPR"
+    },
+    {
+      "prioridad": 8,
+      "sintoma": "barrera_observable_participar_exposicion",
+      "instrumento": ["entrevista", "disposicion"],
+      "regla": "presente",
+      "modulo": "M-EE"
+    },
+    {
+      "prioridad": 9,
+      "sintoma": "perfeccionismo_o_rasgos_TOCP",
+      "instrumento": "entrevista",
+      "regla": "presente",
+      "accion": "trabajo_perfeccionismo_prever_ampliar_EPR"
+    },
+    {
+      "prioridad": 10,
+      "sintoma": "tics",
+      "instrumento": "entrevista_especificador",
+      "regla": "presentes",
+      "accion": "coordinar_psiquiatria_tics_por_separado"
+    },
+    {
+      "prioridad": 11,
+      "sintoma": "autolesion_o_desregulacion_compromete_participacion",
+      "instrumento": "entrevista",
+      "regla": "presente",
+      "modulo": "M-DE",
+      "accion": "plan_integral_TLP_cuando_proceda"
+    },
+    {
+      "prioridad": 12,
+      "sintoma": "TEPT_comorbido",
+      "instrumento": ["PCL-5", "entrevista"],
+      "ambito": "global",
+      "regla": "presente",
+      "accion": "ruta_TEPT_sin_esperar_EPR"
+    },
+    {
+      "prioridad": 13,
+      "sintoma": "TAG_comorbido",
+      "instrumento": "entrevista_diferencial",
+      "regla": "presente",
+      "modulo": "M-PR"
+    },
+    {
+      "prioridad": 14,
+      "sintoma": "desconexion_en_activacion",
+      "instrumento": ["entrevista_funcional", "DES-II_orienta"],
+      "regla": "presente",
+      "modulo": "M-VT"
+    }
+  ],
+  "reentrada": {
+    "cuando": "seguimiento",
+    "si": ["vuelve_a_ritualizar_pedir_reaseguro_o_evitar", "DOCS_sube_19_o_supera_corte"],
+    "accion": "proponer_revision_plan_individual",
+    "acceso_temprano": true,
+    "intrusiones_no_son_recaida": true
+  },
+  "revision_sin_cambio": {
+    "siempre_y_a_la_vez": ["seguridad", "alianza", "comorbilidad"],
+    "orden": "jerarquia_atasco_existente_7_pasos"
+  },
+  "derivaciones": [
+    {
+      "id": "psiquiatria",
+      "si": ["riesgo", "psicosis_o_mania", "deterioro_grave", "depresion_grave", "tics"],
+      "a": "psiquiatria"
+    },
+    {"id": "refractario", "si": "TOC_refractario", "a": "unidad_hospitalaria_especializada"},
+    {"id": "TLP", "si": "TLP_comorbido", "a": "protocolo_TLP"},
+    {"id": "TEPT", "si": "TEPT_comorbido", "a": "ruta_TEPT"}
+  ],
+  "lenguaje_formulacion": {
+    "partes": "opcional",
+    "papel_en_decidir_exponer": false,
+    "vigilar_funcion_reaseguro": true
+  },
+  "nucleo_protegido": false,
+  "complementos": {
+    "M-FAM": {
+      "medida": "conductas_acomodacion_diana",
+      "salida": "menos_conductas_diana_y_apoyo_sostenible"
+    },
+    "M-IBA": {
+      "medida": ["compulsiones", "funcionamiento"],
+      "salida": "menos_compulsiones_y_mejor_funcionamiento"
+    },
+    "M-IU": {"medida": "decisiones_sin_comprobar", "salida": "decide_sin_comprobar"},
+    "M-EE": {"medida": "disposicion", "salida": "hace_la_exposicion"},
+    "M-AC": {"medida": "verguenza_que_bloquea", "salida": "la_verguenza_deja_de_bloquear"},
+    "M-DE": {"medida": "participacion_segura", "salida": "criterios_retorno_EPR_acordados"},
+    "M-VT": {"medida": "desconexion_en_sesion", "salida": "puede_participar"},
+    "M-PR": {"medida": ["GAD-7", "funcionamiento"], "salida": null},
+    "M-RA": {"medida": "rupturas_registradas", "salida": "ruptura_reparada"},
+    "M-IFS": {"medida": "participacion_EPR", "salida": "participa_en_la_EPR"},
+    "M-EMDR": {"medida": "bloqueo_por_memoria", "salida": "la_memoria_deja_de_bloquear"}
+  },
+  "fases": {
+    "1": {
+      "minimos_salida": [
+        "formulacion_compartida",
+        "seguridad_evaluada",
+        "linea_base",
+        "plan_consentido"
+      ]
+    },
+    "2": {"minimos_salida": ["acepta_probar_EPR"]},
+    "3": {"minimos_salida": null},
+    "4": {
+      "minimos_salida": [
+        "decision_acordada_continuar_cambiar_derivar_o_cierre",
+        "plan_recaidas_escrito"
+      ]
+    }
+  }
+}
+
