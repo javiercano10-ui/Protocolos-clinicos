@@ -1,0 +1,75 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "ideacion_plan_o_intencion_cada_sesion",
+      "senales_de_otro_trastorno_del_sueno",
+      "farmacos_y_sustancias",
+      "alcohol",
+      "conduccion",
+      "TEPT_sin_tratar_con_replicas",
+      "disociacion_intensa_o_psicosis_activa",
+      "embarazo"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "fuera_del_protocolo": [
+    "interpretar_los_suenos",
+    "repasar_pesadillas_que_reproducen_trauma_sin_protocolo_TEPT",
+    "suenos_lucidos",
+    "hipnosis",
+    "reactivacion_dirigida_de_memoria",
+    "aplicaciones_para_pesadillas",
+    "recomendar_o_desaconsejar_farmacos_o_cannabis",
+    "tratar_REM_apnea_narcolepsia_o_epilepsia",
+    "prometer_que_desapareceran_o_que_bajara_la_ideacion"
+  ],
+  "grafico_paciente": ["noches_con_pesadilla", "numero_de_pesadillas", "malestar"],
+  "nucleo_protegido": {
+    "registrar": ["hoja_semanal", "dias_de_practica"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-MED": {"medida": "contacto_hecho", "salida": "mientras_haga_falta"},
+    "M-INS": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-DEP": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-PAN": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-CONS": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-PAR": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    }
+  },
+  "fases": {
+    "0": {"minimos_salida": ["sin_senales_abiertas_nivel_1_ni_riesgo_activo"]},
+    "1": {"minimos_salida": ["puede_formar_imagenes"]},
+    "2": {"minimos_salida": ["practica_la_version_nueva", "version_nueva_tolerable"]},
+    "3": {"minimos_salida": ["aplica_la_tecnica_solo"]},
+    "4": {"minimos_salida": ["plan_escrito"]}
+  }
+}
+

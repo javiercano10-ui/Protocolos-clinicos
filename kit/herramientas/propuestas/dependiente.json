@@ -1,0 +1,81 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "violencia_y_control_en_los_dos_sentidos",
+      "ideacion_plan_o_intencion",
+      "seguridad_digital",
+      "sustancias"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "fuera_del_protocolo": [
+    "decidir_por_el_paciente",
+    "terapia_de_pareja",
+    "tratar_como_rasgo",
+    "imponer_la_independencia",
+    "terapia_sin_fecha_de_final_ni_revisiones",
+    "diagnosticar_con_cuestionarios_de_dependencia_emocional",
+    "recomendar_o_desaconsejar_farmacos",
+    "tecnicas_de_otros_modelos_sin_respaldo",
+    "terapia_de_grupo",
+    "prometer"
+  ],
+  "grafico_paciente": ["lo_que_hace_por_si_mismo", "lo_que_dice_y_discrepa", "vida_y_relaciones"],
+  "nucleo_protegido": {
+    "registrar": ["registro_semanal", "pasos_dados"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-MED": {"medida": "contacto_hecho", "salida": "mientras_haga_falta"},
+    "M-DEP": {"medida": "al_activar", "salida": "revision_4_6_sesiones_si_grave_derivar"},
+    "M-PER": {"medida": "al_activar", "salida": "4_6_sesiones_despues_nucleo_o_protocolo_duelo"},
+    "M-FAM": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-OCU": {"medida": "al_activar", "salida": "vinculado_al_recurso"}
+  },
+  "fases": {
+    "0": {
+      "minimos_salida": [
+        "sin_violencia_ni_control_activos",
+        "sin_riesgo_que_pida_otro_recurso",
+        "consentimiento_firmado",
+        "objetivos_y_fecha_de_final_acordados"
+      ]
+    },
+    "1": {
+      "minimos_salida": [
+        "reconoce_cuando_busca_que_otro_decida",
+        "alguna_decision_pequena_por_su_cuenta"
+      ]
+    },
+    "2": {
+      "minimos_salida": [
+        "hace_habitualmente_lo_que_delegaba",
+        "no_ser_capaz_ya_no_es_la_unica_explicacion"
+      ]
+    },
+    "3": {
+      "minimos_salida": [
+        "expresa_desacuerdo_o_pone_limite_en_una_relacion_importante",
+        "tolera_el_malestar"
+      ]
+    },
+    "4": {"minimos_salida": ["plan_escrito", "separacion_del_terapeuta_hablada"]}
+  }
+}
+

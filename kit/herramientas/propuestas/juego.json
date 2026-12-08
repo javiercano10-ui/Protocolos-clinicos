@@ -1,0 +1,89 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "ideacion_plan_o_intencion_cada_sesion",
+      "dinero_deudas_y_amenazas",
+      "delitos",
+      "violencia_y_menores",
+      "senales_medicas",
+      "farmacos"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "derivaciones": [
+    {
+      "id": "medico_neurologia_o_psiquiatria",
+      "si": ["farmacos_relacionados_con_juego", "mania", "depresion_grave"]
+    },
+    {"id": "unidad_conductas_adictivas", "via": "atencion_primaria"},
+    {"id": "asociaciones_FEJAR", "si": "apoyo_entre_iguales"},
+    {"id": "abogado_u_orientacion_juridica", "si": ["deudas", "amenazas", "delitos"]},
+    {"id": "recursos_proteccion", "si": "violencia_o_menores"},
+    {"id": "Colegio_Psicologia", "si": ["delito_revelado", "comunicacion_menores"]}
+  ],
+  "fuera_del_protocolo": [
+    "prestar_o_gestionar_dinero_o_negociar_con_acreedores",
+    "asesorar_sobre_deudas_concursos_o_delitos",
+    "revelar_delito_pasado",
+    "inscribir_en_autoprohibicion_sin_que_lo_pida",
+    "recomendar_o_desaconsejar_farmacos",
+    "internet_o_apps_como_tratamiento_unico",
+    "estimulacion_cerebral",
+    "terapia_de_grupo",
+    "especulacion_o_criptomonedas_como_problema_principal",
+    "prometer"
+  ],
+  "grafico_paciente": ["dias_con_juego", "dinero_apostado", "ganas_aguantadas"],
+  "nucleo_protegido": {
+    "registrar": ["registro_semanal", "barreras", "plan_de_dinero"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-MED": {"medida": "contacto_hecho", "salida": "mientras_haga_falta"},
+    "M-FAM": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-REG": {"medida": "al_activar", "salida": "el_juego_ya_no_es_su_forma_principal_de_calmarse"},
+    "M-OH": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-DEP": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-APO": {"medida": "al_activar", "salida": "lo_decide_el"}
+  },
+  "fases": {
+    "0": {
+      "minimos_salida": [
+        "mapa_de_seguridad_sin_riesgo_que_pida_otro_recurso",
+        "consentimiento_firmado"
+      ]
+    },
+    "1": {
+      "minimos_salida": [
+        "conoce_situaciones_de_riesgo_y_ha_cambiado_alguna",
+        "se_mantiene_en_el_programa"
+      ]
+    },
+    "2": {"minimos_salida": ["reconoce_ideas_sobre_el_azar_en_situaciones_reales"]},
+    "3": {"minimos_salida": ["aguanta_las_ganas_sin_jugar", "plan_para_las_deudas"]},
+    "4": {"minimos_salida": ["plan_escrito"]}
+  }
+}
+

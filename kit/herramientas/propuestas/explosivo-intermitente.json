@@ -1,0 +1,90 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "mapa_de_riesgo",
+      "riesgo_grave_e_inminente_para_alguien",
+      "violencia_de_pareja_con_miedo_o_control",
+      "menores",
+      "armas",
+      "conduccion",
+      "ideacion_plan_o_intencion_cada_sesion",
+      "senales_medicas",
+      "alcohol_y_sustancias",
+      "amenaza_a_persona_identificable",
+      "tension_en_sesion"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "fuera_del_protocolo": [
+    "desahogarse_como_tecnica",
+    "terapia_de_pareja_o_familiar",
+    "tratar_violencia_de_pareja_con_este_programa",
+    "informes_periciales_de_aptitud_o_ya_no_hay_riesgo",
+    "dar_probabilidad_con_instrumentos_de_riesgo",
+    "recomendar_o_desaconsejar_farmacos",
+    "prometer",
+    "formato_en_grupo"
+  ],
+  "grafico_paciente": ["arrebatos", "intensidad_maxima", "impulsos_contenidos"],
+  "nucleo_protegido": {
+    "registrar": ["registro_semanal", "practica"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-MED": {"medida": "contacto_hecho", "salida": "mientras_haga_falta"},
+    "M-MOT": {
+      "medida": "al_activar",
+      "salida": "si_no_reconoce_ninguna_responsabilidad_ni_quiere_trabajarla_no_empieza_el_nucleo_se_cierra_con_recursos_y_puerta_abierta"
+    },
+    "M-OH": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-DEP": {
+      "medida": "PHQ-9_en_cada_revision_mientras_este_activo",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-INS": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-CONV": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    }
+  },
+  "fases": {
+    "0": {
+      "minimos_salida": [
+        "mapa_de_riesgo_sin_riesgo_inminente",
+        "sin_senales_medicas_abiertas",
+        "sin_violencia_de_pareja_con_control",
+        "consentimiento_firmado",
+        "encaje_confirmado"
+      ]
+    },
+    "1": {
+      "minimos_salida": [
+        "practica_diaria_en_calma",
+        "deteccion_temprana_o_tiempo_fuera_con_exito_2_veces"
+      ]
+    },
+    "2": {"minimos_salida": ["genera_otra_lectura_en_situaciones_reales"]},
+    "3": {"minimos_salida": ["afronta_sin_estallar_situaciones_que_antes_acababan_en_arrebato"]},
+    "4": {"minimos_salida": ["plan_escrito"]}
+  }
+}
+

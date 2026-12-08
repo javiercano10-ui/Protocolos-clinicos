@@ -1,0 +1,97 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "fuga_en_curso_o_amnesia_de_identidad",
+      "senales_para_consultar_sin_esperar",
+      "sumision_quimica_o_agresion",
+      "sintoma_nuevo_o_cambio_de_patron",
+      "ideacion_plan_o_intencion",
+      "violencia_o_abuso_actuales",
+      "recuerdos_que_vuelven",
+      "marco_legal",
+      "conduccion",
+      "medicacion"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "derivaciones": [
+    {
+      "id": "medico_familia",
+      "si": ["valoracion_inicial", "farmacos_y_sustancias", "sintomas_nuevos"]
+    },
+    {
+      "id": "neurologia_y_neuropsicologia",
+      "si": ["senales_puerta_seguridad", "laguna_persistente", "reaprendizaje"]
+    },
+    {
+      "id": "psiquiatria",
+      "si": ["riesgo", "depresion_grave", "duda_psicosis_o_disociativo_complejo", "medicacion"]
+    },
+    {
+      "id": "abogado_y_perito_independiente",
+      "si": "proceso_judicial",
+      "informe": "asistencial_descriptivo_neutral_a_peticion"
+    },
+    {"id": "recursos_proteccion", "si": ["violencia_actual", "menores_o_vulnerables_en_riesgo"]}
+  ],
+  "fuera_del_protocolo": [
+    "hipnosis_regresion_imaginacion_guiada_trabajo_corporal_suenos_o_escritura_para_recuperar_recuerdos",
+    "entrevistas_con_farmacos",
+    "EMDR_o_exposicion_para_ver_que_sale",
+    "interpretar_sintomas_como_prueba_de_abuso",
+    "confrontaciones_familiares_desde_la_terapia",
+    "confirmar_o_desmentir_recuerdos",
+    "peritajes_credibilidad_o_simulacion",
+    "tratar_trastorno_identidad_disociativo",
+    "atender_fuga_en_curso",
+    "TFP",
+    "prometer_que_la_memoria_volvera"
+  ],
+  "grafico_paciente": ["objetivos_acordados", "vuelta_a_la_rutina"],
+  "nucleo_protegido": {
+    "registrar": ["objetivos", "tolerabilidad"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-MED": {"medida": "contacto_hecho", "salida": "mientras_haga_falta"},
+    "M-LEGAL": {"medida": "al_activar", "salida": "al_activar"},
+    "M-TRAUMA": {"medida": "al_activar", "salida": "al_activar"},
+    "M-REAP": {"medida": "al_activar", "salida": "al_activar"},
+    "M-DEP": {"medida": "al_activar", "salida": "al_activar"},
+    "M-PAN": {"medida": "al_activar", "salida": "al_activar"},
+    "M-SUE": {"medida": "al_activar", "salida": "al_activar"},
+    "M-CONS": {"medida": "al_activar", "salida": "al_activar"},
+    "M-FAM": {"medida": "al_activar", "salida": "al_activar"}
+  },
+  "fases": {
+    "0": {
+      "minimos_salida": [
+        "regla_unica_puerta_seguridad_valoracion_en_marcha_sin_senales_abiertas"
+      ]
+    },
+    "1": {
+      "minimos_salida": [
+        "mapa_de_lagunas_hecho",
+        "explicacion_entendida",
+        "2_3_objetivos_que_no_dependan_de_recordar"
+      ]
+    },
+    "2": {"minimos_salida": ["vida_diaria_mas_estable", "estresor_atendido_o_encaminado"]},
+    "3": {"minimos_salida": ["forma_de_convivir_con_lo_que_recuerda_y_lo_que_no"]},
+    "4": {"minimos_salida": ["plan_escrito"]}
+  }
+}
+

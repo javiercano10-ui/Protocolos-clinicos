@@ -1,0 +1,90 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "juicio_de_realidad",
+      "senales_neurologicas",
+      "sintoma_nuevo_o_cambio_de_patron",
+      "inicio_atipico",
+      "sustancias",
+      "ideacion_plan_o_intencion",
+      "medicacion",
+      "conduccion",
+      "trauma"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "derivaciones": [
+    {"id": "medico_familia", "si": ["valoracion_inicial", "sintomas_nuevos", "consumo", "farmacos"]},
+    {
+      "id": "psiquiatria",
+      "si": [
+        "duda_juicio_realidad",
+        "riesgo",
+        "depresion_grave",
+        "sin_respuesta",
+        "quiere_valorar_medicacion"
+      ]
+    },
+    {"id": "neurologia", "si": "senales_puerta_seguridad", "via": "medico_familia_o_urgencias"},
+    {"id": "adicciones", "si": ["dependencia", "consumo_que_no_cede"]}
+  ],
+  "fuera_del_protocolo": [
+    "meditacion_prolongada_retiros_recorridos_corporales_como_intervencion_principal",
+    "EMDR_o_trauma_sin_TEPT_diagnosticado",
+    "TFP",
+    "polivagales_como_tratamiento",
+    "hipnosis_biofeedback_neurofeedback",
+    "estimulacion_magnetica_transcraneal",
+    "reaseguro_pruebas_repetidas_o_foros",
+    "prometer_que_desaparecera_la_sensacion"
+  ],
+  "grafico_paciente": [
+    "objetivos_acordados",
+    "actividades_recuperadas",
+    "tiempo_de_comprobacion_y_busqueda"
+  ],
+  "nucleo_protegido": {
+    "registrar": ["objetivos", "registro_semanal"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-MED": {"medida": "contacto_hecho", "salida": "mientras_haga_falta"},
+    "M-CONS": {"medida": "al_activar", "salida": "al_activar"},
+    "M-PAN": {"medida": "al_activar", "salida": "al_activar"},
+    "M-DEP": {"medida": "al_activar", "salida": "al_activar"},
+    "M-RUM": {
+      "medida": "al_activar",
+      "salida": "se_retira_si_solo_repite_bloques_B_o_D_o_no_aporta_avance"
+    },
+    "M-SUE": {"medida": "al_activar", "salida": "al_activar"},
+    "M-EMO": {
+      "medida": "al_activar",
+      "salida": "se_retira_si_solo_repite_bloques_B_o_D_o_no_aporta_avance"
+    },
+    "M-EMDR": {"medida": "al_activar", "salida": "al_activar"},
+    "M-FAM": {"medida": "al_activar", "salida": "al_activar"},
+    "M-DX": {"medida": "al_activar", "salida": "al_activar"}
+  },
+  "fases": {
+    "0": {"minimos_salida": ["sin_senales_abiertas_regla_unica_puerta_seguridad"]},
+    "1": {"minimos_salida": ["explica_con_sus_palabras_que_lo_mantiene", "2_3_objetivos"]},
+    "2": {
+      "minimos_salida": ["objetivos_funcionamiento_avanzan", "comprobacion_y_evitacion_bajan"]
+    },
+    "3": {"minimos_salida": ["plan_escrito"]}
+  }
+}
+

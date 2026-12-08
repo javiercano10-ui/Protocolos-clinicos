@@ -1,0 +1,83 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "ideacion_plan_o_intencion",
+      "exposicion_tolerada",
+      "alcohol_y_tranquilizantes",
+      "senales_de_otro_nivel",
+      "medicacion",
+      "deterioro_tras_exposicion"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
+  "fuera_del_protocolo": [
+    "habilidades_sociales_como_tratamiento_aparte",
+    "terapia_de_grupo",
+    "mezclar_terapia_de_esquemas_completa",
+    "ACT_EFT_somaticos_mindfulness_como_tratamiento",
+    "alargar_sin_fecha_ni_revisiones",
+    "presentar_como_probado_lo_que_no_lo_esta",
+    "dar_por_hecho_trauma_o_rechazo_infantil",
+    "recomendar_o_desaconsejar_farmacos",
+    "programas_por_internet",
+    "prometer"
+  ],
+  "grafico_paciente": ["situaciones_afrontadas", "situaciones_evitadas", "objetivos_de_vida"],
+  "lenguaje_formulacion": {"partes": "solo_para_formular", "tecnica": false},
+  "nucleo_protegido": {
+    "registrar": ["registro_semanal", "pasos_dados"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-MED": {"medida": "contacto_hecho", "salida": "mientras_haga_falta"},
+    "M-DEP": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-OH": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-FAM": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    },
+    "M-IMR": {
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo"
+    }
+  },
+  "fases": {
+    "0": {
+      "minimos_salida": [
+        "encaje_decidido",
+        "consentimiento_firmado",
+        "objetivos_acordados",
+        "forma_de_avisar_pactada"
+      ]
+    },
+    "1": {"minimos_salida": ["reconoce_su_manera_de_evitar", "algun_experimento_hecho"]},
+    "2": {
+      "minimos_salida": [
+        "afronta_de_forma_habitual_lo_que_evitaba",
+        "inferioridad_ya_no_es_la_unica_explicacion"
+      ]
+    },
+    "3": {"minimos_salida": ["cambios_sostenidos_en_un_objetivo_de_vida"]},
+    "4": {"minimos_salida": ["plan_escrito", "despedida_trabajada"]}
+  }
+}
+
