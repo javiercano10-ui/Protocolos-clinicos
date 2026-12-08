@@ -1,0 +1,93 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "senales_de_alarma_medicas",
+      "sintoma_nuevo_o_cambio_de_patron",
+      "ideacion_plan_o_intencion",
+      "malestar_tras_el_esfuerzo",
+      "opioides_benzodiacepinas_sedantes"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "senal_de_alarma_o_sintoma_nuevo",
+      "accion": "valoracion_medica_antes_de_decidir_mas_sesiones"
+    }
+  ],
+  "derivaciones": [
+    {"id": "medico_familia", "si": ["inicio", "sintoma_nuevo", "senales_de_alarma", "cierre"]},
+    {"id": "urgencias", "si": ["senales_de_alarma_graves", "ideacion_con_plan"]},
+    {"id": "especialistas_que_lo_tratan", "si": ["enfermedad_diagnosticada", "dolor", "fatiga"]},
+    {"id": "unidad_del_dolor", "si": ["dolor_que_no_mejora", "opioides"]},
+    {
+      "id": "psiquiatria",
+      "si": [
+        "riesgo_suicida",
+        "depresion_grave",
+        "delirio_somatico",
+        "quiere_valorar_medicacion",
+        "sin_respuesta"
+      ],
+      "informe": "describe_no_propone_farmacos"
+    },
+    {"id": "neurologia", "si": ["deficit_motor_o_sensitivo", "crisis"]},
+    {"id": "fisioterapia", "si": ["desacondicionamiento", "miedo_al_movimiento"]},
+    {"id": "psicodinamico_o_multimodal", "si": ["preferencia_del_paciente", "cuadro_grave"]},
+    {
+      "id": "mutua_o_inspeccion",
+      "si": "solo_si_el_paciente_lo_pide",
+      "consentimiento": "expreso_y_por_escrito"
+    },
+    {
+      "id": "otros_protocolos",
+      "si": ["ansiedad_por_enfermedad", "panico", "depresion", "TEPT", "insomnio"]
+    }
+  ],
+  "fuera_del_protocolo": [
+    "decir_que_es_psicologico_o_buscar_reatribucion",
+    "opinar_sobre_pruebas_diagnosticos_o_tratamientos_medicos",
+    "recomendar_o_cambiar_farmacos",
+    "prometer_que_desapareceran",
+    "ejercicio_gradual_fijo_con_malestar_tras_esfuerzo",
+    "reprocesamiento_del_dolor_o_EAET",
+    "psicodinamica_interpersonal_se_deriva",
+    "mindfulness_como_tratamiento_principal",
+    "EMDR_hipnosis_biofeedback_para_sintomas",
+    "IFS_TFP_somaticos_como_tratamiento",
+    "informes_de_incapacidad_sin_confirmar_con_Colegio",
+    "tratar_TNF_facticio_ansiedad_enfermedad_sin_sintomas_o_menores",
+    "traducir_o_cargar_cuestionarios_sin_permiso"
+  ],
+  "grafico_paciente": ["interferencia_0_10", "dias_actividad_acordada", "objetivo_funcional"],
+  "nucleo_protegido": {
+    "registrar": ["hoja_semanal", "actividad_acordada"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "fases": {
+    "0": {"minimos_salida": ["estado_anotado", "acuerdo_para_probar"]},
+    "1": {"minimos_salida": ["cuenta_con_sus_palabras_que_mantiene_sintomas", "acepta_probar"]},
+    "2": {
+      "minimos_salida": [
+        "mas_actividad_estable",
+        "menos_comprobacion",
+        "un_objetivo_de_vida_en_marcha"
+      ]
+    },
+    "3": {"minimos_salida": ["plan_escrito"]},
+    "C1": {"minimos_salida": ["decision_compartida_seguir_ajustar_explicacion_o_derivar"]},
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

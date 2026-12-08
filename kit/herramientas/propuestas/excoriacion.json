@@ -1,0 +1,29 @@
+{
+  "nucleo_protegido": {
+    "registrar": ["practica_entre_sesiones", "cambios_en_el_entorno"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "seguridad": {
+    "evaluar": [
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios",
+      "consumo",
+      "PHQ-9.item9",
+      "infeccion_y_heridas"
+    ]
+  },
+  "fases": {
+    "0": {"minimos_salida": ["estado_anotado", "acuerdo_para_probar"]},
+    "1": {"minimos_salida": ["reconoce_senales_y_situaciones_riesgo"]},
+    "2": {"minimos_salida": ["usa_otra_respuesta_en_situaciones_reales", "entorno_cambiado"]},
+    "3": {"minimos_salida": ["deja_pasar_impulsos_y_sigue_con_lo_que_importa"]},
+    "C1": {"minimos_salida": ["decision_registrada_seguir_ajustar_o_revision_estructurada"]},
+    "cierre": {"minimos_salida": ["plan_escrito"]},
+    "refuerzos": {"minimos_salida": []}
+  }
+}
+

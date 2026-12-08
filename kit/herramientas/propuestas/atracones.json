@@ -1,0 +1,30 @@
+{
+  "nucleo_protegido": {
+    "registrar": ["dias_de_registro", "dias_de_comida_regular"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "seguridad": {
+    "evaluar": [
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios",
+      "consumo",
+      "PHQ-9.item9",
+      "valoracion_medica_inicial_pedida",
+      "conductas_compensatorias"
+    ]
+  },
+  "fases": {
+    "0": {"minimos_salida": ["estado_anotado", "acuerdo_para_probar"]},
+    "1": {"minimos_salida": ["registra_la_mayoria_de_dias", "comidas_regulares_casi_todos"]},
+    "2": {"minimos_salida": ["menos_atracones", "menos_reglas", "mas_vida_fuera_del_peso"]},
+    "3": {"minimos_salida": ["plan_escrito"]},
+    "C1": {"minimos_salida": ["decision_compartida_seguir_revisar_fidelidad_o_intensificar"]},
+    "C2": {"minimos_salida": ["decision_registrada_seguir_ajustar_o_revision_estructurada"]},
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

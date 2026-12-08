@@ -1,0 +1,57 @@
+{
+  "nucleo_protegido": {
+    "registrar": ["exposiciones_hechas", "sesiones_largas"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "seguridad": {
+    "evaluar": [
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios",
+      "consumo",
+      "PHQ-9.item9",
+      "procedimiento_estetico_previsto_o_negado"
+    ]
+  },
+  "complementos": {
+    "M-PROC": {"medida": "decision_anotada", "salida": "decision_informada_sea_cual_sea"},
+    "M-FAM": {"medida": "peticiones_opinion_al_dia", "salida": "acuerdos_en_marcha"},
+    "M-HAB": {"medida": "episodios_semana", "salida": "episodios_reducidos_y_piel_en_cuidado"},
+    "M-MUSC": {
+      "medida": "entrenamientos_y_comidas_flexibles_semana",
+      "salida": "flexibilidad_y_seguimiento_medico"
+    },
+    "M-IMG": {
+      "medida": "malestar_e_intrusion_imagen_0_10",
+      "salida": "imagen_pierde_fuerza_se_sigue_exposicion"
+    },
+    "M-EMDR": {"medida": "perturbacion_0_10", "salida": "recuerdo_menos_perturbador"},
+    "M-AC": {"medida": "actividades_semana", "salida": "puede_exponerse"},
+    "M-AUTOC": {"medida": "verguenza_0_10", "salida": "se_expone_pese_a_ella"},
+    "M-MED": {"medida": "contacto_hecho", "salida": "plan_compartido"}
+  },
+  "fases": {
+    "0": {"minimos_salida": ["estado_anotado", "acuerdo_para_probar"]},
+    "1": {"minimos_salida": ["formulacion_compartida", "objetivos"]},
+    "2": {
+      "minimos_salida": [
+        "situaciones_principales_recuperadas",
+        "rituales_reducidos_o_encaminados"
+      ]
+    },
+    "3": {
+      "minimos_salida": [
+        "usa_espejo_de_forma_funcional",
+        "atiende_a_lo_de_fuera_en_situaciones_sociales"
+      ]
+    },
+    "4": {"minimos_salida": ["otras_fuentes_de_valor_en_marcha"]},
+    "C1": {"minimos_salida": ["decision_registrada_seguir_ajustar_o_revision_estructurada"]},
+    "cierre": {"minimos_salida": ["plan_escrito"]},
+    "refuerzos": {"minimos_salida": []}
+  }
+}
+

@@ -1,0 +1,104 @@
+{
+  "seguridad": {
+    "evaluar": [
+      "urgencias_lista_puerta",
+      "sintoma_nuevo_o_cambio_de_patron",
+      "plan_de_crisis",
+      "ideacion_plan_o_intencion",
+      "violencia_o_abuso_actuales",
+      "conduccion_trabajo_y_riesgo"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "sintoma_nuevo_o_cambio_de_patron",
+      "accion": "neurologia_antes_de_decidir_mas_sesiones"
+    }
+  ],
+  "derivaciones": [
+    {
+      "id": "neurologia",
+      "si": [
+        "inicio",
+        "sintoma_nuevo",
+        "crisis_distintas",
+        "medicacion",
+        "conduccion_y_trabajo",
+        "cierre"
+      ]
+    },
+    {"id": "urgencias", "si": ["lista_puerta_seguridad", "ideacion_con_plan"]},
+    {"id": "medico_familia", "si": ["inicio", "cierre"]},
+    {"id": "fisioterapia_trastornos_funcionales", "si": "sintomas_motores"},
+    {"id": "logopedia_o_rehabilitacion_vestibular", "si": ["habla_y_voz", "mareo_persistente"]},
+    {
+      "id": "psiquiatria",
+      "si": [
+        "riesgo_suicida",
+        "depresion_grave",
+        "psicosis",
+        "consumo",
+        "duda_trastorno_facticio",
+        "valorar_medicacion"
+      ],
+      "informe": "describe_no_propone_farmacos"
+    },
+    {"id": "programa_multidisciplinar", "si": ["cuadro_grave", "sin_respuesta"]},
+    {"id": "recursos_violencia_o_proteccion", "si": "violencia_o_abuso_actuales"},
+    {"id": "otros_protocolos", "si": ["sintomas_somaticos", "panico", "TEPT", "depresion", "insomnio"]}
+  ],
+  "fuera_del_protocolo": [
+    "diagnosticar_o_dudar_del_diagnostico_o_clasificar_crisis",
+    "decir_que_finge_o_es_psicologico_o_usar_psicogeno_pseudocrisis_histeria",
+    "presuponer_o_buscar_trauma",
+    "aconsejar_sobre_farmacos_o_pruebas",
+    "sujetar_provocar_dolor_o_comprobar_crisis",
+    "provocar_crisis_en_sesion",
+    "reentrenamiento_motor_habla_o_vestibular_por_el_psicologo",
+    "recomendar_o_retirar_ayudas_tecnicas",
+    "pronunciarse_sobre_conducir_o_trabajar",
+    "trabajo_de_trauma_sin_TEPT_o_sin_condiciones",
+    "EMDR_hipnosis_estimulacion_para_el_sintoma",
+    "IFS_TFP_somaticos_polivagales_como_tratamiento",
+    "solo_web_o_folleto_como_tratamiento",
+    "psicodinamica_o_psicoeducacion_en_grupo",
+    "tratar_sin_diagnostico_de_neurologia_epilepsia_sin_controlar_o_menores",
+    "traducir_o_cargar_cuestionarios_sin_permiso"
+  ],
+  "grafico_paciente": [
+    "crisis_semana_o_interferencia_0_10",
+    "situaciones_retomadas",
+    "objetivo_de_vida"
+  ],
+  "nucleo_protegido": {
+    "registrar": ["diario_u_hoja_semanal", "situaciones_retomadas"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "fases": {
+    "0": {
+      "minimos_salida": [
+        "estado_anotado",
+        "plan_de_crisis_pedido_o_disponible",
+        "acuerdo_para_probar"
+      ]
+    },
+    "1": {"minimos_salida": ["cuenta_con_sus_palabras_que_le_pasa", "quiere_probar"]},
+    "2": {"minimos_salida": ["mas_vida_recuperada", "en_crisis_menos_evitacion_y_mejor_manejo"]},
+    "3": {"minimos_salida": ["plan_escrito"]},
+    "C1": {"minimos_salida": ["decision_compartida_seguir_ajustar_o_derivar"]},
+    "seguimiento": {"minimos_salida": []}
+  }
+}
+

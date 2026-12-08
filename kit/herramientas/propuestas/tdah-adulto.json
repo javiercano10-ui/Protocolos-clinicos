@@ -1,0 +1,27 @@
+{
+  "nucleo_protegido": {
+    "registrar": ["asistencia", "tareas"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
+  "complementos": {
+    "M-ALL": {"medida": "acuerdos_cumplidos", "salida": "acuerdos_en_marcha"},
+    "M-REG": {"medida": "episodios_semana", "salida": "menos_episodios_o_cambio_protocolo"},
+    "M-MIND": {"medida": ["minutos_practica", "A-TDA-SEM"], "salida": "practica_estable_o_cierre"},
+    "M-SUENO": {"medida": "diario_sueno", "salida": "sueno_suficiente"},
+    "M-AUTOC": {"medida": "autocritica_0_10", "salida": "actua_pese_a_ella"},
+    "M-LAB": {"medida": ["ajustes_pedidos", "situacion"], "salida": "ajustes_en_marcha"},
+    "M-MED": {"medida": "contacto_hecho", "salida": "plan_compartido"}
+  },
+  "fases": {
+    "0": {"minimos_salida": ["estado_diagnostico_anotado", "derivacion_hecha_u_ofrecida"]},
+    "1": {"minimos_salida": ["entiende_el_plan", "objetivos_medibles"]},
+    "2": {"minimos_salida": ["usa_agenda_y_lista_cada_vez_mas_no_es_condicion"]},
+    "3": {"minimos_salida": ["termina_tareas_partidas_en_tramos"]},
+    "4": {"minimos_salida": ["detecta_pensamiento_y_actua_pese_a_el"]},
+    "5": {"minimos_salida": ["tarea_aplazada_empezada"]},
+    "C1": {"minimos_salida": ["decision_registrada_seguir_ajustar_o_revision_estructurada"]},
+    "cierre": {"minimos_salida": ["plan_escrito"]},
+    "refuerzos": {"minimos_salida": []}
+  }
+}
+
