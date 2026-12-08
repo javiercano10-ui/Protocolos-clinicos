@@ -176,28 +176,28 @@
       "n": 1,
       "nombre": "evaluacion_preparacion",
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_exposicion_y_logistica_listos"],
       "insercion": ["M-TA", "M-MED"]
     },
     {
       "n": "2a",
       "nombre": "sesion_unica_prolongada",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["paso_alto_jerarquia_expectativa_contrastada"],
       "horas_max": 3
     },
     {
       "n": "2b",
       "nombre": "varias_sesiones",
       "sesiones_estimadas": [4, 8],
-      "minimos_salida": null,
+      "minimos_salida": ["pasos_jerarquia_sin_neutralizaciones_acordadas"],
       "insercion": ["M-TA", "M-EMDR"]
     },
     {
       "n": 3,
       "nombre": "mantenimiento_autoexposicion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null
+      "minimos_salida": ["BAT_final", "objetivos_funcionales"]
     }
   ],
   "complementos": [
@@ -391,7 +391,10 @@
     "permiso_a_partes": false,
     "busqueda_dirigida_recuerdos": false
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["minutos_exposicion", "pasos_jerarquia"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "tipos_DSM": ["animal", "entorno_natural", "sangre_inyeccion_dano", "situacional", "otro"],
   "CIE11_sin_subtipos": true,
   "investigacion": "busqueda_propia_12_busquedas_no_investigacion_avanzada; v1.1_corrige_H01-H06_auditoria_22",

@@ -121,7 +121,16 @@
   },
   "revision_sin_cambio": {
     "siempre_y_a_la_vez": ["seguridad", "alianza", "comorbilidad"],
-    "orden": "jerarquia_atasco_existente_7_pasos"
+    "coordinacion_psiquiatria_no_espera": true,
+    "orden": [
+      "diseno_y_practica_EPR",
+      "rituales_encubiertos_y_reaseguro",
+      "acomodacion_familiar_M-FAM",
+      "barreras_participacion_M-AC_M-EE_M-VT",
+      "ruta_alternativa_I-CBT_M-IBA",
+      "conflicto_interno_M-IFS",
+      "memorias_de_culpa_sin_TEPT_M-EMDR"
+    ]
   },
   "derivaciones": [
     {
@@ -177,4 +186,3 @@
     }
   }
 }
-

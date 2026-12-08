@@ -160,7 +160,7 @@
       "n": 0,
       "nombre": "vigilancia_activa",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["decision_registrada_cierre_o_reevaluacion"],
       "solo_si": "sintomas_leves",
       "insercion": ["M-SUENO", "M-PROB", "M-MED"],
       "progresion": "mejora_cierre_con_seguimiento; no_mejora_empeora_deterioro_riesgo_o_lo_pide_reevaluacion_y_decision_compartida",
@@ -170,7 +170,7 @@
       "n": 1,
       "nombre": "acogida_seguridad_y_plan",
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": ["protegido", "entiende_logica_tratamiento", "acepta_una_opcion"],
       "insercion": ["M-MED", "M-ANC", "M-SUENO", "M-PROB", "M-LAB"],
       "progresion": "protegido_entiende_la_logica_y_acepta_una_opcion"
     },
@@ -178,7 +178,7 @@
       "n": 2,
       "nombre": "relato_del_suceso",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["criterio_segun_ruta_elegida"],
       "minutos": 90,
       "insercion": ["M-ANC"],
       "progresion": {
@@ -193,7 +193,7 @@
       "n": 3,
       "nombre": "volver_a_lo_evitado",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["evitaciones_principales_resueltas_o_encaminadas"],
       "solapada_con": 2,
       "insercion": ["M-AC", "M-LAB"],
       "progresion": "evitaciones_principales_resueltas_o_encaminadas",
@@ -203,7 +203,7 @@
       "n": "C1",
       "nombre": "revision_del_mes",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["entrevista_TEPT_y_PCL-5_hechas", "decision_cierre_o_protocolo_TEPT"],
       "cuando": "al_cumplirse_un_mes_del_suceso",
       "decide": ["cierre", "seguir", "protocolo_TEPT_sin_repetir_lo_hecho"]
     },
@@ -211,14 +211,14 @@
       "n": "cierre",
       "nombre": null,
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito"],
       "progresion": "plan_escrito"
     },
     {
       "n": "seguimiento",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "cuando": ["3_meses_del_suceso", "6_meses_del_suceso"],
       "motivo": "TEPT_de_inicio_tardio"
     }
@@ -227,8 +227,8 @@
     {
       "id": "M-ANC",
       "indicacion": "desconexion_al_hablar_del_suceso_que_impide_trabajar",
-      "medida": null,
-      "salida": null,
+      "medida": "sigue_relato_sin_desconectarse",
+      "salida": "trabaja_relato_con_ajustes",
       "cuenta_en_max": true,
       "procedimiento": "orientacion_al_presente_ojos_abiertos_tramos_cortos",
       "evidencia": "sin_ensayos_OMS_sin_recomendacion_apoyo_al_nucleo"
@@ -236,8 +236,8 @@
     {
       "id": "M-SUENO",
       "indicacion": "insomnio_que_impide_funcionar",
-      "medida": null,
-      "salida": null,
+      "medida": "sueno_0_10_A-EST-SEM",
+      "salida": "sueno_suficiente_si_sigue_tras_mes_protocolo_insomnio",
       "cuenta_en_max": true,
       "procedimiento": "pautas_de_sueno_y_relajacion",
       "si_sigue_tras_el_mes": "protocolo_insomnio",
@@ -246,24 +246,24 @@
     {
       "id": "M-PROB",
       "indicacion": "gestiones_legales_laborales_vivienda_economicas_que_desbordan",
-      "medida": null,
-      "salida": null,
+      "medida": "pasos_hechos",
+      "salida": "gestiones_principales_encaminadas",
       "cuenta_en_max": true,
       "evidencia": "extrapolacion"
     },
     {
       "id": "M-AC",
       "indicacion": "deja_rutinas_se_aisla_animo_cae",
-      "medida": null,
-      "salida": null,
+      "medida": "actividades_semana",
+      "salida": "rutinas_recuperadas",
       "cuenta_en_max": true,
       "evidencia": "extrapolacion"
     },
     {
       "id": "M-LAB",
       "indicacion": "baja_accidente_laboral_o_miedo_a_volver",
-      "medida": null,
-      "salida": null,
+      "medida": ["situacion_laboral", "pasos"],
+      "salida": "plan_vuelta_acordado",
       "cuenta_en_max": true,
       "pieza": "A-EST-LAB_propia",
       "autoriza_trabajar_durante_IT": false,
@@ -272,8 +272,8 @@
     {
       "id": "M-AUTOC",
       "indicacion": "culpa_o_verguenza_que_siguen_tras_el_trabajo_cognitivo",
-      "medida": null,
-      "salida": null,
+      "medida": "culpa_0_10",
+      "salida": "puede_seguir_con_nucleo",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "sin_ensayos_primer_mes"
@@ -281,8 +281,8 @@
     {
       "id": "M-DBT",
       "indicacion": "impulsividad_riesgo_autolesion",
-      "medida": null,
-      "salida": null,
+      "medida": "conductas",
+      "salida": "sin_conductas_de_riesgo",
       "cuenta_en_max": true,
       "es": "apoyo_no_tratamiento_completo",
       "evidencia": "extrapolacion"
@@ -290,8 +290,8 @@
     {
       "id": "M-EMDR",
       "indicacion": "ver_nucleo.alternativa_condicionada",
-      "medida": null,
-      "salida": null,
+      "medida": ["perturbacion_0_10", "A-EST-SEM"],
+      "salida": "recuerdo_menos_perturbador",
       "cuenta_en_max": true,
       "requiere": "competencia_en_protocolo_de_eventos_recientes",
       "sesiones": [2, 4],
@@ -308,8 +308,8 @@
         "sintomas_psicoticos",
         "TCE"
       ],
-      "medida": null,
-      "salida": null,
+      "medida": "contacto_hecho",
+      "salida": "plan_compartido",
       "cuenta_en_max": true,
       "condicion": "consentimiento"
     }
@@ -473,7 +473,10 @@
     "permiso_a_partes": false,
     "busqueda_dirigida_recuerdos": false
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["relato_o_procedimiento_de_la_ruta", "tareas_entre_sesiones"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-03; v1.1_aplica_H01-H06_auditoria_30",
   "poblacion": {
     "edad": "adultos",

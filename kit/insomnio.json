@@ -181,7 +181,7 @@
       "n": 1,
       "nombre": "evaluacion_seguridad",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["diario_basal_7_14_noches", "cribado_superado"],
       "insercion": ["M-HIP"],
       "criterio": "diario_basal_7_14_noches_y_cribado"
     },
@@ -189,7 +189,7 @@
       "n": 2,
       "nombre": "psicoeducacion_ventana",
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": ["ventana_cumplida_5_de_7_noches", "hora_levantarse_estable_30_min"],
       "insercion": [],
       "criterio": "ventana_5_de_7_noches_levantarse_variacion_<=30min"
     },
@@ -197,7 +197,7 @@
       "n": 3,
       "nombre": "ajuste_ventana_trabajo_cognitivo",
       "sesiones_estimadas": [2, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["eficiencia_85_90_sostenida_con_ventana_ampliandose"],
       "insercion": ["M-PREOC", "M-REL", "M-TEPT", "M-CIRC", "M-DEP"],
       "criterio": "eficiencia_>=85_90_sostenida_ventana_ampliandose"
     },
@@ -205,7 +205,11 @@
       "n": 4,
       "nombre": "prevencion_recaidas",
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "ISI_menor_8_o_respuesta_con_sueno_suficiente",
+        "recuperacion_funcional_acordada",
+        "plan_escrito"
+      ],
       "insercion": [],
       "criterio": "ISI_<8_o_respuesta_con_sueno_suficiente_tolerancia_y_recuperacion_funcional_y_plan"
     }
@@ -473,7 +477,10 @@
     "permiso_a_partes": false,
     "busqueda_dirigida_recuerdos": false
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["diario_sueno", "ventana_cumplida"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "codigos_verificar": true,
   "subtipos": [
     "episodico",

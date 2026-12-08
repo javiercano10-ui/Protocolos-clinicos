@@ -8,7 +8,7 @@ El Kit de sesión lee estos archivos tal cual: si un protocolo cumple el formato
 
 1. **Las mismas claves en todos.** Las claves obligatorias (tabla de abajo) están en todos los archivos, en ese orden, aunque el protocolo no las defina.
 2. **`null` quiere decir «pendiente de definir».** El protocolo todavía no dice nada sobre eso. El Kit enseña «no definido en el protocolo».
-3. **Lista vacía `[]` quiere decir «ninguno».** El protocolo decide que no hay (por ejemplo, ninguna alerta). En `lenguaje_formulacion` y `nucleo_protegido`, `false` quiere decir «este protocolo no lo usa».
+3. **Lista vacía `[]` quiere decir «ninguno»** (en `minimos_salida`, «sin condición de paso»: por ejemplo, el seguimiento, que se rige por la regla de reentrada). El protocolo decide que no hay (por ejemplo, ninguna alerta). En `lenguaje_formulacion` y `nucleo_protegido`, `false` quiere decir «este protocolo no lo usa».
 4. **Lo propio de cada protocolo va después.** Cualquier clave que no esté en la tabla se conserva, detrás de las obligatorias. El Kit la enseña como información, pero no la usa para proponer nada.
 5. **Valores en `minusculas_con_guion_bajo`**, como hasta ahora. Los textos libres para leer (por ejemplo, `progresion`) también pueden ir así.
 6. **El nombre del archivo manda.** `trastorno` vale lo mismo que el nombre del archivo sin `.json` (`depresion-mayor`, no `depresion_mayor`).
@@ -70,7 +70,7 @@ El Kit de sesión lee estos archivos tal cual: si un protocolo cumple el formato
 { "id": "M-TEPT", "indicacion": "...", "medida": "...", "salida": ["..."], "cuenta_en_max": true }
 ```
 
-`id`, `indicacion`, `medida`, `salida` y `cuenta_en_max` son obligatorias en cada módulo (`null` si no están definidas).
+`id`, `indicacion`, `medida`, `salida` y `cuenta_en_max` son obligatorias en cada módulo (`null` si no están definidas). El valor `"al_activar"` en `medida` o `salida` quiere decir que el protocolo las deja para el momento de activar el módulo, para ese paciente: el Kit las pide entonces, no las enseña como pendientes.
 
 ### `max_modulos_activos`
 

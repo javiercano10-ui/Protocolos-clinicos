@@ -132,8 +132,15 @@
     "es_fracaso": false
   },
   "revision_sin_cambio": {
-    "siempre_y_a_la_vez": ["seguridad", "alianza", "comorbilidad"],
-    "orden": "jerarquia_atasco_existente_6_pasos"
+    "siempre_y_a_la_vez": ["seguridad", "alianza"],
+    "orden": [
+      "foco_y_contrato",
+      "alianza_y_rupturas_M-RA_supervision",
+      "dosis_y_estructura",
+      "comorbilidad_sin_tratar",
+      "barreras_M-REG_M-AC_M-PERF_M-ACT-C_M-EE",
+      "derivar_o_cambiar_formato"
+    ]
   },
   "grafico_paciente": null,
   "nucleo_protegido": null,
@@ -154,4 +161,3 @@
     "seguimiento": {"minimos_salida": []}
   }
 }
-

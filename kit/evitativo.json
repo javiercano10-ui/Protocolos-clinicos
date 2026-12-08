@@ -51,7 +51,14 @@
     "excepcion_seguridad": true
   },
   "seguridad": {
-    "evaluar": null,
+    "evaluar": [
+      "ideacion_plan_o_intencion",
+      "exposicion_tolerada",
+      "alcohol_y_tranquilizantes",
+      "senales_de_otro_nivel",
+      "medicacion",
+      "deterioro_tras_exposicion"
+    ],
     "tres_salidas": {
       "1": "urgencia_112_urgencias_o_mismo_dia",
       "2": "valoracion_medica_o_derivacion_antes_de_seguir",
@@ -205,7 +212,12 @@
       "n": 0,
       "nombre": "evaluacion_y_encuadre",
       "sesiones_estimadas": [3, 4],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "encaje_decidido",
+        "consentimiento_firmado",
+        "objetivos_acordados",
+        "forma_de_avisar_pactada"
+      ],
       "contenido": [
         "entrevista_sin_prisa",
         "diagnostico_y_diferencial_SCID-5-PD_si_se_dispone",
@@ -223,7 +235,7 @@
       "n": 1,
       "nombre": "entender_y_empezar_a_moverse",
       "sesiones_estimadas": [3, 5],
-      "minimos_salida": null,
+      "minimos_salida": ["reconoce_su_manera_de_evitar", "algun_experimento_hecho"],
       "contenido": [
         "formulacion_predisponentes_desencadenantes_mantenedores",
         "formas_de_evitar_tambien_las_finas",
@@ -237,7 +249,10 @@
       "n": 2,
       "nombre": "acercarse_y_revisar_la_imagen_de_uno_mismo",
       "sesiones_estimadas": [12, 16],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "afronta_de_forma_habitual_lo_que_evitaba",
+        "inferioridad_ya_no_es_la_unica_explicacion"
+      ],
       "contenido": [
         "exposicion_y_experimentos_tambien_hacia_trabajo_estudios_y_relaciones",
         "idea_de_ser_inferior_o_defectuoso",
@@ -252,7 +267,7 @@
       "n": 3,
       "nombre": "intimidad_agencia_y_vida",
       "sesiones_estimadas": [10, 15],
-      "minimos_salida": null,
+      "minimos_salida": ["cambios_sostenidos_en_un_objetivo_de_vida"],
       "solo_si_se_amplia": true,
       "contenido": [
         "abrirse",
@@ -268,7 +283,7 @@
       "n": 4,
       "nombre": "cerrar",
       "sesiones_estimadas": [2, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito", "despedida_trabajada"],
       "contenido": [
         "resumen_escrito",
         "final_hablado_con_tiempo",
@@ -281,8 +296,8 @@
     {
       "id": "M-MED",
       "indicacion": "depresion_que_no_cede_consumo_o_tranquilizantes_valorar_medicacion_senales_de_psiquiatria",
-      "medida": null,
-      "salida": null,
+      "medida": "contacto_hecho",
+      "salida": "mientras_haga_falta",
       "cuenta_en_max": false,
       "procedimiento": "carta_al_medico_quien_decide_que_aviso_de_cambios_de_medicacion",
       "respaldo": "coordinacion"
@@ -290,8 +305,8 @@
     {
       "id": "M-DEP",
       "indicacion": "episodio_leve_o_moderado_que_frena_las_exposiciones_orientativo_PHQ-9_10_a_19",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "procedimiento": "activacion_conductual_4_a_6_sesiones_riesgo_en_cada_sesion; PHQ-9_20_o_mas_o_depresion_grave_pausa_del_nucleo_y_depresion_primero",
       "respaldo": "indirecto"
@@ -299,8 +314,8 @@
     {
       "id": "M-OH",
       "indicacion": "bebe_o_toma_algo_para_afrontar_sin_dependencia_AUDIT_menor_de_20",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "procedimiento": "registro_junto_a_las_exposiciones_exponerse_sin_esa_ayuda_gradual_coordinacion_medica_AUDIT_a_las_4_a_6_semanas_con_dependencia_derivar",
       "respaldo": "indirecto"
@@ -308,8 +323,8 @@
     {
       "id": "M-FAM",
       "indicacion": "vive_muy_protegido_o_la_familia_hace_por_el_lo_que_evita_y_el_lo_quiere_cambiar",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "procedimiento": "una_o_dos_sesiones_con_permiso_como_ayudar_sin_sustituirle_plan_de_autonomia_por_pasos",
       "respaldo": "sin_ensayos"
@@ -317,8 +332,8 @@
     {
       "id": "M-IMR",
       "indicacion": "recuerdos_de_humillacion_burla_o_rechazo_que_bloquean_el_cambio_tras_varios_experimentos_sin_TEPT",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "condiciones": [
         "formacion_practica_del_clinico",
@@ -432,7 +447,20 @@
     "empeora": "puerta_de_seguridad",
     "alta": "afronta_por_su_cuenta_cambios_sostenidos_en_al_menos_un_objetivo_se_trata_con_menos_dureza_sin_senales_abiertas_plan_escrito"
   },
-  "alertas": null,
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
   "reentrada": {
     "condicion": "vuelve_a_encerrarse_mas_de_un_mes_o_tras_un_reves_importante",
     "refuerzo_sesiones": [2, 4],
@@ -471,10 +499,24 @@
       "a": "hospital_de_dia_de_adultos_Roman_Alberca_via_centro_de_salud_mental"
     }
   ],
-  "fuera_del_protocolo": null,
-  "grafico_paciente": null,
-  "lenguaje_formulacion": null,
-  "nucleo_protegido": null,
+  "fuera_del_protocolo": [
+    "habilidades_sociales_como_tratamiento_aparte",
+    "terapia_de_grupo",
+    "mezclar_terapia_de_esquemas_completa",
+    "ACT_EFT_somaticos_mindfulness_como_tratamiento",
+    "alargar_sin_fecha_ni_revisiones",
+    "presentar_como_probado_lo_que_no_lo_esta",
+    "dar_por_hecho_trauma_o_rechazo_infantil",
+    "recomendar_o_desaconsejar_farmacos",
+    "programas_por_internet",
+    "prometer"
+  ],
+  "grafico_paciente": ["situaciones_afrontadas", "situaciones_evitadas", "objetivos_de_vida"],
+  "lenguaje_formulacion": {"partes": "solo_para_formular", "tecnica": false},
+  "nucleo_protegido": {
+    "registrar": ["registro_semanal", "pasos_dados"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-05; auditoria_inicial_Gemini_Neon_issue_54_2026-12-07_aplicada_en_v1.1; DSM-5-TR_sin_texto_oficial; CIE-11_y_AEMPS_comprobados_por_la_auditoria",
   "alcance": "patron_evitativo_generalizado_y_duradero_en_adultos; se_distingue_del_protocolo_de_ansiedad_social",
   "poblacion": {

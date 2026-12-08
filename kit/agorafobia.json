@@ -161,27 +161,27 @@
       "n": 1,
       "nombre": "evaluacion_formulacion_psicoeducacion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["formulacion_y_jerarquia_compartidas"],
       "insercion": ["M-MED", "M-DOM"]
     },
     {
       "n": 2,
       "nombre": "interocepcion_y_primera_salida_acompanada",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null
+      "minimos_salida": ["ensayos_hechos_expectativa_contrastada"]
     },
     {
       "n": 3,
       "nombre": "jerarquia_in_vivo_retirada_terapeuta",
       "sesiones_estimadas": [4, 8],
-      "minimos_salida": null,
+      "minimos_salida": ["completa_escalones_solo_sin_conductas_seguridad"],
       "insercion": ["M-ACOMP", "M-EMDR"]
     },
     {
       "n": 4,
       "nombre": "consolidacion_prevencion",
       "sesiones_estimadas": [1, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["criterios_alta"],
       "refuerzos_meses": [1, 3, 6]
     }
   ],
@@ -240,8 +240,8 @@
     {
       "id": "M-LAB",
       "indicacion": "baja_o_rendimiento_muy_deteriorado",
-      "medida": null,
-      "salida": null,
+      "medida": "situacion_laboral",
+      "salida": "plan_en_marcha",
       "cuenta_en_max": true,
       "procedimiento": "fase_4_burnout",
       "condicion": "confirmar_alta_o_habilitacion_antes_de_escalones",

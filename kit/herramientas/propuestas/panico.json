@@ -93,7 +93,17 @@
     "ataque_aislado_no_es_recaida": true,
     "refuerzos_meses": [1, 3]
   },
-  "revision_sin_cambio": "jerarquia_formulacion_existente_7_pasos",
+  "revision_sin_cambio": {
+    "orden": [
+      "diseno_exposicion",
+      "prediccion_mal_identificada",
+      "conducta_seguridad_encubierta",
+      "M-RA",
+      "M-VT",
+      "M-IFS",
+      "M-EMDR"
+    ]
+  },
   "derivaciones": [
     {"id": "psiquiatria_benzodiacepinas", "si": "uso_de_benzodiacepinas", "a": "psiquiatria"},
     {"id": "consumo_alcohol", "si": "AUDIT >= 8", "a": "psiquiatria_o_adicciones"},
@@ -115,4 +125,3 @@
     "4": {"minimos_salida": ["criterio_alta"]}
   }
 }
-

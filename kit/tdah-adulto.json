@@ -162,7 +162,7 @@
       "n": 0,
       "nombre": "evaluacion_y_derivacion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["estado_diagnostico_anotado", "derivacion_hecha_u_ofrecida"],
       "insercion": ["M-MED"],
       "progresion": "estado_diagnostico_anotado_y_derivacion_hecha_u_ofrecida",
       "esperar_al_especialista_para_seguir": false,
@@ -172,7 +172,7 @@
       "n": 1,
       "nombre": "entender_y_objetivos",
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": ["entiende_el_plan", "objetivos_medibles"],
       "insercion": ["M-ALL", "M-SUENO", "M-REG"],
       "progresion": "entiende_el_plan_y_tiene_objetivos_medibles"
     },
@@ -180,7 +180,7 @@
       "n": 2,
       "nombre": "organizacion_y_planificacion",
       "sesiones_estimadas": [4, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["usa_agenda_y_lista_cada_vez_mas_no_es_condicion"],
       "insercion": ["M-LAB"],
       "progresion": "usa_agenda_y_lista_con_regularidad_creciente",
       "es_condicion_para_seguir": false
@@ -189,7 +189,7 @@
       "n": "C1",
       "nombre": "revision",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["decision_registrada_seguir_ajustar_o_revision_estructurada"],
       "sesion": 6,
       "regla": "revision_no_examen_de_acceso; si_no_usa_el_sistema_analizar_y_simplificar_mantener_practica_e_introducir_la_habilidad_que_supere_la_barrera_documentar_ajuste_volver_a_ofrecer_derivacion",
       "pausa_solo_por": ["seguridad", "razon_clinica_concreta", "decision_del_paciente"]
@@ -198,7 +198,7 @@
       "n": 3,
       "nombre": "manejo_de_la_distraccion",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["termina_tareas_partidas_en_tramos"],
       "insercion": ["M-MIND"],
       "progresion": "termina_tareas_partidas_en_tramos"
     },
@@ -206,7 +206,7 @@
       "n": 4,
       "nombre": "pensamiento_adaptativo",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["detecta_pensamiento_y_actua_pese_a_el"],
       "insercion": ["M-AUTOC"],
       "progresion": "detecta_el_pensamiento_y_actua_pese_a_el"
     },
@@ -214,21 +214,21 @@
       "n": 5,
       "nombre": "aplazar",
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": ["tarea_aplazada_empezada"],
       "progresion": "tarea_aplazada_empezada"
     },
     {
       "n": "cierre",
       "nombre": null,
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito"],
       "progresion": "plan_escrito"
     },
     {
       "n": "refuerzos",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "cuando_meses": [1, 3, 6]
     }
   ],
@@ -236,8 +236,8 @@
     {
       "id": "M-ALL",
       "indicacion": "quiere_implicar_a_pareja_o_familiar_o_conflicto_por_sintomas",
-      "medida": null,
-      "salida": null,
+      "medida": "acuerdos_cumplidos",
+      "salida": "acuerdos_en_marcha",
       "cuenta_en_max": true,
       "procedimiento": "1_2_sesiones_conjuntas_psicoeducacion_y_acuerdos",
       "es_terapia_de_pareja": false,
@@ -246,8 +246,8 @@
     {
       "id": "M-REG",
       "indicacion": "explosiones_impulsividad_conflicto_frecuente_autolesion",
-      "medida": null,
-      "salida": null,
+      "medida": "episodios_semana",
+      "salida": "menos_episodios_o_cambio_protocolo",
       "cuenta_en_max": true,
       "es": "apoyo_no_tratamiento_completo",
       "evidencia": "ensayos_grupales_DBT_Hirvikoski_2011_n51_COMPAS_433_aleatorizados_419_analizados_sin_superioridad_en_medida_ciega; uso_individual_extrapolacion"
@@ -255,16 +255,16 @@
     {
       "id": "M-MIND",
       "indicacion": "preferencia_o_sistema_en_uso_con_distraccion_y_reactividad_persistentes",
-      "medida": null,
-      "salida": null,
+      "medida": ["minutos_practica", "A-TDA-SEM"],
+      "salida": "practica_estable_o_cierre",
       "cuenta_en_max": true,
       "evidencia": "Janssen_2019_n120_grupal_8_semanas_clinico_ciego; formato_individual_adaptacion_local"
     },
     {
       "id": "M-SUENO",
       "indicacion": "se_acuesta_muy_tarde_insomnio_o_somnolencia",
-      "medida": null,
-      "salida": null,
+      "medida": "diario_sueno",
+      "salida": "sueno_suficiente",
       "cuenta_en_max": true,
       "medico_si": "ronquido_pausas_o_medicacion_parece_influir",
       "evidencia": "extrapolacion"
@@ -272,8 +272,8 @@
     {
       "id": "M-AUTOC",
       "indicacion": "autocritica_que_bloquea_tras_fase_4",
-      "medida": null,
-      "salida": null,
+      "medida": "autocritica_0_10",
+      "salida": "actua_pese_a_ella",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "extrapolacion"
@@ -281,8 +281,8 @@
     {
       "id": "M-LAB",
       "indicacion": "riesgo_de_perder_empleo_o_curso_o_necesita_ajustes",
-      "medida": null,
-      "salida": null,
+      "medida": ["ajustes_pedidos", "situacion"],
+      "salida": "ajustes_en_marcha",
       "cuenta_en_max": true,
       "pieza": "A-TDA-LAB_propia",
       "decide_bajas_o_adaptaciones": false,
@@ -298,8 +298,8 @@
         "conduccion_de_riesgo",
         "sospecha_de_uso_indebido"
       ],
-      "medida": null,
-      "salida": null,
+      "medida": "contacto_hecho",
+      "salida": "plan_compartido",
       "cuenta_en_max": true,
       "condicion": "consentimiento"
     }
@@ -508,7 +508,10 @@
     "permiso_a_partes": false,
     "busqueda_dirigida_recuerdos": false
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["asistencia", "tareas"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-04; casi_todo_resumenes_y_fuentes_secundarias_ninguna_cifra_cotejada_con_texto_completo; v1.1_aplica_H01-H06_auditoria_31_que_cotejo_NICE_Safren_COMPAS_Ostinelli",
   "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
   "evidencia_global": "NICE_NG87_1.5.15_medicacion_si_deterioro_significativo_persiste_tras_implementar_y_revisar_ajustes_del_entorno; TCC_mejor_correspondencia_en_adulto_medicado_con_sintomas_residuales; resultados_varian_por_medida_comparador_y_tratamiento_concomitante; Ostinelli_2025_113_ECA_14887_TCC_superior_en_clinico_a_12_semanas_sin_diferencia_clara_en_autoinforme_no_equivale_a_sin_beneficio; Lopez_2018_14_ensayos_700_certeza_muy_baja_a_moderada; no_demostrada_equivalencia_con_medicacion; decirlo_al_paciente",

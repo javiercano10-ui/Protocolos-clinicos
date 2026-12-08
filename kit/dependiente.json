@@ -60,7 +60,12 @@
     ]
   },
   "seguridad": {
-    "evaluar": null,
+    "evaluar": [
+      "violencia_y_control_en_los_dos_sentidos",
+      "ideacion_plan_o_intencion",
+      "seguridad_digital",
+      "sustancias"
+    ],
     "tres_salidas": {
       "1": "urgencia_112_urgencias_o_mismo_dia",
       "2": "valoracion_medica_o_derivacion_antes_de_seguir",
@@ -149,7 +154,12 @@
       "n": 0,
       "nombre": "evaluacion_seguridad_y_encuadre",
       "sesiones_estimadas": [3, 4],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "sin_violencia_ni_control_activos",
+        "sin_riesgo_que_pida_otro_recurso",
+        "consentimiento_firmado",
+        "objetivos_y_fecha_de_final_acordados"
+      ],
       "contenido": [
         "entrevista",
         "violencia_y_control_a_solas_en_los_dos_sentidos",
@@ -169,7 +179,10 @@
       "n": 1,
       "nombre": "entender_y_empezar_a_decidir",
       "sesiones_estimadas": [5, 6],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "reconoce_cuando_busca_que_otro_decida",
+        "alguna_decision_pequena_por_su_cuenta"
+      ],
       "contenido": [
         "formulacion_compartida",
         "para_que_le_ha_servido_apoyarse",
@@ -182,7 +195,10 @@
       "n": 2,
       "nombre": "hacer_solo_y_comprobar",
       "sesiones_estimadas": [12, 15],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "hace_habitualmente_lo_que_delegaba",
+        "no_ser_capaz_ya_no_es_la_unica_explicacion"
+      ],
       "contenido": [
         "lista_de_pasos_de_autonomia",
         "ratos_a_solas",
@@ -197,7 +213,10 @@
       "n": 3,
       "nombre": "decir_lo_que_pienso",
       "sesiones_estimadas": [10, 12],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "expresa_desacuerdo_o_pone_limite_en_una_relacion_importante",
+        "tolera_el_malestar"
+      ],
       "contenido": [
         "discrepar_pedir_y_decir_no_de_menos_a_mas_en_relaciones_seguras",
         "tolerar_que_el_otro_se_moleste",
@@ -213,7 +232,7 @@
       "n": 4,
       "nombre": "despedirse",
       "sesiones_estimadas": [4, 6],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito", "separacion_del_terapeuta_hablada"],
       "contenido": [
         "resumen_escrito_con_sus_palabras",
         "la_despedida_se_habla",
@@ -227,8 +246,8 @@
     {
       "id": "M-MED",
       "indicacion": "depresion_que_no_cede_tranquilizantes_o_hipnoticos_valorar_medicacion_senales_de_psiquiatria",
-      "medida": null,
-      "salida": null,
+      "medida": "contacto_hecho",
+      "salida": "mientras_haga_falta",
       "cuenta_en_max": false,
       "procedimiento": "carta_al_medico_quien_decide_que_revision_de_tranquilizantes_sin_retirada_brusca",
       "revision": "mientras_haga_falta",
@@ -237,8 +256,8 @@
     {
       "id": "M-DEP",
       "indicacion": "episodio_depresivo_que_limita",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "revision_4_6_sesiones_si_grave_derivar",
       "cuenta_en_max": true,
       "procedimiento": "activacion_conductual_PHQ-9_en_cada_revision_psiquiatria_si_grave_riesgo_en_cada_sesion",
       "revision": "4_6_sesiones_si_grave_derivar",
@@ -247,8 +266,8 @@
     {
       "id": "M-PER",
       "indicacion": "acude_tras_perder_a_la_persona_en_quien_se_apoyaba",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "4_6_sesiones_despues_nucleo_o_protocolo_duelo",
       "cuenta_en_max": true,
       "procedimiento": "acompanar_la_perdida_riesgo_en_cada_sesion_frenar_decisiones_precipitadas_y_prisa_por_sustituir",
       "revision": "4_6_sesiones_luego_nucleo_o_protocolo_de_duelo_prolongado",
@@ -257,8 +276,8 @@
     {
       "id": "M-FAM",
       "indicacion": "el_paciente_quiere_que_participen_y_no_hay_violencia_miedo_ni_control_tampoco_sutil",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "procedimiento": "una_o_dos_sesiones_con_permiso_tras_hablar_a_solas_el_familiar_no_supervisa_tareas",
       "revision": "sesion_a_solas_despues_desautorizaciones_o_represalias",
@@ -267,8 +286,8 @@
     {
       "id": "M-OCU",
       "indicacion": "necesita_orientacion_laboral_formacion_o_nociones_economicas_externas",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "vinculado_al_recurso",
       "cuenta_en_max": true,
       "procedimiento": "derivacion_y_acompanamiento_a_recursos_externos_gestiones_cotidianas_en_fase_2",
       "revision": "cuando_este_vinculado",
@@ -346,7 +365,20 @@
     "cortes_numericos_que_decidan": false,
     "resultado_mixto": true
   },
-  "alertas": null,
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
   "reentrada": {
     "refuerzo_sesiones": [2, 4],
     "cuadro_distinto": "puerta_de_seguridad",
@@ -373,14 +405,28 @@
     {"id": "violencia", "a": "recursos_de_proteccion"},
     {"id": "tept", "a": "su_protocolo"}
   ],
-  "fuera_del_protocolo": null,
-  "grafico_paciente": null,
+  "fuera_del_protocolo": [
+    "decidir_por_el_paciente",
+    "terapia_de_pareja",
+    "tratar_como_rasgo",
+    "imponer_la_independencia",
+    "terapia_sin_fecha_de_final_ni_revisiones",
+    "diagnosticar_con_cuestionarios_de_dependencia_emocional",
+    "recomendar_o_desaconsejar_farmacos",
+    "tecnicas_de_otros_modelos_sin_respaldo",
+    "terapia_de_grupo",
+    "prometer"
+  ],
+  "grafico_paciente": ["lo_que_hace_por_si_mismo", "lo_que_dice_y_discrepa", "vida_y_relaciones"],
   "lenguaje_formulacion": {
     "lenguaje_de_partes": "solo_metafora_opcional",
     "EMDR_ACT_TFP_mentalizacion_EFT_somaticos_autocompasion": "no_se_usan_en_este_protocolo_comorbilidad_a_su_protocolo",
     "programas_de_dependencia_emocional": "no_se_usan"
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["registro_semanal", "pasos_dados"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-05; revision_unica_Gemini_Neon_issue_50; DSM-5-TR_y_CIE-11_no_cotejados_en_texto_oficial_en_espanol; Bornstein_y_Disney_por_extractos",
   "alcance": "patron_generalizado_y_duradero_de_necesidad_de_que_otros_decidan_y_cuiden_en_adultos; no_se_diagnostica_ni_se_aplica_con_violencia_o_control_activos",
   "poblacion": {

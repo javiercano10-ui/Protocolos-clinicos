@@ -121,48 +121,56 @@
       "n": 1,
       "nombre": "evaluacion_formulacion_psicoeducacion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null
+      "minimos_salida": ["formulacion_compartida", "linea_base"]
     },
     {
       "n": 2,
       "nombre": "monitorizacion_tipos_preocupacion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["clasifica_preocupaciones_en_registro"],
       "insercion": ["M-RELAX", "M-POS"]
     },
     {
       "n": 3,
       "nombre": "incertidumbre_y_conductas_seguridad",
       "sesiones_estimadas": [3, 4],
-      "minimos_salida": null
+      "minimos_salida": ["3_o_mas_experimentos_prediccion_contrastada"]
     },
     {
       "n": "revision",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["decision_registrada_mantener_ajustar_ACT_o_farmaco_con_motivo"],
       "semanas": [4, 6]
     },
     {
       "n": 4,
       "nombre": "creencias_sobre_preocupacion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["experimento_preocuparse_menos_sin_consecuencias_temidas"],
       "insercion": ["M-POS", "M-AC"]
     },
     {
       "n": 5,
       "nombre": "resolucion_problemas_y_exposicion_preocupacion",
       "sesiones_estimadas": [2, 4],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "aplica_resolucion_problemas_autonomo",
+        "exposicion_preocupacion_con_aprendizaje_registrado"
+      ],
       "insercion": ["M-INS"]
     },
-    {"n": 6, "nombre": "prevencion_recaidas", "sesiones_estimadas": [1, 2], "minimos_salida": null},
+    {
+      "n": 6,
+      "nombre": "prevencion_recaidas",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": ["plan_acordado"]
+    },
     {
       "n": "seguimiento",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "meses": [1, 3, 6, 12]
     }
   ],

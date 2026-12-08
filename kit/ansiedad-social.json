@@ -162,26 +162,29 @@
       "n": 1,
       "nombre": "evaluacion_formulacion_psicoeducacion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null
+      "minimos_salida": ["formulacion_compartida_autoimagen_atencion_conductas_seguridad"]
     },
     {
       "n": 2,
       "nombre": "experimento_atencion_conductas_seguridad_video_feedback",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null
+      "minimos_salida": ["compara_prediccion_con_lo_observado"]
     },
     {
       "n": 3,
       "nombre": "atencion_externa",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["practica_diaria_atencion_externa", "la_aplica_en_situaciones_reales"],
       "practica": "diaria"
     },
     {
       "n": 4,
       "nombre": "experimentos_conductuales",
       "sesiones_estimadas": [4, 6],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "varios_experimentos_prediccion_contrastada",
+        "baja_creencia_temor_principal"
+      ],
       "insercion": ["M-AC", "M-SUST"],
       "sesiones_dobles": "si_hace_falta"
     },
@@ -189,14 +192,14 @@
       "n": 5,
       "nombre": "repaso_antes_despues_y_reescritura",
       "sesiones_estimadas": [1, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["menos_repaso", "menor_credibilidad_significado_recuerdo"],
       "insercion": ["M-EMDR"]
     },
     {
       "n": 6,
       "nombre": "creencias_nucleares_y_prevencion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_acordado"],
       "refuerzos": 3
     }
   ],
@@ -264,8 +267,8 @@
     {
       "id": "M-LAB",
       "indicacion": "baja_o_rendimiento_muy_deteriorado",
-      "medida": null,
-      "salida": null,
+      "medida": "situacion_laboral",
+      "salida": "plan_en_marcha",
       "cuenta_en_max": true,
       "procedimiento": "fase_4_burnout",
       "condicion": "confirmar_alta_o_habilitacion_antes_de_escalones",

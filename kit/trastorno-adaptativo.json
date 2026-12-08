@@ -140,7 +140,7 @@
       "n": 1,
       "nombre": "crisis_entender_y_estructura",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["nombra_el_problema", "acepta_trabajar_en_soluciones"],
       "insercion": ["M-MED", "M-LAB", "M-SUENO", "M-DBT"],
       "progresion": "nombra_el_problema_y_acepta_trabajar_en_soluciones",
       "incluye": "primer_paso_si_procede"
@@ -149,7 +149,7 @@
       "n": 2,
       "nombre": "solucion_ordenar_y_elegir",
       "sesiones_estimadas": [2, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["al_menos_un_plan_accion_concreto"],
       "insercion": ["M-ACT", "M-RUM", "M-AUTOC"],
       "progresion": "al_menos_un_plan_de_accion_concreto"
     },
@@ -157,7 +157,7 @@
       "n": "C1",
       "nombre": "revision",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["decision_registrada_seguir_ajustar_revision_o_cambio_protocolo"],
       "sesion": 6,
       "nota": "revisa_lo_practicado_no_inaugura_la_accion"
     },
@@ -165,7 +165,7 @@
       "n": 3,
       "nombre": "aplicacion_hacer_y_volver_a_roles",
       "sesiones_estimadas": [2, 5],
-      "minimos_salida": null,
+      "minimos_salida": ["planes_en_marcha", "roles_recuperados_o_encaminados"],
       "insercion": ["M-EXP", "M-LAB", "M-EMDR"],
       "progresion": "planes_en_marcha_y_roles_recuperados_o_encaminados"
     },
@@ -173,14 +173,14 @@
       "n": "cierre",
       "nombre": null,
       "sesiones_estimadas": [1, 1],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito"],
       "progresion": "plan_escrito"
     },
     {
       "n": "seguimiento",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "meses": [1, 3]
     }
   ],
@@ -188,8 +188,8 @@
     {
       "id": "M-LAB",
       "indicacion": "baja_riesgo_de_baja_o_evitacion_del_trabajo",
-      "medida": null,
-      "salida": null,
+      "medida": ["situacion_laboral", "pasos_hechos"],
+      "salida": "plan_vuelta_acordado_o_situacion_resuelta",
       "cuenta_en_max": true,
       "procedimiento": "mapa_laboral; contacto_con_consentimiento_con_quien_gestione_la_baja_y_prevencion_si_procede; preparacion_gradual_en_terapia_no_actividad_laboral; informe_si_lo_pide",
       "autoriza_trabajar_durante_IT": false,
@@ -198,8 +198,8 @@
     {
       "id": "M-ACT",
       "indicacion": "estresor_no_modificable_o_lucha_central",
-      "medida": null,
-      "salida": null,
+      "medida": "acciones_con_sentido_semana",
+      "salida": "actua_segun_valores_con_estresor_presente",
       "cuenta_en_max": true,
       "no_si": "peligro_actual",
       "compartido": true,
@@ -208,8 +208,8 @@
     {
       "id": "M-RUM",
       "indicacion": "preocupacion_no_baja_pese_a_planes",
-      "medida": null,
-      "salida": null,
+      "medida": "tiempo_rumiacion",
+      "salida": "menos_tiempo_y_mas_accion",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "extrapolacion"
@@ -217,8 +217,8 @@
     {
       "id": "M-SUENO",
       "indicacion": "insomnio_que_impide_funcionar_o_persiste",
-      "medida": null,
-      "salida": null,
+      "medida": "diario_sueno",
+      "salida": "sueno_suficiente",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "extrapolacion"
@@ -226,8 +226,8 @@
     {
       "id": "M-AUTOC",
       "indicacion": "autocritica_o_verguenza_bloquean_accion",
-      "medida": null,
-      "salida": null,
+      "medida": "autocritica_0_10",
+      "salida": "puede_actuar_pese_a_ella",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "extrapolacion"
@@ -235,8 +235,8 @@
     {
       "id": "M-EXP",
       "indicacion": "evita_gestiones_lugares_personas_recordatorios",
-      "medida": null,
-      "salida": null,
+      "medida": "evitaciones",
+      "salida": "evitaciones_principales_resueltas",
       "cuenta_en_max": true,
       "procedimiento": "pasos_graduados_como_experimentos",
       "evidencia": "componente_TCC_sin_ensayo_que_lo_aisle"
@@ -244,8 +244,8 @@
     {
       "id": "M-DBT",
       "indicacion": "impulsividad_riesgo_autolesion",
-      "medida": null,
-      "salida": null,
+      "medida": "conductas",
+      "salida": "sin_conductas_de_riesgo",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "extrapolacion",
@@ -260,8 +260,8 @@
           "estresor_ya_no_activo"
         ]
       },
-      "medida": null,
-      "salida": null,
+      "medida": ["perturbacion_0_10", "intrusiones"],
+      "salida": "recuerdo_menos_perturbador_o_sin_cambio",
       "cuenta_en_max": true,
       "si_cumple_TEPT": "protocolo_TEPT",
       "sesiones": "1_3_horizonte_local",
@@ -278,8 +278,8 @@
         "baja",
         "sin_respuesta"
       ],
-      "medida": null,
-      "salida": null,
+      "medida": "contacto_hecho",
+      "salida": "plan_compartido",
       "cuenta_en_max": true,
       "procedimiento": "coordinar_con_consentimiento"
     }
@@ -468,7 +468,7 @@
     "permiso_a_partes": false,
     "busqueda_dirigida_recuerdos": false
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {"registrar": ["pasos_hechos"], "sesiones_seguidas_sin_nucleo_para_revisar": 3},
   "investigacion": "investigacion_avanzada_2026-12-03; v1.1_aplica_H01-H06_auditoria_29",
   "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
   "evidencia_global": "escasa; O'Donnell_2018_busqueda_hasta_2016_calidad_baja_o_muy_baja_en_esa_revision_no_valoracion_actualizada; decirlo_al_paciente",

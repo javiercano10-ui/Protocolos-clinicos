@@ -38,7 +38,14 @@
     "excepcion_seguridad": true
   },
   "seguridad": {
-    "evaluar": null,
+    "evaluar": [
+      "urgencias_lista_puerta",
+      "sintoma_nuevo_o_cambio_de_patron",
+      "plan_de_crisis",
+      "ideacion_plan_o_intencion",
+      "violencia_o_abuso_actuales",
+      "conduccion_trabajo_y_riesgo"
+    ],
     "tres_salidas": {
       "1": "urgencia_o_riesgo_inmediato",
       "2": "neurologia_diferencial_y_coordinacion_antes_de_decidir_mas_sesiones",
@@ -201,7 +208,11 @@
       "n": 0,
       "nombre": "coordinacion_y_evaluacion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "estado_anotado",
+        "plan_de_crisis_pedido_o_disponible",
+        "acuerdo_para_probar"
+      ],
       "insercion": ["M-NEURO", "M-REHAB"],
       "progresion": "estado_anotado_plan_de_crisis_pedido_o_disponible_y_acuerdo_para_probar"
     },
@@ -209,7 +220,7 @@
       "n": 1,
       "nombre": "comprension_y_compromiso",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["cuenta_con_sus_palabras_que_le_pasa", "quiere_probar"],
       "insercion": ["M-MOTIV", "M-FAM"],
       "progresion": "cuenta_con_sus_palabras_que_le_pasa_aunque_no_acepte_toda_la_explicacion_y_quiere_probar"
     },
@@ -217,7 +228,7 @@
       "n": "C1",
       "nombre": "revision_temprana",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["decision_compartida_seguir_ajustar_o_derivar"],
       "sesion": [4, 5],
       "decide": "compartida_seguir_ajustar_o_derivar",
       "umbral": null
@@ -226,7 +237,7 @@
       "n": 2,
       "nombre": "nucleo_segun_presentacion",
       "sesiones_estimadas": [6, 8],
-      "minimos_salida": null,
+      "minimos_salida": ["mas_vida_recuperada", "en_crisis_menos_evitacion_y_mejor_manejo"],
       "insercion": [
         "M-PANICO",
         "M-DISOC",
@@ -244,7 +255,7 @@
       "n": 3,
       "nombre": "cierre",
       "sesiones_estimadas": [2, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito"],
       "insercion": [],
       "progresion": "plan_escrito"
     },
@@ -252,7 +263,7 @@
       "n": "seguimiento",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "meses": [3, 6, 12],
       "regla": "reentrada"
     }
@@ -556,7 +567,24 @@
     "deterioro": "atender_sin_esperar_umbral",
     "alta": "objetivos_acordados_autonomia_y_plan"
   },
-  "alertas": null,
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "sintoma_nuevo_o_cambio_de_patron",
+      "accion": "neurologia_antes_de_decidir_mas_sesiones"
+    }
+  ],
   "reentrada": {
     "primero": "reevaluar_riesgo_y_diagnostico_tres_salidas",
     "crisis_distintas_sintomas_nuevos_o_lesiones": "neurologia_antes_de_refuerzos",
@@ -580,14 +608,69 @@
     "predictores": "observacionales_ningun_estudio_prueba_cambiar_de_tratamiento_segun_ellos",
     "EMDR_o_IFS_como_salida": false
   },
-  "derivaciones": null,
-  "fuera_del_protocolo": null,
-  "grafico_paciente": null,
+  "derivaciones": [
+    {
+      "id": "neurologia",
+      "si": [
+        "inicio",
+        "sintoma_nuevo",
+        "crisis_distintas",
+        "medicacion",
+        "conduccion_y_trabajo",
+        "cierre"
+      ]
+    },
+    {"id": "urgencias", "si": ["lista_puerta_seguridad", "ideacion_con_plan"]},
+    {"id": "medico_familia", "si": ["inicio", "cierre"]},
+    {"id": "fisioterapia_trastornos_funcionales", "si": "sintomas_motores"},
+    {"id": "logopedia_o_rehabilitacion_vestibular", "si": ["habla_y_voz", "mareo_persistente"]},
+    {
+      "id": "psiquiatria",
+      "si": [
+        "riesgo_suicida",
+        "depresion_grave",
+        "psicosis",
+        "consumo",
+        "duda_trastorno_facticio",
+        "valorar_medicacion"
+      ],
+      "informe": "describe_no_propone_farmacos"
+    },
+    {"id": "programa_multidisciplinar", "si": ["cuadro_grave", "sin_respuesta"]},
+    {"id": "recursos_violencia_o_proteccion", "si": "violencia_o_abuso_actuales"},
+    {"id": "otros_protocolos", "si": ["sintomas_somaticos", "panico", "TEPT", "depresion", "insomnio"]}
+  ],
+  "fuera_del_protocolo": [
+    "diagnosticar_o_dudar_del_diagnostico_o_clasificar_crisis",
+    "decir_que_finge_o_es_psicologico_o_usar_psicogeno_pseudocrisis_histeria",
+    "presuponer_o_buscar_trauma",
+    "aconsejar_sobre_farmacos_o_pruebas",
+    "sujetar_provocar_dolor_o_comprobar_crisis",
+    "provocar_crisis_en_sesion",
+    "reentrenamiento_motor_habla_o_vestibular_por_el_psicologo",
+    "recomendar_o_retirar_ayudas_tecnicas",
+    "pronunciarse_sobre_conducir_o_trabajar",
+    "trabajo_de_trauma_sin_TEPT_o_sin_condiciones",
+    "EMDR_hipnosis_estimulacion_para_el_sintoma",
+    "IFS_TFP_somaticos_polivagales_como_tratamiento",
+    "solo_web_o_folleto_como_tratamiento",
+    "psicodinamica_o_psicoeducacion_en_grupo",
+    "tratar_sin_diagnostico_de_neurologia_epilepsia_sin_controlar_o_menores",
+    "traducir_o_cargar_cuestionarios_sin_permiso"
+  ],
+  "grafico_paciente": [
+    "crisis_semana_o_interferencia_0_10",
+    "situaciones_retomadas",
+    "objetivo_de_vida"
+  ],
   "lenguaje_formulacion": {
     "IFS": "solo_lenguaje_sin_horas_propias",
     "veto": "ninguno_sobre_plan_de_crisis_coordinacion_ni_plan_de_seguridad"
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["diario_u_hoja_semanal", "situaciones_retomadas"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes; CIE-11_cotejado_en_parte_con_CDDR_OMS_2024_en_ingles_DSM-5-TR_pendiente; manuales_de_CODES_y_NBT_no_leidos",
   "poblacion": {
     "edad": "adultos",

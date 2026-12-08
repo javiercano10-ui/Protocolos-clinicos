@@ -63,7 +63,14 @@
     ]
   },
   "seguridad": {
-    "evaluar": null,
+    "evaluar": [
+      "ideacion_plan_o_intencion",
+      "razones_para_vivir",
+      "ira_control_y_violencia",
+      "salud_y_exceso_de_trabajo",
+      "otro_nivel",
+      "cribado_alimentacion"
+    ],
     "tres_salidas": {
       "1": "urgencia_112_urgencias_o_mismo_dia",
       "2": "valoracion_medica_o_derivacion_antes_de_seguir",
@@ -201,7 +208,12 @@
       "n": 0,
       "nombre": "evaluacion_y_encuadre",
       "sesiones_estimadas": {"breve": [2, 2], "estandar": [2, 3]},
-      "minimos_salida": null,
+      "minimos_salida": [
+        "encaje_decidido",
+        "sin_contraindicacion_temporal",
+        "consentimiento_firmado",
+        "un_objetivo_suyo"
+      ],
       "contenido": [
         "entrevista_de_un_dia_normal",
         "por_que_viene_y_quien_lo_ha_pedido",
@@ -219,7 +231,7 @@
       "n": 1,
       "nombre": "motivacion_costes_y_valores",
       "sesiones_estimadas": {"breve": [3, 3], "estandar": [3, 5]},
-      "minimos_salida": null,
+      "minimos_salida": ["reconoce_algun_coste_como_propio", "algun_experimento_hecho"],
       "contenido": [
         "motivacion_si_viene_mandado",
         "que_le_da_y_que_le_quita",
@@ -235,7 +247,7 @@
       "n": 2,
       "nombre": "suficientemente_bien",
       "sesiones_estimadas": {"breve": [5, 8], "estandar": [10, 14]},
-      "minimos_salida": null,
+      "minimos_salida": ["hace_suficientemente_bien_en_un_area", "baja_el_malestar"],
       "contenido": [
         "guia_de_experimento_en_cinco_pasos",
         "tiempo_limitado",
@@ -254,7 +266,7 @@
       "n": 3,
       "nombre": "descanso_emociones_y_los_demas",
       "sesiones_estimadas": {"breve": [4, 7], "estandar": [8, 12]},
-      "minimos_salida": null,
+      "minimos_salida": ["descansa_sin_justificarse", "bajan_conflictos_por_control"],
       "contenido": [
         "descanso_como_exposicion_a_la_culpa",
         "cambios_de_plan",
@@ -270,7 +282,7 @@
       "n": 4,
       "nombre": "mantener",
       "sesiones_estimadas": [2, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_de_una_pagina_con_epocas_de_riesgo"],
       "contenido": [
         "plan_de_una_pagina",
         "epocas_de_riesgo_ascenso_despido_jubilacion_baja_hijo_con_024_y_112",
@@ -284,8 +296,8 @@
     {
       "id": "M-MED",
       "indicacion": "depresion_que_no_cede_salud_resentida_valorar_medicacion_antidepresivo_reciente_en_menores_de_25_senales_de_psiquiatria",
-      "medida": null,
-      "salida": null,
+      "medida": "contacto_hecho",
+      "salida": "mientras_haga_falta",
       "cuenta_en_max": false,
       "procedimiento": "carta_al_medico_quien_decide_que",
       "revision": "mientras_haga_falta",
@@ -294,8 +306,8 @@
     {
       "id": "M-DEP",
       "indicacion": "animo_bajo_leve_o_moderado_no_depresion_grave",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "el_animo_deja_de_limitar",
       "cuenta_en_max": true,
       "procedimiento": "activacion_conductual_con_disfrute_y_descanso_no_rendimiento_PHQ-9_en_cada_revision_riesgo_en_cada_sesion",
       "revision": "4_a_6_sesiones_si_se_agrava_pausa_del_nucleo_y_depresion_primero",
@@ -304,8 +316,8 @@
     {
       "id": "M-FAM",
       "indicacion": "lo_pide_y_no_hay_violencia_miedo_ni_control_coercitivo",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "condicion": "hablar_a_solas_con_el_paciente_y_preguntar_a_la_pareja_en_privado_si_tiene_miedo",
       "procedimiento": "una_o_dos_sesiones_que_probara_distinto_y_como_ayudar_sin_discutir",
@@ -394,7 +406,20 @@
     "alta": "deja_cosas_suficientemente_bien_y_delega_cuando_lo_decide_descansa_sin_justificarse_menos_conflictos_sin_senales_de_seguridad_plan_escrito",
     "no_exige_dejar_de_ser_exigente": true
   },
-  "alertas": null,
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
   "reentrada": {
     "condicion": "rigidez_mas_de_un_mes_o_cambio_grande_ascenso_despido_jubilacion_hijo",
     "refuerzo_sesiones": [2, 4],
@@ -427,15 +452,34 @@
       "a": "si_la_sufre_recursos_de_proteccion; si_la_ejerce_no_es_este_protocolo_recurso_especifico"
     }
   ],
-  "fuera_del_protocolo": null,
-  "grafico_paciente": null,
+  "fuera_del_protocolo": [
+    "tratar_el_TOC_con_este_protocolo",
+    "discutir_quien_tiene_razon",
+    "tareas_largas_registros_detallados_o_lecturas_extensas",
+    "sesiones_con_pareja_o_familia_fuera_de_lo_previsto",
+    "contactar_con_la_pareja_de_quien_ejerce_violencia",
+    "mezclar_terapia_de_esquemas_en_el_nucleo",
+    "terapia_sin_fecha_ni_revisiones",
+    "recomendar_o_desaconsejar_farmacos",
+    "presentar_como_probado_lo_que_no_lo_esta",
+    "terapia_de_grupo",
+    "prometer"
+  ],
+  "grafico_paciente": [
+    "lo_que_hace_distinto",
+    "descanso_y_vida_fuera_del_trabajo",
+    "trato_con_los_demas"
+  ],
   "lenguaje_formulacion": {
     "IFS_y_lenguaje_de_partes": "no_es_tecnica_de_este_protocolo_como_mucho_metafora_nunca_para_evitar_un_experimento",
     "ACT": "solo_valores_en_fase_1_declarandolo",
     "autocompasion": "solo_para_la_autocritica_despues_del_experimento",
     "EMDR_TFP_mentalizacion_EFT_somaticos": "no_se_usan"
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["registro_semanal", "experimentos_hechos"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-05; revision_unica_Gemini_Neon_issue_53; Pinto_2022_leida_completa; Fennig_Steinhoff_2026_cotejado",
   "alcance": "patron_generalizado_y_duradero_de_perfeccionismo_rigido_orden_y_control_en_adultos; no_es_el_TOC",
   "poblacion": {

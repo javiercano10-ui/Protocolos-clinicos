@@ -196,7 +196,11 @@
       "n": 1,
       "nombre": "evaluacion_coordinacion_medica",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "valoracion_medica_hecha_o_en_marcha",
+        "regla_sintomas_nuevos_escrita",
+        "linea_base_una_semana"
+      ],
       "insercion": ["M-AP"],
       "criterio": "valoracion_medica_regla_escrita_linea_base_1_semana"
     },
@@ -204,7 +208,10 @@
       "n": 2,
       "nombre": "formulacion_psicoeducacion",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "explica_su_ciclo_con_sus_palabras",
+        "acepta_probar_explicacion_ansiedad"
+      ],
       "insercion": ["M-FAM"],
       "criterio": "explica_su_ciclo_y_acepta_probar_teoria_B"
     },
@@ -212,7 +219,10 @@
       "n": 3,
       "nombre": "prevencion_respuesta_experimentos_exposicion",
       "sesiones_estimadas": [4, 8],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "conductas_diana_mitad_o_menos_linea_base_sin_sustitutas",
+        "conviccion_claramente_menor"
+      ],
       "insercion": ["M-INT", "M-FAM", "M-EMDR", "M-AC", "M-DEP"],
       "criterio": "conductas_registradas_a_la_mitad_o_menos_sin_sustitucion_conviccion_menor"
     },
@@ -220,7 +230,7 @@
       "n": 4,
       "nombre": "prevencion_recaidas",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_hecho", "objetivos_funcionales"],
       "criterio": "plan_hecho_objetivos_funcionales"
     }
   ],
@@ -467,7 +477,10 @@
     "permiso_a_partes": false,
     "busqueda_dirigida_recuerdos": false
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["conductas_retiradas", "ejercicios_hechos"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "codigos_verificar": true,
   "tipos_DSM": ["busqueda_de_asistencia", "evitacion_de_asistencia"],
   "incluye": [

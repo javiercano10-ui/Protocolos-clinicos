@@ -217,7 +217,10 @@
       "n": 1,
       "nombre": "activacion_conductual",
       "sesiones_estimadas": {"menos_grave": [2, 4], "mas_grave": [3, 8]},
-      "minimos_salida": null,
+      "minimos_salida": [
+        "rutina_actividades_restablecida_mayoria_dias",
+        "analisis_evitacion_fuera_sesion"
+      ],
       "insercion": ["M-DBT", "M-INS", "M-EJ", "M-INT"],
       "progresion": "rutina_restablecida_y_analisis_evitacion_fuera_sesion"
     },
@@ -225,7 +228,7 @@
       "n": 2,
       "nombre": "trabajo_cognitivo",
       "sesiones_estimadas": {"menos_grave": [5, 7], "mas_grave": [9, 14]},
-      "minimos_salida": null,
+      "minimos_salida": ["habilidad_fuera_sesion_2_situaciones_reales"],
       "insercion": ["M-RUM", "M-ANH", "M-AC", "M-EMDR"],
       "progresion": "habilidad_fuera_sesion_2_situaciones"
     },
@@ -233,7 +236,7 @@
       "n": 3,
       "nombre": "consolidacion_prevencion",
       "sesiones_estimadas": {"menos_grave": [8, 8], "mas_grave": [15, 16]},
-      "minimos_salida": null,
+      "minimos_salida": ["plan_prevencion_recaidas_escrito_y_acordado"],
       "plan_NICE_1.8.7": [
         "lecciones",
         "mantener",
@@ -246,7 +249,7 @@
       "n": "3b",
       "nombre": "continuacion",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["sin_senales_de_aviso_activas"],
       "sesiones_min": 4,
       "si": "riesgo_recaida_alto_y_lo_quiere",
       "derivacion_opcional": "MBCT"
@@ -255,7 +258,7 @@
       "n": 4,
       "nombre": "seguimiento",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "refuerzos_meses": [1, 3, 6, 12]
     }
   ],
@@ -524,7 +527,18 @@
     ],
     "accion": "proponer_revision_plan_individual"
   },
-  "revision_sin_cambio": null,
+  "revision_sin_cambio": {
+    "siempre_primero": ["seguridad"],
+    "orden": [
+      "dosis_y_frecuencia",
+      "fidelidad",
+      "diseno_nucleo",
+      "diagnostico_y_comorbilidad",
+      "farmaco",
+      "modulo_indicado_max_2",
+      "recursos_menos_evidencia_M-EMDR_partes"
+    ]
+  },
   "derivaciones": [
     {"id": "urgencias_112", "si": "riesgo_inmediato_considerable"},
     {

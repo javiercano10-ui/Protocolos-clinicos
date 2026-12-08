@@ -42,7 +42,13 @@
     "excepcion_seguridad": true
   },
   "seguridad": {
-    "evaluar": null,
+    "evaluar": [
+      "senales_de_alarma_medicas",
+      "sintoma_nuevo_o_cambio_de_patron",
+      "ideacion_plan_o_intencion",
+      "malestar_tras_el_esfuerzo",
+      "opioides_benzodiacepinas_sedantes"
+    ],
     "tres_salidas": {
       "1": "urgencia_o_riesgo_inmediato_112_urgencias_o_mismo_dia",
       "2": "valoracion_medica_diferencial_y_coordinacion_antes_de_decidir_mas_sesiones",
@@ -175,7 +181,7 @@
       "n": 0,
       "nombre": "evaluacion_y_acuerdo",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["estado_anotado", "acuerdo_para_probar"],
       "insercion": ["M-MED", "M-ANALG", "M-ENERG"],
       "progresion": "estado_anotado_y_acuerdo_para_probar"
     },
@@ -183,7 +189,7 @@
       "n": 1,
       "nombre": "alianza_y_explicacion",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["cuenta_con_sus_palabras_que_mantiene_sintomas", "acepta_probar"],
       "insercion": ["M-FAM"],
       "progresion": "cuenta_con_sus_palabras_que_mantiene_sus_sintomas_y_acepta_probar"
     },
@@ -191,7 +197,7 @@
       "n": "C1",
       "nombre": "revision_temprana",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["decision_compartida_seguir_ajustar_explicacion_o_derivar"],
       "sesion": [4, 5],
       "decide": "compartida_seguir_ajustar_explicacion_o_derivar",
       "umbral": null
@@ -200,7 +206,11 @@
       "n": 2,
       "nombre": "cambiar_lo_que_mantiene_los_sintomas",
       "sesiones_estimadas": [6, 10],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "mas_actividad_estable",
+        "menos_comprobacion",
+        "un_objetivo_de_vida_en_marcha"
+      ],
       "insercion": ["M-SALUD", "M-DOLOR", "M-SUENO", "M-ACTIV", "M-ACEPT", "M-REG"],
       "progresion": "actividad_estable_menos_comprobacion_y_un_objetivo_de_vida_en_marcha",
       "una_cosa_nueva_por_semana": true
@@ -209,14 +219,14 @@
       "n": 3,
       "nombre": "cierre",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito"],
       "progresion": "plan_escrito_brote_frente_a_sintoma_nuevo"
     },
     {
       "n": "seguimiento",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "meses": [3, 6, 12],
       "regla": "reentrada"
     }
@@ -468,7 +478,24 @@
     "deterioro": "atender_sin_esperar_umbral",
     "alta": "objetivos_acordados_autonomia_y_plan"
   },
-  "alertas": null,
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "senal_de_alarma_o_sintoma_nuevo",
+      "accion": "valoracion_medica_antes_de_decidir_mas_sesiones"
+    }
+  ],
   "reentrada": {
     "primero": "reevaluar_riesgo_y_diagnostico_tres_salidas",
     "sintoma_nuevo_o_alarma": "valoracion_medica_antes_de_refuerzos",
@@ -492,14 +519,59 @@
     "EMDR_o_IFS_como_salida": false,
     "derivacion": "preferencia_del_paciente_necesidad_medica_o_de_mas_intensidad_no_esperan_a_la_secuencia"
   },
-  "derivaciones": null,
-  "fuera_del_protocolo": null,
-  "grafico_paciente": null,
+  "derivaciones": [
+    {"id": "medico_familia", "si": ["inicio", "sintoma_nuevo", "senales_de_alarma", "cierre"]},
+    {"id": "urgencias", "si": ["senales_de_alarma_graves", "ideacion_con_plan"]},
+    {"id": "especialistas_que_lo_tratan", "si": ["enfermedad_diagnosticada", "dolor", "fatiga"]},
+    {"id": "unidad_del_dolor", "si": ["dolor_que_no_mejora", "opioides"]},
+    {
+      "id": "psiquiatria",
+      "si": [
+        "riesgo_suicida",
+        "depresion_grave",
+        "delirio_somatico",
+        "quiere_valorar_medicacion",
+        "sin_respuesta"
+      ],
+      "informe": "describe_no_propone_farmacos"
+    },
+    {"id": "neurologia", "si": ["deficit_motor_o_sensitivo", "crisis"]},
+    {"id": "fisioterapia", "si": ["desacondicionamiento", "miedo_al_movimiento"]},
+    {"id": "psicodinamico_o_multimodal", "si": ["preferencia_del_paciente", "cuadro_grave"]},
+    {
+      "id": "mutua_o_inspeccion",
+      "si": "solo_si_el_paciente_lo_pide",
+      "consentimiento": "expreso_y_por_escrito"
+    },
+    {
+      "id": "otros_protocolos",
+      "si": ["ansiedad_por_enfermedad", "panico", "depresion", "TEPT", "insomnio"]
+    }
+  ],
+  "fuera_del_protocolo": [
+    "decir_que_es_psicologico_o_buscar_reatribucion",
+    "opinar_sobre_pruebas_diagnosticos_o_tratamientos_medicos",
+    "recomendar_o_cambiar_farmacos",
+    "prometer_que_desapareceran",
+    "ejercicio_gradual_fijo_con_malestar_tras_esfuerzo",
+    "reprocesamiento_del_dolor_o_EAET",
+    "psicodinamica_interpersonal_se_deriva",
+    "mindfulness_como_tratamiento_principal",
+    "EMDR_hipnosis_biofeedback_para_sintomas",
+    "IFS_TFP_somaticos_como_tratamiento",
+    "informes_de_incapacidad_sin_confirmar_con_Colegio",
+    "tratar_TNF_facticio_ansiedad_enfermedad_sin_sintomas_o_menores",
+    "traducir_o_cargar_cuestionarios_sin_permiso"
+  ],
+  "grafico_paciente": ["interferencia_0_10", "dias_actividad_acordada", "objetivo_funcional"],
   "lenguaje_formulacion": {
     "IFS": "solo_lenguaje_sin_horas_propias",
     "veto": "ninguno_sobre_actividad_pautada_coordinacion_medica_ni_plan_de_seguridad"
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["hoja_semanal", "actividad_acordada"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes; criterios_no_cotejados_con_texto_primario",
   "poblacion": {
     "edad": "adultos",

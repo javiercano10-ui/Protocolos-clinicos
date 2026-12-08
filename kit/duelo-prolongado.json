@@ -171,7 +171,11 @@
       "n": 1,
       "nombre": "evaluacion_modelo_objetivos",
       "sesiones_estimadas": [1, 3],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "explica_modelo_con_sus_palabras",
+        "lleva_registro",
+        "al_menos_un_objetivo_de_vida"
+      ],
       "insercion": ["M-MED"],
       "progresion": "explica_modelo_lleva_registro_tiene_objetivo_de_vida"
     },
@@ -179,7 +183,10 @@
       "n": 2,
       "nombre": "revisitar_y_acercarse",
       "sesiones_estimadas": [4, 9],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "cuenta_la_muerte_sin_desbordarse_ni_desconectarse",
+        "bajan_evitaciones_principales"
+      ],
       "insercion": ["M-EMDR", "M-ACT", "M-DBT"],
       "progresion": "cuenta_la_muerte_sin_desbordarse_ni_desconectarse_y_bajan_evitaciones"
     },
@@ -187,14 +194,18 @@
       "n": "C1",
       "nombre": "revision_intermedia",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["decision_registrada_seguir_ajustar_o_revision_estructurada"],
       "sesion": [8, 10]
     },
     {
       "n": 3,
       "nombre": "vinculo_culpa_vida_que_sigue",
       "sesiones_estimadas": [10, 16],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "recuerda_sin_que_domine_escena_muerte",
+        "culpa_mas_proporcionada",
+        "actividad_con_sentido"
+      ],
       "insercion": ["M-AUTOC", "M-RUM", "M-AC"],
       "progresion": "recuerda_sin_que_domine_la_escena_culpa_proporcionada_actividad_con_sentido"
     },
@@ -202,14 +213,14 @@
       "n": 4,
       "nombre": "cierre_y_plan",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito"],
       "progresion": "plan_escrito"
     },
     {
       "n": "seguimiento",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "meses": [1, 3, 6],
       "extra": "antes_del_primer_aniversario_tras_el_alta"
     }
@@ -222,7 +233,7 @@
         "eleccion_informada": "rechazo_del_revisitar_sin_exigir_sesiones_previas"
       },
       "medida": ["malestar_imagen_0_10", "intrusiones_semana"],
-      "salida": null,
+      "salida": "imagenes_menos_intrusivas_o_sin_cambio",
       "cuenta_en_max": true,
       "procedimiento": "protocolo_estandar_sobre_las_imagenes_despues_volver_al_nucleo",
       "no_sustituye_nucleo": true,
@@ -235,7 +246,7 @@
       "id": "M-AC",
       "indicacion": "retirada_marcada_o_depresion_comorbida",
       "medida": ["actividades_con_sentido_semana", "PHQ-9"],
-      "salida": null,
+      "salida": "actividad_recuperada_o_PHQ-9_a_la_baja",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "Papa_2013_abierto_pequeno"
@@ -243,8 +254,8 @@
     {
       "id": "M-ACT",
       "indicacion": "lucha_contra_el_dolor_impide_revisitar",
-      "medida": null,
-      "salida": null,
+      "medida": "disposicion_a_revisitar",
+      "salida": "puede_iniciar_exposicion",
       "cuenta_en_max": true,
       "compartido": true,
       "no_sustituye_nucleo": true,
@@ -255,7 +266,7 @@
       "id": "M-AUTOC",
       "indicacion": "culpa_que_no_cede_tras_reestructuracion_y_conversacion",
       "medida": ["culpa_0_10"],
-      "salida": null,
+      "salida": "culpa_mas_proporcionada",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "ECA_CFT_grupal_n82_sin_efecto_en_duelo_extrapolacion_debil"
@@ -263,8 +274,8 @@
     {
       "id": "M-RUM",
       "indicacion": "rumiacion_que_ocupa_el_lugar_de_la_exposicion",
-      "medida": null,
-      "salida": null,
+      "medida": "tiempo_rumiacion",
+      "salida": "menos_tiempo_y_mas_exposicion",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "extrapolacion"
@@ -272,8 +283,8 @@
     {
       "id": "M-SUENO",
       "indicacion": "insomnio_persistente",
-      "medida": null,
-      "salida": null,
+      "medida": "diario_sueno",
+      "salida": "sueno_suficiente_para_sostener_nucleo",
       "cuenta_en_max": true,
       "compartido": true,
       "evidencia": "extrapolacion"
@@ -281,8 +292,8 @@
     {
       "id": "M-DBT",
       "indicacion": "desbordamiento_o_disociacion_repetidos_aun_graduando",
-      "medida": null,
-      "salida": null,
+      "medida": "puede_sostener_tramo_relato",
+      "salida": "vuelve_al_nucleo",
       "cuenta_en_max": true,
       "compartido": true,
       "objetivo": "volver_a_la_exposicion",
@@ -298,8 +309,8 @@
         "salud_fisica",
         "ideacion_con_plan"
       ],
-      "medida": null,
-      "salida": null,
+      "medida": "contacto_hecho",
+      "salida": "plan_compartido",
       "cuenta_en_max": true,
       "procedimiento": "coordinar_con_consentimiento"
     }
@@ -483,7 +494,10 @@
     "permiso_a_partes": false,
     "busqueda_dirigida_recuerdos": false
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["sesiones_revisitar", "practica_entre_sesiones"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-03; v1.1_aplica_H1-H7_auditoria_28",
   "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
   "precedencia": {

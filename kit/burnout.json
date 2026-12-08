@@ -204,7 +204,7 @@
       "n": 2,
       "nombre": "recuperacion_y_estabilizacion",
       "sesiones_estimadas": [2, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["rutina_con_pausas_sostenida", "recuperacion_diaria_en_registro"],
       "insercion": ["M-INS"],
       "progresion": "rutina_con_pausas_y_recuperacion_diaria"
     },
@@ -212,7 +212,7 @@
       "n": 3,
       "nombre": "trabajo_cognitivo_conductual",
       "sesiones_estimadas": [4, 8],
-      "minimos_salida": null,
+      "minimos_salida": ["habilidad_fuera_sesion_2_situaciones_reales"],
       "insercion": ["M-PERF", "M-ASER", "M-EE", "M-AC"],
       "requiere": "causa_medica_descartada",
       "progresion": "habilidad_fuera_sesion_2_situaciones"
@@ -221,17 +221,22 @@
       "n": 4,
       "nombre": "retorno_o_cambio_laboral",
       "sesiones_estimadas": [2, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito_y_primer_escalon_o_decision_cambio_laboral_con_pasos"],
       "intercalada_desde_fase": 2,
       "insercion": ["M-EMDR"],
       "progresion": "plan_escrito_y_primer_escalon"
     },
-    {"n": 5, "nombre": "prevencion_recaidas", "sesiones_estimadas": [1, 2], "minimos_salida": null},
+    {
+      "n": 5,
+      "nombre": "prevencion_recaidas",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": ["plan_acordado"]
+    },
     {
       "n": "seguimiento",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "meses": [1, 3, 6, 12]
     }
   ],
@@ -455,7 +460,17 @@
     ],
     "accion": "proponer_revision"
   },
-  "revision_sin_cambio": null,
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad",
+      "diagnostico_depresion_o_causa_medica",
+      "dosis_recuperacion_y_adherencia_registro",
+      "diseno_nucleo_retorno_no_solo_sintomas",
+      "factores_laborales_que_no_cambian",
+      "modulo_indicado_max_2",
+      "recursos_menos_evidencia"
+    ]
+  },
   "derivaciones": [
     {"id": "medico_familia", "si": ["siempre_fase1", "baja_o_retorno"]},
     {"id": "servicio_prevencion", "si": "adaptacion_puesto", "requiere": "consentimiento"},

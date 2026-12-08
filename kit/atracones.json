@@ -63,7 +63,18 @@
     "excepcion_seguridad": true
   },
   "seguridad": {
-    "evaluar": null,
+    "evaluar": [
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios",
+      "consumo",
+      "PHQ-9.item9",
+      "valoracion_medica_inicial_pedida",
+      "conductas_compensatorias"
+    ],
     "estratificacion_por_escalas": false,
     "formulacion_riesgo_cada_valoracion": true,
     "item9_PHQ9": {
@@ -181,7 +192,7 @@
       "n": 0,
       "nombre": "evaluacion_y_acuerdo",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["estado_anotado", "acuerdo_para_probar"],
       "insercion": ["M-MED", "M-COMP", "M-FARM"],
       "progresion": "estado_anotado_y_acuerdo_para_probar"
     },
@@ -189,7 +200,7 @@
       "n": 1,
       "nombre": "empezar_bien",
       "sesiones_estimadas": [4, 6],
-      "minimos_salida": null,
+      "minimos_salida": ["registra_la_mayoria_de_dias", "comidas_regulares_casi_todos"],
       "semanas": [1, 4],
       "insercion": ["M-NUT", "M-FAM", "M-AUTOC"],
       "progresion": "registra_la_mayoria_de_los_dias_y_comida_regular_casi_todos"
@@ -198,7 +209,7 @@
       "n": "C1",
       "nombre": "revision_temprana",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["decision_compartida_seguir_revisar_fidelidad_o_intensificar"],
       "semana": 4,
       "regla": "decision_compartida_sin_umbral_automatico; ruta_breve_seguir_o_pasar_al_nucleo; nucleo_revisar_fidelidad_y_dosis"
     },
@@ -206,7 +217,7 @@
       "n": 2,
       "nombre": "lo_que_mantiene_los_atracones",
       "sesiones_estimadas": [8, 10],
-      "minimos_salida": null,
+      "minimos_salida": ["menos_atracones", "menos_reglas", "mas_vida_fuera_del_peso"],
       "orden": "segun_formulacion",
       "insercion": ["M-REG", "M-ACEPT", "M-EMDR", "M-NOCHE", "M-ACTIV"],
       "progresion": "menos_atracones_menos_reglas_y_mas_vida_fuera_del_peso"
@@ -215,7 +226,7 @@
       "n": "C2",
       "nombre": "revision",
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": ["decision_registrada_seguir_ajustar_o_revision_estructurada"],
       "cuando": "hacia_la_mitad",
       "regla": "revision_no_examen"
     },
@@ -223,7 +234,7 @@
       "n": 3,
       "nombre": "cierre",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito"],
       "espaciadas": true,
       "progresion": "plan_escrito"
     },
@@ -231,7 +242,7 @@
       "n": "seguimiento",
       "nombre": null,
       "sesiones_estimadas": null,
-      "minimos_salida": null,
+      "minimos_salida": [],
       "cuando_meses": [3, 6, 12]
     }
   ],
@@ -592,7 +603,10 @@
     "IFS": "solo_lenguaje_sin_horas_propias",
     "veto": "ninguno_sobre_comida_regular_registro_pesaje_pactado_ni_plan_de_seguridad"
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["dias_de_registro", "dias_de_comida_regular"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-04; muchas_cifras_proceden_de_resumenes_o_fuentes_secundarias_no_del_original; auditoria_inicial_39_aplicada_2026-12-04",
   "poblacion": {
     "edad": "adultos",

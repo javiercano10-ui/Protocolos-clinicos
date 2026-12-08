@@ -47,7 +47,19 @@
     "excepcion_seguridad": true
   },
   "seguridad": {
-    "evaluar": null,
+    "evaluar": [
+      "mapa_de_riesgo",
+      "riesgo_grave_e_inminente_para_alguien",
+      "violencia_de_pareja_con_miedo_o_control",
+      "menores",
+      "armas",
+      "conduccion",
+      "ideacion_plan_o_intencion_cada_sesion",
+      "senales_medicas",
+      "alcohol_y_sustancias",
+      "amenaza_a_persona_identificable",
+      "tension_en_sesion"
+    ],
     "previo_a_la_tecnica": [
       "mapa_de_riesgo",
       "pregunta_directa_por_el_suicidio",
@@ -267,7 +279,13 @@
       "n": 0,
       "nombre": "evaluacion_y_seguridad",
       "sesiones_estimadas": [2, 3],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "mapa_de_riesgo_sin_riesgo_inminente",
+        "sin_senales_medicas_abiertas",
+        "sin_violencia_de_pareja_con_control",
+        "consentimiento_firmado",
+        "encaje_confirmado"
+      ],
       "contenido": [
         "entrevista_de_los_arrebatos_impulsivo_o_pensado",
         "mapa_de_riesgo_e_indicadores_de_control",
@@ -285,7 +303,10 @@
       "n": 1,
       "nombre": "entender_y_bajar_la_activacion",
       "sesiones_estimadas": [3, 4],
-      "minimos_salida": null,
+      "minimos_salida": [
+        "practica_diaria_en_calma",
+        "deteccion_temprana_o_tiempo_fuera_con_exito_2_veces"
+      ],
       "contenido": [
         "modelo_con_un_arrebato_suyo",
         "senales_tempranas_0_10",
@@ -298,7 +319,7 @@
       "n": 2,
       "nombre": "otra_lectura",
       "sesiones_estimadas": [2, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["genera_otra_lectura_en_situaciones_reales"],
       "contenido": [
         "pensamientos_que_encienden",
         "lo_que_se_ve_frente_a_la_intencion_atribuida_registro_breve_tras_incidente",
@@ -312,7 +333,7 @@
       "n": 3,
       "nombre": "ensayar_el_afrontamiento",
       "sesiones_estimadas": [3, 4],
-      "minimos_salida": null,
+      "minimos_salida": ["afronta_sin_estallar_situaciones_que_antes_acababan_en_arrebato"],
       "contenido": [
         "lista_de_6_a_8_provocaciones",
         "ensayo_en_imaginacion_de_3_4_sobre_10_sin_pasar_de_7_al_principio_con_monitorizacion",
@@ -327,7 +348,7 @@
       "n": 4,
       "nombre": "mantener",
       "sesiones_estimadas": [1, 2],
-      "minimos_salida": null,
+      "minimos_salida": ["plan_escrito"],
       "contenido": [
         "plan_escrito",
         "tropiezo_frente_a_recaida",
@@ -342,8 +363,8 @@
     {
       "id": "M-MED",
       "indicacion": "senales_medicas_farmacos_o_sustancias_valorar_medicacion_conduccion_o_armas",
-      "medida": null,
-      "salida": null,
+      "medida": "contacto_hecho",
+      "salida": "mientras_haga_falta",
       "cuenta_en_max": false,
       "procedimiento": "carta_al_medico_con_lo_observado_quien_decide_que",
       "respaldo": "coordinacion"
@@ -351,7 +372,7 @@
     {
       "id": "M-MOT",
       "indicacion": "viene_presionado_o_duda_de_querer_cambiar",
-      "medida": null,
+      "medida": "al_activar",
       "salida": "si_no_reconoce_ninguna_responsabilidad_ni_quiere_trabajarla_no_empieza_el_nucleo_se_cierra_con_recursos_y_puerta_abierta",
       "cuenta_en_max": true,
       "procedimiento": "una_o_dos_sesiones_antes_del_nucleo_que_quiere_que_le_cuesta_que_teme_perder_acuerdo_escrito_sobre_que_se_informa",
@@ -360,8 +381,8 @@
     {
       "id": "M-OH",
       "indicacion": "AUDIT_de_riesgo_orientativo_8_varones_6_mujeres_no_decide_solo_o_consumo_de_alcohol_u_otras_drogas_antes_de_los_arrebatos",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "procedimiento": "registro_del_consumo_junto_a_los_episodios_acuerdo_de_no_beber_en_situaciones_de_riesgo_coordinacion_medica_no_dejar_de_golpe_un_consumo_diario_con_dependencia_derivar",
       "respaldo": "indirecto",
@@ -371,7 +392,7 @@
       "id": "M-DEP",
       "indicacion": "episodio_depresivo_que_limita_o_es_prioritario",
       "medida": "PHQ-9_en_cada_revision_mientras_este_activo",
-      "salida": null,
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "procedimiento": "activacion_conductual_psiquiatria_si_grave_riesgo_en_cada_sesion",
       "respaldo": "indirecto"
@@ -379,8 +400,8 @@
     {
       "id": "M-INS",
       "indicacion": "duerme_poco_o_mal_y_lo_relaciona_con_los_arrebatos",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "procedimiento": "horarios_regulares_y_control_de_estimulos_del_protocolo_de_insomnio; restriccion_del_sueno_solo_con_mucha_prudencia_puede_aumentar_la_irritabilidad",
       "respaldo": "sin_datos_localizados"
@@ -388,8 +409,8 @@
     {
       "id": "M-CONV",
       "indicacion": "conviviente_quiere_pautas_arrebatos_solo_verbales_o_contra_objetos_nunca_violencia_fisica_hacia_ella_sin_indicadores_de_control",
-      "medida": null,
-      "salida": null,
+      "medida": "al_activar",
+      "salida": "diana_mejorada_o_sin_avance_en_primera_revision_o_solo_repite_nucleo",
       "cuenta_en_max": true,
       "condicion": "hablar_antes_a_solas_con_el_paciente_y_dar_a_la_otra_persona_ocasion_de_decir_en_privado_si_tiene_miedo; si_lo_tiene_no_hay_sesion_conjunta_se_dan_recursos_y_se_revisa_el_encaje",
       "procedimiento": "una_sesion_informativa_con_permiso_tiempo_fuera_que_no_ayuda_a_quien_acudir",
@@ -506,7 +527,20 @@
     "alta": "baja_clara_y_sostenida_frente_a_linea_base_sin_episodios_con_dano_durante_mas_tiempo_que_su_intervalo_habitual_afronta_disparadores_solo_sin_senales_abiertas_plan_escrito",
     "alta_no_certifica": "ausencia_de_riesgo_ni_aptitud"
   },
-  "alertas": null,
+  "alertas": [
+    {
+      "si": "ideacion_suicida",
+      "accion": "plan_seguridad_escrito",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "plan_o_intencion",
+      "accion": "atencion_mismo_dia",
+      "circuito": "comun_TLP_v3.1",
+      "estado": "desactivada_hasta_simulaciones"
+    }
+  ],
   "reentrada": {
     "condicion": "arrebatos_vuelven_mas_de_dos_o_tres_semanas_o_un_episodio_con_dano",
     "primero": "repasar_si_hay_algo_nuevo",
@@ -533,14 +567,26 @@
     },
     {"id": "dependencia", "a": "red_de_adicciones"}
   ],
-  "fuera_del_protocolo": null,
-  "grafico_paciente": null,
+  "fuera_del_protocolo": [
+    "desahogarse_como_tecnica",
+    "terapia_de_pareja_o_familiar",
+    "tratar_violencia_de_pareja_con_este_programa",
+    "informes_periciales_de_aptitud_o_ya_no_hay_riesgo",
+    "dar_probabilidad_con_instrumentos_de_riesgo",
+    "recomendar_o_desaconsejar_farmacos",
+    "prometer",
+    "formato_en_grupo"
+  ],
+  "grafico_paciente": ["arrebatos", "intensidad_maxima", "impulsos_contenidos"],
   "lenguaje_formulacion": {
     "IFS_y_lenguaje_de_partes": "no_se_usan_en_este_protocolo",
     "ACT_mindfulness_autocompasion_DBT_somatico": "apoyo_sin_presentarlos_como_tratamiento_sin_ensayos_localizados_en_este_trastorno",
     "DBT": "metaanalisis_Ciesinski_2022_efecto_en_ira_y_agresion_en_otras_poblaciones_apoyo"
   },
-  "nucleo_protegido": null,
+  "nucleo_protegido": {
+    "registrar": ["registro_semanal", "practica"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 3
+  },
   "investigacion": "investigacion_avanzada_2026-12-05; DSM-5-TR_y_CIE-11_no_verificados_en_texto_oficial; casi_todo_leido_en_resumen; marco_legal_en_copias_secundarias; registros_ISRCTN_Cochrane_y_retractaciones_no_consultados; revision_unica_Gemini_Neon_2026-12-05_issue_49",
   "alcance": "arrebatos_repetidos_de_agresion_impulsiva_en_adultos; no_cubre_violencia_de_pareja_con_miedo_o_control_ni_agresion_instrumental",
   "poblacion": {
