@@ -1,0 +1,59 @@
+{
+  "nombre": "CIA 3.0 (deterioro por el trastorno alimentario)",
+  "descripcion": "Clinical Impairment Assessment: cuánto afectan los síntomas alimentarios a la vida diaria en los últimos 28 días (16 preguntas).",
+  "instrucciones": "Marca la respuesta que mejor describa cómo tus hábitos alimentarios, el ejercicio o lo que sientes sobre tu forma de comer, tu figura o tu peso han afectado a tu vida durante las últimas cuatro semanas (28 días). Gracias.\n\nDurante los últimos 28 días, ¿en qué medida tus hábitos alimentarios, el ejercicio o lo que sientes sobre tu forma de comer, tu figura o tu peso…",
+  "fuente": "Bohn, K. y Fairburn, C. G. Clinical Impairment Assessment Questionnaire (CIA 3.0). En Fairburn, C. G. Cognitive Behavior Therapy and Eating Disorders. Guilford Press, 2008. Bohn, K., Doll, H. A., Cooper, Z., O'Connor, M. E., Palmer, R. L. y Fairburn, C. G. (2008). Behaviour Research and Therapy, 46, 1105-1110. Copyright Bohn y Fairburn, 2008; uso gratuito según CREDO (credo-oxford.com). Traducción propia al español (diciembre de 2026), no validada. Suma 0-48; 16 es el mejor punto de corte de caso.",
+  "escala": [
+    {
+      "label": "Nada",
+      "valor": 0
+    },
+    {
+      "label": "Un poco",
+      "valor": 1
+    },
+    {
+      "label": "Bastante",
+      "valor": 2
+    },
+    {
+      "label": "Mucho",
+      "valor": 3
+    }
+  ],
+  "items": [
+    "…te han dificultado concentrarte?",
+    "…te han hecho sentir crítico/a contigo mismo/a?",
+    "…te han impedido salir con otras personas?",
+    "…han afectado a tu rendimiento en el trabajo (si procede)?",
+    "…te han hecho olvidar cosas?",
+    "…han afectado a tu capacidad de tomar decisiones del día a día?",
+    "…han interferido en las comidas con tu familia o tus amigos?",
+    "…te han hecho sentir mal?",
+    "…te han hecho sentir vergüenza de ti mismo/a?",
+    "…te han dificultado comer fuera con otras personas?",
+    "…te han hecho sentir culpable?",
+    "…han interferido en que hicieras cosas con las que antes disfrutabas?",
+    "…te han hecho estar distraído/a?",
+    "…te han hecho sentir un fracaso?",
+    "…han interferido en tus relaciones con otras personas?",
+    "…te han hecho preocuparte?"
+  ],
+  "inversos": [],
+  "alertaItems": [],
+  "puntuacion": "suma",
+  "altoEs": "peor",
+  "max": 48,
+  "bandas": [
+    {
+      "hasta": 15,
+      "nivel": "Por debajo del punto de corte (16)",
+      "color": "#4a7c59"
+    },
+    {
+      "hasta": 48,
+      "nivel": "16 o más: deterioro clínicamente relevante",
+      "color": "#8b3a3a"
+    }
+  ]
+}

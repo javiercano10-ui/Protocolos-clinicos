@@ -543,8 +543,8 @@
   {
    "id": "edeq",
    "tipo": "test",
-   "test_id": "ede-q",
-   "descripcion": "EDE-Q en C0, mitad, alta y seguimientos. Solo con la cobertura de licencia de este uso en Trazo acreditada; si no, hoja propia y entrevista."
+   "test_id": "ede-qs",
+   "descripcion": "EDE-QS en C0, mitad, alta y seguimientos. Solo con la cobertura de licencia de este uso en Trazo acreditada; si no, hoja propia y entrevista. (EDE-QS: versión corta de 12 ítems, CC BY, en lugar de la EDE-Q completa.)"
   },
   {
    "id": "cia",

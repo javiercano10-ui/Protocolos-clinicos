@@ -1,0 +1,287 @@
+{
+  "nombre": "EDE-QS (síntomas alimentarios)",
+  "descripcion": "Versión corta de 12 preguntas del Eating Disorder Examination Questionnaire: gravedad de los síntomas alimentarios en los últimos 7 días.",
+  "instrucciones": "Las siguientes preguntas se refieren solo a los últimos 7 días. Lee cada pregunta con atención y marca la respuesta que mejor se ajuste a lo que te ha pasado.",
+  "fuente": "Gideon, N. et al. (2016). Development and Psychometric Validation of the EDE-QS, a 12 Item Short Form of the Eating Disorder Examination Questionnaire (EDE-Q). PLOS ONE 11(5): e0152744 (CC BY). Derivado de la EDE-Q, © Fairburn y Beglin, 2008. Traducción propia al español (diciembre de 2026), no validada. Suma 0-36; 15 o más se ha propuesto como punto de corte de probable trastorno alimentario (Prnjak et al., 2020).",
+  "escala": [
+    {
+      "label": "0",
+      "valor": 0
+    },
+    {
+      "label": "1",
+      "valor": 1
+    },
+    {
+      "label": "2",
+      "valor": 2
+    },
+    {
+      "label": "3",
+      "valor": 3
+    }
+  ],
+  "items": [
+    "¿Has intentado deliberadamente limitar la cantidad de comida que tomas para influir en tu peso o tu figura (lo hayas conseguido o no)?",
+    "¿Has pasado periodos largos (por ejemplo, 8 horas o más de las que estás despierto/a) sin comer absolutamente nada para influir en tu peso o tu figura?",
+    "¿Pensar en la comida, en comer o en las calorías te ha hecho muy difícil concentrarte en cosas que te interesan (como trabajar, seguir una conversación o leer)?",
+    "¿Pensar en tu peso o tu figura te ha hecho muy difícil concentrarte en cosas que te interesan (como trabajar, seguir una conversación o leer)?",
+    "¿Has tenido un miedo claro a poder ganar peso?",
+    "¿Has tenido un fuerte deseo de perder peso?",
+    "¿Has intentado controlar tu peso o tu figura provocándote el vómito o tomando laxantes?",
+    "¿Has hecho ejercicio de forma compulsiva o como si algo te obligara, como medio para controlar tu peso, tu figura o tu grasa corporal, o para quemar calorías?",
+    "¿Has tenido la sensación de haber perdido el control sobre lo que comías (en el momento de comer)?",
+    "¿En cuántos de esos días (es decir, los días en que sentiste que habías perdido el control sobre lo que comías) comiste lo que otras personas considerarían una cantidad de comida inusualmente grande de una sola vez?",
+    "¿Tu peso o tu figura han influido en cómo piensas sobre ti mismo/a (cómo te juzgas) como persona?",
+    "¿Cuánto te ha disgustado tu peso o tu figura?"
+  ],
+  "inversos": [],
+  "alertaItems": [],
+  "puntuacion": "suma",
+  "altoEs": "peor",
+  "max": 36,
+  "bandas": [
+    {
+      "hasta": 14,
+      "nivel": "Por debajo del punto de corte orientativo (15)",
+      "color": "#4a7c59"
+    },
+    {
+      "hasta": 36,
+      "nivel": "15 o más: probable trastorno alimentario, valorar",
+      "color": "#8b3a3a"
+    }
+  ],
+  "escalasItem": [
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Ningún día",
+        "valor": 0
+      },
+      {
+        "label": "1-2 días",
+        "valor": 1
+      },
+      {
+        "label": "3-5 días",
+        "valor": 2
+      },
+      {
+        "label": "6-7 días",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Nada",
+        "valor": 0
+      },
+      {
+        "label": "Ligeramente",
+        "valor": 1
+      },
+      {
+        "label": "Moderadamente",
+        "valor": 2
+      },
+      {
+        "label": "Marcadamente",
+        "valor": 3
+      }
+    ],
+    [
+      {
+        "label": "Nada",
+        "valor": 0
+      },
+      {
+        "label": "Ligeramente",
+        "valor": 1
+      },
+      {
+        "label": "Moderadamente",
+        "valor": 2
+      },
+      {
+        "label": "Marcadamente",
+        "valor": 3
+      }
+    ]
+  ],
+  "encabezados": [
+    "¿En cuántos de los ÚLTIMOS 7 DÍAS…",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "Durante los ÚLTIMOS 7 DÍAS…",
+    null
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "nombre": "SAPAS (cribado de trastorno de personalidad)",
+  "descripcion": "Evaluación estandarizada abreviada de la personalidad: 8 preguntas de sí o no sobre cómo es usted normalmente.",
+  "instrucciones": "Me gustaría hacerle unas preguntas sobre sí mismo. Sus respuestas me ayudarán a comprender mejor cómo es usted normalmente. Si la forma en que usted ha sido en las últimas semanas o meses es diferente a cómo es usted normalmente, por favor remóntese a cómo era usted normalmente.\n\nMarque la opción que más se repite en su caso, en la mayoría de las situaciones.",
+  "fuente": "Moran, P. et al. (2003). Standardised Assessment of Personality - Abbreviated Scale (SAPAS). Versión española: Arroyo-Sánchez, Gómez Passalacqua, Cervilla y Muñoz-Negro (2025), Actas Españolas de Psiquiatría 53(2):198-207, anexo (CC BY 4.0). Concebida para entrevista; aquí autoaplicada. Puntuación: 1 punto por cada «sí» salvo la pregunta 3, que puntúa con «no». 3 o más: cribado positivo (sensibilidad 90 %, especificidad 52 %).",
+  "escala": [
+    {
+      "label": "Sí",
+      "valor": 1
+    },
+    {
+      "label": "No",
+      "valor": 0
+    }
+  ],
+  "items": [
+    "En general, ¿tiene usted dificultades para conseguir o mantener amistades?",
+    "Normalmente, ¿se describiría a sí mismo como una persona solitaria?",
+    "En general, ¿confía usted en los demás?",
+    "Normalmente, ¿se encoleriza usted con facilidad?",
+    "¿Es usted normalmente una persona impulsiva? (por ejemplo: ¿se apresura con la mayoría de las cosas sin pensar en las consecuencias?)",
+    "Normalmente, ¿se preocupa usted en exceso?",
+    "En general, ¿depende usted mucho de los demás?",
+    "En general, ¿es usted perfeccionista? (piense si se aplica a la mayoría de las tareas, no solo a áreas aisladas de su vida)"
+  ],
+  "inversos": [
+    2
+  ],
+  "alertaItems": [],
+  "puntuacion": "suma",
+  "altoEs": "peor",
+  "max": 8,
+  "bandas": [
+    {
+      "hasta": 2,
+      "nivel": "Cribado negativo",
+      "color": "#4a7c59"
+    },
+    {
+      "hasta": 8,
+      "nivel": "3 o más: cribado positivo, valorar en entrevista",
+      "color": "#8b3a3a"
+    }
+  ]
+}

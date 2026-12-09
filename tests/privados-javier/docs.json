@@ -1,0 +1,578 @@
+{
+  "nombre": "DOCS (síntomas obsesivo-compulsivos)",
+  "descripcion": "Escala dimensional de síntomas obsesivo-compulsivos: contaminación, daño, pensamientos inaceptables y simetría, en el último mes.",
+  "instrucciones": "En este cuestionario se le pregunta sobre 4 tipos de preocupaciones diferentes que puede que usted esté (o no esté) experimentando. Para cada tipo de preocupación, hay una descripción del tipo de pensamientos (a veces llamados obsesiones) y conductas (a veces llamadas rituales o compulsiones) que son típicas de ese tipo de preocupación en particular, seguida de 5 preguntas sobre sus experiencias en relación con estos pensamientos y conductas. Por favor, lea cada descripción detenidamente y responda a las preguntas para cada categoría basándose en las experiencias que usted ha tenido durante el último mes.",
+  "fuente": "Abramowitz, J. S. et al. (2010). Assessment of obsessive-compulsive symptom dimensions: development and evaluation of the Dimensional Obsessive-Compulsive Scale. Psychological Assessment, 22, 180-198. © Jonathan S. Abramowitz; gratuita para uso clínico no comercial (docs.web.unc.edu). Traducción/adaptación al español: Miquel A. Fullana, Clara López-Solà, Alberto Pertusa (López-Solà et al., 2014, Comprehensive Psychiatry). Total 0-80; en la validación española, 15 o más separó mejor TOC de estudiantes. Erratas tipográficas corregidas («cosas cosas», «Ninguno/», «??»); «rodee con un círculo» sustituido por marcar.",
+  "escala": [
+    {
+      "label": "0",
+      "valor": 0
+    },
+    {
+      "label": "1",
+      "valor": 1
+    },
+    {
+      "label": "2",
+      "valor": 2
+    },
+    {
+      "label": "3",
+      "valor": 3
+    },
+    {
+      "label": "4",
+      "valor": 4
+    }
+  ],
+  "items": [
+    "Aproximadamente, ¿cuánto tiempo le han ocupado al día los pensamientos de contaminación y las conductas de limpieza debidas a la contaminación?",
+    "¿Ha evitado situaciones para no tener pensamientos de contaminación o para no tener que pasar tiempo lavándose, limpiando o duchándose?",
+    "Si ha tenido pensamientos de contaminación pero no ha podido limpiar, lavarse o ducharse (ni eliminar la contaminación de otra forma), ¿cuánto malestar o ansiedad ha tenido?",
+    "¿En qué medida se ha visto afectada su vida diaria (trabajo, escuela, cuidado personal, vida social) por los pensamientos de contaminación y por limpiar, lavarse o ducharse de forma excesiva o realizar conductas de evitación?",
+    "Cuando intenta ignorar los pensamientos de contaminación y abstenerse de conductas como limpiar, lavarse, ducharse u otros rituales para descontaminarse, ¿le resulta difícil?",
+    "Aproximadamente, ¿cuánto tiempo le han ocupado al día los pensamientos sobre posibles daños o desastres y las comprobaciones o esfuerzos para que le tranquilicen asegurándole que esas cosas no pasan (o no han pasado)?",
+    "¿Ha evitado situaciones para no tener que comprobar si había algún peligro o para no tener que preocuparse por la posibilidad de haber causado algún daño o provocado algún desastre?",
+    "Cuando ha tenido pensamientos sobre la posibilidad de provocar algún daño o desastre, o en el caso de no poder comprobar o pedir que le tranquilizaran, ¿cuánto malestar o ansiedad ha sentido?",
+    "¿En qué medida su vida diaria (trabajo, colegio, cuidado personal, vida social) se ha visto afectada por los pensamientos sobre causar algún daño o provocar desastres, o por comprobar demasiado o pedir que le tranquilicen en exceso?",
+    "Cuando intenta ignorar los pensamientos sobre daños o desastres y abstenerse de comprobar o de solicitar a otros que le tranquilicen, ¿le resulta difícil?",
+    "Aproximadamente, ¿cuánto tiempo le han ocupado al día los pensamientos desagradables no deseados y las acciones (físicas o mentales) que realiza debido a estos pensamientos?",
+    "¿Ha evitado situaciones, lugares, objetos u otras cosas (por ejemplo, números o personas) que le desencadenan pensamientos no deseados o desagradables?",
+    "Cuando le han venido a la mente pensamientos no deseados o desagradables en contra de su voluntad, ¿ha sentido ansiedad o malestar?",
+    "¿En qué medida se ha visto afectada su vida diaria (trabajo, escuela, cuidado personal, vida social) a causa de estos pensamientos no deseados o desagradables o por las acciones (físicas y/o mentales) para evitar o afrontar estos pensamientos?",
+    "Cuando intenta ignorar los pensamientos no deseados o desagradables o dejar de realizar acciones (físicas o mentales) para afrontar estos pensamientos, ¿le resulta difícil?",
+    "Aproximadamente, ¿cuánto tiempo le han ocupado al día los pensamientos no deseados sobre simetría, orden o equilibrio o las conductas dirigidas a conseguir simetría, orden o equilibrio?",
+    "¿Ha evitado situaciones, lugares u objetos asociados con sensaciones de que algo no estaba simétrico o no estaba «del todo bien»?",
+    "Cuando ha tenido la sensación de que algo no estaba «del todo bien», ¿ha sentido malestar o ansiedad?",
+    "¿En qué medida se ha visto afectada su vida diaria (trabajo, escuela, cuidado personal, vida social) por la sensación de que las cosas no estaban «del todo bien», y por los esfuerzos para conseguir que las cosas estuvieran en orden o como usted sentía que tenían que estar?",
+    "Cuando intenta ignorar los pensamientos sobre la falta de simetría y orden, y no ceder al impulso de ordenar las cosas o de repetir ciertas conductas, ¿le resulta difícil?"
+  ],
+  "inversos": [],
+  "alertaItems": [],
+  "puntuacion": "suma",
+  "altoEs": "peor",
+  "max": 80,
+  "bandas": [
+    {
+      "hasta": 14,
+      "nivel": "Por debajo del punto de corte español (15)",
+      "color": "#4a7c59"
+    },
+    {
+      "hasta": 80,
+      "nivel": "15 o más: compatible con TOC, valorar en entrevista",
+      "color": "#8b3a3a"
+    }
+  ],
+  "escalasItem": [
+    [
+      {
+        "label": "Ninguno",
+        "valor": 0
+      },
+      {
+        "label": "Menos de una hora al día",
+        "valor": 1
+      },
+      {
+        "label": "Entre 1 y 3 horas al día",
+        "valor": 2
+      },
+      {
+        "label": "Entre 3 y 8 horas al día",
+        "valor": 3
+      },
+      {
+        "label": "Ocho horas o más al día",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "En absoluto",
+        "valor": 0
+      },
+      {
+        "label": "Evitación leve",
+        "valor": 1
+      },
+      {
+        "label": "Evitación moderada",
+        "valor": 2
+      },
+      {
+        "label": "Evitación grave",
+        "valor": 3
+      },
+      {
+        "label": "Evitación extrema de casi todas las cosas",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Ningún malestar/ansiedad",
+        "valor": 0
+      },
+      {
+        "label": "Ansiedad/malestar leve",
+        "valor": 1
+      },
+      {
+        "label": "Ansiedad/malestar moderado",
+        "valor": 2
+      },
+      {
+        "label": "Ansiedad/malestar grave",
+        "valor": 3
+      },
+      {
+        "label": "Ansiedad/malestar extremo",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Mi vida no se ha visto afectada",
+        "valor": 0
+      },
+      {
+        "label": "Un poco afectada, pero en general funciono bien",
+        "valor": 1
+      },
+      {
+        "label": "Muchas facetas de mi vida están afectadas, pero a pesar de ello me manejo bien",
+        "valor": 2
+      },
+      {
+        "label": "Muchas facetas de mi vida están afectadas, y me cuesta funcionar",
+        "valor": 3
+      },
+      {
+        "label": "Mi vida está completamente afectada y no puedo funcionar en absoluto",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "En absoluto",
+        "valor": 0
+      },
+      {
+        "label": "Un poco difícil",
+        "valor": 1
+      },
+      {
+        "label": "Bastante difícil",
+        "valor": 2
+      },
+      {
+        "label": "Muy difícil",
+        "valor": 3
+      },
+      {
+        "label": "Extremadamente difícil",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Ninguno",
+        "valor": 0
+      },
+      {
+        "label": "Menos de una hora al día",
+        "valor": 1
+      },
+      {
+        "label": "Entre 1 y 3 horas al día",
+        "valor": 2
+      },
+      {
+        "label": "Entre 3 y 8 horas al día",
+        "valor": 3
+      },
+      {
+        "label": "Ocho horas o más al día",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "En absoluto",
+        "valor": 0
+      },
+      {
+        "label": "Evitación leve",
+        "valor": 1
+      },
+      {
+        "label": "Evitación moderada",
+        "valor": 2
+      },
+      {
+        "label": "Evitación grave",
+        "valor": 3
+      },
+      {
+        "label": "Evitación extrema de casi todas las cosas",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Ningún malestar/ansiedad",
+        "valor": 0
+      },
+      {
+        "label": "Ansiedad/malestar leve",
+        "valor": 1
+      },
+      {
+        "label": "Ansiedad/malestar moderado",
+        "valor": 2
+      },
+      {
+        "label": "Ansiedad/malestar grave",
+        "valor": 3
+      },
+      {
+        "label": "Ansiedad/malestar extremo",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Mi vida no se ha visto afectada",
+        "valor": 0
+      },
+      {
+        "label": "Un poco afectada, pero en general funciono bien",
+        "valor": 1
+      },
+      {
+        "label": "Muchas facetas de mi vida están afectadas, pero a pesar de ello me manejo bien",
+        "valor": 2
+      },
+      {
+        "label": "Muchas facetas de mi vida están afectadas, y me cuesta funcionar",
+        "valor": 3
+      },
+      {
+        "label": "Mi vida está completamente afectada y no puedo funcionar en absoluto",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "En absoluto",
+        "valor": 0
+      },
+      {
+        "label": "Un poco difícil",
+        "valor": 1
+      },
+      {
+        "label": "Bastante difícil",
+        "valor": 2
+      },
+      {
+        "label": "Muy difícil",
+        "valor": 3
+      },
+      {
+        "label": "Extremadamente difícil",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Ninguno",
+        "valor": 0
+      },
+      {
+        "label": "Menos de una hora al día",
+        "valor": 1
+      },
+      {
+        "label": "Entre 1 y 3 horas al día",
+        "valor": 2
+      },
+      {
+        "label": "Entre 3 y 8 horas al día",
+        "valor": 3
+      },
+      {
+        "label": "Ocho horas o más al día",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "En absoluto",
+        "valor": 0
+      },
+      {
+        "label": "Evitación leve",
+        "valor": 1
+      },
+      {
+        "label": "Evitación moderada",
+        "valor": 2
+      },
+      {
+        "label": "Evitación grave",
+        "valor": 3
+      },
+      {
+        "label": "Evitación extrema de casi todas las cosas",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Ningún malestar/ansiedad",
+        "valor": 0
+      },
+      {
+        "label": "Ansiedad/malestar leve",
+        "valor": 1
+      },
+      {
+        "label": "Ansiedad/malestar moderado",
+        "valor": 2
+      },
+      {
+        "label": "Ansiedad/malestar grave",
+        "valor": 3
+      },
+      {
+        "label": "Ansiedad/malestar extremo",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Ningún tipo de alteración",
+        "valor": 0
+      },
+      {
+        "label": "Un poco de alteración, pero en general funciono bien",
+        "valor": 1
+      },
+      {
+        "label": "Bastantes cosas/aspectos están alteradas/os, pero todavía me manejo bien",
+        "valor": 2
+      },
+      {
+        "label": "Mi vida está alterada en muchos aspectos y tengo dificultades para afrontarla",
+        "valor": 3
+      },
+      {
+        "label": "Mi vida está completamente alterada y no puedo funcionar en absoluto",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Nada difícil",
+        "valor": 0
+      },
+      {
+        "label": "Un poco difícil",
+        "valor": 1
+      },
+      {
+        "label": "Moderadamente difícil",
+        "valor": 2
+      },
+      {
+        "label": "Muy difícil",
+        "valor": 3
+      },
+      {
+        "label": "Extremadamente difícil",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Ninguno",
+        "valor": 0
+      },
+      {
+        "label": "Menos de una hora al día",
+        "valor": 1
+      },
+      {
+        "label": "Entre 1 y 3 horas al día",
+        "valor": 2
+      },
+      {
+        "label": "Entre 3 y 8 horas al día",
+        "valor": 3
+      },
+      {
+        "label": "Ocho horas o más al día",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "En absoluto",
+        "valor": 0
+      },
+      {
+        "label": "Evitación leve",
+        "valor": 1
+      },
+      {
+        "label": "Evitación moderada",
+        "valor": 2
+      },
+      {
+        "label": "Evitación grave",
+        "valor": 3
+      },
+      {
+        "label": "Evitación extrema de casi todas las cosas",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Ningún malestar/ansiedad",
+        "valor": 0
+      },
+      {
+        "label": "Ansiedad/malestar leve",
+        "valor": 1
+      },
+      {
+        "label": "Ansiedad/malestar moderado",
+        "valor": 2
+      },
+      {
+        "label": "Ansiedad/malestar grave",
+        "valor": 3
+      },
+      {
+        "label": "Ansiedad/malestar extremo",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Mi vida no se ha visto afectada",
+        "valor": 0
+      },
+      {
+        "label": "Un poco afectada, pero en general funciono bien",
+        "valor": 1
+      },
+      {
+        "label": "Muchas facetas de mi vida están afectadas, pero a pesar de ello me manejo bien",
+        "valor": 2
+      },
+      {
+        "label": "Muchas facetas de mi vida están afectadas, y me cuesta funcionar",
+        "valor": 3
+      },
+      {
+        "label": "Mi vida está completamente afectada y no puedo funcionar en absoluto",
+        "valor": 4
+      }
+    ],
+    [
+      {
+        "label": "Nada difícil",
+        "valor": 0
+      },
+      {
+        "label": "Un poco difícil",
+        "valor": 1
+      },
+      {
+        "label": "Moderadamente difícil",
+        "valor": 2
+      },
+      {
+        "label": "Muy difícil",
+        "valor": 3
+      },
+      {
+        "label": "Extremadamente difícil",
+        "valor": 4
+      }
+    ]
+  ],
+  "encabezados": [
+    "Categoría 1: Preocupaciones relacionadas con gérmenes y contaminación.\n\nEjemplos…\n- Pensar o sentir que está contaminado/a porque estuvo en contacto con ciertos objetos o personas o estuvo cerca de ellos.\n- Sentir que está contaminado/a porque estuvo en ciertos lugares (por ejemplo, un cuarto de baño).\n- Pensar en gérmenes, enfermedades o en la posibilidad de propagar la contaminación.\n- Lavarse las manos, usar desinfectante de manos, ducharse, cambiarse de ropa o limpiar objetos debido a preocupaciones sobre la contaminación.\n- Seguir una rutina determinada (por ejemplo, en el cuarto de baño o al vestirse) debido a la contaminación.\n- Evitar ciertas personas, objetos o lugares debido a la contaminación.\n\nLas siguientes preguntas se refieren a sus experiencias con pensamientos y conductas relacionados con la contaminación durante el último mes. Recuerde que sus experiencias pueden ser diferentes de los ejemplos mencionados anteriormente.",
+    null,
+    null,
+    null,
+    null,
+    "Categoría 2: Preocupaciones relacionadas con causar daño, provocar lesiones o traer mala suerte.\n\nEjemplos…\n- Dudar de si ha cometido un error que podría hacer que sucediera algo horrible o perjudicial.\n- Pensar que pueda haber ocurrido un accidente, desastre o daño físico terrible u otra desgracia y que usted no fue lo suficientemente precavido para evitarlo.\n- Pensar que usted podía evitar algún daño o desgracia haciendo las cosas de una determinada manera, contando hasta cierto número o evitando determinados números o palabras «negativos».\n- Pensar que podía perder algo importante que es poco probable que pierda (por ejemplo, la cartera, papeles, documentos personales…).\n- Comprobar cosas como cerraduras, enchufes, la cartera, etc. más de lo necesario.\n- Comprobar repetidamente o preguntar a otras personas para asegurarse de que no ha pasado (o no va a pasar) algo malo.\n- Repasar mentalmente cosas del pasado para asegurarse de que no hizo nada malo.\n- Necesitar hacer las cosas en una secuencia determinada para evitar que ocurran cosas dañinas o desastres.\n- Necesitar contar hasta cierto número o evitar ciertos números negativos por miedo a que ocurra algo malo.\n\nLas siguientes preguntas se refieren a sus experiencias con los pensamientos y conductas relacionados con causar daño o desastres durante el último mes. Recuerde que sus experiencias pueden ser ligeramente diferentes de los ejemplos mencionados anteriormente.",
+    null,
+    null,
+    null,
+    null,
+    "Categoría 3: Pensamientos inaceptables/prohibidos.\n\nEjemplos…\n- Tener pensamientos desagradables sobre sexo, cosas inmorales o violencia que le vienen a la mente en contra de su voluntad.\n- Pensar que podría hacer algo horrible, indecente o que le avergüence que en realidad usted no quiere hacer.\n- Repetir una acción o hacer las cosas en una secuencia determinada debido a un mal pensamiento.\n- Realizar mentalmente alguna acción o rezar para deshacerse de un pensamiento no deseado o desagradable.\n- Evitar ciertas personas, lugares o situaciones que le provocan pensamientos no deseados o desagradables.\n\nLas siguientes preguntas se refieren a sus experiencias con pensamientos no deseados que vienen a su mente en contra de su voluntad y a comportamientos dirigidos a afrontar este tipo de pensamientos durante el último mes. Recuerde que sus experiencias pueden ser ligeramente diferentes de los ejemplos mencionados anteriormente.",
+    null,
+    null,
+    null,
+    null,
+    "Categoría 4: Preocupaciones sobre simetría y la necesidad de que las cosas estén «bien» o «como tienen que estar».\n\nEjemplos…\n- Necesitar que las cosas sean/estén simétricas, uniformes, equilibradas o exactas.\n- Sentir que algo no está «del todo bien».\n- Repetir algo del día a día hasta que tiene la sensación de que lo ha hecho «bien» o «equilibradamente».\n- Contar cosas absurdas (por ejemplo, azulejos del techo, el número de palabras en una frase, etc.).\n- Poner las cosas en un orden determinado cuando no es necesario.\n- Tener que repetir algo de una manera determinada hasta que está «bien».\n\nLas siguientes preguntas se refieren a sus sensaciones de que algo no está «bien» y sus conductas dirigidas a conseguir una sensación de orden, simetría o equilibrio durante el último mes. Recuerde que sus experiencias pueden ser ligeramente diferentes a los ejemplos mencionados anteriormente.",
+    null,
+    null,
+    null,
+    null
+  ],
+  "subescalas": {
+    "Contaminación": {
+      "items": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "max": 20,
+      "bandas": []
+    },
+    "Daño": {
+      "items": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "max": 20,
+      "bandas": []
+    },
+    "Pensamientos inaceptables": {
+      "items": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "max": 20,
+      "bandas": []
+    },
+    "Simetría": {
+      "items": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "max": 20,
+      "bandas": []
+    }
+  },
+  "total": true
+}

@@ -1,0 +1,53 @@
+{
+  "nombre": "ASRS v1.1 (cribado de TDAH, 6 preguntas)",
+  "descripcion": "Cuestionario autoinformado de cribado del TDAH en adultos de la OMS (parte A), últimos 6 meses.",
+  "instrucciones": "Marque la casilla que mejor describe la manera en que se ha sentido y comportado en los últimos 6 meses.",
+  "fuente": "Adult ADHD Self-Report Scale (ASRS v1.1), cribado de 6 preguntas. © Organización Mundial de la Salud; New York University y Ronald C. Kessler, PhD. Versión española aprobada por la OMS (Ramos-Quiroga et al., 2009, Revista de Neurología 48: 449-452). Puntuación de la validación española: nunca 0, rara vez 1, a veces 2, a menudo 3, muy a menudo 4; total 0-24, 12 o más sugiere TDAH. Puntuación original (zona sombreada): positiva con 4 o más ítems marcados en ella.",
+  "escala": [
+    {
+      "label": "Nunca",
+      "valor": 0
+    },
+    {
+      "label": "Rara vez",
+      "valor": 1
+    },
+    {
+      "label": "A veces",
+      "valor": 2
+    },
+    {
+      "label": "A menudo",
+      "valor": 3
+    },
+    {
+      "label": "Muy a menudo",
+      "valor": 4
+    }
+  ],
+  "items": [
+    "¿Con qué frecuencia tiene usted dificultad para acabar los detalles finales de un proyecto, una vez que ha terminado con las partes difíciles?",
+    "¿Con qué frecuencia tiene usted dificultad para ordenar las cosas cuando está realizando una tarea que requiere organización?",
+    "¿Con qué frecuencia tiene usted problemas para recordar citas u obligaciones?",
+    "Cuando tiene que realizar una tarea que requiere pensar mucho, ¿con qué frecuencia evita o retrasa empezarla?",
+    "¿Con qué frecuencia mueve continuamente o retuerce las manos o los pies cuando tiene que permanecer sentado por mucho tiempo?",
+    "¿Con qué frecuencia se siente demasiado activo e impulsado a hacer cosas, como si lo empujase un motor?"
+  ],
+  "inversos": [],
+  "alertaItems": [],
+  "puntuacion": "suma",
+  "altoEs": "peor",
+  "max": 24,
+  "bandas": [
+    {
+      "hasta": 11,
+      "nivel": "Por debajo del punto de corte (12)",
+      "color": "#4a7c59"
+    },
+    {
+      "hasta": 24,
+      "nivel": "12 o más: compatible con TDAH, valorar en entrevista",
+      "color": "#8b3a3a"
+    }
+  ]
+}

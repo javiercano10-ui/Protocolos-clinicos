@@ -30,12 +30,6 @@
      "delay_dias": 0
     },
     {
-     "tipo": "test",
-     "titulo": "QIDS-SR16 (depresión)",
-     "test_id": "qids-sr16",
-     "delay_dias": 0
-    },
-    {
      "tipo": "app",
      "titulo": "Antes de empezar: tu historia en breve",
      "pieza": "A-COM-07",
@@ -99,8 +93,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "QIDS-SR16 · semana 4",
-     "test_id": "qids-sr16",
+     "titulo": "PHQ-9 · semana 4",
+     "test_id": "phq-9",
      "delay_dias": 0
     },
     {
@@ -129,8 +123,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "QIDS-SR16 · semana 8",
-     "test_id": "qids-sr16",
+     "titulo": "PHQ-9 · semana 8",
+     "test_id": "phq-9",
      "delay_dias": 0
     },
     {
@@ -159,8 +153,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "QIDS-SR16 · semana 12",
-     "test_id": "qids-sr16",
+     "titulo": "PHQ-9 · semana 12",
+     "test_id": "phq-9",
      "delay_dias": 0
     }
    ]
@@ -263,12 +257,6 @@
      "delay_dias": 30
     },
     {
-     "tipo": "test",
-     "titulo": "QIDS-SR16 · mes 3",
-     "test_id": "qids-sr16",
-     "delay_dias": 0
-    },
-    {
      "tipo": "app",
      "titulo": "Revisión de mis señales de aviso · mes 3",
      "pieza": "A-COM-05",
@@ -291,12 +279,6 @@
      "titulo": "PHQ-9 · mes 6",
      "test_id": "phq-9",
      "delay_dias": 30
-    },
-    {
-     "tipo": "test",
-     "titulo": "QIDS-SR16 · mes 6",
-     "test_id": "qids-sr16",
-     "delay_dias": 0
     },
     {
      "tipo": "app",
@@ -323,12 +305,6 @@
      "delay_dias": 30
     },
     {
-     "tipo": "test",
-     "titulo": "QIDS-SR16 · mes 9",
-     "test_id": "qids-sr16",
-     "delay_dias": 0
-    },
-    {
      "tipo": "app",
      "titulo": "Revisión de mis señales de aviso · mes 9",
      "pieza": "A-COM-05",
@@ -351,12 +327,6 @@
      "titulo": "PHQ-9 · mes 12",
      "test_id": "phq-9",
      "delay_dias": 30
-    },
-    {
-     "tipo": "test",
-     "titulo": "QIDS-SR16 · mes 12",
-     "test_id": "qids-sr16",
-     "delay_dias": 0
     },
     {
      "tipo": "app",

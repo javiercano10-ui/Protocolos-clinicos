@@ -43,8 +43,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "PID-5-BF",
-     "test_id": "pid-5-bf",
+     "titulo": "SAPAS (personalidad)",
+     "test_id": "sapas",
      "delay_dias": 0
     }
    ]
@@ -258,8 +258,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "PID-5-BF",
-     "test_id": "pid-5-bf",
+     "titulo": "SAPAS (personalidad)",
+     "test_id": "sapas",
      "delay_dias": 0
     }
    ]

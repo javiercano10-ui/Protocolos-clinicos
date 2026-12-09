@@ -43,8 +43,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "EDE-Q 6.0",
-     "test_id": "ede-q",
+     "titulo": "EDE-QS",
+     "test_id": "ede-qs",
      "delay_dias": 0
     },
     {
@@ -92,8 +92,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "EDE-Q · semana 4",
-     "test_id": "ede-q",
+     "titulo": "EDE-QS · semana 4",
+     "test_id": "ede-qs",
      "delay_dias": 0
     },
     {
@@ -128,8 +128,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "EDE-Q · semana 8",
-     "test_id": "ede-q",
+     "titulo": "EDE-QS · semana 8",
+     "test_id": "ede-qs",
      "delay_dias": 0
     },
     {
@@ -164,8 +164,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "EDE-Q · semana 12",
-     "test_id": "ede-q",
+     "titulo": "EDE-QS · semana 12",
+     "test_id": "ede-qs",
      "delay_dias": 0
     },
     {
@@ -264,8 +264,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "EDE-Q 6.0 · 3 meses",
-     "test_id": "ede-q",
+     "titulo": "EDE-QS · 3 meses",
+     "test_id": "ede-qs",
      "delay_dias": 90
     },
     {
@@ -282,8 +282,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "EDE-Q 6.0 · 6 meses",
-     "test_id": "ede-q",
+     "titulo": "EDE-QS · 6 meses",
+     "test_id": "ede-qs",
      "delay_dias": 90
     },
     {
@@ -300,8 +300,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "EDE-Q 6.0 · 9 meses",
-     "test_id": "ede-q",
+     "titulo": "EDE-QS · 9 meses",
+     "test_id": "ede-qs",
      "delay_dias": 90
     },
     {
@@ -318,8 +318,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "EDE-Q 6.0 · 12 meses",
-     "test_id": "ede-q",
+     "titulo": "EDE-QS · 12 meses",
+     "test_id": "ede-qs",
      "delay_dias": 90
     },
     {

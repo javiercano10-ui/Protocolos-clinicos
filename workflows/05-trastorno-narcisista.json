@@ -31,8 +31,8 @@
     },
     {
      "tipo": "test",
-     "titulo": "PID-5-BF (rasgos)",
-     "test_id": "pid-5-bf",
+     "titulo": "SAPAS (personalidad)",
+     "test_id": "sapas",
      "delay_dias": 0
     },
     {
