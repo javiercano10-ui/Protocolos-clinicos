@@ -1,0 +1,72 @@
+{
+  "nombre": "Gravedad del trastorno de pánico (APA)",
+  "descripcion": "Pensamientos, sensaciones y conductas relacionados con los ataques de pánico en los últimos 7 días (10 preguntas).",
+  "instrucciones": "Las siguientes preguntas tratan sobre pensamientos, sentimientos y conductas relacionados con los ataques de pánico. Un ataque de pánico es un episodio de miedo intenso que a veces aparece sin venir a cuento (sin un motivo aparente). Algunos síntomas de un ataque de pánico son: el corazón acelerado, falta de aire, mareo, sudor y miedo a perder el control o a morir.\n\nIndica con qué frecuencia te ha pasado cada cosa durante los ÚLTIMOS 7 DÍAS. Marca una sola respuesta en cada fila.",
+  "fuente": "Severity Measure for Panic Disorder, Adult. Craske M, Wittchen U, Bogels S, Stein M, Andrews G, Lebeu R. Copyright © 2013 American Psychiatric Association. Reproducible sin permiso por clínicos para usarla con sus pacientes. Traducción propia al español (diciembre de 2026), no validada. Puntuación: media de los 10 ítems (0 ninguna, 1 leve, 2 moderada, 3 grave, 4 extrema).",
+  "escala": [
+    {
+      "label": "Nunca",
+      "valor": 0
+    },
+    {
+      "label": "De vez en cuando",
+      "valor": 1
+    },
+    {
+      "label": "La mitad del tiempo",
+      "valor": 2
+    },
+    {
+      "label": "La mayor parte del tiempo",
+      "valor": 3
+    },
+    {
+      "label": "Todo el tiempo",
+      "valor": 4
+    }
+  ],
+  "items": [
+    "He sentido momentos de terror, miedo o susto repentinos, a veces sin venir a cuento (es decir, un ataque de pánico).",
+    "Me he sentido ansioso/a, preocupado/a o nervioso/a por tener más ataques de pánico.",
+    "He tenido pensamientos de perder el control, morir, volverme loco/a o de que pasaran otras cosas malas por los ataques de pánico.",
+    "He notado el corazón acelerado, sudor, dificultad para respirar, sensación de desmayo o temblores.",
+    "He notado los músculos tensos, me he sentido con los nervios de punta o inquieto/a, o me ha costado relajarme o dormir.",
+    "He evitado, o no me he acercado ni he entrado en, situaciones en las que podría tener un ataque de pánico.",
+    "Me he ido antes de tiempo de algunas situaciones, o he participado lo mínimo, por los ataques de pánico.",
+    "He pasado mucho tiempo preparándome para situaciones en las que podría tener un ataque de pánico, o retrasándolas (dejándolas para más adelante).",
+    "Me he distraído para no pensar en los ataques de pánico.",
+    "He necesitado ayuda para afrontar los ataques de pánico (por ejemplo, alcohol o medicación, objetos de la suerte u otras personas)."
+  ],
+  "inversos": [],
+  "alertaItems": [],
+  "puntuacion": "media",
+  "altoEs": "peor",
+  "max": 4,
+  "bandas": [
+    {
+      "hasta": 0.49,
+      "nivel": "Ninguna",
+      "color": "#4a7c59"
+    },
+    {
+      "hasta": 1.49,
+      "nivel": "Leve",
+      "color": "#b8860b"
+    },
+    {
+      "hasta": 2.49,
+      "nivel": "Moderada",
+      "color": "#c8770a"
+    },
+    {
+      "hasta": 3.49,
+      "nivel": "Grave",
+      "color": "#b5532a"
+    },
+    {
+      "hasta": 4,
+      "nivel": "Extrema",
+      "color": "#8b3a3a"
+    }
+  ]
+}

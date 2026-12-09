@@ -135,7 +135,7 @@
    "id": "apa-panico",
    "nombre": "Gravedad del trastorno de pánico (APA)",
    "ambito": "privado",
-   "estado": "por_cargar",
+   "estado": "cargado_privado",
    "licencia": "APA: uso clínico con tus pacientes; apps comerciales con permiso",
    "fuente_texto": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityMeasureForPanicDisorderAdult.pdf",
    "items": 10,
@@ -145,13 +145,14 @@
    "verificar_con_manual": true,
    "protocolos": [
     "panico"
-   ]
+   ],
+   "cargado": "2026-12-09: en «Mis tests» de la cuenta de Javier. Traducción propia al español del original APA (DSM-5-TR, adulto) autorizada por Javier, no validada. Definición en tests/privados-javier/apa-panico.json"
   },
   {
    "id": "apa-agorafobia",
    "nombre": "Gravedad de la agorafobia (APA)",
    "ambito": "privado",
-   "estado": "por_cargar",
+   "estado": "cargado_privado",
    "licencia": "APA: uso clínico con tus pacientes",
    "items": 10,
    "escala": "0-4",
@@ -159,7 +160,8 @@
    "protocolos": [
     "12-agorafobia",
     "panico"
-   ]
+   ],
+   "cargado": "2026-12-09: en «Mis tests» de la cuenta de Javier. Traducción propia al español del original APA (DSM-5-TR, adulto) autorizada por Javier, no validada. Definición en tests/privados-javier/apa-agorafobia.json"
   },
   {
    "id": "pdss-sr",
