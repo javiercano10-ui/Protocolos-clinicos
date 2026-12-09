@@ -1,0 +1,67 @@
+{
+  "nombre": "PCL-5 (TEPT)",
+  "descripcion": "Lista de Chequeo de TEPT para el DSM-5 (LCT-5): 20 problemas tras una experiencia muy estresante, durante el último mes.",
+  "instrucciones": "A continuación, hay una lista de problemas que a veces tienen las personas en respuesta a una experiencia muy estresante. Teniendo en mente su peor evento, por favor lea cada problema cuidadosamente y luego seleccione la respuesta que indique cuánto le ha molestado ese problema durante el último mes.\n\nDurante el último mes, ¿cuánta molestia ha sentido por:",
+  "fuente": "Weathers, F. W., Litz, B. T., Keane, T. M., Palmeri, P. A., Marx, B. P. y Schnurr, P. P. (2013). The PTSD Checklist for DSM-5 (PCL-5), Standard. Traducción española del National Center for PTSD (versión del 29 de agosto de 2023), https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp. El National Center for PTSD avisa de que esta traducción no está validada en estudios publicados. Orientación: 31-33 o más sugiere TEPT probable; una bajada de 10 puntos sugiere respuesta clínica.",
+  "escala": [
+    {
+      "label": "Nada en absoluto",
+      "valor": 0
+    },
+    {
+      "label": "Un poco",
+      "valor": 1
+    },
+    {
+      "label": "Moderadamente",
+      "valor": 2
+    },
+    {
+      "label": "Bastante",
+      "valor": 3
+    },
+    {
+      "label": "Extremadamente",
+      "valor": 4
+    }
+  ],
+  "items": [
+    "Recuerdos repetidos, perturbadores e indeseados sobre la experiencia estresante?",
+    "Sueños repetidos y perturbadores sobre la experiencia estresante?",
+    "Sentir o actuar repentinamente como si la experiencia estresante estuviera sucediendo nuevamente (como si realmente estuviera allí reviviéndola)?",
+    "Sentirse muy angustiado(a) cuando algo le hizo recordar la experiencia estresante?",
+    "Tener reacciones físicas intensas cuando algo le hizo recordar la experiencia estresante (por ejemplo, palpitaciones, dificultad para respirar, sudoración)?",
+    "Evitar recuerdos, pensamientos o sentimientos relacionados con la experiencia estresante?",
+    "Evitar recordatorios externos de la experiencia estresante (por ejemplo, personas, lugares, conversaciones, actividades, objetos o situaciones)?",
+    "Dificultad para recordar partes importantes de la experiencia estresante?",
+    "Tener creencias negativas muy fuertes acerca de sí mismo(a), otras personas o el mundo (por ejemplo, pensamientos como: ¿soy malo(a), hay algo seriamente mal en mí, no se puede confiar en nadie, el mundo es completamente peligroso)?",
+    "Culparse a sí mismo(a) o a otros por la experiencia estresante, o por lo que sucedió después de ésta?",
+    "Tener sentimientos negativos intensos, como miedo, terror, ira, culpa o vergüenza?",
+    "Pérdida de interés en actividades que antes disfrutaba?",
+    "Sentirse distante o desconectado(a) de otras personas?",
+    "Dificultad para sentir emociones positivas (por ejemplo, no poder sentir felicidad o sentimientos de amor por las personas cercanas a usted)?",
+    "Comportamiento irritable, explosiones de rabia o actuar agresivamente?",
+    "Tomar demasiados riesgos o hacer cosas que podrían causarle daño?",
+    "Estar \"súper alerta\", o vigilante, o en guardia?",
+    "Sentirse muy nervioso(a) o sobresaltarse fácilmente?",
+    "Tener dificultad para concentrarse?",
+    "Tener dificultad para dormirse o mantenerse dormido(a)?"
+  ],
+  "inversos": [],
+  "alertaItems": [],
+  "puntuacion": "suma",
+  "altoEs": "peor",
+  "max": 80,
+  "bandas": [
+    {
+      "hasta": 30,
+      "nivel": "Por debajo del punto de corte orientativo (31-33)",
+      "color": "#4a7c59"
+    },
+    {
+      "hasta": 80,
+      "nivel": "31 o más: posible TEPT, valorar en entrevista",
+      "color": "#8b3a3a"
+    }
+  ]
+}

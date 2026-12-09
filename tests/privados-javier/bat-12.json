@@ -1,0 +1,87 @@
+{
+  "nombre": "BAT-12 (burnout)",
+  "descripcion": "Burnout Assessment Tool, versión corta: agotamiento, distancia mental, deterioro cognitivo y deterioro emocional.",
+  "instrucciones": "Las siguientes frases están relacionadas con su situación laboral y cómo experimenta esta situación. Indique con qué frecuencia cada frase se aplica a usted.",
+  "fuente": "Schaufeli, W.B., De Witte, H. y Desart, S. (2019). Burnout Assessment Tool (BAT), Test Manual. KU Leuven, Bélgica. Versión española corta (BAT-12), https://burnoutassessmenttool.be. Puntuación: media de 1 a 5 por dimensión y total. Puntos de corte sin cargar: consultar el manual.",
+  "escala": [
+    {
+      "label": "Nunca",
+      "valor": 1
+    },
+    {
+      "label": "Raramente",
+      "valor": 2
+    },
+    {
+      "label": "Algunas veces",
+      "valor": 3
+    },
+    {
+      "label": "A menudo",
+      "valor": 4
+    },
+    {
+      "label": "Siempre",
+      "valor": 5
+    }
+  ],
+  "items": [
+    "En mi trabajo, me siento agotado/a mentalmente",
+    "Al final del día de trabajo, me resulta difícil recuperar mi energía",
+    "Me siento físicamente agotado/a en mi trabajo",
+    "Me esfuerzo por encontrar entusiasmo en mi trabajo",
+    "Siento una fuerte aversión hacia mi trabajo",
+    "Soy cínico sobre lo que mi trabajo significa para los demás",
+    "Tengo problemas para mantenerme enfocado en mi trabajo",
+    "Cuando estoy trabajando, tengo dificultades para concentrarme",
+    "Cometo errores en mi trabajo, porque tengo mi mente en otras cosas",
+    "En mi trabajo, me siento incapaz de controlar mis emociones",
+    "No me reconozco en la forma que reacciono en el trabajo",
+    "Puedo reaccionar exageradamente sin querer"
+  ],
+  "inversos": [],
+  "alertaItems": [],
+  "puntuacion": "media",
+  "altoEs": "peor",
+  "max": 5,
+  "bandas": [],
+  "subescalas": {
+    "Agotamiento": {
+      "items": [
+        0,
+        1,
+        2
+      ],
+      "max": 5,
+      "bandas": []
+    },
+    "Distancia mental": {
+      "items": [
+        3,
+        4,
+        5
+      ],
+      "max": 5,
+      "bandas": []
+    },
+    "Deterioro cognitivo": {
+      "items": [
+        6,
+        7,
+        8
+      ],
+      "max": 5,
+      "bandas": []
+    },
+    "Deterioro emocional": {
+      "items": [
+        9,
+        10,
+        11
+      ],
+      "max": 5,
+      "bandas": []
+    }
+  },
+  "total": true
+}

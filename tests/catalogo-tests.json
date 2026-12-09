@@ -68,7 +68,7 @@
    "id": "pcl-5",
    "nombre": "PCL-5 (TEPT)",
    "ambito": "global",
-   "estado": "por_cargar",
+   "estado": "cargado_privado",
    "licencia": "Dominio público (National Center for PTSD). Cada traducción española tiene sus propios derechos; la del VA advierte que no está validada",
    "fuente_texto": "https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp",
    "items": 20,
@@ -81,13 +81,14 @@
     "tnp",
     "depresion_mayor",
     "anorexia"
-   ]
+   ],
+   "cargado": "2026-12-09: en «Mis tests» de la cuenta de Javier. Traducción española del National Center for PTSD (v. 29-08-2023). Definición en tests/privados-javier/pcl-5.json"
   },
   {
    "id": "des-b",
    "nombre": "DES-B (gravedad de síntomas disociativos, APA)",
    "ambito": "global",
-   "estado": "por_cargar",
+   "estado": "cargado_privado",
    "licencia": "Dominio público; usar con su atribución. No se extiende a la DES-II ni a otras traducciones",
    "fuente_texto": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-SeverityOfDissociativeSymptomsAdult.pdf",
    "items": 8,
@@ -97,7 +98,8 @@
    "protocolos": [
     "tlp",
     "26-despersonalizacion-desrealizacion"
-   ]
+   ],
+   "cargado": "2026-12-09: en «Mis tests» de la cuenta de Javier. Traducción propia al español autorizada por Javier (9 dic 2026), no validada. Definición en tests/privados-javier/des-b.json"
   },
   {
    "id": "asrs-6",
@@ -266,7 +268,7 @@
    "id": "bat-12",
    "nombre": "BAT-12 (Burnout Assessment Tool, versión corta)",
    "ambito": "privado",
-   "estado": "por_cargar",
+   "estado": "cargado_privado",
    "licencia": "Uso gratuito sin pedir permiso, sin modificar y citando la fuente; el uso dentro de software comercial no se menciona: confirmar por escrito con los autores antes de pasarlo a global",
    "items": 12,
    "puntuacion": "media o suma según el manual; total solo con todos los ítems",
@@ -274,7 +276,8 @@
    "verificar_con_manual": true,
    "protocolos": [
     "burnout"
-   ]
+   ],
+   "cargado": "2026-12-09: en «Mis tests» de la cuenta de Javier. Versión española corta oficial (burnoutassessmenttool.be); puntos de corte sin cargar. Definición en tests/privados-javier/bat-12.json"
   },
   {
    "id": "itq",
