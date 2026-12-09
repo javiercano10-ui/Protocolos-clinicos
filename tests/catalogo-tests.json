@@ -297,13 +297,15 @@
    "id": "pswq",
    "nombre": "PSWQ (Penn State Worry Questionnaire; versión española PSWQ-11 de Sandín y colaboradores, 2009)",
    "ambito": "privado",
-   "estado": "por_cargar",
+   "estado": "cargado_privado",
    "licencia": "Original de dominio público según su autor (fuente secundaria); derechos de la traducción española sin verificar",
    "fuente_texto": "Copiar los ítems de la fuente oficial",
    "verificar_con_manual": true,
    "protocolos": [
     "tag"
-   ]
+   ],
+   "items": 11,
+   "cargado": "2026-12-09: PSWQ-11 (Ruiz et al. 2018, Colombia; hoja de ClinikLab aportada por Javier) en «Mis tests» de Javier con el código pswq. Suma 11-55; cortes 33 TAG moderado y 38 TAG grave. Definición en tests/privados-javier/pswq.json"
   },
   {
    "id": "pg-13-r",

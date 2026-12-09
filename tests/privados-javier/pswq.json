@@ -1,0 +1,63 @@
+{
+  "nombre": "PSWQ-11 (preocupación)",
+  "descripcion": "Penn State Worry Questionnaire, versión de 11 ítems: tendencia a preocuparse.",
+  "instrucciones": "Utilizando la siguiente escala indique hasta qué punto se identifica con cada una de las situaciones que vamos a presentarle a continuación, referidas al modo que tienen las personas de preocuparse.",
+  "fuente": "Meyer, T. J., Miller, M. L., Metzger, R. L. y Borkovec, T. D. (1990). Behaviour Research and Therapy, 28, 487-495. Versión PSWQ-11 validada en Colombia: Ruiz, F. J., Monroy-Cifuentes, A. y Suárez-Falcón, J. C. (2018). Anales de Psicología, 34, 451-457 (hoja de ClinikLab, Fundación Universitaria Konrad Lorenz). Corrección: suma (11-55). Puntos de corte: 33 TAG moderado, 38 TAG grave. Ítem 5 corregido a primera persona («Siempre estoy…»; la hoja dice «está»).",
+  "escala": [
+    {
+      "label": "Nada",
+      "valor": 1
+    },
+    {
+      "label": "Algo",
+      "valor": 2
+    },
+    {
+      "label": "Regular",
+      "valor": 3
+    },
+    {
+      "label": "Bastante",
+      "valor": 4
+    },
+    {
+      "label": "Mucho",
+      "valor": 5
+    }
+  ],
+  "items": [
+    "Me agobian mis preocupaciones.",
+    "Son muchas las circunstancias que hacen que me sienta preocupado/a.",
+    "Sé que no debería estar tan preocupado/a por las cosas, pero no puedo hacer nada por evitarlo.",
+    "Cuando estoy bajo estados de tensión tiendo a preocuparme muchísimo.",
+    "Siempre estoy preocupado/a por algo.",
+    "Tan pronto como termino una tarea, enseguida empiezo a preocuparme sobre alguna otra cosa que debo hacer.",
+    "Toda mi vida he sido una persona muy preocupada.",
+    "Soy consciente de que me he preocupado excesivamente por las cosas.",
+    "Una vez que comienzan mis preocupaciones no puedo detenerlas.",
+    "Estoy preocupado/a constantemente.",
+    "Cuando tengo algún proyecto no dejo de preocuparme hasta haberlo efectuado."
+  ],
+  "inversos": [],
+  "alertaItems": [],
+  "puntuacion": "suma",
+  "altoEs": "peor",
+  "max": 55,
+  "bandas": [
+    {
+      "hasta": 32,
+      "nivel": "Por debajo del punto de corte (33)",
+      "color": "#4a7c59"
+    },
+    {
+      "hasta": 37,
+      "nivel": "Compatible con TAG moderado (33-37)",
+      "color": "#c8770a"
+    },
+    {
+      "hasta": 55,
+      "nivel": "Compatible con TAG grave (38 o más)",
+      "color": "#8b3a3a"
+    }
+  ]
+}
