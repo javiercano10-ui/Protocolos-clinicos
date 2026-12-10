@@ -21,7 +21,8 @@
     "tnp",
     "anorexia",
     "ansiedad_por_enfermedad",
-    "insomnio"
+    "insomnio",
+    "bulimia"
    ]
   },
   {
@@ -38,7 +39,8 @@
     "panico",
     "toc",
     "tlp",
-    "anorexia"
+    "anorexia",
+    "bulimia"
    ]
   },
   {
@@ -80,7 +82,8 @@
     "tlp",
     "tnp",
     "depresion_mayor",
-    "anorexia"
+    "anorexia",
+    "bulimia"
    ],
    "cargado": "2026-12-09: en «Mis tests» de la cuenta de Javier. Traducción española del National Center for PTSD (v. 29-08-2023). Definición en tests/privados-javier/pcl-5.json"
   },
@@ -113,7 +116,8 @@
    "puntuacion": "positivo con 4 o más ítems en la zona sombreada",
    "verificar_con_manual": true,
    "protocolos": [
-    "tlp"
+    "tlp",
+    "bulimia"
    ],
    "cargado": "2026-12-09: en «Mis tests» de Javier. Texto español aprobado por la OMS tomado de Ramos-Quiroga et al. 2009 (Rev Neurol); puntuación 0-24, corte 12. Definición en tests/privados-javier/asrs-6.json"
   },
@@ -252,7 +256,8 @@
    "verificar_con_manual": true,
    "protocolos": [
     "anorexia",
-    "atracones"
+    "atracones",
+    "bulimia"
    ],
    "cargado": "2026-12-09: en «Mis tests» de Javier. Traducción propia al español de la CIA 3.0 de CREDO (uso gratuito con copyright y citas), no validada. Definición en tests/privados-javier/cia.json"
   },
@@ -829,7 +834,8 @@
    "cargado": "2026-12-09: traducción propia al español, no validada. Definición en tests/privados-javier/ede-qs.json",
    "protocolos": [
     "anorexia",
-    "atracones"
+    "atracones",
+    "bulimia"
    ]
   },
   {

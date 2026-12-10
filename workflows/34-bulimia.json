@@ -1,0 +1,670 @@
+{
+ "protocolo": "34-bulimia",
+ "version": "1.1",
+ "destino": "cuenta_privada_javier_publicado_false",
+ "nombre": "Bulimia nerviosa",
+ "protocolo_ref": "protocolos/34-bulimia.md",
+ "notas": "Un solo workflow en Trazo. Diagnóstico sensible: ninguna pieza fuera de M-DX nombra el diagnóstico (prefijo neutro ALI). Antes de asignar: analítica y ECG pedidos al médico por escrito, riesgo explorado y persona de contacto en el consentimiento. Secuencia principal: inicio (con una semana de línea base), Etapa 1 (dos sesiones por semana; registro dos veces por semana), Etapa 2 en la semana 5, Etapa 3, Etapa 4 y seguimiento (4-6 semanas, 20 semanas y 12 meses tras el alta). La sesión preparatoria de 90 minutos va en sesión, sin pieza. El registro semanal A-ALI-SEM va en paralelo 20 semanas desde la Etapa 1. EDE-QS y CIA son traducciones propias cargadas como tests privados por decisión de Javier (9-12-2026); la EDE-Q completa solo en papel. M-MED, M-LAX y M-OH son seguridad y no cuentan en el límite de dos módulos. Ruta breve (autoayuda guiada): usa la Etapa 1 como material con contactos breves; en la semana 4, si las purgas no han bajado al menos a la mitad, se pasa al núcleo. El plan de seguridad (A-COM-02) se asigna aparte.",
+ "workflows_trazo": [
+  {
+   "nombre": "ALI · 0 · Inicio",
+   "descripcion": "Primera cita: cómo funcionan las tareas, cuidar el cuerpo (análisis, señales de aviso y dientes), historia breve, PHQ-9 (mejor en sesión), GAD-7, EDE-QS, CIA y una semana de línea base. La analítica y el ECG se piden por escrito al médico en la primera sesión.",
+   "cuando_asignar": "al_dar_la_primera_cita",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Cómo funcionan las tareas entre sesiones",
+     "delay_dias": 0,
+     "pieza": "D-COM-01"
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Tu cuerpo: análisis, señales de aviso y dientes",
+     "delay_dias": 0,
+     "pieza": "D-ALI-SALUD"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Antes de empezar: tu historia en breve",
+     "delay_dias": 0,
+     "pieza": "A-COM-07"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    },
+    {
+     "tipo": "test",
+     "titulo": "EDE-QS",
+     "delay_dias": 0,
+     "test_id": "ede-qs"
+    },
+    {
+     "tipo": "test",
+     "titulo": "CIA",
+     "delay_dias": 0,
+     "test_id": "cia"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · línea base",
+     "delay_dias": 0,
+     "pieza": "A-ALI-SEM"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · 1 · Empezar bien",
+   "descripcion": "Etapa 1, semanas 1-4, con dos sesiones por semana: el círculo, registro en el momento, comida regular, pesaje semanal en sesión y el impulso de compensar. El registro se repite dos veces por semana (dosis).",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El círculo de la comida: cómo funciona y qué vamos a hacer",
+     "delay_dias": 0,
+     "pieza": "D-ALI-01"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "delay_dias": 0,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Apuntar, comer de forma regular, pesarte y el impulso de compensar",
+     "delay_dias": 3,
+     "pieza": "D-ALI-02"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas · 2",
+     "delay_dias": 4,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas · 3",
+     "delay_dias": 3,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas · 4",
+     "delay_dias": 4,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas · 5",
+     "delay_dias": 3,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas · 6",
+     "delay_dias": 4,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas · 7",
+     "delay_dias": 3,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas · 8",
+     "delay_dias": 4,
+     "pieza": "A-ATR-REG"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · 2 · Revisión de la semana 5",
+   "descripcion": "Etapa 2: revisión formal del cambio de las cuatro semanas (purgas de la semana 4 frente a la línea base), EDE-QS, PHQ-9 y GAD-7. Se decide forma focalizada o amplia y, si la respuesta es escasa, la valoración médica de la semana 6.",
+   "cuando_asignar": "inicio_fase2",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "EDE-QS",
+     "delay_dias": 0,
+     "test_id": "ede-qs"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · 3 · Lo que mantiene el círculo",
+   "descripcion": "Etapa 3, semanas 6-14, en orden: comer sin reglas y alimentos evitados dentro de comidas planificadas; peso y figura, chequeo y evitación; sucesos y emociones. El registro y la comida regular siguen.",
+   "cuando_asignar": "inicio_fase3",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Las dietas y las reglas con la comida",
+     "delay_dias": 0,
+     "pieza": "D-ATR-03"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis reglas con la comida",
+     "delay_dias": 0,
+     "pieza": "A-ATR-REGLAS"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "delay_dias": 7,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mis reglas con la comida · otro alimento",
+     "delay_dias": 7,
+     "pieza": "A-ATR-REGLAS"
+    },
+    {
+     "tipo": "documento",
+     "titulo": "El cuerpo, el peso y cómo te valoras",
+     "delay_dias": 7,
+     "pieza": "D-ATR-04"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi cuerpo y yo",
+     "delay_dias": 0,
+     "pieza": "A-ATR-CUERPO"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "delay_dias": 7,
+     "pieza": "A-ATR-REG"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi cuerpo y yo · otra vez",
+     "delay_dias": 7,
+     "pieza": "A-ATR-CUERPO"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Resolver un problema paso a paso",
+     "delay_dias": 7,
+     "pieza": "A-MOD-PROB"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de comidas",
+     "delay_dias": 7,
+     "pieza": "A-ATR-REG"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · 4 · Cierre",
+   "descripcion": "Etapa 4, tres sesiones quincenales: retirar el registro poco a poco, plan escrito, desliz frente a recaída y evaluación final (EDE-QS, CIA, PHQ-9 y GAD-7).",
+   "cuando_asignar": "inicio_fase4",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Mantener lo conseguido y qué hacer ante un desliz",
+     "delay_dias": 0,
+     "pieza": "D-ALI-05"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi plan para los días difíciles",
+     "delay_dias": 0,
+     "pieza": "A-ATR-PLAN"
+    },
+    {
+     "tipo": "test",
+     "titulo": "EDE-QS",
+     "delay_dias": 0,
+     "test_id": "ede-qs"
+    },
+    {
+     "tipo": "test",
+     "titulo": "CIA",
+     "delay_dias": 0,
+     "test_id": "cia"
+    },
+    {
+     "tipo": "test",
+     "titulo": "PHQ-9",
+     "delay_dias": 0,
+     "test_id": "phq-9"
+    },
+    {
+     "tipo": "test",
+     "titulo": "GAD-7",
+     "delay_dias": 0,
+     "test_id": "gad-7"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · Seguimiento 12 meses",
+   "descripcion": "Control breve a las 4-6 semanas del alta (adaptación propia), revisión a las 20 semanas (manual de la TCC-E) y control a los 12 meses. Si hubo purgas, el médico valora una analítica en el último control.",
+   "cuando_asignar": "al_alta",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Tu seguimiento: qué recibirás y cuándo",
+     "delay_dias": 0,
+     "pieza": "D-COM-04"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · 5 semanas",
+     "delay_dias": 35,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · 20 semanas",
+     "delay_dias": 105,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "test",
+     "titulo": "EDE-QS",
+     "delay_dias": 0,
+     "test_id": "ede-qs"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · 12 meses",
+     "delay_dias": 225,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "test",
+     "titulo": "EDE-QS",
+     "delay_dias": 0,
+     "test_id": "ede-qs"
+    },
+    {
+     "tipo": "test",
+     "titulo": "CIA",
+     "delay_dias": 0,
+     "test_id": "cia"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Revisión de mis señales de aviso",
+     "delay_dias": 0,
+     "pieza": "A-COM-05"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · Mi semana con la comida (20 semanas)",
+   "descripcion": "Registro semanal en paralelo desde la Etapa 1, por calendario: atracones grandes y pequeños, cada conducta para compensar por separado, comida regular, registro, señales físicas y pensamientos de hacerse daño, con avisos de 112, 024 y médico.",
+   "cuando_asignar": "inicio_fase1",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida",
+     "delay_dias": 0,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 2",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 3",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 4",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 5",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 6",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 7",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 8",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 9",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 10",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 11",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 12",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 13",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 14",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 15",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 16",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 17",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 18",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 19",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Mi semana con la comida · semana 20",
+     "delay_dias": 7,
+     "pieza": "A-ALI-SEM"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · M-DX · Psicoeducación del diagnóstico",
+   "descripcion": "Documento que nombra y explica el diagnóstico. Se activa solo después de haberlo hablado en sesión y si el paciente lo acepta y lo quiere por escrito.",
+   "cuando_asignar": "al_activar_M-DX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Lo que hemos hablado: el diagnóstico",
+     "delay_dias": 0,
+     "pieza": "D-ALI-DX"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · M-MED · Coordinación médica",
+   "descripcion": "Seguridad: no cuenta en el límite de módulos. Intensiva con potasio bajo, purgas diarias, diabetes tipo 1, embarazo, fármacos de riesgo o bajo peso. Preparar la consulta médica.",
+   "cuando_asignar": "al_activar_M-MED",
+   "pasos": [
+    {
+     "tipo": "app",
+     "titulo": "Preparar mi cita médica",
+     "delay_dias": 0,
+     "pieza": "A-SOM-MED"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · M-LAX · Laxantes y diuréticos",
+   "descripcion": "Seguridad: cualquier uso. Retirada pactada con el médico; aviso del edema de rebote. Salida: 4 semanas sin uso.",
+   "cuando_asignar": "al_activar_M-LAX",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Dejar los laxantes o los diuréticos",
+     "delay_dias": 0,
+     "pieza": "D-ALI-LAX"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · M-OH · Alcohol y sustancias",
+   "descripcion": "Seguridad: AUDIT de riesgo u otras sustancias. Con dependencia, CAD.",
+   "cuando_asignar": "al_activar_M-OH",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "El alcohol y otras sustancias",
+     "delay_dias": 0,
+     "pieza": "D-ALI-OH"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · M-DBT · Habilidades breves",
+   "descripcion": "Autolesión no suicida, multiimpulsividad o atracones y purgas tras emociones intensas que persisten con la TCC-E amplia bien hecha. Dentro de la sesión, sin sustituir el núcleo; con TLP grave y conducta suicida repetida, DBT estándar.",
+   "cuando_asignar": "al_activar_M-DBT",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Habilidades para los momentos de crisis",
+     "delay_dias": 0,
+     "pieza": "D-MOD-DBT"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "delay_dias": 0,
+     "pieza": "A-MOD-DBT"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "delay_dias": 7,
+     "pieza": "A-MOD-DBT"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Registro de conductas y habilidades",
+     "delay_dias": 7,
+     "pieza": "A-MOD-DBT"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · M-TRAUMA · TEPT",
+   "descripcion": "TEPT diagnosticado (entrevista y PCL-5). Tras las Etapas 1 y 2, con comida regular, purgas en descenso y potasio normal; antes solo si el TEPT impide comer de forma regular, con vigilancia médica. Se pausa si suben las purgas.",
+   "cuando_asignar": "al_activar_M-TRAUMA",
+   "pasos": [
+    {
+     "tipo": "test",
+     "titulo": "PCL-5",
+     "delay_dias": 0,
+     "test_id": "pcl-5"
+    },
+    {
+     "tipo": "documento",
+     "titulo": "Entre sesiones de EMDR: qué es normal y qué hacer",
+     "delay_dias": 0,
+     "pieza": "D-MOD-EMDR"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · M-AUTOC · Vergüenza y autocrítica",
+   "descripcion": "Etapa 3: vergüenza o autocrítica que impiden registrar, pesarse o volver tras un desliz y no ceden. Aceptar no es aceptar las purgas.",
+   "cuando_asignar": "al_activar_M-AUTOC",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "La voz crítica y la voz que cuida",
+     "delay_dias": 0,
+     "pieza": "D-MOD-AC"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "delay_dias": 0,
+     "pieza": "A-MOD-AC"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Responder como a un amigo",
+     "delay_dias": 7,
+     "pieza": "A-MOD-AC"
+    }
+   ]
+  },
+  {
+   "nombre": "ALI · M-FAM · Familia o pareja",
+   "descripcion": "De 18 a 21 años con un cuidador implicado, o la familia o la pareja mantienen el problema. Con permiso; la hoja es para el familiar.",
+   "cuando_asignar": "al_activar_M-FAM",
+   "pasos": [
+    {
+     "tipo": "documento",
+     "titulo": "Para la familia o la pareja",
+     "delay_dias": 0,
+     "pieza": "D-ALI-FAM"
+    },
+    {
+     "tipo": "app",
+     "titulo": "Nuestros acuerdos",
+     "delay_dias": 7,
+     "pieza": "A-ATR-FAM"
+    }
+   ]
+  }
+ ],
+ "asignaciones_sueltas": [
+  {
+   "id": "plan_seguridad",
+   "tipo": "app",
+   "pieza": "A-COM-02",
+   "descripcion": "Plan de seguridad ante ideación: incluye alejar fármacos, laxantes y diuréticos."
+  },
+  {
+   "id": "semana",
+   "tipo": "app",
+   "pieza": "A-ALI-SEM",
+   "descripcion": "Mi semana con la comida suelta: semanas adicionales o refuerzos."
+  },
+  {
+   "id": "registro",
+   "tipo": "app",
+   "pieza": "A-ATR-REG",
+   "descripcion": "Registro de comidas suelto."
+  },
+  {
+   "id": "tdah",
+   "tipo": "test",
+   "test_id": "asrs-6",
+   "descripcion": "ASRS-6 si hay indicios de TDAH."
+  }
+ ],
+ "fuera_de_trazo": [
+  {
+   "id": "Peso semanal",
+   "motivo": "Se toma en sesión, abierto y con gráfica",
+   "uso": "En consulta"
+  },
+  {
+   "id": "Analítica y ECG",
+   "motivo": "Los pide y los interpreta el médico",
+   "uso": "Informe por escrito en la primera sesión"
+  },
+  {
+   "id": "EDE-Q 6.0 completa",
+   "motivo": "CREDO: su uso en un portal de pago necesita autorización",
+   "uso": "En papel, si se quiere comparar con los ensayos"
+  },
+  {
+   "id": "C-SSRS",
+   "motivo": "Licencia para producto comercial por aclarar",
+   "uso": "En papel, solo como guía de entrevista"
+  },
+  {
+   "id": "AUDIT",
+   "motivo": "Pendiente de confirmar su uso en Trazo",
+   "uso": "En papel en la evaluación"
+  },
+  {
+   "id": "DERS-16 y BSL-23",
+   "motivo": "Licencia sin verificar o no comercial",
+   "uso": "No se usan; entrevista"
+  },
+  {
+   "id": "Sesión preparatoria y sesiones de refuerzo",
+   "motivo": "Se hacen en consulta",
+   "uso": "Sin pieza"
+  }
+ ]
+}

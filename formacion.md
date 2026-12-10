@@ -70,6 +70,7 @@ Checklist de manuales:
 - [x] Manual del protocolo de trastorno de juego ([enlace](https://claude.ai/artifact/7sjuNMtHDCqupyj4j1d72Q); en el repositorio, `manuales/30-juego.md`)
 - [x] Manual del protocolo de trastorno de la personalidad dependiente ([enlace](https://claude.ai/artifact/2tfN5acndE26EGdEtvZdgN); en el repositorio, `manuales/32-dependiente.md`)
 - [x] Manual del protocolo de trastorno de la personalidad evitativo ([enlace](https://claude.ai/artifact/NTZ5mNNdCsGBCbH5wucFTk); en el repositorio, `manuales/31-evitativo.md`)
+- [x] Manual del protocolo de bulimia nerviosa ([enlace](https://claude.ai/artifact/X7Umsnfm7FyKgvfGmuiNqo); en el repositorio, `manuales/34-bulimia.md`)
 
 Cada protocolo nuevo de la hoja de ruta añade aquí su manual.
 
@@ -375,6 +376,17 @@ Las obras marcadas con (verificar) son las que cito con menos seguridad. Hay que
 - [ ] Egan, Wade, Shafran y Antony, *Cognitive-Behavioral Treatment of Perfectionism* (Guilford, 2014): manual de los experimentos
 - [ ] Strauss y colaboradores (2006): ruptura y reparación de la alianza
 - [ ] Terapia de esquemas: formación acreditada solo si se quiere usar la variante completa
+- [ ] Formación acreditada específica en España: no localizada
+
+### Bulimia nerviosa
+
+- [x] Manual del protocolo de bulimia nerviosa (formación propia)
+- [ ] Fairburn, *Cognitive Behavior Therapy and Eating Disorders* (Guilford, 2008): el manual de la TCC-E; leer completo antes del primer caso
+- [ ] Fairburn, *Overcoming Binge Eating* (2.ª ed., Guilford, 2013): material de la ruta breve (verificar la edición española)
+- [ ] Waller y Mountford (2015), *Behav Res Ther* 70:1-10: cómo y por qué pesar en sesión
+- [ ] Royal College of Psychiatrists, guía MEED (CR233, 2022): riesgos médicos y umbrales
+- [ ] NICE NG69: recomendaciones de salud física y dental
+- [ ] Formación en TCC-E: cursos en línea de CREDO (Oxford) (verificar formato y precio); no es obligatoria, pero sí recomendable
 - [ ] Formación acreditada específica en España: no localizada
 
 ## Formación transversal de los módulos compartidos

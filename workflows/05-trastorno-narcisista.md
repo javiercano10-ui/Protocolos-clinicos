@@ -12,7 +12,7 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 
 | Bloque | Dónde va | Pasos (demora en días) |
 | --- | --- | --- |
-| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9 (depresión); PID-5-BF (rasgos); Antes de empezar: tu historia en breve (A-COM-07); Dos situaciones de la semana (A-TNP-SIT) +2 |
+| Inicio | Secuencia principal (al completar el anterior) | Cómo funcionan las tareas entre sesiones (D-COM-01); PHQ-9 (depresión); SAPAS (personalidad); Antes de empezar: tu historia en breve (A-COM-07); Dos situaciones de la semana (A-TNP-SIT) +2 |
 | Fase 1 · Compromiso | Secuencia principal (al completar el anterior) | Cuando algo toca la imagen que tienes de ti (D-TNP-MOD); Registro de episodios (A-TNP-EPI); Registro de episodios · 2 (A-TNP-EPI) +7; Registro de episodios · 3 (A-TNP-EPI) +7 |
 | Fase 2 · Cambio (bloque de 12 sesiones) | Secuencia principal (al completar el anterior) | Estados que se repiten (D-TNP-EST); Mis estados (A-TNP-EST); Experimento de conducta alternativa · 1 (A-MOD-EXP) +7; Registro de episodios (A-TNP-EPI) +7; Experimento de conducta alternativa · 2 (A-MOD-EXP) +7; Mis estados · 2 (A-TNP-EST) +7; Experimento de conducta alternativa · 3 (A-MOD-EXP) +7 |
 | Fase 3 · Consolidación | Secuencia principal (al completar el anterior) | Mi plan ante situaciones difíciles (A-TNP-PREV) |

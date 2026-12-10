@@ -61,7 +61,7 @@ for (const archivo of fs.readdirSync(DIR).filter(f => f.endsWith('.json')).sort(
   if (e.length) { errores++; console.log(`✗ ${archivo}`); e.forEach(x => console.log(`    - ${x}`)); }
 }
 
-console.log(errores ? `\n${errores} archivo(s) no cumplen el formato.` : '\nLos 33 archivos cumplen el formato kit-2.');
+console.log(errores ? `\n${errores} archivo(s) no cumplen el formato.` : `\nLos ${fs.readdirSync(DIR).filter(f => f.endsWith('.json')).length} archivos cumplen el formato kit-2.`);
 console.log('\nPendiente de definir (null):');
 for (const [id, p] of Object.entries(pendientes)) console.log(`  ${id}: ${p.join('; ')}`);
 process.exit(errores ? 1 : 0);

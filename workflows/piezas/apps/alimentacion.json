@@ -1,0 +1,162 @@
+{
+ "A-ALI-SEM": {
+  "titulo": "Mi semana con la comida",
+  "subtitulo": "Dos minutos, una vez por semana.",
+  "modo": "entradas",
+  "campo_fecha": "fecha",
+  "una_por_fecha": true,
+  "aviso_riesgo_titulo": "No esperes a la sesión",
+  "aviso_riesgo": "- Desmayo, palpitaciones fuertes, debilidad muy grande, calambres, vómito con sangre, o dolor fuerte en el pecho o en la barriga después de vomitar: **112 o urgencias ahora**.\n- Mareo, debilidad o palpitaciones leves, o más vómitos o laxantes de lo habitual: **llama hoy a tu médico** y avísame.\n- Si piensas en hacerte daño o en quitarte la vida y crees que puedes hacerlo: **112** ahora. Si necesitas hablar con alguien: **024**, a cualquier hora.\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+  "intro": "Piensa siempre en los siete días que terminan en la fecha que pones. Si un dato no lo sabes, déjalo en blanco: en blanco no es cero. Para quitar una respuesta, vuelve a pulsarla; si guardas dos veces la misma semana, se queda la última. Aquí no se apunta el peso: eso lo hacemos en sesión.\n- **Atracón:** un rato en el que comes sintiendo que no puedes parar. «Grande» si fue mucha más comida de la que comería la mayoría en ese rato; «pequeño» si no fue tanta pero perdiste el control igual.\n- Apunta cada cosa por separado, aunque cueste. No es un examen: sirve para cuidarte bien y ver juntos cómo cambia.\n- Tu psicólogo verá lo que envíes, pero no en tiempo real.",
+  "campos": [
+   {
+    "id": "fecha",
+    "etiqueta": "Semana que termina el",
+    "tipo": "fecha"
+   },
+   {
+    "id": "conocidos",
+    "etiqueta": "De cuántos de estos siete días me acuerdo bien",
+    "tipo": "escala",
+    "corta": "Días con dato",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "objetivos",
+    "etiqueta": "Atracones grandes esta semana",
+    "tipo": "numero",
+    "corta": "Atracones grandes",
+    "min": 0,
+    "max": 99
+   },
+   {
+    "id": "subjetivos",
+    "etiqueta": "Atracones pequeños esta semana",
+    "tipo": "numero",
+    "corta": "Atracones pequeños",
+    "min": 0,
+    "max": 99
+   },
+   {
+    "id": "vomitos",
+    "etiqueta": "Veces que me provoqué el vómito",
+    "tipo": "numero",
+    "corta": "Vómitos",
+    "min": 0,
+    "max": 199
+   },
+   {
+    "id": "laxantes_dias",
+    "etiqueta": "Días en que tomé laxantes",
+    "tipo": "escala",
+    "corta": "Días con laxantes",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "laxantes_n",
+    "etiqueta": "Laxantes que tomé en total esta semana (comprimidos o sobres)",
+    "tipo": "numero",
+    "corta": "Laxantes en total",
+    "min": 0,
+    "max": 999
+   },
+   {
+    "id": "diureticos",
+    "etiqueta": "Días en que tomé diuréticos para perder líquido",
+    "tipo": "escala",
+    "corta": "Días con diuréticos",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "ayuno",
+    "etiqueta": "Días en que pasé 8 horas o más despierto sin comer para compensar",
+    "tipo": "escala",
+    "corta": "Días de ayuno",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "ejercicio",
+    "etiqueta": "Días en que hice ejercicio para compensar lo que comí",
+    "tipo": "escala",
+    "corta": "Días de ejercicio para compensar",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "insulina",
+    "etiqueta": "Solo si tienes diabetes: días en que me puse menos insulina o me la salté por el peso",
+    "tipo": "escala",
+    "corta": "Días con menos insulina",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "regular",
+    "etiqueta": "Días en que hice mis comidas y tentempiés sin pasar más de unas 4 horas sin comer",
+    "tipo": "escala",
+    "corta": "Días de comida regular",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "registro",
+    "etiqueta": "Días en que apunté lo que comía en el momento",
+    "tipo": "escala",
+    "corta": "Días de registro",
+    "min": 0,
+    "max": 7
+   },
+   {
+    "id": "alarma",
+    "etiqueta": "¿He tenido mareo, desmayo, palpitaciones, debilidad o calambres, vómito con sangre o dolor fuerte tras vomitar?",
+    "tipo": "si_no",
+    "corta": "Señal física",
+    "riesgo": {}
+   },
+   {
+    "id": "vida",
+    "etiqueta": "Algo que he hecho esta semana y que antes evitaba por la comida o por el cuerpo",
+    "tipo": "texto_largo"
+   },
+   {
+    "id": "pensamientos",
+    "etiqueta": "¿He pensado en hacerme daño o en no seguir viviendo?",
+    "tipo": "opcion",
+    "corta": "Pensamientos",
+    "opciones": [
+     "No",
+     "Sí, de pasada",
+     "Sí, con fuerza o con una idea de cómo"
+    ],
+    "riesgo": {
+     "opciones": [
+      "Sí, de pasada",
+      "Sí, con fuerza o con una idea de cómo"
+     ]
+    }
+   }
+  ],
+  "mostrar": [
+   {
+    "metrica": "dias_registrados",
+    "etiqueta": "Semanas apuntadas"
+   },
+   {
+    "metrica": "vomitos_ultimo",
+    "etiqueta": "Vómitos, última semana"
+   },
+   {
+    "metrica": "objetivos_ultimo",
+    "etiqueta": "Atracones grandes, última semana"
+   },
+   {
+    "metrica": "regular_ultimo",
+    "etiqueta": "Días de comida regular, última semana"
+   }
+  ]
+ }
+}

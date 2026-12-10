@@ -1,0 +1,657 @@
+{
+  "esquema": "kit-2",
+  "trastorno": "bulimia",
+  "version": "1.1",
+  "nombre": "Bulimia nerviosa",
+  "codigo": ["6B81 (CIE-11)", "bulimia_nerviosa_DSM-5-TR"],
+  "asignacion": {
+    "decide": "clinico",
+    "por": "encaje_clinico",
+    "requiere_diagnostico_completo": false,
+    "estado_diagnostico": [
+      "riesgo_u_otro_problema_manda",
+      "completo",
+      "presentacion_purgativa_o_subumbral",
+      "bajo_peso_o_perdida_rapida",
+      "atracones_sin_compensatorias_regulares",
+      "TLP_grave_con_conducta_suicida_repetida",
+      "menores",
+      "pendiente_de_aclarar"
+    ],
+    "registrar": [
+      "sistema",
+      "gravedad_DSM-5-TR_episodios_compensatorios_semanales",
+      "atracones_objetivos_y_subjetivos",
+      "cada_conducta_compensatoria_por_separado",
+      "laxantes_numero_de_comprimidos",
+      "peso_e_historia_incluida_anorexia_previa",
+      "medicacion_incluidos_farmacos_para_adelgazar",
+      "enfermedades_medicas",
+      "motivo_encaje"
+    ],
+    "gravedad": {"leve": [1, 3], "moderada": [4, 7], "grave": [8, 13], "extrema": "14_o_mas"},
+    "riesgo_u_otro_problema_manda": {
+      "ejemplos": [
+        "bandera_roja_medica",
+        "riesgo_suicida_inminente",
+        "psicosis_o_mania",
+        "dependencia_que_impide_seguir",
+        "omision_de_insulina_con_cetonas"
+      ],
+      "hacer": "seguridad_y_coordinacion_primero"
+    },
+    "bajo_peso_o_perdida_rapida": "protocolo_06_anorexia_incluida_anorexia_atipica_en_peso_normal",
+    "atracones_sin_compensatorias_regulares": "protocolo_23_atracones",
+    "TLP_grave_con_conducta_suicida_repetida": "DBT_estandar_este_protocolo_aplazado_o_en_paralelo",
+    "menores": "red_infanto-juvenil_o_FBT-BN",
+    "DSM-5-TR_texto_primario": "no_cotejado"
+  },
+  "decisiones": {
+    "modo": "propuesta_pendiente_aprobacion_clinica",
+    "registrar": ["motivo", "aprobado_por", "fecha_revision"],
+    "excepcion_seguridad": true,
+    "puntuacion_no_activa_modulos": true
+  },
+  "seguridad": {
+    "evaluar": [
+      "ideacion",
+      "intencion",
+      "planes",
+      "intentos",
+      "autolesion",
+      "acceso_medios_incluidos_laxantes_y_diureticos",
+      "consumo",
+      "PHQ-9.item9",
+      "analitica_y_ECG_pedidos",
+      "banderas_rojas_medicas",
+      "omision_de_insulina",
+      "farmacos_de_riesgo"
+    ],
+    "salidas": [
+      "urgencia_112_o_medico_mismo_dia_suspender_tecnicas_activas",
+      "valoracion_medica_y_coordinacion_antes_de_seguir",
+      "intensificacion_psicologica_si_el_encaje_sigue"
+    ],
+    "valoracion_medica_inicial": {
+      "obligatoria": true,
+      "pedir_a": "medico_de_familia_por_escrito_primera_sesion",
+      "contenido": [
+        "Na",
+        "K",
+        "Cl",
+        "bicarbonato",
+        "Mg",
+        "P",
+        "Ca",
+        "funcion_renal",
+        "glucosa",
+        "perfil_hepatico",
+        "amilasa_si_vomitos",
+        "hemograma",
+        "ECG_con_QTc",
+        "HbA1c_si_diabetes"
+      ],
+      "magnesio_siempre_con_potasio_bajo": true,
+      "revisada_antes_de_semana": 2,
+      "si_purgas_diarias_o_senales": true
+    },
+    "banderas_rojas_mismo_dia": {
+      "K": "menor_2.5_o_menor_3.0_con_sintomas_o_ECG",
+      "Na": "menor_125",
+      "Mg_o_P": "menor_0.5",
+      "FC": "menor_40",
+      "PAS": "menor_90_o_caida_postural_mayor_20",
+      "QTc": "mayor_450_mujeres_430_hombres",
+      "glucosa": "menor_3.0_con_sintomas",
+      "sintomas": [
+        "sincope",
+        "hematemesis",
+        "dolor_toracico_o_abdominal_intenso_tras_vomitar",
+        "sospecha_de_cetoacidosis"
+      ],
+      "fuente": "MEED_CR233_adaptacion_citada_por_auditoria_55_pendiente_de_cotejar"
+    },
+    "K_2.5_a_3.49_asintomatico": "suplemento_oral_y_repetir_en_2_3_dias_lo_decide_el_medico",
+    "seguimiento_analitico": {
+      "purgas_diarias_o_K_bajo_previo": "frecuente_segun_medico",
+      "purgas_semanales_y_normal": "cada_1_a_3_meses",
+      "siempre_si": ["sintomas", "mas_purgas"]
+    },
+    "rechazo_de_analiticas": "hablar_que_teme_explicar_que_sin_dato_no_es_seguro_ofrecer_acompanar_si_persiste_constancia_escrita_derivacion_CSM_sin_romper_confidencialidad_salvo_riesgo_vital",
+    "diabetes_tipo_1": {
+      "preguntar_directo": "omision_o_reduccion_de_insulina",
+      "coordinar": "endocrinologia_sin_esperar",
+      "NICE": [
+        "cetonas_en_sangre_aunque_glucosa_normal",
+        "evitar_correcciones_rapidas_de_hiperglucemia"
+      ],
+      "ruta_breve": false
+    },
+    "embarazo": {"coordinar": "obstetricia", "ruta_breve": false},
+    "bajo_peso_o_perdida_rapida": "avisar_medico_realimentacion_reevaluar_protocolo_06",
+    "riesgo_suicida": {
+      "dato": "SMR_2.20_Krug_2025_y_1.93_Arcelus_2011",
+      "cuando_preguntar": [
+        "evaluacion",
+        "empeora_el_animo",
+        "recaida_vivida_como_fracaso",
+        "aumentan_purgas_o_autolesiones"
+      ],
+      "C-SSRS": "papel_guia_de_entrevista_no_estratifica",
+      "ideacion_sin_plan": "plan_de_seguridad_A-COM-02_alejar_medios_red_024_revisar_cada_sesion",
+      "plan_intencion_intento_o_autolesion_grave": "atencion_mismo_dia_pausa_de_tecnicas",
+      "ausencia_tras_ideacion": "contacto_ese_dia_persona_de_contacto_si_riesgo_alto_112_si_se_teme_por_su_vida",
+      "secreto": "solo_ante_riesgo_vital_inminente_documentado"
+    },
+    "estratificacion_por_escalas": false,
+    "empeoramiento_o_recaida_intratratamiento": [
+      "control_medico_sin_esperar",
+      "pausar_tecnicas_emocionales_intensas",
+      "dos_sesiones_semanales_2_semanas",
+      "revisar_comida_regular_y_registro",
+      "si_no_cede_CSM_UTCA"
+    ],
+    "ruptura_de_alianza": [
+      "nombrar",
+      "preguntar",
+      "asumir_parte_propia",
+      "revisar_sentido_de_la_tarea",
+      "ajustar_forma_y_comprobar",
+      "si_falta_tras_roce_escribir_ese_dia"
+    ],
+    "farmacos": {
+      "fluoxetina_60": "ficha_AEMPS_indicada_como_complemento; QT_torsade_hiponatremia_viraje; derivacion_pide_ECG_QTc_K_Mg_Na_antes_y_durante",
+      "topiramato": "fuera_de_ficha; AEMPS_MUH(FV)_06/2023_teratogenia_y_neurodesarrollo_plan_de_prevencion_de_embarazos; no_sugerir; avisar_a_quien_prescribe_si_sin_anticoncepcion",
+      "bupropion_y_Mysimba": "contraindicados_con_bulimia_o_anorexia_actual_o_previa_vigilar_recetas_para_adelgazar",
+      "lisdexanfetamina": "solo_TDAH_en_Espana_no_en_bulimia",
+      "psicologo": "informa_y_deriva_no_prescribe_ni_recomienda"
+    },
+    "marco_legal": [
+      "Ley_41_2002",
+      "art_763_LEC_via_sanitaria_y_judicial",
+      "RGPD_LOPDGDD_en_el_portal",
+      "Codigo_Deontologico_resultados_psicometricos"
+    ],
+    "efectos_no_deseados": [
+      "mas_purgas",
+      "restriccion_o_perdida_rapida",
+      "mas_preocupacion_al_pesarse",
+      "malestar_con_imagen_corporal",
+      "edema_de_rebote",
+      "ideacion_nueva",
+      "abandono_tras_recaida"
+    ],
+    "alertas_kit": "desactivadas_hasta_simulaciones",
+    "portal": "no_es_canal_de_crisis"
+  },
+  "sintomas_probables": [
+    {
+      "prioridad": 0,
+      "sintoma": "riesgo_suicida_y_autolesion",
+      "instrumento": "pregunta_directa_C-SSRS_guia_item9",
+      "accion": "puerta_seguridad_A-COM-02"
+    },
+    {
+      "prioridad": 0,
+      "sintoma": "banderas_rojas_medicas",
+      "instrumento": "analitica_ECG_y_preguntas",
+      "accion": "urgencias_o_medico_mismo_dia_M-MED"
+    },
+    {"prioridad": 1, "sintoma": "laxantes_o_diureticos", "instrumento": "A-ALI-SEM", "accion": "M-LAX"},
+    {
+      "prioridad": 1,
+      "sintoma": "diabetes_tipo_1_e_insulina",
+      "instrumento": "pregunta_directa",
+      "accion": "endocrinologia_M-MED"
+    },
+    {
+      "prioridad": 1,
+      "sintoma": "alcohol_y_sustancias",
+      "instrumento": "AUDIT",
+      "accion": "M-OH_CAD_si_dependencia"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "bajo_peso_o_perdida_rapida",
+      "instrumento": "peso_en_sesion",
+      "accion": "protocolo_06_medico"
+    },
+    {
+      "prioridad": 2,
+      "sintoma": "farmacos_para_adelgazar",
+      "instrumento": "entrevista",
+      "accion": "M-MED"
+    },
+    {
+      "prioridad": 3,
+      "sintoma": "depresion_grave",
+      "instrumento": "PHQ-9",
+      "accion": "psiquiatria_valorar_fluoxetina"
+    },
+    {"prioridad": 4, "sintoma": "restriccion_y_reglas", "instrumento": "registro", "accion": "nucleo"},
+    {
+      "prioridad": 5,
+      "sintoma": "sobrevaloracion_chequeo_y_evitacion",
+      "instrumento": "ede-qs",
+      "accion": "nucleo_etapa_3"
+    },
+    {
+      "prioridad": 6,
+      "sintoma": "psicopatologia_compleja",
+      "instrumento": "entrevista",
+      "accion": "TCC-E_amplia_en_etapa_2"
+    },
+    {
+      "prioridad": 7,
+      "sintoma": "autolesion_o_multiimpulsividad",
+      "instrumento": "entrevista",
+      "accion": "M-DBT_TLP_grave_DBT_estandar"
+    },
+    {"prioridad": 8, "sintoma": "trauma", "instrumento": "pcl-5", "accion": "M-TRAUMA"},
+    {"prioridad": 9, "sintoma": "TDAH", "instrumento": "asrs-6", "accion": "coordinacion"},
+    {
+      "prioridad": 10,
+      "sintoma": "verguenza_y_autocritica",
+      "instrumento": "entrevista",
+      "accion": "M-AUTOC"
+    },
+    {"prioridad": 11, "sintoma": "entorno", "instrumento": "entrevista", "accion": "M-FAM"},
+    {
+      "prioridad": 12,
+      "sintoma": "salud_dental",
+      "instrumento": "entrevista",
+      "accion": "consejo_NICE_y_odontologo"
+    }
+  ],
+  "fases": [
+    {
+      "n": 0,
+      "nombre": "evaluacion_y_seguridad",
+      "sesiones_estimadas": [2, 2],
+      "minimos_salida": [
+        "seguridad_revisada",
+        "analitica_y_ECG_pedidos",
+        "consentimiento",
+        "ruta_elegida"
+      ],
+      "insercion": ["M-MED", "M-LAX", "M-OH"]
+    },
+    {
+      "n": "0b",
+      "nombre": "sesion_preparatoria_90_min",
+      "sesiones_estimadas": [1, 1],
+      "minimos_salida": ["formulacion_compartida"]
+    },
+    {
+      "n": 1,
+      "nombre": "etapa_1_semanas_1_4",
+      "sesiones_estimadas": [8, 8],
+      "cadencia": "dos_por_semana",
+      "minimos_salida": [
+        "registra_5_o_mas_dias",
+        "comida_regular_5_o_mas_dias",
+        "analitica_revisada_sin_banderas_rojas",
+        "purgas_en_descenso"
+      ]
+    },
+    {
+      "n": 2,
+      "nombre": "etapa_2_semana_5",
+      "sesiones_estimadas": [1, 2],
+      "minimos_salida": [
+        "decision_focalizada_o_amplia_anotada",
+        "valoracion_medica_semana_6_si_respuesta_escasa"
+      ]
+    },
+    {
+      "n": 3,
+      "nombre": "etapa_3_semanas_6_14",
+      "sesiones_estimadas": [8, 8],
+      "orden": [
+        "comer_sin_reglas_y_alimentos_evitados",
+        "sobrevaloracion_chequeo_evitacion",
+        "sucesos_y_emociones",
+        "modulos_solo_con_criterio"
+      ],
+      "minimos_salida": ["menos_atracones_y_purgas", "menos_reglas", "mas_vida_fuera_del_peso"]
+    },
+    {
+      "n": 4,
+      "nombre": "etapa_4_semanas_16_18_20",
+      "sesiones_estimadas": [3, 3],
+      "cadencia": "quincenal",
+      "minimos_salida": ["plan_escrito", "resultado_clasificado"]
+    },
+    {
+      "n": "seguimiento",
+      "nombre": "control_4_6_semanas_revision_20_semanas_control_12_meses",
+      "sesiones_estimadas": [3, 3],
+      "minimos_salida": []
+    }
+  ],
+  "complementos": [
+    {
+      "id": "M-MED",
+      "indicacion": "siempre_al_inicio_intensiva_con_K_menor_3.5_purgas_diarias_DM1_embarazo_farmacos_de_riesgo_o_bajo_peso",
+      "medida": "analitica_y_ECG_recibidos_y_revisados",
+      "salida": ["estable_con_pauta_de_seguimiento_acordada"],
+      "cuenta_en_max": false
+    },
+    {
+      "id": "M-LAX",
+      "indicacion": "cualquier_uso_de_laxantes_o_diureticos",
+      "medida": "dias_y_comprimidos_por_semana",
+      "salida": ["4_semanas_sin_uso"],
+      "cuenta_en_max": false,
+      "procedimiento": "retirada_pactada_con_el_medico_aviso_edema_de_rebote_1_3_semanas_prevencion_estrenimiento_diureticos_con_receta_solo_el_medico"
+    },
+    {
+      "id": "M-OH",
+      "indicacion": "AUDIT_de_riesgo_o_otras_sustancias",
+      "medida": "AUDIT_y_dias_de_consumo",
+      "salida": ["sin_riesgo_4_semanas_o_derivacion_CAD"],
+      "cuenta_en_max": false
+    },
+    {
+      "id": "M-DBT",
+      "indicacion": "autolesion_no_suicida_multiimpulsividad_o_episodios_tras_emocion_intensa_que_persisten_con_TCC-E_amplia",
+      "medida": "episodios_tras_emocion_intensa_y_autolesiones",
+      "salida": ["4_semanas_estables", "derivacion_a_DBT_estandar"],
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-TRAUMA",
+      "indicacion": "TEPT_diagnosticado_entrevista_y_PCL-5",
+      "medida": "pcl-5_y_purgas",
+      "salida": ["TEPT_sin_interferencia"],
+      "cuenta_en_max": true,
+      "momento": "tras_etapas_1_2_con_comida_regular_purgas_en_descenso_y_K_normal; antes_si_el_TEPT_impide_comer_regular_con_vigilancia_medica; pausar_si_suben_purgas"
+    },
+    {
+      "id": "M-AUTOC",
+      "indicacion": "etapa_3_verguenza_o_autocritica_que_impiden_registrar_pesarse_o_volver_y_no_ceden",
+      "medida": "dias_de_registro_y_vuelta_tras_desliz",
+      "salida": ["registra_5_o_mas_dias"],
+      "cuenta_en_max": true,
+      "salvaguarda": "aceptar_no_es_aceptar_las_purgas_no_sustituye_exposicion"
+    },
+    {
+      "id": "M-FAM",
+      "indicacion": "18_21_anos_con_cuidador_o_familia_pareja_mantienen_el_problema",
+      "medida": "acuerdos_cumplidos",
+      "salida": ["acuerdos_en_marcha"],
+      "cuenta_en_max": true
+    },
+    {
+      "id": "M-DX",
+      "indicacion": "tras_hablarlo_en_sesion_y_si_lo_acepta",
+      "medida": "no_aplica",
+      "salida": [],
+      "cuenta_en_max": false
+    }
+  ],
+  "max_modulos_activos": {
+    "n": 2,
+    "cuentan": null,
+    "no_cuentan": ["M-MED", "M-LAX", "M-OH", "M-DX"],
+    "no_cuentan_ni_esperan": true,
+    "regla": "ningun_modulo_suspende_registro_ni_comida_regular_salvo_emergencia; prioridad_TCC-E_amplia_antes_de_M-DBT; una_intervencion_por_diana; retirar_si_se_vuelve_ritual"
+  },
+  "instrumentos": {
+    "principal": {
+      "id": ["A-ALI-SEM", "A-ATR-REG"],
+      "contenido": [
+        "dias_con_dato",
+        "atracones_objetivos",
+        "atracones_subjetivos",
+        "vomitos_numero",
+        "laxantes_dias_y_comprimidos",
+        "diureticos_dias",
+        "ayuno_dias",
+        "ejercicio_compensatorio_dias",
+        "insulina_omitida_dias",
+        "comida_regular_dias",
+        "registro_dias",
+        "alarma_fisica",
+        "pensamientos"
+      ],
+      "tipo": "propio",
+      "ventana": "7_dias",
+      "faltante": "sin_dato_no_cero",
+      "peso": "en_sesion"
+    },
+    "sintomas_alimentarios": {
+      "id": "ede-qs",
+      "ventana": "7_dias",
+      "momentos": ["C0", "C2", "C3", "seguimientos"],
+      "licencia": "articulo_CC_BY_derivado_EDE-Q_Fairburn_Beglin_traduccion_propia_no_validada_test_privado_decision_Javier_2026-12-09",
+      "corte": "15_probable_TCA_Prnjak_2020_no_es_corte_de_remision"
+    },
+    "deterioro": {
+      "id": "cia",
+      "momentos": ["C0", "C3", "seguimientos"],
+      "solo_global": true,
+      "referencia_16": "caso_en_estudio_original_sin_corte_espanol",
+      "licencia": "CREDO_no_comercial_traduccion_propia_test_privado"
+    },
+    "EDE-Q_6.0": "solo_papel_en_sesion; portal_de_pago_necesita_autorizacion_CREDO; normas_espanolas_12_21_anos_no_para_adultos; corte_EDE_1.74_no_se_traslada; EDE-Q_2.46_2.77_no_adoptado; sin_ICF",
+    "animo": ["phq-9", "gad-7"],
+    "alcohol": "AUDIT_papel",
+    "cribados": {"C-SSRS": "papel_guia", "asrs-6": "test_privado", "pcl-5": "test_privado"},
+    "pendientes": {"DERS-16": "licencia_sin_verificar", "BSL-23": "no_comercial_preguntar"},
+    "EDE-Q7": "validacion_espanola_segun_auditoria_no_verificada"
+  },
+  "checkpoints": [
+    {
+      "id": "C0",
+      "evento": "linea_base",
+      "instrumentos": [
+        "entrevista",
+        "A-ALI-SEM",
+        "ede-qs",
+        "cia",
+        "phq-9",
+        "gad-7",
+        "AUDIT",
+        "cribados",
+        "peso_en_sesion",
+        "analitica_y_ECG_pedidos"
+      ]
+    },
+    {
+      "id": "cada_sesion",
+      "instrumentos": ["A-ALI-SEM", "A-ATR-REG", "peso_semanal", "senales_fisicas", "item9"]
+    },
+    {
+      "id": "C1",
+      "evento": "semana_4",
+      "instrumentos": [
+        "purgas_y_atracones_frente_a_linea_base",
+        "dias_de_registro_y_comida_regular",
+        "analitica"
+      ]
+    },
+    {
+      "id": "C2",
+      "evento": "etapa_2_semana_5",
+      "instrumentos": ["C1", "ede-qs", "phq-9", "gad-7"],
+      "decidir": ["focalizada_o_amplia", "valorar_fluoxetina_semana_6"]
+    },
+    {
+      "id": "C3",
+      "evento": "alta_semana_20",
+      "instrumentos": ["frecuencias_4_ultimas_semanas", "ede-qs", "cia", "phq-9", "gad-7"],
+      "decidir": "abstinencia_respuesta_parcial_o_sin_respuesta"
+    },
+    {"id": "C4", "evento": "modulo", "instrumentos": ["medida_de_la_ficha"]},
+    {
+      "id": "C5_C7",
+      "evento": "seguimiento",
+      "cuando": ["4_6_semanas", "20_semanas", "12_meses"],
+      "instrumentos": ["A-ALI-SEM", "ede-qs", "cia", "entrevista", "analitica_si_hubo_purgas"]
+    }
+  ],
+  "criterios": {
+    "tipo": "convenciones_locales",
+    "respuesta_precoz": "predictor_no_regla_Fairburn_2004_0.55_frente_a_0.12; umbral_65_70_por_ciento_de_purgas_en_semana_4; formula_100x(basal-semana4)/basal_solo_con_basal_mayor_0",
+    "abstinencia": "0_atracones_objetivos_y_0_compensatorias_28_dias_por_registro",
+    "respuesta": "compensatorias_bajan_al_menos_50_por_ciento",
+    "respuesta_parcial": "bajan_menos_de_50_o_una_si_otra_no",
+    "sin_respuesta": "sin_cambio_o_peor",
+    "recuperacion_funcional_12_meses": "abstinencia_mantenida_y_CIA_global_menor_16",
+    "desliz_no_es_recaida": true,
+    "peso_es_criterio": false,
+    "alta": ["plan_escrito", "sin_banderas_rojas", "abstinencia_o_respuesta_mantenida"],
+    "respuesta_parcial_al_final": [
+      "prolongar_3_4_quincenales",
+      "terapia_interpersonal",
+      "CSM_UTCA"
+    ]
+  },
+  "alertas": [
+    {
+      "si": "PHQ-9.item9 > 0",
+      "accion": "valoracion_misma_sesion",
+      "estado": "desactivada_hasta_simulaciones"
+    },
+    {
+      "si": "A-ALI-SEM.alarma",
+      "accion": "aviso_medico_en_la_app",
+      "estado": "aviso_al_paciente_no_al_clinico"
+    }
+  ],
+  "reentrada": {
+    "descripcion": "primero_riesgo_y_medico; purgas_2_semanas_seguidas_vuelta_a_dieta_o_suceso_de_alto_riesgo: 2_4_sesiones_de_refuerzo_registro_y_comida_regular; si_no_basta_nuevo_ciclo_o_derivacion; no_esperar_si_interferencia_o_riesgo",
+    "naturaleza": "convencion_sin_ensayo"
+  },
+  "revision_sin_cambio": {
+    "orden": [
+      "seguridad_y_medico",
+      "diagnostico_bajo_peso_anorexia_atipica_depresion_consumo_TDAH",
+      "dosis_dos_sesiones_semanales",
+      "fidelidad_registro_comida_regular_dieta_pesaje_en_casa",
+      "diseno_formulacion_completa",
+      "TCC-E_amplia_o_modulo",
+      "fluoxetina_valorada_por_medico",
+      "terapia_interpersonal_o_UTCA"
+    ],
+    "EMDR_como_salida": false
+  },
+  "derivaciones": [
+    {
+      "id": "medico_de_familia",
+      "si": ["inicio_obligatorio", "banderas_rojas", "mas_purgas", "fluoxetina"]
+    },
+    {"id": "urgencias_112", "si": ["bandera_roja", "riesgo_suicida_inminente"]},
+    {
+      "id": "psiquiatria",
+      "si": [
+        "riesgo_suicida",
+        "depresion_grave",
+        "fluoxetina",
+        "bipolar_TDAH_consumo",
+        "sin_respuesta_semanas_6_8"
+      ],
+      "informe": "describe_y_recuerda_QTc_y_electrolitos_no_propone_farmacos"
+    },
+    {"id": "endocrinologia", "si": ["DM1", "omision_de_insulina"]},
+    {"id": "obstetricia", "si": ["embarazo"]},
+    {
+      "id": "dietista_nutricionista",
+      "si": ["siempre_que_se_pueda"],
+      "nota": "sin_dietas_de_adelgazamiento"
+    },
+    {
+      "id": "odontologia",
+      "si": ["vomitos_repetidos"],
+      "consejo_NICE": [
+        "revisiones",
+        "no_cepillar_justo_tras_vomitar",
+        "colutorio_no_acido",
+        "evitar_acidos",
+        "evitar_tabaco"
+      ]
+    },
+    {
+      "id": "CSM_UTCA_Reina_Sofia",
+      "si": [
+        "purgas_que_no_ceden",
+        "electrolitos_alterados_repetidos",
+        "diabulimia",
+        "bajo_peso",
+        "sin_respuesta_a_TCC-E_completa"
+      ],
+      "via": "medico_de_familia_CSM_UTCA"
+    },
+    {"id": "CAD", "si": ["dependencia"]},
+    {"id": "DBT_estandar", "si": ["TLP_grave_con_conducta_suicida_repetida"]},
+    {
+      "id": "terapia_interpersonal",
+      "si": ["rechazo_TCC", "interpersonal_predominante_tras_no_respuesta"]
+    },
+    {"id": "protocolo_06", "si": ["IMC_menor_18.5", "perdida_rapida"]},
+    {"id": "infanto-juvenil", "si": ["menor_de_18"]}
+  ],
+  "fuera_del_protocolo": [
+    "IFS_tambien_en_la_formulacion",
+    "psicoanalitica_prolongada",
+    "TFP_somatico_polivagal",
+    "EMDR_como_tratamiento_de_la_bulimia",
+    "terapia_interpersonal_e_ICAT_se_derivan",
+    "sugerir_farmacos_topiramato_bupropion_Mysimba_lisdexanfetamina",
+    "dietas_calorias_pesaje_en_casa",
+    "prometer_perdida_de_peso",
+    "exposicion_con_prevencion_del_vomito_en_sesion",
+    "anorexia_bajo_peso_o_menores",
+    "EDE-Q_completa_en_Trazo_sin_autorizacion_CREDO"
+  ],
+  "grafico_paciente": [
+    "vomitos_por_semana",
+    "atracones_objetivos_por_semana",
+    "dias_de_comida_regular"
+  ],
+  "lenguaje_formulacion": false,
+  "nucleo_protegido": {
+    "registrar": ["dias_de_registro", "dias_de_comida_regular"],
+    "sesiones_seguidas_sin_nucleo_para_revisar": 2,
+    "acciones": ["revisar_por_que", "simplificar_formato", "no_abandonar"]
+  },
+  "investigacion": "investigacion_avanzada_2026-12-10; auditoria_inicial_Gemini_Neon_issue_55_sobre_el_informe_aplicada_en_v1.1",
+  "poblacion": {"edad": "adultos", "ambito": "ambulatorio_privado", "terapeutas": 1},
+  "nucleo": {
+    "por_defecto": "TCC-E_focalizada_individual_presencial",
+    "estructura": "preparatoria_90_min_mas_20_sesiones_en_20_semanas_dos_por_semana_semanas_1_4_etapa_2_en_semana_5",
+    "forma_amplia": "decision_en_etapa_2",
+    "ruta_breve": {
+      "cuando": "leve_o_moderada_sin_factores_medicos_ni_psiquiatricos_por_preferencia",
+      "contactos": [4, 9],
+      "minutos": 20,
+      "semanas": 16,
+      "paso_al_nucleo": "purgas_no_bajan_al_menos_50_por_ciento_en_semana_4_o_senal_medica_o_psiquiatrica_o_no_sigue_el_material_2_semanas"
+    },
+    "pesaje": "abierto_semanal_en_sesion_prediccion_lectura_compartida_tendencia_4_semanas; a_ciegas_maximo_2_3_sesiones_ante_riesgo_de_abandono_con_plan_de_transicion",
+    "impulso_purgativo": "manejo_conductual_no_ERP_en_sesion",
+    "limites": [
+      "abstinencia_alrededor_de_un_tercio",
+      "recaidas_frecuentes",
+      "mayoria_de_ensayos_del_grupo_de_Oxford"
+    ]
+  },
+  "farmaco": {
+    "decide": "medico",
+    "fluoxetina": "APA_1C_desde_inicio_o_semana_6; NICE_no_sistematica_ni_sola; explicar_la_diferencia",
+    "requisitos": "ECG_QTc_K_Mg_normales"
+  },
+  "dosis": {
+    "evaluacion": 2,
+    "preparatoria_min": 90,
+    "sesiones": 20,
+    "semanas": 20,
+    "cadencia": "dos_por_semana_semanas_1_4_luego_semanal_y_quincenal_en_etapa_4",
+    "seguimiento": ["4_6_semanas_propio", "20_semanas_manual", "12_meses"],
+    "progresion": "por_criterios_clinicos"
+  },
+  "derecho_a_parar": {"en_cualquier_momento": true, "parar_cualquier_ejercicio": true},
+  "workflow": {"archivo": "workflows/34-bulimia.json", "prefijo": "ALI"},
+  "auditoria": "inicial_Gemini_Neon_issue_55_aplicada_en_v1.1_cerrado_tras_una_revision"
+}

@@ -31,7 +31,7 @@ Se asigna una vez, al dar la primera cita. Dentro, cada bloque va en su carril:
 ## Asignaciones sueltas
 
 - **plan_seguridad:** Plan de seguridad si hay ideación o autolesión.
-- **edeq:** EDE-Q en C0, mitad, alta y seguimientos. Solo con la cobertura de licencia de este uso en Trazo acreditada; si no, hoja propia y entrevista.
+- **edeq:** EDE-QS en C0, mitad, alta y seguimientos. Solo con la cobertura de licencia de este uso en Trazo acreditada; si no, hoja propia y entrevista. (EDE-QS: versión corta de 12 ítems, CC BY, en lugar de la EDE-Q completa.)
 - **cia:** CIA en C0, alta y seguimientos, justo después del EDE-Q. Misma condición de licencia.
 - **phq9:** PHQ-9 a mitad y al alta.
 - **gad7:** GAD-7 a mitad y al alta.

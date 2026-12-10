@@ -484,6 +484,18 @@ En TEPT, EMDR es núcleo (por defecto) y no módulo.
 | G-SAS (adaptación española, Díaz-Sanahuja 2023) | Síntomas y ganas de jugar en los últimos 7 días; sin cortes diagnósticos | Artículo publicado; permiso de la escala original (Kim 2009) sin confirmar | Pendiente de permiso |
 | SOGS, NODS, PG-YBOCS, GRCS | — | Licencia o validación española sin verificar | No se usan |
 
+**Añadidos desde el protocolo de bulimia nerviosa** (versión 1.1)
+
+| Instrumento o módulo | Uso | Licencia | Ámbito |
+| --- | --- | --- | --- |
+| Mi semana con la comida (A-ALI-SEM) | Medida principal: atracones grandes y pequeños, vómitos, laxantes (días y número), diuréticos, ayuno, ejercicio para compensar, insulina, comida regular, registro, señales físicas y pensamientos de hacerse daño. Ventana de siete días; sin dato no es cero | Propia, sin validar | Privado (Trazo) |
+| EDE-QS | Evaluación, Etapa 2, alta y seguimientos. 15 o más, probable trastorno alimentario (Prnjak 2020); no es corte de remisión | Artículo CC BY; derivado de la EDE-Q © Fairburn y Beglin; traducción propia no validada | Privado (cargado) |
+| CIA 3.0 | Evaluación, alta y seguimientos; solo la puntuación global | CREDO, uso no comercial; traducción propia no validada | Privado (cargado) |
+| EDE-Q 6.0 completa | Solo en papel, si se quiere comparar con los ensayos. Normas españolas de 12 a 21 años: no para adultos | CREDO: un portal de pago necesita autorización escrita | Papel |
+| C-SSRS | Guía de entrevista del riesgo suicida; no estratifica | Clínica gratis; producto comercial por aclarar | Papel |
+| ASRS-6 y PCL-5 | Cribados de TDAH y TEPT si hay indicios | Ver sus filas | Privado (cargados) |
+| DERS-16 y BSL-23 | Regulación emocional y rasgos límite | Licencia sin verificar o no comercial | No se usan |
+
 **Añadidos desde el protocolo de trastorno de la personalidad evitativo** (versión 1.1)
 
 | Instrumento o módulo | Uso | Licencia | Ámbito |

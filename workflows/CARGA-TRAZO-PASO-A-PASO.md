@@ -32,7 +32,7 @@ Javier Cano (psicólogo, no desarrollador) quiere ver en **su propia cuenta de T
 
 ## 1. Cómo funcionan los archivos de carga
 
-- Hay un archivo por protocolo: `00-comunes.sql`, `01-trastorno-de-panico.sql` … `33-obsesivo-compulsivo-personalidad.sql`.
+- Hay un archivo por protocolo: `00-comunes.sql`, `01-trastorno-de-panico.sql` … `34-bulimia.sql`.
 - Cada uno es **una transacción** (`begin; … commit;`): o entra entero o no entra nada.
 - Contienen el marcador `__EMAIL_CLINICO__`. Hay que sustituirlo por el correo de Javier **en una copia temporal fuera del repositorio**, nunca en el archivo original:
   ```bash
@@ -80,9 +80,9 @@ Orden recomendado (primero los que piden los workflows):
 | 2 | `shai-18`, `isi`, `spin`, `lsas`, `pdss-sr`, `wsas`, `apa-nivel1`, `itq`, `des-ii`, `asrs-6`, `who-5`, `epworth` | Instrumentos principales o secundarios de los protocolos, hoy en papel |
 | 3 | El resto del catálogo | Secundarios y opcionales |
 
-## 3. Workflows: se cargan los 34 archivos
+## 3. Workflows: se cargan los 35 archivos
 
-Con los tests ya cargados, ejecuta **todos** los archivos de `workflows/carga/`, en este orden: `00-comunes.sql` primero y después de `01` a `33`. Si a algún test de la prioridad 1 aún le falta la fuente, el workflow se puede cargar igualmente: ese paso mostrará «Test no disponible» hasta que se añada. Díselo a Javier.
+Con los tests ya cargados, ejecuta **todos** los archivos de `workflows/carga/`, en este orden: `00-comunes.sql` primero y después de `01` a `34`. Si a algún test de la prioridad 1 aún le falta la fuente, el workflow se puede cargar igualmente: ese paso mostrará «Test no disponible» hasta que se añada. Díselo a Javier.
 
 Procedimiento para cada archivo:
 
@@ -128,6 +128,7 @@ Procedimiento para cada archivo:
 | `31-evitativo.sql` | 14 | phq-9, gad-7, pid-5-bf (el AUDIT, en papel) |
 | `32-dependiente.sql` | 14 | phq-9, gad-7, pid-5-bf (el AUDIT, en papel) |
 | `33-obsesivo-compulsivo-personalidad.sql` | 12 | phq-9, gad-7 (el AUDIT, en papel) |
+| `34-bulimia.sql` | 15 | phq-9, gad-7, ede-qs, cia, pcl-5; asrs-6 suelto (el AUDIT y la C-SSRS, en papel) |
 
 Los workflows de cada protocolo citan solo los tests de esta tabla. Los demás tests privados (prioridades 2 y 3) quedan disponibles para que Javier los asigne a mano o los añada a sus workflows.
 
@@ -158,7 +159,7 @@ where clinico_id = (select id from auth.users where email = '<correo de Javier>'
 group by 1 order by 1;
 ```
 
-Cifras esperadas tras cargar los 34 archivos: 39 workflows (33 «Protocolo · …», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
+Cifras esperadas tras cargar los 35 archivos: 40 workflows (34 «Protocolo · …», 3 comunes y los tests «de la sesión» de burnout, TEPT y TAG), ninguno publicado y ningún paso vacío. Cada SQL borra también los nombres de la versión antigua por bloques («IN · 0 · Inicio», …), así que no quedan duplicados. Si Javier ya tenía workflows propios, el total será mayor; compara solo los de la carga.
 
 ## 5. Prueba en el portal con un paciente ficticio
 
