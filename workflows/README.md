@@ -85,3 +85,7 @@ El papel de cada bloque se deduce de `cuando_asignar` y del nombre (`rol_de()` e
 ## Para cambiar algo
 
 Se edita la fuente (`NN-*.json`, `piezas/apps/*.json` o `piezas/docs/*.md`) y se ejecuta `python3 workflows/_motor/construir.py`. El script comprueba que cada paso apunta a una pieza o a un test existente y vuelve a generar `dist/`, `carga/` y las fichas `.md`.
+
+## Workflows personalizados por paciente
+
+Ver `PERSONALIZADOS.md`: `_motor/catalogo.py` muestra las fases, los módulos y las piezas de todos los protocolos, y `_motor/personalizar.py` construye un workflow «Paciente · <código>». Los datos del paciente nunca se suben a este repo.
