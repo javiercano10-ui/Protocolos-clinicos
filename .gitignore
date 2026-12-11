@@ -1,0 +1,4 @@
+__pycache__/
+# Datos de pacientes: nunca en este repo (es público)
+pacientes/
+*.paciente.json
