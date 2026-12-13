@@ -14,7 +14,12 @@ y módulos «al_activar_M-XXX»), más:
   "piezas_nuevas":      opcional {"apps": {"A-XX-YY": spec}, "docs": {"D-XX-YY": "markdown con # Título"}}
 
 Uso:
-  python3 personalizar.py --paciente paciente.json --salida CARPETA_FUERA_DEL_REPO [--repo RAIZ_REPO]
+  python3 personalizar.py --paciente paciente.json --salida CARPETA_FUERA_DEL_REPO [--formato zip|sql|ambos] [--repo RAIZ_REPO]
+
+Salida: <codigo>.trazoflow.zip  paquete para «Importar workflow (.zip)» en Trazo (manifest.json + piezas/<id>.html,
+                                cada pieza una sola vez); se comprueba con las mismas reglas que aplica Trazo
+        <codigo>.sql            respaldo: carga por Claude Code mientras la importación no esté publicada
+        <codigo>.md             ficha para el clínico (clasificación, carriles, piezas nuevas)
 
 Nada se construye si algún paso quedaría vacío en Trazo: tests no cargados, piezas inexistentes,
 apps sin campos o documentos sin contenido real.
@@ -80,12 +85,87 @@ def comprobar_doc_nuevo(pid, md, errores):
         errores.append(f"{pid}: tiene texto de relleno o sin terminar")
 
 
+# ---------- Paquete .trazoflow.zip (formato v1 de «Importar workflow» en Trazo) ----------
+# manifest.json con los pasos en orden (sin html) + piezas/<id>.html, cada pieza UNA sola vez.
+LIM_ZIP, LIM_DESCOMP, LIM_ARCHIVOS = 25 * 2**20, 60 * 2**20, 600
+RUTA_OK = re.compile(r"(manifest\.json|piezas/[A-Za-z0-9_\-]+\.html)")
+CLAVES_PASO = ["tipo", "titulo", "delay_dias", "pieza", "test_id", "carril", "disparo", "fase", "empieza_con_fase", "modulo"]
+
+
+def escribir_zip(ruta, w):
+    import zipfile
+    piezas, pasos = {}, []
+    for paso in w["pasos"]:
+        x = {k: paso[k] for k in CLAVES_PASO if paso.get(k) not in (None, "")}
+        if paso["tipo"] != "test":
+            pid = paso["pieza"]
+            if pid in piezas and piezas[pid] != paso["html"]:
+                sys.exit(f"{pid}: dos contenidos distintos con el mismo id")
+            piezas[pid] = paso["html"]
+            x["archivo"] = f"piezas/{pid}.html"
+        pasos.append(x)
+    manifest = {"tipo": "trazo-workflow-zip", "version": 1, "nombre": w["nombre"],
+                "descripcion": w.get("descripcion", ""), "generador": "Protocolos-clinicos/personalizar.py",
+                "pasos": pasos}
+    with zipfile.ZipFile(ruta, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        z.writestr("manifest.json", json.dumps(manifest, ensure_ascii=False, indent=1))
+        for pid, html in sorted(piezas.items()):
+            z.writestr(f"piezas/{pid}.html", html)
+
+
+def comprobar_zip(ruta, tests_ok):
+    """Las mismas comprobaciones que hará Trazo al importar: si una falla, el paquete no sirve."""
+    import zipfile
+    err = []
+    if ruta.stat().st_size > LIM_ZIP:
+        err.append("el .zip supera 25 MB")
+    with zipfile.ZipFile(ruta) as z:
+        infos = z.infolist()
+        if len(infos) > LIM_ARCHIVOS:
+            err.append("más de 600 archivos")
+        if sum(i.file_size for i in infos) > LIM_DESCOMP:
+            err.append("más de 60 MB descomprimido")
+        nombres = {i.filename for i in infos}
+        err += [f"ruta no admitida: {n}" for n in nombres if not RUTA_OK.fullmatch(n)]
+        m = json.loads(z.read("manifest.json"))
+        if m.get("tipo") != "trazo-workflow-zip" or m.get("version") != 1 or not m.get("nombre") or not m.get("pasos"):
+            err.append("manifest incompleto")
+        usados = set()
+        for n, x in enumerate(m.get("pasos", []), 1):
+            if x.get("tipo") not in ("documento", "app", "test") or len(x.get("titulo", "")) < 3 \
+                    or not isinstance(x.get("delay_dias"), int) or x["delay_dias"] < 0:
+                err.append(f"paso {n}: tipo, título o demora no válidos")
+            if x.get("tipo") == "test":
+                if x.get("test_id") not in tests_ok:
+                    err.append(f"paso {n}: test {x.get('test_id')} no cargado")
+                continue
+            arch = x.get("archivo")
+            if arch not in nombres:
+                err.append(f"paso {n}: falta {arch}")
+                continue
+            usados.add(arch)
+            html = z.read(arch).decode("utf-8")
+            if x["tipo"] == "documento" and len(re.sub(r"\s+", " ", re.sub(r"<style.*?</style>|<[^>]+>", " ", html, flags=re.S)).strip()) < 200:
+                err.append(f"paso {n}: documento vacío ({arch})")
+            if x["tipo"] == "app" and ("const SPEC =" not in html or '"campos"' not in html):
+                err.append(f"paso {n}: app sin especificación ({arch})")
+        sobran = nombres - usados - {"manifest.json"}
+        if sobran:
+            err.append("piezas sin usar: " + ", ".join(sorted(sobran)))
+    if err:
+        ruta.unlink()
+        sys.exit(f"{ruta.name} no pasaría la importación de Trazo:\n  " + "\n  ".join(err))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", default=str(pathlib.Path(__file__).resolve().parents[2]),
                     help="raíz del repo (por defecto, la de este script)")
     ap.add_argument("--paciente", required=True)
     ap.add_argument("--salida", required=True)
+    ap.add_argument("--formato", choices=["zip", "sql", "ambos"], default="ambos",
+                    help="zip = paquete .trazoflow.zip para «Importar workflow» en Trazo; "
+                         "sql = carga por Claude Code (respaldo mientras la importación no esté publicada)")
     a = ap.parse_args()
     c = cargar_motor(a.repo)
     p = json.loads(pathlib.Path(a.paciente).read_text(encoding="utf-8"))
@@ -222,7 +302,16 @@ def main():
                    "from auth.users u where u.email = '__EMAIL_CLINICO__';")
     sql.append("commit;")
     salida.mkdir(parents=True, exist_ok=True)
-    (salida / f"{codigo}.sql").write_text("\n".join(sql) + "\n", encoding="utf-8")
+    archivos = []
+    if a.formato in ("sql", "ambos"):
+        (salida / f"{codigo}.sql").write_text("\n".join(sql) + "\n", encoding="utf-8")
+        archivos.append(f"{codigo}.sql")
+    if a.formato in ("zip", "ambos"):
+        for i, w in enumerate(a_cargar):
+            nombre_zip = f"{codigo}.trazoflow.zip" if i == 0 else f"{codigo}-{i}.trazoflow.zip"
+            escribir_zip(salida / nombre_zip, w)
+            comprobar_zip(salida / nombre_zip, tests_ok)
+            archivos.append(nombre_zip)
 
     n_pasos = sum(len(w["pasos"]) for w in a_cargar)
     kb = sum(len(json.dumps(w["pasos"], ensure_ascii=False).encode()) for w in a_cargar) / 1024
@@ -247,7 +336,8 @@ def main():
         md += ["", "## Piezas nuevas (solo en este workflow)", ""]
         md += [f"- **{pid}** · {titulo(pid)} ({'app' if pid in apps else 'documento'})" for pid in sorted(ids_nuevos)]
     (salida / f"{codigo}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    print(f"{unico['nombre']}: {n_pasos} pasos, {len(ids_nuevos)} piezas nuevas, {kb:.0f} KB → {salida}/{codigo}.sql")
+    print(f"{unico['nombre']}: {n_pasos} pasos, {len(ids_nuevos)} piezas nuevas, {kb:.0f} KB → "
+          + ", ".join(str(salida / x) for x in archivos + [f"{codigo}.md"]))
 
 
 if __name__ == "__main__":

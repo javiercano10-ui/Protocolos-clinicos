@@ -50,6 +50,7 @@ Bloques:
 
 ## Carga y espacio
 
-- La carga en Trazo la hace Claude Code con el SQL generado, igual que los protocolos (ver `CARGA-TRAZO-PASO-A-PASO.md`), con `publicado = false` y siempre con confirmación previa.
+- `personalizar.py` genera `<código>.trazoflow.zip` (con `--formato zip|sql|ambos`; por defecto, los dos): `manifest.json`, con los pasos en orden sin html, y `piezas/<id>.html`, con cada pieza una sola vez. Se carga en Trazo con **«Importar workflow (.zip)»**, que hace sus propias comprobaciones, y el script las repite antes de entregar el paquete.
+- Mientras esa importación no esté publicada, el respaldo es el `.sql`, que carga Claude Code igual que los protocolos (ver `CARGA-TRAZO-PASO-A-PASO.md`), con `publicado = false` y siempre con confirmación previa.
 - Cada paso guarda su HTML completo (unos 15 KB de media). Un workflow personalizado ocupa entre 0,5 y 1 MB sin comprimir antes de que Postgres lo comprima.
 - Ver `ENCARGO-CLAUDE-CODE-ESPACIO-WORKFLOWS.md` para medir el espacio real y decidir si se borran las plantillas tras asignarlas o si se guardan las piezas una sola vez.
