@@ -13,7 +13,9 @@ Además del workflow de cada protocolo («Protocolo · <nombre>»), se puede mon
 
 `personalizar.py` reutiliza `construir.py`, así que las piezas, el HTML y los carriles son los mismos que en los protocolos. Además comprueba:
 
-- que existen las piezas y los tests;
+- que existen las piezas y que los tests están **cargados** en Trazo (estado `ya_en_trazo` o `cargado_privado` en el catálogo, o tests de serie de Trazo). Así no se repite el «Test no disponible» del TLP;
+- que ninguna pieza nueva queda vacía: las apps necesitan intro, al menos 2 campos con etiqueta y métricas que se puedan calcular; los documentos, título y 650 caracteres o más con 3 bloques de contenido, sin relleno;
+- que ningún bloque se queda sin pasos y que toda pieza nueva se usa en algún paso;
 - que el tipo de cada paso (app o documento) cuadra con la pieza;
 - que hay un único bloque de inicio;
 - que **no se nombra un diagnóstico sensible** (TLP, narcisista, anorexia, bulimia) en lo que ve el paciente, salvo en un módulo `M-DX` o si el JSON lleva `"dx_aceptado": true`.
@@ -26,6 +28,10 @@ El formato es el mismo que el de `NN-*.json` (ver `CONTEXTO-WORKFLOWS-PARA-CLAUD
 - `protocolo_base`: el protocolo de partida, para la ficha.
 - `dx_aceptado`: `true` si el paciente conoce y acepta su diagnóstico.
 - `palabras_sensibles` (opcional): términos extra que no deben salir en lo que ve el paciente.
+- `clasificacion` (opcional): las necesidades del paciente `[{necesidad, evidencia, prioridad, respuesta}]`, que pasan a la ficha.
+- `piezas_nuevas` (opcional): `{"apps": {"A-XXX-YYY": spec}, "docs": {"D-XXX-YYY": "# Título…"}}`, para actividades escritas para ese paciente. Viven en su JSON, fuera del repo.
+
+La skill «sombrero-seleccionador» automatiza todo el proceso: clasifica las necesidades a partir de las transcripciones, compone el workflow y lo construye con este script.
 
 Bloques:
 
