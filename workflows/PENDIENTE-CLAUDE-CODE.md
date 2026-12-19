@@ -2,6 +2,20 @@
 
 Encargo de Javier. Léelo junto con `CARGA-TRAZO-PASO-A-PASO.md`, que manda sobre este resumen si difieren. Javier no es desarrollador: explícale cada paso en castellano sencillo, de uno en uno, y confirma que funciona antes de seguir. **Pide confirmación antes de escribir en la base de datos y usa solo datos ficticios en las pruebas.**
 
+## Nuevo (19 de diciembre de 2026): complemento tDCS, workflow 35
+
+Encargo de Javier. Mismas reglas de siempre: explícale cada paso, **confirma antes de escribir en la base de datos** y usa solo datos ficticios en las pruebas.
+
+1. **Cargar** `carga/35-complemento-tdcs.sql` («Protocolo · Complemento tDCS», 29 pasos, `publicado = false`). Usa solo `phq-9`, que ya está en Trazo. Piezas nuevas: `A-NEU-SEG`, `A-NEU-SEM`, `A-NEU-REV`, `A-NEU-FIN`, `D-NEU-01`, `D-NEU-02`, `D-NEU-03`. No toca ningún otro protocolo.
+2. **Asignación:** no es un protocolo de trastorno. Se asigna **además** del protocolo del paciente, el día que se decide añadir el casco (no al dar la primera cita), y solo con los criterios de `protocolos/35-complemento-tdcs.md` §3. Mientras dure, no asignar «Común · PHQ-9 de la sesión».
+3. **Petición para el Kit (o para Trazo):** calcular la regla de la semana 6 de `protocolos/35-complemento-tdcs.md` §5 y mostrarla como **propuesta pendiente de aprobación clínica**, nunca como decisión automática:
+   - B = media de los PHQ-9 de las 3 semanas previas a la asignación más el PHQ-9 «antes de empezar».
+   - S6 = media de los PHQ-9 «semana 5» y «semana 6».
+   - Mejora = (B − S6) / B × 100. Propuestas: ≥ 50 % seguir; 25-49 % seguir y revisar; < 25 % y cambio < 5 puntos, retirar (activar M-RET); empeoramiento ≥ 5 puntos, retirar y revisar con el médico.
+   - Marcar aparte, en cualquier semana, si `A-NEU-SEM` trae «Herida, ampolla o quemadura» o alguna señal de aceleración (`riesgo_marcado` en sus métricas).
+   - Si no hay al menos 3 PHQ-9 de línea base o faltan los de las semanas 5 y 6, mostrar «datos insuficientes», no una propuesta.
+   Las alertas al clínico siguen desactivadas: esto es solo lo que el Kit enseña al abrir la sesión.
+
 ## Qué ha cambiado en el repositorio `Protocolos-clinicos`
 
 | Commit | Cambio | A qué afecta |

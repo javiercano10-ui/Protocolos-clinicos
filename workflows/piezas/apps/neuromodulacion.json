@@ -1,0 +1,70 @@
+{
+  "A-NEU-SEG": {
+    "titulo": "Antes de empezar con el casco: comprobación de seguridad",
+    "subtitulo": "Lo revisamos juntos en la próxima sesión.",
+    "modo": "ficha",
+    "intro": "Estas preguntas sirven para comprobar que el casco es seguro para ti. Contesta lo que sepas; si dudas en alguna, marca «Sí» y lo hablamos.\n\n**No empieces a usar el casco hasta que lo hayamos revisado en sesión.**",
+    "aviso_riesgo_titulo": "Espera a hablarlo en sesión antes de usar el casco",
+    "aviso_riesgo": "Has marcado algo que tenemos que revisar antes de empezar. No es grave en sí mismo: solo quiere decir que primero lo comentamos (y, si hace falta, con tu médico).\n\nTu psicólogo verá lo que envíes, pero no en tiempo real: este espacio no es un canal de crisis. Si estás en peligro ahora, llama al **112**; si necesitas hablar con alguien, al **024**.",
+    "campos": [
+      {"id": "convulsiones", "etiqueta": "¿Has tenido alguna vez epilepsia, convulsiones o desmayos sin explicación?", "tipo": "si_no", "riesgo": {}},
+      {"id": "metal_cabeza", "etiqueta": "¿Tienes algún objeto metálico en la cabeza (placas, clips, grapas, fragmentos)? Los empastes y aparatos dentales no cuentan.", "tipo": "si_no", "riesgo": {}},
+      {"id": "implante_electronico", "etiqueta": "¿Llevas algún aparato electrónico implantado (marcapasos, implante coclear, neuroestimulador, bomba de medicación)?", "tipo": "si_no", "riesgo": {}},
+      {"id": "piel_frente", "etiqueta": "¿Tienes ahora heridas, eccema, psoriasis, quemaduras o la piel muy sensible en la frente o las sienes?", "tipo": "si_no", "riesgo": {}},
+      {"id": "embarazo", "etiqueta": "¿Estás embarazada o podrías estarlo?", "tipo": "opcion", "opciones": ["No", "Sí", "No lo sé", "No aplica"], "riesgo": {"opciones": ["Sí", "No lo sé"]}},
+      {"id": "energia_alta", "etiqueta": "¿Has tenido alguna vez varios días seguidos con mucha más energía de lo normal, durmiendo muy poco sin cansarte y con la cabeza muy acelerada?", "tipo": "si_no", "riesgo": {}},
+      {"id": "lesion_cabeza", "etiqueta": "¿Has tenido un golpe fuerte en la cabeza, una operación del cerebro o un ictus?", "tipo": "si_no", "riesgo": {}},
+      {"id": "medicacion", "etiqueta": "Medicación que tomas ahora (nombre y dosis, si la sabes)", "tipo": "texto_largo"},
+      {"id": "dudas", "etiqueta": "Dudas o cosas que quieras contarme sobre el casco", "tipo": "texto_largo"}
+    ]
+  },
+  "A-NEU-SEM": {
+    "titulo": "Mi semana con el casco",
+    "subtitulo": "Dos minutos, una vez por semana.",
+    "modo": "entradas",
+    "campo_fecha": "fecha",
+    "intro": "Apunta cómo ha ido la semana con el casco. Así podemos ver si te ayuda y si te sienta bien.\n- Si un día no lo usaste, no pasa nada: apúntalo igual.\n- Si te sale una herida, una ampolla o una quemadura en la piel, **deja de usarlo** hasta que lo hablemos.",
+    "aviso_riesgo_titulo": "Deja de usar el casco hasta que lo hablemos",
+    "aviso_riesgo": "- Si tienes una herida, una ampolla o una quemadura en la piel: no uses el casco y, si duele o empeora, ve a tu centro de salud.\n- Si llevas varios días durmiendo muy poco sin cansarte, con la cabeza muy acelerada o haciendo cosas arriesgadas: no uses el casco y pide cita con tu médico o tu psiquiatra esta semana.\n- Si piensas en hacerte daño o en quitarte la vida: **112** si es ahora; **024** para hablar con alguien.\n\nTu psicólogo verá este registro cuando lo envíes, pero no en tiempo real: este espacio no es un canal de crisis.",
+    "campos": [
+      {"id": "fecha", "etiqueta": "Día de hoy", "tipo": "fecha"},
+      {"id": "sesiones", "etiqueta": "¿Cuántas sesiones con el casco hiciste esta semana?", "corta": "Sesiones", "tipo": "numero", "min": 0, "max": 14, "requerido": true},
+      {"id": "piel", "etiqueta": "¿Cómo ha estado la piel donde van los electrodos?", "corta": "Piel", "tipo": "opcion", "opciones": ["Bien, sin nada", "Picor u hormigueo durante la sesión", "Rojez que se fue en menos de una hora", "Rojez que duró más de una hora", "Herida, ampolla o quemadura"], "riesgo": {"opciones": ["Herida, ampolla o quemadura"]}},
+      {"id": "dolor_cabeza", "etiqueta": "Dolor de cabeza después de las sesiones", "corta": "Dolor de cabeza", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Nada", "Muy fuerte"]},
+      {"id": "animo", "etiqueta": "Tu ánimo medio esta semana", "corta": "Ánimo", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Muy bajo", "Muy bueno"]},
+      {"id": "aceleracion", "etiqueta": "¿Has notado algo de esto varios días seguidos?", "corta": "Señales de aceleración", "tipo": "multiple", "opciones": ["Dormir mucho menos sin sentirme cansado", "Pensamientos muy rápidos, saltar de una idea a otra", "Mucha más energía o actividad de lo normal", "Gastar o hacer cosas arriesgadas sin pensarlo", "Estar mucho más irritable de lo habitual", "Nada de esto"], "riesgo": {"opciones": ["Dormir mucho menos sin sentirme cansado", "Pensamientos muy rápidos, saltar de una idea a otra", "Mucha más energía o actividad de lo normal", "Gastar o hacer cosas arriesgadas sin pensarlo"]}},
+      {"id": "otras_molestias", "etiqueta": "Otras molestias o cambios que hayas notado", "tipo": "texto"},
+      {"id": "comentario", "etiqueta": "Algo más que quieras contarme", "tipo": "texto_largo"}
+    ],
+    "mostrar": [
+      {"metrica": "entradas", "etiqueta": "Semanas apuntadas"},
+      {"metrica": "sesiones_suma", "etiqueta": "Sesiones en total"},
+      {"metrica": "animo_media", "etiqueta": "Ánimo medio"}
+    ]
+  },
+  "A-NEU-REV": {
+    "titulo": "Revisión: ¿cómo te está yendo con el casco?",
+    "subtitulo": "Lo hablamos en la próxima sesión para decidir si seguimos.",
+    "modo": "ficha",
+    "intro": "Llevas unas semanas con el casco. Antes de la sesión, piensa cómo lo ves tú. No hay respuestas buenas ni malas: si no te está ayudando, dejarlo también es una buena decisión.",
+    "campos": [
+      {"id": "cambio", "etiqueta": "Desde que empezaste con el casco, ¿cómo estás?", "tipo": "opcion", "opciones": ["Mucho mejor", "Algo mejor", "Igual", "Algo peor", "Mucho peor"]},
+      {"id": "que_notas", "etiqueta": "Si notas cambios, ¿cuáles? (dormir, energía, ganas de hacer cosas, darle vueltas, otros)", "tipo": "texto_largo"},
+      {"id": "facilidad", "etiqueta": "¿Te está resultando fácil hacer las sesiones?", "tipo": "escala", "min": 0, "max": 10, "extremos": ["Muy difícil", "Muy fácil"]},
+      {"id": "seguir", "etiqueta": "¿Te gustaría seguir con el casco?", "tipo": "opcion", "opciones": ["Sí", "No", "No lo sé, lo hablamos"]},
+      {"id": "comentario", "etiqueta": "Algo más que quieras contarme", "tipo": "texto_largo"}
+    ]
+  },
+  "A-NEU-FIN": {
+    "titulo": "Al terminar con el casco",
+    "subtitulo": "Lo que te ha servido y cómo seguir.",
+    "modo": "ficha",
+    "intro": "Hemos terminado el periodo con el casco. Estas preguntas sirven para ver qué te ha aportado y qué mantenemos en la terapia.",
+    "campos": [
+      {"id": "balance", "etiqueta": "En conjunto, ¿te ha ayudado el casco?", "tipo": "opcion", "opciones": ["Mucho", "Algo", "Nada", "No lo sé"]},
+      {"id": "que_ayudo", "etiqueta": "¿Qué crees que te ha ayudado más en estas semanas (el casco, la terapia, cambios en tu vida, otras cosas)?", "tipo": "texto_largo"},
+      {"id": "molestias", "etiqueta": "¿Has tenido molestias que no me hayas contado?", "tipo": "texto_largo"},
+      {"id": "mantener", "etiqueta": "Lo que quiero seguir haciendo a partir de ahora", "tipo": "texto_largo"}
+    ]
+  }
+}
